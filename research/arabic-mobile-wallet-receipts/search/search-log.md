@@ -231,3 +231,23 @@ The following records were selected for preliminary methodological context, not 
 - Deduplication decisions: ReceiptSense/CORU treated as one paper/resource family; GAIDA/AraReceipt as one paper plus dataset artifact; Find it again! paper and project page as one research resource; FORENSIQ metadata pages as one publication.
 - Screening update: created a preliminary 19-record screening register, a deduplication log, and a data-charting worksheet. These are source-level triage artifacts, not final PRISMA counts. No database exports were available, so export-level deduplication and formal PRISMA identification totals remain unavailable.
 - Status: supplementary discovery, source verification, and preliminary screening only.
+
+
+### Entry 13 — Full-text/source-level checks for social-media and receipt-forgery benchmarks
+- Platform/interface: Publisher full-text pages for MDPI *Journal of Sensor and Actuator Networks*, MDPI *Journal of Imaging*, Springer Nature *Discover Computing*, and Telematika.
+- Date: 2026-12-18.
+- Exact queries:
+  - `"Harmonizing Image Forgery Detection and Localization" Mareen 2024 methods dataset evaluation`
+  - `"Detection of Manipulations in Digital Images" Duszejko Walczyna Piotrowski 2025 abstract`
+  - `"Image Quality Analysis of PNG Images on WhatsApp Messenger Sending" 2021 results`
+  - `"Detecting Recompression of JPEG Images via Periodicity Analysis" Chen Hsu 2011 abstract`
+  - `"Detection of Operation Chain JPEG-Resampling-JPEG" 2017 Chen Zhao Ni abstract`
+  - `"A Benchmark for Image Forgery Detection and Localization on Social Media Images" 2026 FIDD-6000`
+  - `"Bill Safe" Chakraborty 2025 dataset CNN forged invoice abstract`
+- Verified additions to source chart:
+  - FIDD-6000: 6,000 social-media images, 1,000 authentic and 5,000 manipulated; pixel-level masks; 15 classical localization algorithms; reported highest TPR 83.34% for ADQ1. The article's category descriptions require care because three categories are listed in the abstract/statistics while inpainting appears elsewhere. Class imbalance is 16%/84%; accuracy alone is inadequate.
+  - Bill Safe: the publisher full text reports SROIE (1,000 images, 600/400 split) plus a private receipt set. The abstract says 5,000 private images, while the detailed section states 1,041 additional receipts and later gives 1,212 authentic + 802 counterfeit (2,014). This internal discrepancy and private-data access limit reproducibility; its headline metrics are retained as author-reported and treated cautiously.
+  - WhatsApp PNG study: publisher abstract reports RMSE, SSIM, PSNR, and MD5 comparisons; gallery-image and document-attachment pathways behave differently, including transparency/background change in one path and unchanged hash/quality for document attachment.
+  - Mareen et al.: full article reports complementary detector fusion using GAN architecture and notes limited generalization.
+  - Chen et al. 2017: publisher record confirms JPEG–resampling–JPEG operation-chain detection using TBAG and DCTR features.
+- Status: publisher-level/full-text source inspection for selected sources and updated partial charting; no complete extraction of all 19 records, no database export screening, and no final PRISMA count.
