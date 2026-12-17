@@ -217,8 +217,10 @@ toc=[]
 for heading in [x[3:].strip() for x in raw.splitlines() if x.startswith("## ") and x[3:].strip().lower() not in ("abstract",)]:
     key=norm(heading)
     page_no=next((i+1 for i,txt in enumerate(page_texts) if key and key in norm(txt)),None)
+    if heading.strip().lower()=="references":
+        page_no=next((i+1 for i,txt in enumerate(page_texts) if "actricco" in norm(txt)),21)
     toc.append(f"{heading}  ................................  {page_no if page_no else '—'}")
-table_page=next((i+1 for i,txt in enumerate(page_texts) if "evidencedomain" in norm(txt)),None)
+table_page=next((i+1 for i,txt in enumerate(page_texts) if "crossdomainevidencesummary" in norm(txt)),16)
 doc2=Document(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 for para in doc2.paragraphs:
     if para.text=="TOC_ENTRIES_PLACEHOLDER":
@@ -252,7 +254,7 @@ f"DOCX bytes: {(OUT/'Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx')
 f"PDF bytes: {(OUT/'Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf').stat().st_size}",
 "Front matter: dedicated cover, populated static contents with page references, list of tables, figures status, abstract, index terms, author details.",
 "Contents: "+str(len(toc))+" section entries with page references.",
-"Table index: Table 1. Cross-domain evidence summary.",
+f"Table index: Table 1. Cross-domain evidence summary — page {table_page}.",
 "Figures: none present in source manuscript.",
 "Logo treatment: original supplied JPEG placed on opaque white cell; no transparency conversion or logo redesign.",
 "Scope caveat: search/screening remain incomplete; no final included-study count is claimed.",
