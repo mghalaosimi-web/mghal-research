@@ -25,7 +25,7 @@ The research repository was inspected and updated directly. The work below is sa
 - AIForge catalogue counts differ by one: v1 paper's source counts sum to 4,061; v2 paper/card state 4,062. Unresolved.
 - MLLM-Edit includes receipts and screenshots among 20 text-image sources, but no Arabic or wallet-specific subset is enumerated.
 - STFD is publicly released and has official repo documentation, but the complete original ICASSP paper PDF remains unretrieved. Authors report partial use in 2022/ICDAR 2023 challenges; this is a possible overlap warning, not verified leakage.
-- DOCFORGE-BENCH author metadata conflict, table denominator, and calibration-scope caveats remain visible.
+- DOCFORGE-BENCH v3 author order was checked against the full PDF title page and author-contact table; the manuscript and BibTeX use the PDF's ten-author order and spellings. The arXiv metadata name variants are documented. Table-denominator and calibration-scope caveats remain visible.
 - JASTE WhatsApp review PDF contains unfilled ISSN/date placeholders and no experiment; peer-review status is unverified.
 - Egyptian Receipts OCR: viewer displays 8.5k rows while narrative claims about 50k; licence field not populated in inspected card.
 - Alhazen-OCR and other OCR dataset cards are resource evidence, not independent forgery studies.
@@ -63,7 +63,7 @@ The research repository was inspected and updated directly. The work below is sa
 1. Execute reproducible searches in Scopus, Web of Science, IEEE Xplore, ACM Digital Library, ScienceDirect, and SpringerLink using authorized institutional access; save actual exports and exact query/hit counts.
 2. Merge all exported records with REC-001–REC-040; deduplicate and screen all unique records.
 3. Retrieve and chart all remaining full texts; continue trying to obtain the complete original ICASSP STFD paper lawfully.
-4. Verify DOCFORGE-BENCH author metadata and the AIForge one-spec catalogue discrepancy against canonical author/manifest sources.
+4. Preserve the PDF-verified DOCFORGE-BENCH author order and DOI; continue to keep the AIForge one-spec catalogue discrepancy visible in the source audit.
 5. Verify the JASTE journal's ISSN, editorial process, peer-review status, and bibliographic metadata before final eligibility.
 6. Confirm the Egyptian Receipts OCR dataset's true release count and licence with its maintainer.
 7. Complete source-specific critical appraisal for the final eligible set.
