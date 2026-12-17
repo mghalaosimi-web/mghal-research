@@ -532,6 +532,17 @@ This synthesis remains provisional until the protocol's planned database searche
 The supplementary discovery pass also identified a technical disclosure that explicitly proposes comparing fields extracted from payment screenshots with payment-platform information [20]. Because the accessible record does not provide a reproducible experimental protocol or performance evaluation, it is retained as grey-literature context rather than empirical evidence. A separate 2026 article proposes layered WhatsApp screenshot triage using hashes, metadata, ELA, OCR, and interface consistency; however, only its abstract-level record was inspected and its venue/full-text quality remains pending verification. It is therefore not treated as a confirmed included study at this stage. These records reinforce the need to distinguish a proposed workflow from a validated method.
 
 
+
+### 5.7 Supplementary benchmark evidence recovered in December 2026
+
+The supplementary recovery package adds three recent benchmarks that materially sharpen the evidence map. DOCFORGE-BENCH evaluates 14 pretrained detectors across eight document datasets and reports a calibration problem associated with the very small proportion of manipulated pixels in document images [24]. Its receipt-specific results are relevant to the choice of pixel-level metrics and threshold calibration, but the benchmark does not establish performance on Arabic mobile-wallet screenshots.
+
+The FSTS study is a peer-reviewed NeurIPS 2025 Datasets and Benchmarks Track paper [25]. It models human editing traces and evaluates text-forgery localization across real-world document and screenshot datasets, including STFD smartphone screenshots and receipt-related data. This strengthens the evidence that realistic manipulation synthesis and domain adaptation can improve screenshot-forgery localization. It does not, however, demonstrate Arabic-script coverage or quantify robustness after WhatsApp or Telegram recompression.
+
+AIForge-Doc provides a further adjacent benchmark for diffusion-model inpainting of numeric fields in financial documents and forms [26]. The handoff package reports substantial performance degradation for existing detectors, but its extraction was partial and the paper is an arXiv preprint. Its numerical findings are therefore treated as author-reported preliminary evidence pending full-text re-charting and verification of the latest version and dataset documentation.
+
+Taken together, these sources support a more precise gap statement: relevant work now exists on smartphone screenshot text forgery, receipt forgery, Arabic-English receipt understanding, and AI-generated document tampering, but the supplied evidence does not establish a validated benchmark combining Arabic mobile-wallet screenshots, realistic wallet-specific edits, and post-sharing transformations through messaging applications. This is a gap in the intersection of these dimensions, not a claim that each component has never been studied.
+
 ## References
 
 [1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
@@ -552,7 +563,7 @@ The supplementary discovery pass also identified a technical disclosure that exp
 
 [9] Z. Chen, Y. Zhao, and R. Ni, “Detection of Operation Chain: JPEG-Resampling-JPEG,” *Signal Processing: Image Communication*, vol. 57, pp. 8–20, 2017, doi: 10.1016/j.image.2017.04.008.
 
-[10] A. Abdallah, M. Abdalla, M. S. Kasem, M. Mahmoud, I. Abdelhalim, M. Elkasaby, Y. ElBendary, and A. Jatowt, “CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset,” *arXiv preprint* arXiv:2406.04493, 2024, doi: 10.48550/arXiv.2406.04493.
+[10] A. Abdallah, M. Mounis, M. Abdalla, M. S. Kasem, M. Mahmoud, I. Abdelhalim, M. Elkasaby, Y. ElBendary, and A. Jatowt, “ReceiptSense: Beyond Traditional OCR—A Dataset for Receipt Understanding,” *arXiv preprint* arXiv:2406.04493, v2, 2025 (initial submission 2024), doi: 10.48550/arXiv.2406.04493.
 
 [11] B. Guttman, D. R. White, S. Williams, and T. Walraven, *Digital Evidence Preservation: Considerations for Evidence Handlers*, NIST Interagency Report 8387, National Institute of Standards and Technology, 2022, doi: 10.6028/NIST.IR.8387.
 
@@ -580,4 +591,11 @@ The supplementary discovery pass also identified a technical disclosure that exp
 
 [23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, 2026, doi: 10.1145/3768150.
 
-**Reference verification note:** Bibliographic metadata for references [1]–[19] was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. Reference [20] is a grey-literature technical disclosure and is not a peer-reviewed empirical study. References [21] and [22] are peer-reviewed conference papers; reference [23] is an ACM Computing Surveys article. Full-text charting of references [21]–[23] remains incomplete. CORU and GAIDA are arXiv preprints; NIST IR 8387 is a technical report. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
+**Reference verification note:** Bibliographic metadata for references [1]–[19] was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. Reference [20] is a grey-literature technical disclosure and is not a peer-reviewed empirical study. References [21] and [22] are peer-reviewed conference papers; reference [23] is an ACM Computing Surveys article. References [24] and [26] are arXiv preprints; reference [25] is a peer-reviewed NeurIPS 2025 paper. Full-text charting of references [21]–[23] remains incomplete. Full extraction and eligibility reconciliation for the supplementary records remain pending. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
+
+
+[24] Z. Zhao, W. Xia, E. Wei, Y. Zhang, J. Mo, T. Zhang, Y. Dai, Z. Chen, Y. Tao, and S. Ren, “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis,” *arXiv preprint* arXiv:2603.01433, 2026. [Online]. Available: https://arxiv.org/abs/2603.01433.
+
+[25] Z. Yu, H. Xie, J. Zhang, J. Ni, W. Su, and J. Huang, “Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis,” in *Advances in Neural Information Processing Systems 38, Datasets and Benchmarks Track*, 2025, doi: 10.52202/085713-5085.
+
+[26] J. Wu, Y. Zhou, M. Xu, Z. Liang, J. Xue, M. Yang, S. Chen, J. Huan, and S. Ren, “AIForge-Doc: A Benchmark for Detecting AI-Forged Tampering in Financial and Form Documents,” *arXiv preprint* arXiv:2602.20569, 2026, doi: 10.48550/arXiv.2602.20569.
