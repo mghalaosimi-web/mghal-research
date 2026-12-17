@@ -5,6 +5,7 @@ on:
       - 'research/arabic-mobile-wallet-receipts/manuscript/main.md'
       - '.github/workflows/produce-manuscript.yml'
       - 'scripts/produce_manuscript.py'
+      - 'research/arabic-mobile-wallet-receipts/assets/branding/**'
   workflow_dispatch:
 permissions:
   contents: write
