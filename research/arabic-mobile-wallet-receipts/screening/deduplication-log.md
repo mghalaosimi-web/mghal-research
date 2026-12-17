@@ -1,6 +1,6 @@
 # Deduplication Log
 
-**Status:** Preliminary identity reconciliation only  
+**Status:** Source-level identity reconciliation expanded; export-level deduplication not performed  
 **Updated:** 2026-12-18
 
 ## Rules to apply to database exports
@@ -23,12 +23,23 @@
 | Gowtham et al. (2026), FORENSIQ | IEEE Xplore and proceedings/author metadata | One publication, multiple metadata sources |
 | Nandanwar et al. (2020) | ICPR 2018 contest dataset | One paper using a benchmark subset; benchmark is not a second publication by the same authors |
 
+## Additional identity decisions from 2026-12-18 supplementary discovery
+
+| Candidate record family | Treatment | Rationale |
+|---|---|---|
+| Yu et al. (2023), STFD paper, official GitHub repository, and Hugging Face dataset card | One study/dataset family | Repository and dataset card are artifacts for the ICASSP paper, not separate studies |
+| Martínez Tornés et al. (2023), “Detecting Forged Receipts…” (DOI ending _12) and “Receipt Dataset for Document Forgery Detection” (DOI ending _28) | Keep as two distinct publications; investigate shared dataset provenance | Distinct titles and DOIs, one focused on ontology-based receipt fraud and the other on dataset construction; overlapping authors do not make them duplicates |
+| Kasem et al. Arabic OCR survey, arXiv version and ACM Computing Surveys version | One publication family | Preprint and version of record must be linked, not counted as separate studies |
+| Anwar et al. WhatsApp PNG article, journal page, institutional repository and Garuda metadata | One publication | Multiple records/pages identify the same DOI 10.35671/telematika.v14i1.1114 |
+| Al-Wesabi Arabic zero-watermarking article and secondary bibliographic pages | One candidate publication family, pending metadata confirmation | Secondary pages are metadata sources, not independent studies |
+| STFD Hugging Face dataset-card versions and repository mirrors | One dataset artifact | Different hosting pages point to the same STFD resource |
+
 ## Current counts
 
-- Existing bibliography records: 19.
-- Additional records discovered in the latest web pass: 3 (one grey-literature disclosure, one screenshot-forensics article candidate, one model card).
+- Initial topic bibliography records: 19, plus the grey-literature payment disclosure added as reference [20].
+- Supplementary screening candidates added: 8 (N1–N8), including grey literature, a model card, screenshot forgery, ontology-based receipt fraud, Arabic OCR, and Arabic text-integrity candidates.
 - Confirmed duplicate pairs within a database export: **not available**.
 - Database-export records processed: **0**.
 - PRISMA duplicates removed: **not reportable**.
 
-Do not use the count of identity relationships above as a PRISMA duplicate-removal count.
+- Current manuscript bibliography: 23 numbered references; BibTeX has 23 entries with unique keys.\n- Public discovery interface returned 56 ranked result items across nine queries; these are not export records and were not exhaustively deduplicated.\n\nDo not use the count of identity relationships above as a PRISMA duplicate-removal count.
