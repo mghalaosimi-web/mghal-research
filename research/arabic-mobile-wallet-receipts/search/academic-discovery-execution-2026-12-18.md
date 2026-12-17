@@ -92,3 +92,6 @@ A second targeted pass was run after the initial nine-query discovery log. It us
 - REC-039: synthetic Egyptian Arabic receipt OCR dataset; viewer currently exposes 8.5k rows while narrative says about 50k; licence unclear.
 - REC-040: Alhazen-OCR dataset card; 52,726 train / 1,000 eval, mostly synthetic documents/invoices/handwriting.
 - Centific “Arabic Receipt OCR Image Dataset” vendor listing was inspected only at public listing level; sample size, licence, annotations, and reproducibility were not disclosed. It is not included as a confirmed resource.
+
+
+- REC-041: Technical Disclosure Commons, “Payment Screenshot Verification for Fraud Prevention” (Seetharaman & Bulusu, 25 Oct. 2024). Full defensive-publication PDF inspected; direct conceptual proposal to extract screenshot transaction fields and corroborate them with payment-platform records. CC BY 4.0; no empirical validation.
