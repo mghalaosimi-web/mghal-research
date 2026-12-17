@@ -201,3 +201,37 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **License:** Official repo allows non-commercial academic research; commercial use and competition entries require permission; redistribution/re-hosting is prohibited.
 - **Transferability:** Strong close/component evidence because it contains text images and screenshots and studies MLLM-based semantic edits; not a mobile-wallet or Arabic benchmark, no identified payment-specific screenshot subset, no WhatsApp/Telegram recompression test.
 - **Screening:** Retain as close/component evidence; paper and dataset belong to one family. Do not count the dataset card as a separate study.
+
+
+## 15. REC-037 to REC-040 — WhatsApp workflow article and Arabic OCR resources
+
+### REC-037 — WhatsApp screenshot forensic workflow article
+- **Citation:** M. Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis,” *Journal of Applied Science and Technology in Engineering*, vol. 1, no. 1, pp. 21–30, Feb. 2026. Full PDF: https://jurnal.aretelitera.com/jaste/article/view/44/10.
+- **Source type:** Journal-hosted technical review; independent peer-review/indexing status not verified.
+- **Content:** Proposes preservation, hashing, metadata, ELA, clone/noise/compression analysis, OCR, interface consistency, and corroboration with native WhatsApp artifacts.
+- **Key caution:** States ELA is recompression-sensitive and not definitive. No dataset, experiment, sample size, measured performance, or validated detector is reported.
+- **Production-metadata concerns:** PDF shows P-ISSN/E-ISSN placeholders “XXXX-XXXX” and received/revised/accepted/published date placeholders “DD Month 2026”; article PDF journal title differs slightly from issue landing page; no DOI identified.
+- **Decision:** Contextual technical-review evidence with low empirical weight; not proof of WhatsApp robustness or payment-receipt detection.
+
+### REC-038 — Arabic OCR in the UAE: 14 engines on UAE laws and real scans
+- **Source:** A. Ribeaud, technical report updated 30 Nov 2026; https://arelion.dev/arabic-ocr/ and https://github.com/Antonhansel/arabic-ocr-bench.
+- **Data:** 152 page images: 32 rendered UAE law pages, 24 synthetic typeset/degraded pages, 96 real scans/photos. Main common comparison uses 44 pages all six engines completed, including all 10 photos.
+- **Results on 44-page common set:** Surya CER 3.9%; Apple Live Text 5.0%; Apple Vision 8.1%; EasyOCR 18.7%; Tesseract 19.7%; PaddleOCR 33.5%. Paid model scores use a separate 10-page subset and are not directly comparable.
+- **Scope limitation:** Author explicitly says it does not measure receipts, invoices, forms, handwriting, ID cards, tables, or key-value extraction. Not peer-reviewed.
+- **Decision:** Contextual technical benchmark/resource, not a peer-reviewed study and not receipt OCR validation.
+
+### REC-039 — Egyptian Receipts OCR Dataset
+- **Source:** https://huggingface.co/datasets/masterofaudio2077/egyptian-receipts-ocr.
+- **Type:** Synthetic Arabic receipt OCR dataset artifact; Hugging Face viewer shows 8.5k train rows, while descriptive text claims “about 50,000” synthetic images. This count conflict remains unresolved.
+- **Annotations:** Arabic/English text, line/word polygons, fields, items, and style metadata. Visible metadata includes annotation_source=synthetic_exact and verified=false; do not call it real or human-verified receipt data.
+- **Limitations:** Synthetic retail receipts/invoices; no wallet screenshots or transaction ground truth. The inspected page did not expose a clear licence field; obtain confirmation before reuse.
+- **Decision:** Dataset artifact only; do not count as an independent study.
+
+### REC-040 — Alhazen-OCR dataset
+- **Source:** https://huggingface.co/datasets/context212/context212-alhazen-ocr.
+- **Type:** Arabic-first OCR dataset artifact; card reports 52,726 train and 1,000 eval rows.
+- **Sources:** 45,000 synthetic Arabic document scans, 4,014 Arabic/English/French synthetic invoices, 4,672 handwritten Arabic samples, 40 historical handwritten pages.
+- **Limitations:** Not a receipt-forgery dataset; no manipulation labels or wallet screenshots. Source-level licences are listed; do not assume a blanket licence for the combined corpus.
+- **Decision:** Contextual OCR resource only, not an independent study.
+
+**Resource distinction:** REC-038 to REC-040 should be mapped as contextual OCR resources and not mixed into empirical image-forgery study counts. REC-037 is a technical review with unverified venue status and no empirical validation.
