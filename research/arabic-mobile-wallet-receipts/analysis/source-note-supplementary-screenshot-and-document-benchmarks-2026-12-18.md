@@ -83,3 +83,39 @@ These are author-reported results under the paper's own experimental protocol, n
 **Interpretation:** The results support compression-aware model training and cross-domain evaluation as methodological considerations. They do not support a claim that DTD is robust to messaging-app recompression, Arabic script, or mobile-wallet receipt formats. The FCD/SCD performance gap also illustrates that performance differs by domain; the general test result should not be treated as universal.
 
 **Evidence location:** CVF paper PDF, Table 4 and Table 7; see https://openaccess.thecvf.com/content/CVPR2023/papers/Qu_Towards_Robust_Tampered_Text_Detection_in_Document_Image_New_Dataset_CVPR_2023_paper.pdf
+
+
+## 7. REC-015 full-text charting — TruFor (CVPR 2023)
+
+**Primary full text:** arXiv:2212.10957 (the same CVPR 2023 work); publisher DOI 10.1109/CVPR52729.2023.01974. The full HTML paper was inspected, including method, training/testing setup, main benchmark tables, social-network robustness analysis, and limitations.
+
+### Study design and method
+- **Task:** General image-forgery detection and pixel-level localization, not document- or receipt-specific detection.
+- **Architecture:** RGB input is fused with Noiseprint++, a learned noise-sensitive fingerprint. The model outputs (1) an anomaly/localization map, (2) a per-pixel confidence/reliability map, and (3) a global integrity score.
+- **Noiseprint++ training:** 24,757 pristine images from Flickr and DPReview, representing 1,475 camera models and 43 brands. Patch-level training uses 64×64 crops and contrastive learning.
+- **Training/evaluation:** Localization and confidence/detection components are trained in separate phases using datasets associated with CAT-Net v2. The authors state that comparison methods were selected with available code/pretrained models and test sets disjoint from training datasets.
+- **Main test collection:** CASIA v1, Coverage, Columbia, NIST16, DSO-1, VIPP, OpenForensics (2,000 sampled images), and CocoGlide (512 diffusion-edited images). The six conventional manipulation datasets together contain 1,530 fake and 1,412 real images.
+
+### Social-network recompression / resizing results
+The authors explicitly test images uploaded to Facebook and WhatsApp, using CASIAv1, DSO-1, and CocoGlide. Table 4 reports fixed-threshold pixel-level F1:
+
+| Test dataset | Facebook | WhatsApp |
+|---|---:|---:|
+| CASIAv1 | 0.716 | 0.713 |
+| DSO-1 | 0.685 | 0.465 |
+| CocoGlide | 0.460 | 0.461 |
+
+In the same table, TruFor outperforms the three compared methods (IF-OSN, CAT-Net v2, MVSS-Net) on these six dataset/platform combinations. The paper describes the degradation context as compression and resizing after social-network upload. These values are **author-reported fixed-threshold F1 scores**, not results from a wallet-receipt or Arabic-script benchmark.
+
+For the broader image-level detection task, the authors report average AUC 0.857 and balanced accuracy 0.781 across their benchmark table. Threshold selection is a material concern: the paper notes that accuracy is sensitive to the chosen threshold and that a suitable calibration dataset is needed.
+
+### Limitations and transferability
+- The test images are general image-forgery datasets and a diffusion-generated image set, not mobile-wallet receipts.
+- The WhatsApp/Facebook experiment demonstrates that social-network post-processing can be evaluated directly; it does not establish performance on screenshots, Arabic text, Yemeni wallet interfaces, or every sharing mode/version.
+- The paper states that TruFor cannot detect fully generated images and that its anomaly/detection components are trained in separate phases requiring pixel-level supervision.
+- A high benchmark score on these source datasets must not be presented as a predicted accuracy for the target review domain.
+
+### Review-level interpretation
+TruFor is now more than a generic baseline in the evidence map: it is a directly relevant methodological precedent for testing image-forgery localization after WhatsApp/Facebook transformations. However, it remains **adjacent evidence** for this review because the evaluated data are not Arabic mobile-wallet receipt screenshots. This narrows the gap statement: social-network laundering has been studied for general image forensics, while the reviewed evidence still does not establish the same controlled evaluation for Arabic wallet screenshots with independent transaction ground truth.
+
+**Primary source locations:** https://arxiv.org/abs/2212.10957 ; https://doi.org/10.1109/CVPR52729.2023.01974 ; https://zenodo.org/records/8139135.
