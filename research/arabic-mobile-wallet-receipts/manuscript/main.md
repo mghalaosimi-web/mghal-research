@@ -387,7 +387,7 @@ Two additional ACL Anthology papers, Ketaba-OCR and Mubsir OCR, were read in ful
 The full NeurIPS 2025 FSTS paper and appendix were also charted. FSTS models editing-operation distributions from 16,750 human-performed tampering instances collected from 67 participants. Under its synthetic-to-real protocol, TruFor trained on FSTS-T achieved mean pixel F1 0.477 and AUC 0.912 across five real-world test datasets, compared with 0.198 and 0.785 when trained on DocT-T; on STFD, the corresponding TruFor values were F1 0.190/AUC 0.865 versus 0.091/0.787. These are author-reported cross-domain results, not independent replications, and STFD is not shown to be an Arabic or Yemen-specific wallet dataset [25]. FSTS's authors also identify finite scenario coverage and the resource cost of collecting editing histories as limitations [25].
 
 
-**Bibliographic verification note:** The current arXiv metadata author list for DOCFORGE-BENCH differs from the author block and author-contact table in the retrieved PDF (notably “Peter Wei”/“Yiyi Zhang” versus “En Wei”/“Yiran Tao”). This discrepancy is recorded in the source audit and must be reconciled before final bibliography freeze [24].
+**Bibliographic verification note:** The DOCFORGE-BENCH v3 PDF title page and author-contact table were inspected directly. The author order used in reference [24] is Zengqi Zhao, Weidi Xia, En Wei, Yan Zhang, Jane Mo, Tiannan Zhang, Yuanqin Dai, Zexi Chen, Yiran Tao, and Simiao Ren. The arXiv metadata displays name variants for two authors; the manuscript and BibTeX preserve the spellings and order printed in the v3 PDF [24].
 
 
 **AIForge dataset-version caution:** The v1.0.2 and v2.0.2 dataset cards are release artifacts, not independent studies. They document corrected splits, data leakage, colour confounds, source overlap, and licensing details that materially constrain the interpretation of the associated preprint results [30].
@@ -629,7 +629,7 @@ The author must disclose tool assistance in accordance with the target journal's
 
 [23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, 2026, doi: 10.1145/3768150.
 
-[24] Z. Zhao, W. Xia, E. Wei, Y. Zhang, J. Mo, T. Zhang, Y. Dai, Z. Chen, Y. Tao, and S. Ren, “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis,” *arXiv preprint* arXiv:2603.01433, 2026. [Online]. Available: https://arxiv.org/abs/2603.01433.
+[24] Z. Zhao, W. Xia, E. Wei, Y. Zhang, J. Mo, T. Zhang, Y. Dai, Z. Chen, Y. Tao, and S. Ren, “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis,” *arXiv preprint* arXiv:2603.01433, version 3, revised Oct. 24, 2026, doi: 10.48550/arXiv.2603.01433. [Online]. Available: https://arxiv.org/abs/2603.01433.
 
 [25] Z. Yu, H. Xie, J. Zhang, J. Ni, W. Su, and J. Huang, “Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis,” in *Advances in Neural Information Processing Systems 38, Datasets and Benchmarks Track*, 2025, doi: 10.52202/085713-5085.
 
