@@ -297,3 +297,14 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **REC-050 Ketaba-OCR:** Barmandah et al., NakbaNLP 2026, pp. 160–170, DOI 10.63317/3inc2znes52o. Full paper targets historical Palestinian memoir handwriting in Ruq’ah/Naskh; reports CER 0.0819/WER 0.2588 on blind per-line test and 0.0938/0.2996 on corpus-wide leaderboard. This is not receipt OCR.
 - **REC-051 Mubsir OCR:** ACL metadata: Ali Adel Ali, Mona Khaled Ali, Mohamed Emad Sayed, Ibrahim Naser Mostafa; NakbaNLP 2026, pp. 273–278, DOI 10.63317/44f6f4a6cxma. Full paper evaluates historical Arabic handwriting on the NAKBA corpus, with 15,962 training crops, 2,095 annotated validation lines, and 2,671 blind competition images. Reported CER/WER: 8.59%/25.87% validation and 11.00%/31.26% blind test. ACL metadata and PDF author rendering differ for the first and fourth author names.
 - **Counting decision:** Both are distinct workshop papers, but excluded from the core receipt/financial-document evidence set. Their handwriting OCR metrics must not be presented as receipt OCR performance.
+
+
+## 15. REC-053 — GPT4o-Receipt (full-text charting)
+
+- **Citation:** Y. Zhang, S. Ren, A. Raj, E. Wei, D. Ng, A. Shen, J. Xu, Y. Zhang, and E. Marotta, “GPT4o-Receipt: A Dataset and human study for AI-Generated Document Forensics,” arXiv:2603.11442v1, 2026, doi: 10.48550/arXiv.2603.11442.
+- **Dataset:** 935 AI-generated receipt images from a GPT-4o structured-text plus GPT-Image-1 rendering pipeline; 300 authentic receipts from ExpressExpense and Receipt-or-Invoice public collections; 159 merchant categories; total 1,235 images.
+- **Evaluation:** Five zero-shot MLLM detectors and 30 human annotators; each annotator reviewed approximately 100 images and all images were covered.
+- **Reported results:** Claude Sonnet 4 F1 0.975; Gemini 2.5 Flash 0.890; Grok 4 0.870; GPT-5 Nano 0.690; LLaMA 4 Scout 0.200. Human F1 0.852 is inferred from a visual-realism score threshold of 3, not a direct binary authenticity response.
+- **Interpretation:** The paper describes a visual–arithmetic asymmetry: human raters distinguish visual realism, while some MLLMs identify arithmetic/factual inconsistencies in receipt content.
+- **Critical appraisal:** One generation pipeline; 300 real receipts from two external public datasets; primarily English North American/UK receipts; no Arabic, wallet UI, or messaging-app transfer test. Arithmetic/factual error rates in Table III are explicitly model assessments, not independently verified ground-truth labels. Human demographics were not systematically collected; model API results may drift.
+- **Status:** Full PDF inspected; Include — Close evidence. It studies fully generated receipts, not post-capture pixel manipulation of authentic wallet screenshots.
