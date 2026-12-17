@@ -81,3 +81,6 @@ A second targeted pass was run after the initial nine-query discovery log. It us
 - AIForge-Doc v1 and v2 dataset cards specify CC BY-NC-SA 4.0; earlier metadata files had inconsistent licence fields. Always verify the actual release version.
 - The AIForge v2 self-judge's reported 0.532 is balanced accuracy from a binary response, not a continuous-score ROC-AUC directly comparable to TruFor/DocTamper.
 - No new official Scopus, Web of Science, IEEE Xplore systematic-query, ACM DL systematic-query, or other subscription-database export was obtained in this pass. No PRISMA totals are updated.
+
+
+- NeurIPS 2026 MLLM-Edit benchmark (OpenReview paper and official project repository): https://openreview.net/pdf?id=KwlZaWL5xN ; https://github.com/ZeqinYu/MLLM-Edit. The full text and dataset card were charted as REC-036. It includes receipt and screenshot image sources but does not enumerate wallet/payment-specific or Arabic counts.
