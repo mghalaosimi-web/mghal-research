@@ -73,12 +73,12 @@ These additions do not resolve database-export deduplication across Scopus, Web 
 
 | Candidate ID | Canonical record / treatment | Reason |
 |---|---|---|
-| REC-045 | Merge into REC-036 (MLLM-Edit) | Exact same NeurIPS 2026 paper and OpenReview source. |
+| REC-045 = REC-036 | Merge into REC-036 (MLLM-Edit) | Exact same NeurIPS 2026 paper and OpenReview source. |
 | REC-046 | Link to REC-032 and REC-004 | AIForge-Doc v1.0.2 dataset card already represented in the existing versioned release record. |
 | REC-047 | Link to REC-032 and REC-031 | AIForge-Doc v2.0.2 dataset card already represented in the existing versioned release record. |
-| REC-048 | Merge into REC-037 (Simanjuntak JASTE) | Exact same article title and article URL. |
-| REC-049 | Merge into REC-041 (Seetharaman & Bulusu) | Exact same Technical Disclosure Commons defensive publication, article 7477. |
-| REC-052 | Merge into REC-038 (Ribeaud Arabic OCR benchmark) | Same arelion.dev technical benchmark; grey literature, not peer-reviewed. |
+| REC-048 = REC-037 | Merge into REC-037 (Simanjuntak JASTE) | Exact same article title and article URL. |
+| REC-049 = REC-041 | Merge into REC-041 (Seetharaman & Bulusu) | Exact same Technical Disclosure Commons defensive publication, article 7477. |
+| REC-052 = REC-038 | Merge into REC-038 (Ribeaud Arabic OCR benchmark) | Same arelion.dev technical benchmark; grey literature, not peer-reviewed. |
 
 REC-042 (Gardella), REC-043 (Qu/DanceText), and REC-044 (Guan/FR³) are distinct publications with different research questions and are retained in separate evidence roles. REC-050 (Ketaba-OCR) and REC-051 (Mubsir OCR) are distinct workshop system papers, but both are excluded from the core receipt/financial-document evidence set because they evaluate historical handwriting recognition rather than receipts or screenshot forensics.
 
