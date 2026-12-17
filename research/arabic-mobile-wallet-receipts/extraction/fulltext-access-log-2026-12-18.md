@@ -4,9 +4,9 @@
 
 | Record | Screening status in handoff | Primary-source access located | Retrieval / assessment status after this pass | Next action |
 |---|---|---|---|---|
-| REC-001 DOCFORGE-BENCH v3 | Include | arXiv HTML | Full text previously reported read; independently rechecked primary metadata | Re-chart full methods/results and verify numeric claims/version |
+| REC-001 DOCFORGE-BENCH v3 | Include | arXiv v3 full PDF/HTML | Full PDF retrieved; benchmark design, 14 methods/8 datasets, calibration findings, and limitations preliminarily charted; exhaustive result-table extraction pending | Complete per-dataset/per-method table charting and verify version/metrics |
 | REC-003 FSTS | Include | NeurIPS proceedings full PDF and appendix | **Full proceedings paper and appendix inspected**; dataset construction, four protocols, Tables 2–3, extended Tables 5–7, and limitations charted | Complete bibliographic reconciliation and quality/transferability appraisal |
-| REC-004 AIForge-Doc | Include | arXiv HTML and dataset card | Partial extraction only, per handoff | Read full latest version and data card/errata |
+| REC-004 AIForge-Doc | Include | arXiv full PDF/HTML and dataset card | Full PDF retrieved; source datasets, 4,061-image construction, numeric-field inpainting pipeline, 80/20 split, and headline baselines preliminarily charted; exhaustive tables/quality appraisal pending | Verify detailed metrics, data release, and all limitations/errata |
 | REC-005 ReceiptSense | Include | arXiv record/HTML | Abstract/header-only extraction in handoff | Read full paper; chart dataset definitions and Arabic subset carefully |
 | REC-006 DTD / DocTamper | Include | CVF Open Access full PDF | Full paper retrieved; dataset/method/compression sections and core result tables inspected; key F-scores and JPEG-Q IoU values charted | Complete remaining protocol/quality appraisal and verify all secondary tables |
 | REC-008 STFD / STFL-Net | Include | IEEE metadata/abstract; official author repository and dataset card; corroborating NeurIPS appendix | Publisher full text not retrieved in this pass; primary project/dataset documentation inspected; cross-source sample counts verified | Retrieve publisher PDF through author/university access and chart original ICASSP paper |
@@ -46,3 +46,8 @@
 On 2026-12-18, the NeurIPS 2025 FSTS proceedings PDF and appendix were inspected through the publisher proceedings source. Dataset construction, four evaluation protocols, main result Tables 2–3, extended result Tables 5–7, and author-stated limitations were charted. REC-015 TruFor was independently inspected using its full arXiv HTML version, IEEE record, and Zenodo conference-paper record; its social-network robustness table explicitly includes WhatsApp and Facebook uploads. Both records move from “full text located/pending extraction” to “full text charted.” They remain subject to final eligibility, duplicate-family, and critical transferability assessment.
 
 Important interpretation: TruFor's WhatsApp numbers are for general image-forgery datasets, not Arabic wallet screenshots. FSTS uses STFD as a real-world screenshot test set and reports 4,094 images/30,269 patches, but does not establish Arabic/Yemeni wallet-specific coverage or a dedicated messaging-app transfer experiment.
+
+
+## Additional full-text retrieval — REC-001 and REC-004
+
+The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) were retrieved on 2026-12-18. Both now have preliminary source charting in `supplementary-source-charting-2026-12-18.md`. DOCFORGE-BENCH's calibration findings and AIForge-Doc's receipt/form inpainting pipeline and headline results have been extracted. Neither record is marked as exhaustively table-charted: per-dataset/per-method results and critical appraisal remain outstanding.
