@@ -104,3 +104,6 @@ REC-041 adds a direct conceptual technical disclosure on verifying payment scree
 REC-042 (Gardella), REC-043 (DanceText), and REC-044 (FR³) were read in full and classified as scanned-document, close multilingual AI-counterfeit, and adjacent receipt-restoration evidence. REC-024 (ADCD-Net) was promoted to Include — Component after its full ICCV paper and supplement were inspected. REC-050 and REC-051 are verified Arabic handwriting-recognition papers but are excluded from the core receipt/financial-document evidence set.
 
 Cross-batch duplicates were reconciled: REC-045=REC-036, REC-048=REC-037, REC-049=REC-041, and REC-052=REC-038. REC-046/047 are AIForge-Doc dataset artifacts already represented by REC-032. The manuscript now contains 42 sequential numbered references and the canonical BibTeX contains 42 unique entries. This remains a provisional evidence map; no final PRISMA included-study total is asserted.
+
+
+REC-053 adds a full-text-reviewed preprint on fully AI-generated receipts (935 generated and 300 authentic images), with five MLLM evaluators and a 30-annotator study. It is classified as close evidence, not Arabic-wallet or screenshot-manipulation validation. See [REC-053 source audit](analysis/source-note-gpt4o-receipt-2026-12-18.md).
