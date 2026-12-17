@@ -22,7 +22,7 @@
 3. **Leakage and confounds:** AIForge v1.0.0's split leakage is a major warning. AIForge v1/v2 grayscale cues, source imbalance, and cross-generation page overlap require source-aware, grayscale-converted, page-grouped evaluation.
 4. **Metric comparability:** Pixel F1/IoU, image AUC, balanced accuracy, 2AFC, and thresholded TPR/TNR are not interchangeable. Always record threshold selection and the exact evaluation partition.
 5. **Platform processing:** TruFor evaluates WhatsApp/Facebook post-upload transformations on general image-forgery datasets. This is not equivalent to controlled sharing modes, app versions, Android capture paths, or Yemeni wallet screenshots.
-6. **Language coverage:** The recovered datasets include English, Chinese, Indonesian, and several XFUND languages; Arabic is not established for the core forgery benchmarks. Arabic OCR datasets and benchmarks provide language resources but do not themselves provide forgery masks.
+6. **Language coverage:** DanceText (REC-043) explicitly lists Arabic among six languages, but the inspected paper does not report an Arabic-specific sample count or mobile-wallet/receipt result. AIForge-Doc and several other document-forgery benchmarks remain non-Arabic. Arabic OCR resources provide language coverage but do not automatically provide wallet-specific manipulation labels.
 7. **Evidence integrity:** A screenshot is an image artifact. Transaction status must be validated through provider-side records, transaction IDs, authenticated APIs/statements, or other independent authoritative evidence. OCR and visual forensics cannot substitute for that layer.
 
 ## Required final appraisal work
