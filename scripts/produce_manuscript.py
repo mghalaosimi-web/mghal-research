@@ -14,8 +14,12 @@ OUT=ROOT/"production"
 OUT.mkdir(exist_ok=True)
 LOGO=OUT/"almanar-official-logo.png"
 LOGO_URL="https://mus.edu.ye/wp-content/uploads/2026/10/55-scaled.png"
-urllib.request.urlretrieve(LOGO_URL, LOGO)
-if not LOGO.exists() or LOGO.stat().st_size < 1000: raise RuntimeError("Official logo download failed")
+req=urllib.request.Request(LOGO_URL, headers={"User-Agent":"Mozilla/5.0 (compatible; MGHAL-ManuscriptBot/1.0)"})
+with urllib.request.urlopen(req, timeout=45) as response:
+    logo_bytes=response.read()
+if len(logo_bytes) < 1000 or not (logo_bytes.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or logo_bytes.startswith(b"\\xff\\xd8")):
+    raise RuntimeError(f"Official college logo download returned invalid image data ({len(logo_bytes)} bytes)")
+LOGO.write_bytes(logo_bytes)
 raw=SRC.read_text(encoding="utf-8")
 title="Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Scoping Review of Image Forensics, Arabic OCR, and Messaging-App Recompression"
 authors=[
@@ -56,9 +60,8 @@ def add_run(p, text, bold=False, italic=False, size=10, color=None):
 h=sec.header
 hp=h.paragraphs[0]; hp.alignment=WD_ALIGN_PARAGRAPH.LEFT
 add_run(hp,"Manuscript Draft — December 2026 | Scoping Review (PRISMA-ScR)",False,False,8,"666666")
-hp.add_run().add_picture(str(LOGO),height=Cm(2.15))
-# right-align logo using tab stop
-hp.paragraph_format.tab_stops.add_tab_stop(Inches(6.8))
+lp=h.add_paragraph(); lp.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+lp.add_run().add_picture(str(LOGO),height=Cm(1.65))
 # Footer
 fp=sec.footer.paragraphs[0]; add_run(fp,"AL-MANAR UNIVERSITY COLLEGE — DRAFT COPY",True,False,8,"555555")
 fp.paragraph_format.tab_stops.add_tab_stop(Inches(6.9))
@@ -86,6 +89,22 @@ p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(7); add_run(p,"ABSTRAC
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY; add_run(p,abstract_text,False,False,9)
 kw=re.search(r"\*\*Keywords:\*\*\s*(.*)",abstract)
 p=doc.add_paragraph(); p.paragraph_format.space_after=Pt(7); add_run(p,"INDEX TERMS  ",True,False,9,BLUE); add_run(p,(kw.group(1).strip() if kw else "Arabic OCR, digital image forensics, forgery detection, messaging-app recompression, mobile-wallet receipts, PRISMA-ScR, scoping review."),False,False,9)
+# Preserve the complete Arabic abstract as a first-page, full-width block.
+ar_match=re.search(r"## الملخص العربي\\s*(.*?)\\n## 1\\. Introduction",raw,re.S)
+if not ar_match: raise RuntimeError("Arabic abstract section was not found in manuscript source")
+ar_lines=ar_match.group(1).strip().splitlines()
+p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(5); add_run(p,"الملخص العربي",True,False,10,BLUE)
+for al in ar_lines:
+    al=al.strip()
+    if not al: continue
+    p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
+    pPr=p._p.get_or_add_pPr(); bidi=OxmlElement("w:bidi"); pPr.append(bidi)
+    if al.startswith("### "):
+        add_run(p,al[4:],True,False,9,BLUE)
+    elif al.startswith("**الكلمات المفتاحية:**"):
+        add_run(p,al.replace("**",""),True,False,8)
+    else:
+        add_run(p,al,False,False,8)
 # New two-column section after the first-page front matter.
 s2=doc.add_section(WD_SECTION.CONTINUOUS)
 s2.page_width=Inches(8.5); s2.page_height=Inches(11)
@@ -97,7 +116,7 @@ if cols:
 # Running header + footer inherited; adjust header text and add small original logo.
 h2=s2.header; ph=h2.paragraphs[0]; ph.clear()
 add_run(ph,"M. G. Alaosimi et al.: Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots",False,True,8,"666666")
-ph.add_run().add_picture(str(LOGO),height=Cm(1.1))
+ph.add_run().add_picture(str(LOGO),height=Cm(0.85))
 # Markdown body after Arabic abstract; preserve all remaining content including tables and references.
 body=raw.split("## الملخص العربي",1)[1]
 # Remove Arabic abstract block, retain sections beginning at Introduction.
@@ -170,6 +189,29 @@ p=tp.add_paragraph(); add_run(p,ack,False,False,9)
 tp.save(OUT/"Standalone_Title_Page.docx")
 # PDF conversion using LibreOffice installed in runner
 subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx"),str(OUT/"Standalone_Title_Page.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+# Machine-readable production QA; visual review is performed separately on rendered pages.
+import hashlib
+from pypdf import PdfReader
+docx_path=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx"
+pdf_path=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"
+ref_numbers=sorted(set(re.findall(r"^\\[(\\d+)\\]",raw,re.M)),key=int)
+cite_numbers=sorted(set(int(n) for group in re.findall(r"\\[([0-9,;\\s–-]+)\\]",raw) for n in re.findall(r"\\d+",group)))
+pdf=PdfReader(str(pdf_path))
+qa=[
+    "Production QA — Internal Al-Manar College copy",
+    f"PDF pages: {len(pdf.pages)}",
+    f"Unique bibliography entries: {len(ref_numbers)}",
+    f"Unique in-text citation numbers: {len(cite_numbers)}",
+    f"Reference numbers missing from citations: {sorted(set(map(int,ref_numbers))-set(cite_numbers))}",
+    f"Citation numbers missing from bibliography: {sorted(set(cite_numbers)-set(map(int,ref_numbers)))}",
+    f"Arabic abstract preserved: {('الملخص العربي' in raw and len(ar_match.group(1)) > 500)}",
+    f"Official logo SHA-256: {hashlib.sha256(LOGO.read_bytes()).hexdigest()}",
+    f"DOCX bytes: {docx_path.stat().st_size}",
+    f"PDF bytes: {pdf_path.stat().st_size}",
+    "Scope caveat: manuscript remains an evidence map; PRISMA-ScR searches/screening are not complete and no final included-study count is claimed.",
+    "Visual page-by-page inspection: pending external rendered-page review."
+]
+(OUT/"QA_summary.txt").write_text("\\n".join(qa)+"\\n",encoding="utf-8")
 print("OUTPUTS",*[p.name+":"+str(p.stat().st_size) for p in OUT.iterdir() if p.is_file()])
 
 # Production script revision trigger.
