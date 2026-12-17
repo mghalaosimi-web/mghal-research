@@ -133,3 +133,14 @@ A later check of the official STFL-Net GitHub README found that it publicly list
 The official AIForge-Doc v1.0.2 and v2.0.2 dataset-card audit is maintained separately at `analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md`. It supersedes the original v1 source-count/baseline interpretation in the early handoff: current v1.0.2 contains 3,970 paired images; v1.0.0 had serious authentic-pair leakage; original paper baseline metrics are not directly comparable to corrected releases. REC-031's v2 zero-shot evaluation uses the full paired dataset, not only the 613-pair test split, and the self-judge metric is binary balanced accuracy.
 
 The same audit note charts REC-033 EviForensics, REC-034 SC-RF, and REC-035 SEED. See the supplementary charting file for structured fields and the access log for retrieval status.
+
+
+## 10. STFD author-site and dataset-release cross-check — 18 December 2026
+
+The STFD author page and official STFL-Net repository were rechecked. The authors state that STFD was publicly released on **6 March 2026**. The repository publishes the archive extraction password, while the Hugging Face dataset card still asks academic users to request access details by email. The repository lists real-device screenshots across Android, HarmonyOS, iOS, and Windows, in PNG/JPEG formats, and scenes including chat, social media, mobile payment, e-commerce, online banking, maps/transport, web browsing, system interfaces, and documents. It lists five manipulations: copy-move, splicing, removal, insertion, and replacement, each with tampered images and binary masks.
+
+The author page also states that parts of STFD were used in the 2022 Real-World Image Forgery Detection Challenge and that a portion was used in the ICDAR 2023 DTT image challenges, although those organizers did not publicly disclose the dataset source. Treat this as an **author-reported possible benchmark-overlap warning**, not independently verified leakage. It should be checked when interpreting results from those challenge datasets or any later benchmark that may reuse them.
+
+The IEEE Xplore record provides the full abstract and metadata, but the complete original ICASSP paper PDF was not retrieved in this pass. The full-text access log must therefore keep REC-008 as **partial primary-source access**, not fully charted.
+
+**Primary sources:** https://zeqinyu.github.io/aboutme/ ; https://github.com/ZeqinYu/STFL-Net ; https://ieeexplore.ieee.org/abstract/document/10095070/ ; https://huggingface.co/datasets/Zegkim/STFD
