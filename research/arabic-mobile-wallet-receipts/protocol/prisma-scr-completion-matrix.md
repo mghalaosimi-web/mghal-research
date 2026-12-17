@@ -14,7 +14,7 @@
 | 7 | Information sources | Partial — public discovery only | Nine research-filtered public discovery queries executed on 2026-12-18; publisher/proceedings pages used for selected-record verification. Scopus, WoS, ScienceDirect and systematic IEEE/ACM database queries remain unexecuted. |
 | 8 | Search | Partial — supplementary discovery logged | Exact public discovery queries and displayed hit counts are preserved in academic-discovery-execution-2026-12-18.md. No reproducible bibliographic database export is available; formal database search strategies remain unexecuted. |
 | 9 | Selection of sources | Partial — source-level triage only | Existing records plus new candidates have preliminary decisions; no complete exported record set, full title/abstract screening, or full-text eligibility log exists. |
-| 10 | Data charting process | Partial — selected-source charting | Initial source charting and supplementary STFD/ontology/OCR charting exist; the full eligible set has not been retrieved and charted. |
+| 10 | Data charting process | Partial — expanded full-text charting | Full-text charting completed for selected REC-003 FSTS and REC-015 TruFor; REC-006 core methods/results also charted. Other retained candidates remain incomplete, and final eligible set is not yet established. |
 | 11 | Data items | Drafted | Extraction form defines the principal variables; confirm final form after pilot. |
 | 12* | Critical appraisal of individual sources | Not planned as formal appraisal | If a formal appraisal is introduced, justify the tool and explain how results inform synthesis; otherwise state not performed. |
 | 13 | Synthesis of results | Planned | Narrative mapping and descriptive summaries specified; execute only after charting. |
@@ -54,3 +54,8 @@ Audit record: analysis/external-recovery-report-audit-2026-12-18.md.
 - REC-008 (STFD): official author repository/dataset card and FSTS proceedings corroborate screenshot contexts, including mobile payment/money-transfer receipts; original ICASSP full paper remains to be fully charted.
 - REC-015 (TruFor): open Zenodo copy of the CVPR 2023 paper located; correct prior “paywalled/not retrieved” label. Detailed extraction pending.
 - The handoff's “25 reports sought” is not supported: 12 Awaiting-classification records are not automatically reports sought. See `extraction/fulltext-access-log-2026-12-18.md`.
+
+
+## Selected-source full-text charting update — 2026-12-18
+
+REC-003 (FSTS, NeurIPS 2025) and REC-015 (TruFor, CVPR 2023) now have full-text charting records, including quantitative tables and limitations. TruFor explicitly includes a WhatsApp/Facebook upload robustness experiment, while FSTS evaluates real-world screenshot and receipt-adjacent datasets including STFD. These results strengthen the evidence map but remain adjacent to the target domain: no Arabic/Yemen-specific wallet validation is established. Remaining candidates, full database searching, complete eligibility decisions, and final PRISMA counts remain outstanding.
