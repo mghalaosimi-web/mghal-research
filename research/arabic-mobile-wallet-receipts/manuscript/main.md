@@ -454,6 +454,69 @@ To be completed if applicable.
 ### Use of AI-assisted tools
 The author must disclose tool assistance in accordance with the target journal's current policy and remain responsible for verification, originality, interpretation, and final content.
 
+
+## 6. Cross-domain evidence synthesis and transferability
+
+### 6.1 The evidence is distributed across complementary datasets
+
+The available resources should not be treated as interchangeable benchmarks. CORU/ReceiptSense provides a substantial Arabic-English retail-receipt understanding resource, with annotations designed for OCR, line-level recognition, and structured extraction [10]. Its contribution is linguistic and structural: it can support investigation of Arabic receipt text, field association, and post-OCR parsing. It does not, on the cited record, provide manipulated-versus-authentic labels for wallet screenshots. It therefore cannot establish forensic detection performance.
+
+AraReceipt, described in the GAIDA preprint, is a smaller Arabic retail-receipt annotation resource with 100 images and 25 key-information classes [14]. Its value lies in human-reviewed field annotation and the discussion of human-in-the-loop data preparation. The reported single-annotator workflow is a limitation: without independent annotation or agreement statistics, label reliability cannot be quantified from the reported process. The dataset is also not a wallet screenshot forgery benchmark. It should be used as component evidence, not direct evidence for the target task.
+
+Find it again! is closer to document forgery because it explicitly labels altered receipt images and annotates modified regions and entities. The project describes 988 SROIE-derived scanned receipts, including 163 with realistic fraudulent modifications [16]. This is valuable for receipt-level manipulation detection and localization, but its source material is scanned retail receipts. Its results cannot be assumed to transfer to native mobile screenshots, Arabic interfaces, or wallet-specific transaction semantics. The distinction between a scanned paper receipt and a digitally rendered application screen is not cosmetic: acquisition artifacts, text rasterization, compression history, layout regularity, and provenance differ.
+
+The ICPR 2018 Fraud Document Contest receipt subset used in forged-text research provides another component: localized alterations to receipt text, including short numerical price strings [17]. It highlights the need to evaluate text-region manipulation rather than relying only on whole-image classification. Yet a character-level or cropped-region task does not automatically represent an entire wallet interface, and it does not test Arabic script or authoritative transaction status.
+
+FORENSIQ describes a multimodal financial-document architecture combining visual signals, OCR consensus, arithmetic validation, and contextual vendor information [19]. This is a useful architectural precedent for evidence fusion. However, the reported evaluation includes synthetically generated counterfeit invoices because real forged corporate invoices were unavailable in the study's stated setting. Invoice arithmetic and vendor registries also differ from person-to-person wallet transfers, where recipient identity, transaction state, reference identifiers, reversals, and provider-side records may matter more than line-item totals. Its reported metrics must remain attributed to that benchmark and must not be presented as expected performance on wallet screenshots.
+
+### 6.2 Why cross-domain transfer is a central validity threat
+
+A model trained on scanned receipts may learn paper texture, scanner noise, print characteristics, or layout conventions that are absent from a native screenshot. A model trained on social-media photographs may learn camera and scene statistics that do not exist in a digitally rendered interface. A model trained on synthetic invoice manipulations may learn the generator's editing signatures rather than the diversity of real-world edits. These are forms of domain shift and dataset-construction bias.
+
+For this reason, any future empirical study should report results separately by acquisition pathway: native screenshot, screenshot exported or saved by the wallet application, image forwarded through a messaging application, screenshot photographed from another display, and scanned paper receipt. These categories should not be pooled without an explicit rationale. The same applies to manipulation type, image format, resolution, language/script, and platform transformation.
+
+Dataset splits should be made at the source-document or transaction-template level where possible, not merely by randomly splitting near-duplicate images. Otherwise, the same interface template, merchant layout, or original image may leak across training and test partitions. A credible evaluation should include a held-out wallet/provider or interface family and a held-out transformation pathway. If such external validation is unavailable, the limitation should be explicit.
+
+### 6.3 A layered evaluation model
+
+The evidence supports separating four evaluation targets:
+
+1. **Visual integrity:** whether image-level or region-level evidence is consistent with manipulation. Appropriate outputs include image-level classification and pixel/region localization, each evaluated with its own metrics.
+2. **Textual fidelity:** whether extracted Arabic and mixed-script fields are recognized correctly. OCR should be evaluated using character- or word-level error measures and field-level exact-match rates, with separate reporting for Arabic-Indic digits, Western digits, mixed-direction strings, and low-resolution text.
+3. **Semantic and structural consistency:** whether labels and values form a plausible record under a documented provider-specific schema. This layer must account for legitimate variations, localization, pending/failed/reversed states, and software-version differences. A consistency score is not proof of authenticity.
+4. **Transaction truth:** whether the claimed transfer exists and has the stated status in an authoritative provider record or authorized payment-system source. This cannot be inferred from pixels alone.
+
+The layers should be evaluated independently before any fusion score is proposed. Otherwise, a system may conceal a weak OCR component behind a strong visual classifier, or appear to verify payment when it only checks internal consistency. A deployment interface should communicate uncertainty and the evidence layer actually assessed rather than output an unqualified “real payment” verdict.
+
+### 6.4 Messaging transformations require controlled, versioned experiments
+
+A messaging application should be treated as a transformation pipeline whose behavior may vary with platform version, device, file type, image dimensions, upload method, and user settings. A study that observes a change in one PNG-transfer pathway cannot support a universal claim about all WhatsApp transfers, much less Telegram, Signal, or future versions [7]. Compression artifacts can be relevant to forensic analysis, but recompression is also a routine benign operation. It is neither necessary nor sufficient evidence of fraud [8], [9].
+
+A reproducible experiment should preserve the original file, compute cryptographic hashes before and after each transfer, record the application and operating-system versions, record whether the image was sent as a photo or file/document, and retain the received derivative without additional editing. Each transformation should be repeated across devices and settings. The analysis should measure both image-quality change and detector performance, because a transformation may degrade human readability without affecting a detector, or preserve visual appearance while disrupting forensic traces.
+
+### 6.5 Minimum reporting requirements for a future wallet-specific benchmark
+
+A benchmark intended to close the identified domain gap should document:
+
+- lawful collection, consent, privacy controls, and removal of personal or financial identifiers;
+- wallet/provider and interface version, with a policy for software updates;
+- acquisition pathway and full transformation history;
+- authentic, manipulated, and benignly edited examples, with clear operational definitions;
+- manipulation-region and affected-field annotations, with independent review and agreement reporting;
+- realistic class balance and a transparent account of any synthetic examples;
+- source-level split controls and external validation;
+- image-level, region-level, OCR, and field-level metrics, with confidence intervals where appropriate;
+- robustness tests across compression, resizing, cropping, screenshot export, and messaging transfer;
+- an explicit separation between image manipulation detection and provider-side transaction verification.
+
+A dataset should not be described as representative of real fraud merely because its images look realistic. The provenance of authentic examples, the method used to construct manipulated examples, and the validation of ground-truth labels are all material to the strength of the resulting evidence.
+
+### 6.6 Implications for the present review
+
+The preliminary evidence map demonstrates that relevant components exist across Arabic receipt understanding, receipt forgery detection, forged-text localization, general image forensics, and compression analysis. It does not yet establish a complete, validated solution for Arabic mobile-wallet screenshots. The strongest receipt-specific forgery resource identified in the discovery stage is still a scanned retail-receipt dataset [16], while Arabic resources identified to date primarily address OCR or annotation rather than manipulation labels [10], [14], [18]. The most defensible conclusion at this stage is therefore a structured transferability gap, not a claim that no relevant research exists.
+
+This synthesis remains provisional until the protocol's planned database searches, deduplication, eligibility screening, and data charting are completed. The sources discussed in this section are preliminary records and must not be counted as included studies or used to populate a PRISMA flow diagram before those steps are performed.
+
 ## References
 
 [1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
