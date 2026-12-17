@@ -32,8 +32,8 @@ The research repository was inspected and updated directly. The work below is sa
 
 ## Repository integrity snapshot
 
-- Manuscript references: 42 numbered entries, sequential [1]–[42].
-- Canonical BibTeX: 42 entries with 42 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
+- Manuscript references: 43 numbered entries, sequential [1]–[43].
+- Canonical BibTeX: 43 entries with 43 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
 - Records tracked: REC-001 through REC-052. This is a record/resource range, **not 52 independent studies**.
 - Dataset artifacts are linked to their paper families and must not be counted as independent studies.
 - No final PRISMA included-study total was created.
@@ -85,7 +85,7 @@ Gemini must inspect the repository first, execute every task possible with autho
 - REC-044 Guan et al. / FR³: full CVPRW paper inspected; receipt restoration and financial QA, not forgery detection.
 - REC-050 Ketaba-OCR and REC-051 Mubsir OCR: full ACL Anthology PDFs inspected; both concern historical Arabic handwriting and are excluded from the core receipt/financial-document evidence set.
 - Duplicate reconciliation: REC-045=REC-036; REC-048=REC-037; REC-049=REC-041; REC-052=REC-038. REC-046/047 remain dataset artifacts already represented by REC-032.
-- The manuscript and canonical BibTeX now contain 42 sequential references/unique keys. The supplementary source audit is analysis/source-note-cvf-acl-supplementary-studies-2026-12-18.md.
+- The manuscript and canonical BibTeX now contain 43 sequential references/unique keys. The supplementary source audit is analysis/source-note-cvf-acl-supplementary-studies-2026-12-18.md.
 
 The manuscript remains a provisional scoping-review draft. No database hit counts, final included-study total, or PRISMA flow numbers have been invented.
 
@@ -93,3 +93,5 @@ The manuscript remains a provisional scoping-review draft. No database hit count
 ## REC-053 supplementary source update
 
 REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) was retrieved and read in full. The source is retained as close evidence for fully AI-generated receipts. It is not Arabic/mobile-wallet or post-capture screenshot manipulation evidence. Its arithmetic/factual error table reports model assessments, not independently verified ground truth. The canonical manuscript and BibTeX now include reference [43].
+
+REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) has been read in full, charted, critically appraised, added to the manuscript as reference [43], and classified as close evidence for fully AI-generated receipts.
