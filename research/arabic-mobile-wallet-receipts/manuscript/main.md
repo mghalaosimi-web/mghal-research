@@ -624,7 +624,7 @@ A full-text check of the CVF Open Access paper introducing DocTamper confirms th
 
 [34] Z. Yu, Y. Tian, J. Zhang, J. Ni, L. Zhu, A. Kot, and X. Jiang, “MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing,” in *Advances in Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track*, 2026. [Online]. Available: https://openreview.net/pdf?id=KwlZaWL5xN.
 
-[35] M. Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis,” *Journal of Applied Science and Technology in Engineering*, vol. 1, no. 1, pp. 21–30, Feb. 2026. [Online]. Available: https://jurnal.aretelitera.com/jaste/article/view/44. Technical review; journal self-reports double-blind peer review and is listed in Garuda, but the article's review dates remain placeholders.
+[35] M. Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis,” *Journal of Applied Science and Technology in Engineering*, vol. 1, no. 1, pp. 21–30, Feb. 2026. [Online]. Available: https://jurnal.aretelitera.com/jaste/article/view/44. Technical review; journal self-reports double-blind peer review; Garuda lists E-ISSN 31645739 and the article (no DOI). The PDF's article-level review dates and ISSN remain placeholders. Journal review policy: https://jurnal.aretelitera.com/jaste/peer-review-process.
 
 [36] A. Ribeaud, “Arabic OCR in the UAE: 14 Engines, Gemini First on Scans,” technical benchmark report, updated Nov. 30, 2026. [Online]. Available: https://arelion.dev/arabic-ocr/ ; code and results: https://github.com/Antonhansel/arabic-ocr-bench.
 
