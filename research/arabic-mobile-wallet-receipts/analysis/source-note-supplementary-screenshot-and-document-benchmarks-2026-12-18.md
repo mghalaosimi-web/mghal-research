@@ -34,7 +34,7 @@ This is strong component evidence for document text-forgery localization, compre
 - Documented screenshot scenes include chat, social media, mobile payment, e-commerce, online banking, maps/transportation, web browsing, system interfaces, and documents.
 - The official repository documents five manipulation categories: copy-move, splicing, removal, insertion, and replacement, with corresponding pixel-level masks.
 - The NeurIPS 2025 FSTS paper independently reports STFD as 4,094 images and 30,269 cropped patches, and explicitly describes the dataset as including money-transfer receipts among its real-world screenshot scenarios.
-- The dataset card says the dataset was publicly released in March 2026 and asks academic users to contact the authors for an extraction password. Its card declares CC-BY-4.0; the access procedure should still be respected.
+- The dataset card says the dataset was publicly released in March 2026 and asks academic users to contact the authors for an extraction password. The current official GitHub README additionally publishes the archive extraction password directly. The Hugging Face card declares CC-BY-4.0 metadata, while the same card says academic-research use and asks users not to redistribute the images; the practical redistribution restriction and license metadata should be reconciled with the authors before any republication. This review does not redistribute dataset images.
 - The ICASSP 2023 paper's IEEE publisher page is accessible as metadata/abstract, while the direct IEEE full-paper URL was not accessible in this audit. The official code/dataset documentation and the NeurIPS 2025 paper provide corroborating details, but do not substitute for complete charting of the original ICASSP paper.
 
 ### Relevance and limitations
@@ -119,3 +119,10 @@ For the broader image-level detection task, the authors report average AUC 0.857
 TruFor is now more than a generic baseline in the evidence map: it is a directly relevant methodological precedent for testing image-forgery localization after WhatsApp/Facebook transformations. However, it remains **adjacent evidence** for this review because the evaluated data are not Arabic mobile-wallet receipt screenshots. This narrows the gap statement: social-network laundering has been studied for general image forensics, while the reviewed evidence still does not establish the same controlled evaluation for Arabic wallet screenshots with independent transaction ground truth.
 
 **Primary source locations:** https://arxiv.org/abs/2212.10957 ; https://doi.org/10.1109/CVPR52729.2023.01974 ; https://zenodo.org/records/8139135.
+
+
+## 8. STFD dataset-access clarification — official repository cross-check
+
+A later check of the official STFL-Net GitHub README found that it publicly lists the archive extraction password, whereas the Hugging Face dataset card still instructs academic users to request the password by email. Record both instructions rather than claiming that the password is unavailable. The repository also documents the exact five folder categories (copy-move, splicing, removal, insertion, replacement), each with tampered images and corresponding binary masks. The dataset card's CC-BY-4.0 metadata appears alongside a request not to redistribute the images; before reuse or redistribution, seek clarification from the dataset authors. The review itself does not copy or redistribute the dataset.
+
+**Official access references:** https://github.com/ZeqinYu/STFL-Net ; https://huggingface.co/datasets/Zegkim/STFD
