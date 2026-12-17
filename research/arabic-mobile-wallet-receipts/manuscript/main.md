@@ -325,6 +325,14 @@ The recompression literature provides a second methodological foundation. Chen a
 
 The WhatsApp PNG transfer study by Anwar et al. offers a platform-specific example of comparing source and received images under different sending pathways [7]. Its contribution to this review is to motivate controlled, versioned transfer experiments and to show why “sent through a messaging application” is not a sufficiently precise description of image history. The findings should be interpreted within the study's particular file type, transfer modes, devices, and application context.
 
+
+
+The receipt-forgery evidence is more concrete than general image-forensics surveys alone suggest. The Find it again! dataset provides 988 SROIE-derived scanned receipts, including 163 with realistic fraudulent modifications and region-level annotations [16]. Its documentation also distinguishes benign notes or markings on authentic receipts from fraud. This is an important design principle for future wallet-receipt research: the presence of a visible edit should not automatically be equated with fraud. However, the dataset remains a scanned retail-receipt corpus and does not directly represent Arabic wallet interfaces or payment-system truth.
+
+Nandanwar et al. provide a complementary text-centric perspective through receipt-price text samples, including 300 original and 302 altered instances from the ICPR 2018 Fraud Document Contest [17]. Their discussion highlights the difficulty of detecting small character-level changes in short numeric strings. This supports treating amount, date, and reference-number regions as high-value fields for localized analysis, while recognizing that segmented text experiments do not establish whole-image screenshot authenticity.
+
+For Arabic OCR, the 10,000-image Arabic Documents OCR Dataset offers broad document coverage and annotations for page regions, text lines, and Arabic transcriptions [18]. Its receipt subset size is not specified on the public page, and it contains no stated forgery labels. It is therefore a potential OCR resource, not a ready-made target-domain test set. The source map now contains three distinct dataset roles: Arabic receipt understanding (CORU and AraReceipt), receipt forgery localization (Find it again!), and general Arabic document OCR (Humans in the Loop), none of which alone covers the complete mobile-wallet screenshot problem.
+
 Across these starting sources, the central unresolved question is not whether OCR, image forensics, or compression analysis exist as separate research areas. It is how well these methods work together on the specific compound object represented by an Arabic mobile-wallet receipt screenshot after realistic capture and sharing transformations. This question remains open pending the full search, screening, and extraction process.
 
 ## 6. Discussion
