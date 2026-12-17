@@ -98,3 +98,34 @@ Do not treat the availability of a PDF or dataset card as a completed data-chart
 - **Primary source:** https://proceedings.neurips.cc/paper_files/paper/2025/file/df34ea73a7e2108b816194200f1442be-Paper-Datasets_and_Benchmarks_Track.pdf
 
 **Synthesis caution:** FSTS and TruFor are related through FSTS's comparative evaluation of TruFor, but they are separate publications/studies. Dataset artifacts (e.g., STFD) should not be counted as independent studies merely because multiple papers evaluate or release them.
+
+
+## 8. REC-001 — DOCFORGE-BENCH v3 (full-text retrieval and preliminary charting)
+
+- **Citation:** Z. Zhao et al., “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis,” arXiv:2603.01433, version 3 (2026).
+- **Publication status:** arXiv preprint; do not describe as peer-reviewed without a verified version-of-record.
+- **Research question:** How do frozen, pretrained image-forgery methods transfer to document forgeries without domain fine-tuning?
+- **Design:** Evaluates 14 methods across eight document-forgery datasets using published pretrained weights and zero-shot evaluation (no domain adaptation).
+- **Central finding:** The paper reports high Pixel-AUC (at least 0.76 for the highlighted methods) alongside near-zero fixed-threshold Pixel-F1. It attributes this gap to calibration/threshold mismatch under severe pixel imbalance, with tampered regions occupying approximately 0.27–4.17% of document pixels versus 10–30% in natural-image benchmarks.
+- **Threshold analysis:** The authors compare fixed-threshold F1 with Oracle-F1 and report Oracle-F1 to be 2–10 times higher. In a controlled calibration experiment, adapting one threshold using 10 domain images recovers 39–55% of the Oracle-F1 gap in representative high-AUC cases. This is an author-reported calibration experiment, not a recommendation to use only ten images for deployment.
+- **Dataset scope:** The benchmark includes receipt forgery and document/text manipulation alongside identity-document manipulation. The paper states that all eight datasets predate generative-AI document editing, leaving AI-inpainted document forgeries as a separate gap.
+- **Review relevance:** Supports the need to report threshold-independent ranking metrics and calibrated operating-point metrics together, especially when manipulated pixels occupy a very small fraction of a receipt screenshot. It also warns against assuming that a high Pixel-AUC implies useful fixed-threshold localization.
+- **Limitations/transferability:** This is a preprint benchmark, not a wallet-specific or Arabic-language benchmark. Its reported zero-shot findings cannot be generalized to any particular mobile-wallet screenshot without target-domain testing. Detailed per-dataset and per-method table extraction remains pending.
+- **Charting status:** Full arXiv PDF retrieved and abstract, benchmark design, calibration finding, dataset-scope statements, and limitations preliminarily charted; exhaustive table-by-table extraction and quality appraisal remain open.
+- **Primary source:** https://arxiv.org/abs/2603.01433 ; https://arxiv.org/pdf/2603.01433
+
+## 9. REC-004 — AIForge-Doc (full-text retrieval and preliminary charting)
+
+- **Citation:** J. Wu et al., “AIForge-Doc: A Benchmark for Detecting AI-Forged Tampering in Financial and Form Documents,” arXiv:2602.20569 (2026).
+- **Publication status:** arXiv preprint; treat all metrics as author-reported preprint results unless a peer-reviewed version is verified.
+- **Research task:** Detection/localization of diffusion-model inpainting that changes numeric fields in receipts and structured forms.
+- **Source datasets:** CORD (1,000 Indonesian receipt images), WildReceipt (1,696 English receipt images), SROIE (946 receipt images), and XFUND (419 form images across seven non-English languages). The four source partitions sum to 4,061 images. The paper reports generating 4,061 forged images with pixel-precise masks and an 80/20 train/test split (3,249/812).
+- **Manipulation construction:** Selects a high-priority numeric field (financial amount, date, ID, quantity, then other numeric fields), generates a plausible replacement value, and uses context-window AI inpainting. Only the selected field region is pasted back into the source image; the ground-truth mask marks that target region.
+- **Generation tools:** Gemini 2.5 Flash Image and Ideogram v2 Edit were used for mass generation after a wider tool/prompt evaluation. The paper describes human visual inspection as part of quality review.
+- **Baseline results reported by the authors:** TruFor AUC 0.751 on AIForge-Doc (compared by the authors with 0.96 on NIST16); DocTamper AUC 0.563 (compared with 0.98 on its own in-distribution test set), with IoU 0.020 versus 0.71; GPT-4o AUC 0.509. These cross-dataset comparisons are not a matched controlled comparison and must be interpreted cautiously.
+- **Review relevance:** Directly relevant to AI-assisted alteration of numeric values in financial receipts and forms. It strengthens the argument that traditional edit traces may not be sufficient when local changes are synthesized by generative inpainting.
+- **Limitations/transferability:** The receipt datasets identified here are Indonesian and English; XFUND contributes seven other languages, but the inspected source description does not identify Arabic. The work is not a mobile-wallet screenshot dataset, does not test WhatsApp/Telegram transfer as a controlled factor, and does not establish transaction truth. The source images and forged versions are benchmark artifacts, not proof of real-world fraud prevalence.
+- **Charting status:** Full arXiv PDF retrieved; source dataset composition, numeric-field selection, inpainting pipeline, split, and headline baseline results preliminarily charted. Full table-by-table extraction, quality appraisal, and independent verification of reported baselines remain pending.
+- **Primary source:** https://arxiv.org/abs/2602.20569 ; https://arxiv.org/pdf/2602.20569
+
+**Cross-source implication:** DOCFORGE-BENCH highlights calibration failure under sparse manipulated-pixel prevalence; AIForge-Doc shows that generative inpainting can create targeted numeric edits in receipts/forms that challenge existing detectors. Together with TruFor's social-network robustness experiments and FSTS/STFD screenshot evidence, these studies justify a layered evaluation design—but none alone validates an Arabic mobile-wallet receipt detector.
