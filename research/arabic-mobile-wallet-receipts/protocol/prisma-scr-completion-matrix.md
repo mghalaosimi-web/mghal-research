@@ -46,3 +46,11 @@ A supplementary Gemini report and record package was received and audited. It re
 The external audit identified an unresolved seven-report gap in the full-text retrieval accounting, a category mismatch for REC-015, an accessible CVF copy of TruFor that was incorrectly described as paywalled, and incomplete metadata for several records. Official subscription-database exports and hit counts remain unavailable. Consequently, final eligibility, complete charting, and final PRISMA counts remain open.
 
 Audit record: analysis/external-recovery-report-audit-2026-12-18.md.
+
+
+## Supplementary full-text retrieval correction — 2026-12-18
+
+- REC-006 (DocTamper/DTD): CVF Open Access full paper located and inspected for dataset, method, compression, and evaluation details.
+- REC-008 (STFD): official author repository/dataset card and FSTS proceedings corroborate screenshot contexts, including mobile payment/money-transfer receipts; original ICASSP full paper remains to be fully charted.
+- REC-015 (TruFor): open Zenodo copy of the CVPR 2023 paper located; correct prior “paywalled/not retrieved” label. Detailed extraction pending.
+- The handoff's “25 reports sought” is not supported: 12 Awaiting-classification records are not automatically reports sought. See `extraction/fulltext-access-log-2026-12-18.md`.
