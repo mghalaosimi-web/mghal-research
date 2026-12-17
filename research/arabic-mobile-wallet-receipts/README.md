@@ -30,18 +30,18 @@ Map and characterize the available evidence on methods that may help identify ma
 - `analysis/evidence-map-and-prisma-status-2026-12-18.md`: evidence map and transparent PRISMA-flow readiness assessment.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
 - `analysis/source-notes-*.md`: critical source notes and transferability limitations.
-- `references/references.bib`: 38 BibTeX entries; all keys currently unique.
+- `references/references.bib`: 46 BibTeX entries; all keys currently unique.
 - `output/`: generated documents; generated files are not committed automatically.
 
 ## Current status — 2026-12-18
-- 38 numbered references in the manuscript; 33 BibTeX entries with unique keys.
+- 46 numbered references in the manuscript; 46 BibTeX entries with unique keys.
 - Nine research-filtered public discovery queries were executed, returning 56 ranked interface-result items. These are not academic-database record counts and were not used as PRISMA identification counts.
 - Selected publisher, proceedings, official project, and dataset records were verified, including STFD (smartphone screenshot text forgery), ontology-based receipt fraud detection, Arabic OCR surveys, CORU/ReceiptSense, Find it again!, and WhatsApp PNG transfer research.
 - Supplementary source-level title/abstract decisions and source charting were added.
 - Known source families were reconciled, including paper-to-dataset-card and preprint-to-version-of-record relationships.
-- The manuscript now includes a more precise evidence map and a strengthened gap statement: no validated end-to-end system was established in the inspected evidence for Arabic mobile-wallet screenshots under controlled messaging transformations with independent transaction ground truth.
+- The manuscript now includes completed bilingual abstract text, a consolidated evidence-map results narrative, a cross-domain evidence summary table, and a strengthened gap statement: no validated end-to-end system was established in the inspected evidence for Arabic mobile-wallet screenshots under controlled messaging transformations with independent transaction ground truth.
 
-**Critical incomplete work:** Scopus, Web of Science, ScienceDirect, and systematic database-interface searches in IEEE Xplore and ACM DL have not been executed. No database export files are available. Therefore export-level deduplication, complete title/abstract screening, full-text eligibility assessment, complete charting of every eligible source, numerical PRISMA flow counts, and final results/conclusions remain incomplete. The work must not be announced as a completed review or submitted as a final scoping review until these gates are closed.
+**Critical incomplete work:** Scopus, Web of Science, ScienceDirect, and systematic database-interface searches in IEEE Xplore and ACM DL have not been executed. No database export files are available. Therefore export-level deduplication, complete title/abstract screening, full-text eligibility assessment, complete charting of every eligible source, numerical PRISMA flow counts, and the full PRISMA-ScR selection process remains incomplete. The work must not be announced as a completed review or submitted as a final scoping review until these gates are closed.
 
 ## Research integrity
 A screenshot-only forensic analysis cannot prove that a payment occurred. Independent transaction confirmation through the wallet provider or an authorized payment system is a separate verification layer. Avoid using real receipts or identifiable financial data without authorization and appropriate safeguards.
@@ -121,3 +121,8 @@ REC-015 TruFor has been fully read and its social-platform robustness results ch
 
 
 REC-023 (Tampered-SROIE) has been enriched from the publisher abstract and official author repository: 986 receipt images (626 train / 360 test), RGB/frequency text-tampering detection, and abstract-reported class F1 values. It is close receipt-domain evidence, not Arabic wallet evidence; the full journal article is not claimed as read. See [REC-023 source audit](analysis/source-note-tampered-sroie-2026-12-18.md).
+
+
+## Manuscript synthesis update — 18 December 2026
+
+The manuscript's English and Arabic abstracts now report the verified evidence map without implying completion of the full PRISMA-ScR workflow. The Results section distinguishes targeted source verification from a completed systematic selection process; a qualitative cross-domain evidence summary has been added. The Discussion, future-research implications, limitations, and conclusion have been revised to synthesize screenshot-forensics, receipt/document manipulation, Arabic OCR, messaging transformations, AI-generated receipt/document benchmarks, and payment-record corroboration. The manuscript contains 46 sequential references. It remains a journal-neutral Markdown manuscript, not a typeset journal submission; author names, affiliations, contributions, funding/conflict declarations, and journal-specific formatting await author confirmation and the target journal template.
