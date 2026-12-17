@@ -124,3 +124,15 @@ The following records were selected for preliminary methodological context, not 
 - Export filename and format: No database export. Bibliographic metadata and narrative notes are preserved in `references/references.bib` and `manuscript/main.md`.
 - Notes / limitations: This remains supplementary web discovery and source verification, not a reproducible search of Scopus, Web of Science, IEEE Xplore, ACM Digital Library, ScienceDirect, or SpringerLink. No deduplication or formal eligibility screening was completed. FIDD-6000 is a social-media image benchmark, not an Arabic wallet-receipt dataset.
 - Status: Discovery and metadata verification only; not a completed scoping-review search and selection process.
+
+
+### Entry 5 — Arabic receipt annotation and human-in-the-loop workflow
+- Platform/interface: General web search followed by inspection of the arXiv record for the preprint.
+- Date: 2026-12-18.
+- Exact discovery query: `"GAIDA: Generative AI for Human-in-the-Loop Document Annotation" arXiv 2610.26362 authors publication details`.
+- Primary record inspected: Mesabah, Elhosary, Sandulu, Obradovic, and Vollmer, “GAIDA: Generative AI for Human-in-the-Loop Document Annotation,” arXiv:2610.26362, submitted 19 October 2026; DOI 10.48550/arXiv.2610.26362.
+- Relevant reported resource: AraReceipt, 100 Arabic receipt images with 25 key-information classes, described by the authors as manually annotated. The paper states that one annotator completed the Arabic annotation without independent review.
+- Relevance: Adjacent evidence for Arabic retail-receipt OCR/field annotation and human-in-the-loop data preparation.
+- Transferability limits: AraReceipt is not a mobile-wallet screenshot corpus and does not provide manipulation/authenticity labels or transaction-ground-truth verification. GAIDA is an arXiv preprint, not a peer-reviewed journal publication in the inspected record. The single-annotator procedure provides no inter-annotator agreement estimate.
+- Results/export: No reproducible search total or export was exposed; no formal screening decision has been made.
+- Status: Supplementary discovery and metadata check only; not a formal database search or an included-study decision.
