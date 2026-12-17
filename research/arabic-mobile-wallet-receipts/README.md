@@ -103,7 +103,7 @@ REC-041 adds a direct conceptual technical disclosure on verifying payment scree
 
 REC-042 (Gardella), REC-043 (DanceText), and REC-044 (FR³) were read in full and classified as scanned-document, close multilingual AI-counterfeit, and adjacent receipt-restoration evidence. REC-024 (ADCD-Net) was promoted to Include — Component after its full ICCV paper and supplement were inspected. REC-050 and REC-051 are verified Arabic handwriting-recognition papers but are excluded from the core receipt/financial-document evidence set.
 
-Cross-batch duplicates were reconciled: REC-045=REC-036, REC-048=REC-037, REC-049=REC-041, and REC-052=REC-038. REC-046/047 are AIForge-Doc dataset artifacts already represented by REC-032. The manuscript now contains 45 sequential numbered references and the canonical BibTeX contains 45 unique entries. This remains a provisional evidence map; no final PRISMA included-study total is asserted.
+Cross-batch duplicates were reconciled: REC-045=REC-036, REC-048=REC-037, REC-049=REC-041, and REC-052=REC-038. REC-046/047 are AIForge-Doc dataset artifacts already represented by REC-032. The manuscript now contains 46 sequential numbered references and the canonical BibTeX contains 46 unique entries. This remains a provisional evidence map; no final PRISMA included-study total is asserted.
 
 
 REC-053 adds a full-text-reviewed preprint on fully AI-generated receipts (935 generated and 300 authentic images), with five MLLM evaluators and a 30-annotator study. It is classified as close evidence, not Arabic-wallet or screenshot-manipulation validation. See [REC-053 source audit](analysis/source-note-gpt4o-receipt-2026-12-18.md).
@@ -118,3 +118,6 @@ REC-020 (LogicLens) and REC-054 (DocTwin) have been full-text reviewed. LogicLen
 
 
 REC-015 TruFor has been fully read and its social-platform robustness results charted. It explicitly tests Facebook and WhatsApp image laundering; on DSO-1 its fixed-threshold localization F1 is 0.685 for Facebook and 0.465 for WhatsApp. The paper also states that TruFor cannot detect fully generated images. See [TruFor full-text audit](analysis/source-note-trufor-fulltext-2026-12-18.md).
+
+
+REC-023 (Tampered-SROIE) has been enriched from the publisher abstract and official author repository: 986 receipt images (626 train / 360 test), RGB/frequency text-tampering detection, and abstract-reported class F1 values. It is close receipt-domain evidence, not Arabic wallet evidence; the full journal article is not claimed as read. See [REC-023 source audit](analysis/source-note-tampered-sroie-2026-12-18.md).
