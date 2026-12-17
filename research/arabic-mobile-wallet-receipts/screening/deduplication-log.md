@@ -86,3 +86,6 @@ The AIForge-Doc dataset cards REC-046/047 and DocTamper companion artifact REC-0
 
 
 REC-053 (GPT4o-Receipt) is a distinct preprint/dataset from AIForge-Doc (REC-004/REC-031/REC-032). Both are from an overlapping research group but examine different generation mechanisms and questions: full-image receipt synthesis versus inpainting-based document tampering. Do not merge them as duplicates.
+
+
+REC-020 (LogicLens) is a distinct text-centric forgery-analysis preprint with its own RealText/PR² design and a 986-image T-SROIE evaluation. REC-054 (DocTwin) is a distinct paired/factorized generative-document benchmark. DocTwin uses AIForge-Doc only as an external transfer test; it is not a duplicate or companion release of AIForge-Doc.
