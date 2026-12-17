@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install python-docx
+      - run: pip install python-docx pypdf
       - run: sudo apt-get update && sudo apt-get install -y libreoffice
       - run: python scripts/produce_manuscript.py
       - name: Commit production files
