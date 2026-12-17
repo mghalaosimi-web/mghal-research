@@ -204,9 +204,13 @@ doc.core_properties.title=title
 doc.core_properties.author="Mohammed Ghaleb Alaosimi; Arfat Abdullah Alkamly; Omar Adel Al Hosn"
 doc.core_properties.subject="English-only scoping review manuscript"
 doc.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
+pdf_output=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"
+pdf_output.unlink(missing_ok=True)
 subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 pdf=PdfReader(str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"))
 alltext="\n".join((p.extract_text() or "") for p in pdf.pages)
+if re.search(r"[\u0600-\u06FF]", alltext):
+    raise RuntimeError("Arabic-script content remains in the generated PDF; refusing to publish.")
 refs=sorted(set(re.findall(r"(?m)^\[(\d+)\]",raw)),key=int)
 cites=sorted(set(int(n) for group in re.findall(r"\[([0-9,;\s–-]+)\]",raw) for n in re.findall(r"\d+",group)))
 qa=[
