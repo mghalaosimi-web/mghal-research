@@ -1,0 +1,12 @@
+family_id,parent_record_id,linked_record_id,relationship_type,count_as_independent_study,rationale
+FAM-001,REC-001,REC-002,Preprint version (v1 -> v3),NO (deduplicated),"Earlier arXiv:2603.01433v1 superseded by v3 (24 Oct 2026, DataCite DOI 10.48550/arXiv.2603.01433)."
+FAM-001,REC-001,REC-026,Mirror / aggregator copy,NO (deduplicated),ResearchGate mirror of arXiv:2603.01433.
+FAM-002,REC-004,REC-046,Companion dataset release (v1.0.2),NO (dataset release),"Hugging Face Scam-AI/AIForge-Doc-v1 (3,970 paired forged+authentic images; train 3,189 / test 781); already represented by REC-032."
+FAM-002,REC-004,REC-047,Companion dataset release (v2.0.2),NO (dataset release),"Hugging Face Scam-AI/AIForge-Doc-v2 (3,066 paired GPT-Image-2 forgeries; train 2,453 / test 613; 86.4% receipts; 0 Arabic); already represented by REC-032."
+FAM-003,REC-006,REC-007,Companion dataset preprint,NO (dataset release),DocTamper dataset preprint (arXiv:2311.18818) linked to CVPR 2023 DTD paper (REC-006).
+FAM-004,REC-041 (repo),REC-049 (this batch),Cross-batch duplicate reference,NO (reconcile to REC-041),"Same Technical Disclosure Commons defensive publication by Seetharaman & Bulusu (Oct 25, 2024; CC BY 4.0)."
+FAM-005,REC-003,REC-008,Distinct study by overlapping lead author,YES (2 separate studies),"Zeqin Yu ICASSP 2023 (STFD smartphone screenshots) vs. NeurIPS 2025 D&B (FSTS synthesis & 16,750 human logs)."
+FAM-006,REC-036 (repo),REC-045 (this batch),Exact duplicate paper reference,NO (merge into REC-036),"MLLM-Edit same title/authors/2026 OpenReview paper; do not count twice."
+FAM-007,REC-037 (repo),REC-048 (this batch),Exact duplicate paper reference,NO (merge into REC-037),"Simanjuntak JASTE 2026 same article and article URL; do not count twice."
+FAM-008,REC-038 (repo),REC-052 (this batch),Same grey-literature resource,NO (merge into REC-038),"Ribeaud Arabic OCR benchmark at arelion.dev; not peer-reviewed and not an independent study."
+FAM-009,REC-032 (repo),REC-046;REC-047 (this batch),Dataset-card/version cross-reference,NO (dataset artifact),"REC-032 already covers both official AIForge-Doc v1.0.2 and v2.0.2 cards; keep version-level details linked, not separately counted."
