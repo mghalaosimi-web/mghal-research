@@ -36,7 +36,7 @@
 - The 12 Awaiting decisions remain unresolved and must not be counted as reports sought unless an actual retrieval attempt is recorded.
 - REC-006 has a verified open full-text PDF and has been inspected at full-text level for core methodological sections.
 - REC-008 is not yet a fully charted conference paper; its official repository and dataset documentation have been inspected.
-- REC-015 is not “unretrieved/paywalled”: an open conference-paper copy exists on Zenodo. Its detailed extraction remains pending.
+- REC-015 is retrievable and now fully charted from the arXiv full text, IEEE record, and open Zenodo copy; its WhatsApp/Facebook robustness table and limitations are extracted.
 - REC-007 and REC-023 are related dataset/preprint records; study-family relationships must be resolved before final study counts.
 - Do not produce final PRISMA totals from this table until cross-batch duplicate matching and all eligibility decisions are complete.
 
