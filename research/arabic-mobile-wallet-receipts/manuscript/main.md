@@ -568,11 +568,30 @@ The mapped evidence supports a focused research agenda rather than an immediate 
 
 These priorities follow from limitations observed across the mapped screenshot, receipt, OCR, and generative-document resources; they are recommendations for future empirical work, not claims that such a system has already been validated.
 
+
+### 7.1 Research handoff: the stopping point and next steps
+
+The present work stops at a verified, discovery-stage evidence map and a source-level synthesis. It does not claim to have exhausted the literature, completed all planned database searches, closed eligibility screening, or validated a detection system. The next research team should therefore treat the current repository as a documented starting point—not as a final inventory of all available evidence.
+
+The handoff point is defined by the following unresolved tasks, in priority order:
+
+1. **Complete the search before extending the conclusions.** Execute and archive the planned searches in Scopus, Web of Science, ScienceDirect, IEEE Xplore, and ACM Digital Library where institutional access permits. Record the exact platform, search date, full query, filters, result count, export format, and any access limitation. Search relevant Arabic-language scholarly sources and regional repositories using documented Arabic and English query variants. If a source cannot be accessed, record the attempt and reason; do not silently treat it as a negative result.
+2. **Reconcile the candidate corpus.** Import the original exports, preserve raw records, deduplicate using transparent rules, link conference/preprint/journal versions and companion datasets to their parent study families, and retain a decision log. Then complete independent or appropriately checked title/abstract and full-text screening against the protocol, with reasons for full-text exclusion.
+3. **Update and freeze the evidence chart.** Revisit the current source notes, retrieve newly eligible full texts, correct metadata against publisher records, chart all eligible sources using the same versioned form, and distinguish empirical papers from preprints, datasets, repositories, technical disclosures, and commentary. Record the date on which the search was last updated.
+4. **Close the reporting record.** Generate PRISMA-ScR flow numbers only from the reconciled screening log; complete the checklist; document protocol deviations; and revise the abstract, results, discussion, and conclusion if the expanded corpus changes the evidence map.
+5. **Move from evidence mapping to empirical validation.** If the literature still supports the identified gap, design a separately approved, privacy-preserving benchmark for Arabic wallet-like interfaces. Establish provenance and ground truth, include benign as well as malicious edits, document device and messaging-transfer pathways, split by source/template/provider to prevent leakage, and report external validation. Do not use real customer receipts or transaction identifiers without lawful authorization and appropriate ethics safeguards.
+6. **Test the transaction-verification boundary.** Where feasible and authorized, compare displayed receipt fields with provider-side transaction states. Define pending, failed, reversed, refunded, and settled states explicitly. Keep image-forensic suspicion, OCR extraction, semantic consistency, and transaction settlement as separate outputs.
+7. **Evaluate deployment and human impact.** Measure false positives under ordinary recompression and sharing, calibration and abstention, performance across devices/providers/language variants, and the consequences of incorrect accusations. A detector should support review, not independently adjudicate payment or accuse a person.
+
+Researchers who cannot access one or more databases should report the precise coverage achieved and the resulting limitation, then continue with accessible sources and citation chaining. They should not infer that inaccessible databases contain no relevant studies. Likewise, a lack of Arabic-wallet-specific papers in the current mapped set is a gap in the verified evidence—not proof that no such work exists anywhere.
+
+**What the next researcher can contribute:** the highest-value continuation is a reproducible, fully searched and screened update of this evidence map, followed—if justified—by a target-domain benchmark and controlled transfer experiments. A new algorithm is not the first required contribution; closing the evidence and ground-truth gaps is.
+
 ## 8. Limitations
 
 This manuscript reports a verified evidence map, not a closed PRISMA-ScR review. Its principal limitations are therefore methodological and domain-related.
 
-First, the search record is incomplete for a final scoping review. Targeted open-web and source-level verification has been documented, but the manuscript does not have verified institutional exports and complete search histories for every planned bibliographic database. No database hit counts or final selection totals can therefore be reported. The absence of such totals must not be interpreted as zero results.
+First, the search record is incomplete for a final scoping review. Targeted open-web and source-level verification has been documented, but the manuscript does not have verified institutional exports and complete search histories for every planned bibliographic database. In particular, the planned Scopus, Web of Science, ScienceDirect, IEEE Xplore, and ACM Digital Library search/export workflow has not been closed in the project record. No database hit counts or final selection totals can therefore be reported. The absence of such totals must not be interpreted as zero results, and the sources currently mapped cannot be assumed to represent all relevant global or Arabic-language research.
 
 Second, the full-text assessment is uneven. Some primary studies and supplements were inspected in full, whereas other records are supported by publisher abstracts, repository documentation, dataset cards, or technical disclosures only. These evidence levels are explicitly distinguished in the source notes and charting records. Findings from abstracts or dataset cards should not be treated as equivalent to a complete methodological appraisal.
 
@@ -592,7 +611,7 @@ Accordingly, the principal research gap is not the absence of image forensics or
 
 A screenshot should remain a visual artifact, not conclusive proof that a payment was completed. Image analysis can identify indicators consistent with alteration and support triage; OCR can extract displayed fields; structural checks can identify inconsistencies. None of these alone establishes transaction settlement. That requires confirmation against an authoritative payment-provider record or equivalent authorized system of record.
 
-This conclusion is limited to the evidence mapped and verified in the current repository. It is not a claim that no relevant study exists outside the searched and retrieved sources, and it does not imply that the scoping-review search, screening, or PRISMA-ScR process is complete.
+This conclusion is limited to the evidence mapped and verified in the current repository. It is not a claim that no relevant study exists outside the searched and retrieved sources, and it does not imply that the scoping-review search, screening, or PRISMA-ScR process is complete. The appropriate stopping point for this stage is therefore a transparent research handoff: complete the documented database searches and screening, refresh the evidence map, and only then decide whether the identified gap remains open or has been narrowed by newly retrieved studies. The next researcher should be able to reproduce the search, understand every access limitation, and continue from the unresolved tasks listed in Section 7.1.
 
 ## Declarations
 
