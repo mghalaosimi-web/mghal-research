@@ -215,3 +215,5 @@ qa=[
 print("OUTPUTS",*[p.name+":"+str(p.stat().st_size) for p in OUT.iterdir() if p.is_file()])
 
 # Production script revision trigger.
+
+# Build trigger: use the current workflow with python-docx and pypdf installed.
