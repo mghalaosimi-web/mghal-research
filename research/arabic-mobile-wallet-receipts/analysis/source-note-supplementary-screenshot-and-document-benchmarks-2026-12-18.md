@@ -48,14 +48,14 @@ STFD is the closest direct screenshot-forgery dataset found in this recovery pas
 **Official implementation:** https://github.com/grip-unina/TruFor
 
 ### Retrieval correction
-The Gemini handoff classified REC-015 as paywalled/not retrieved. This is incorrect as a general availability statement: Zenodo provides an openly downloadable 1.5 MB copy of the CVPR 2023 conference paper under CC BY 4.0. The record is therefore **retrievable**. The existence of an open copy does not mean its full methodological and result tables have already been charted in this review.
+The Gemini handoff classified REC-015 as paywalled/not retrieved. This was incorrect: Zenodo provides an openly downloadable 1.5 MB copy of the CVPR 2023 conference paper under CC BY 4.0. The full arXiv HTML paper, IEEE record, and Zenodo copy have since been charted, including the WhatsApp/Facebook robustness table and limitations.
 
 ### Methodological relevance and limitations
 TruFor fuses high-level RGB features with a learned noise-sensitive fingerprint and produces a pixel-level localization map, whole-image integrity score, and reliability map. It is a general image-forgery baseline, not a specialized Arabic receipt or screenshot model. Its performance must be assessed on the target-domain datasets rather than assumed to transfer.
 
 ## 4. PRISMA and status implications
 
-The retrieval correction changes the access classification of REC-015 from “not retrieved/paywalled” to “full-text copy available; detailed extraction pending.” REC-006 has an open CVF PDF and has been inspected at full-text level for its dataset, method, and compression sections. REC-008 remains a publisher-metadata/abstract plus official repository/dataset-documentation review; do not mark its original conference paper as fully charted.
+REC-015 is now full-text charted. REC-006 has an open CVF PDF and has been inspected at full-text level for its dataset, method, and compression sections. REC-008 remains an IEEE publisher record with full abstract and limited page content plus official repository/dataset documentation; the complete original ICASSP PDF has not been retrieved, so do not mark the original paper as fully charted.
 
 The 25 records described in the Gemini report are not all demonstrably “reports sought.” The handoff's 13 title/abstract Includes are the candidates retained for full-text retrieval; the other 12 are still “Awaiting classification.” Therefore 25 must not be placed in the PRISMA “reports sought” box unless a report-level retrieval attempt is documented for every one of those 25. Maintain separate columns for screening decision, report sought, full-text retrieved, full-text assessed, and final eligibility.
 
@@ -126,3 +126,10 @@ TruFor is now more than a generic baseline in the evidence map: it is a directly
 A later check of the official STFL-Net GitHub README found that it publicly lists the archive extraction password, whereas the Hugging Face dataset card still instructs academic users to request the password by email. Record both instructions rather than claiming that the password is unavailable. The repository also documents the exact five folder categories (copy-move, splicing, removal, insertion, replacement), each with tampered images and corresponding binary masks. The dataset card's CC-BY-4.0 metadata appears alongside a request not to redistribute the images; before reuse or redistribution, seek clarification from the dataset authors. The review itself does not copy or redistribute the dataset.
 
 **Official access references:** https://github.com/ZeqinYu/STFL-Net ; https://huggingface.co/datasets/Zegkim/STFD
+
+
+## 9. Cross-reference to the AIForge-Doc release audit
+
+The official AIForge-Doc v1.0.2 and v2.0.2 dataset-card audit is maintained separately at `analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md`. It supersedes the original v1 source-count/baseline interpretation in the early handoff: current v1.0.2 contains 3,970 paired images; v1.0.0 had serious authentic-pair leakage; original paper baseline metrics are not directly comparable to corrected releases. REC-031's v2 zero-shot evaluation uses the full paired dataset, not only the 613-pair test split, and the self-judge metric is binary balanced accuracy.
+
+The same audit note charts REC-033 EviForensics, REC-034 SC-RF, and REC-035 SEED. See the supplementary charting file for structured fields and the access log for retrieval status.
