@@ -151,3 +151,8 @@ The full arXiv paper and current v2.0.2 dataset card are charted. Its zero-shot 
 - SEED (ACM MM 2026, DOI 10.1145/3767308.3837701) adds a peer-reviewed challenge-system paper on joint text-forgery detection/localization and structured reporting.
 
 These additions expand selected-source charting only. They do not constitute a systematic database export, complete title/abstract screening, final eligibility decision, or PRISMA flow update.
+
+
+## 13. REC-036 — MLLM-Edit full-text recovery
+
+The NeurIPS 2026 Evaluations and Datasets Track paper and official repository were inspected. MLLM-Edit contains text images from 20 sources, including photographed receipts and screenshots spanning Android, iOS, HarmonyOS, Linux, macOS, and Windows. It uses 18 MLLM editors and insertion/removal/replacement edits. The repository lists 44,286 v1 images and 197,927 v2 images. Exact receipt/payment-receipt/wallet-screenshot counts are not separately reported in the inspected material; Arabic coverage is not established. The paper reports severe performance drops for traditional detectors on MLLM-based text forgeries and no error bars/significance tests. It is retained as close/component evidence, not direct wallet evidence. Dataset redistribution is prohibited by the project terms.
