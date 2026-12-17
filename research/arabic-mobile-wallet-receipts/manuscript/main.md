@@ -15,13 +15,13 @@ Screenshots of mobile-wallet receipts are frequently treated as visual evidence 
 This scoping review aims to map research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots, focusing on digital image forensics, Arabic optical character recognition (OCR), transformations introduced by messaging applications, and semantic or structural validation.
 
 ### Methods
-The review protocol defines eligibility criteria, information sources, search concepts, screening procedures, and a data-charting framework informed by PRISMA-ScR. Searches, screening, and extraction must be executed and documented before quantitative flow counts or evidence-synthesis findings can be reported.
+A protocol-informed scoping evidence map was developed using targeted discovery and verification of accessible scholarly papers, official proceedings, dataset documentation, and selected technical disclosures. Eligible records were charted by task, data source, language, acquisition pathway, manipulation type, evaluation design, and relevance to Arabic mobile-wallet screenshots. This manuscript reports the verified evidence currently available in the project repository; it does not present subscription-database exports or a completed PRISMA-ScR selection process.
 
 ### Results
-To be completed only after database searches, deduplication, screening, and data charting have been performed. No study counts or synthesized findings are asserted in this draft.
+The mapped literature provides separate components for smartphone screenshot text-forgery localization, receipt and document manipulation, Arabic OCR and receipt understanding, AI-generated document detection, and messaging-related image transformations. The closest screenshot-forensics evidence includes STFD/FSTS, while receipt-specific resources such as Find it again! and Tampered-SROIE are based on scanned retail receipts. Arabic OCR resources support text recognition and field extraction but do not supply validated wallet-screenshot forgery labels. TruFor reports WhatsApp robustness results on general image-forgery datasets, not Arabic payment receipts. No verified source in the current evidence map establishes an end-to-end system validated on Arabic mobile-wallet screenshots after controlled messaging-app transfer and against authoritative transaction records. A final included-study count is not reported because the full search and screening workflow is not closed.
 
 ### Conclusions
-The review will clarify which technical approaches have been evaluated, under what conditions, and how directly the evidence applies to Arabic mobile-wallet receipt screenshots. The final conclusions will be based on the completed evidence map and its limitations.
+The evidence supports a layered research design combining image-integrity analysis, Arabic OCR, structural checks, and independent provider-side transaction verification. The central gap is the lack of demonstrated validation at the intersection of Arabic wallet interfaces, realistic manipulation, and messaging-app transformations in the currently mapped sources. A screenshot alone cannot establish that a payment was completed.
 
 **Keywords:** mobile wallets; receipt screenshots; image forensics; image manipulation; Arabic OCR; document analysis; messaging applications; recompression; scoping review; PRISMA-ScR.
 
@@ -34,13 +34,13 @@ The review will clarify which technical approaches have been evaluated, under wh
 تهدف هذه المراجعة الاستكشافية إلى رسم خريطة للأبحاث المتعلقة بكشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية، مع التركيز على الأدلة الجنائية للصور، والتعرف الضوئي على الحروف العربية، والتحويلات التي تجريها تطبيقات التراسل، والتحقق الدلالي والبنيوي.
 
 ### المنهجية
-يحدد بروتوكول المراجعة معايير الأهلية ومصادر المعلومات ومفاهيم البحث وإجراءات الفرز ونموذج استخراج البيانات، بالاسترشاد بإرشادات PRISMA-ScR. ويجب تنفيذ عمليات البحث والفرز واستخراج البيانات وتوثيقها قبل الإبلاغ عن أعداد الدراسات أو نتائج تركيب الأدلة.
+أُعدّت خريطة استكشافية للأدلة بالاستناد إلى بروتوكول يراعي إرشادات PRISMA-ScR، مع اكتشاف موجّه للمصادر والتحقق من الأبحاث المتاحة مفتوحة الوصول، وأوراق المؤتمرات الرسمية، ووثائق مجموعات البيانات، وبعض الإفصاحات التقنية. جرى توصيف المصادر بحسب المهمة والبيانات واللغة وطريقة الحصول على الصورة ونوع التلاعب وتصميم التقييم ومدى صلتها بلقطات إيصالات المحافظ العربية. وتمثل هذه المخطوطة الأدلة التي جرى التحقق منها في المستودع حاليًا؛ ولا تدّعي امتلاك صادرات قواعد البيانات المدفوعة أو اكتمال إجراءات اختيار المصادر وفق PRISMA-ScR.
 
 ### النتائج
-يُستكمل هذا القسم بعد تنفيذ البحث في قواعد البيانات وإزالة التكرار وفرز الدراسات واستخراج بياناتها. ولا تتضمن هذه المسودة أعداداً أو نتائج مراجعة غير منفذة.
+تقدم الأدبيات التي جرى رسم خريطتها مكونات بحثية منفصلة تشمل كشف التلاعب النصي في لقطات الهواتف، وتلاعب الإيصالات والمستندات، والتعرف الضوئي على الحروف العربية وفهم الإيصالات، وكشف المستندات المولدة بالذكاء الاصطناعي، والتحويلات المرتبطة بتطبيقات التراسل. وتُعد STFD/FSTS من أقرب الأدلة إلى صور لقطات الشاشة، بينما تعتمد موارد مثل Find it again! وTampered-SROIE على إيصالات تجزئة ممسوحة ضوئيًا. وتدعم موارد OCR العربية التعرف على النصوص واستخراج الحقول، لكنها لا توفر تسميات موثقة لكشف التلاعب في لقطات المحافظ. كما تعرض TruFor نتائج عن WhatsApp على مجموعات عامة لتزوير الصور، لا على إيصالات دفع عربية. ولا تثبت المصادر التي جرى التحقق منها حاليًا وجود نظام متكامل اختُبر على لقطات محافظ عربية بعد تمريرها عبر تطبيقات التراسل، وقورنت نتائجه بسجلات المعاملات الرسمية. ولم يُعلن عدد نهائي للدراسات المشمولة لأن البحث والفرز الشاملين لم يُغلقا بعد.
 
 ### الخلاصة
-ستوضح المراجعة الأساليب التقنية التي تناولتها الأدبيات وظروف تقييمها ومدى انطباقها على إيصالات المحافظ الإلكترونية العربية، على أن تستند الخلاصة النهائية إلى خريطة الأدلة المكتملة وحدودها.
+تدعم الأدلة تصميمًا بحثيًا متعدد الطبقات يجمع تحليل سلامة الصورة، والتعرف الضوئي على الحروف العربية، وفحص الاتساق البنيوي، والتحقق المستقل من سجلات مزود الخدمة. وتتمثل الفجوة الأساسية في غياب تحقق منشور يجمع بين واجهات المحافظ العربية والتلاعب الواقعي وتحويلات تطبيقات التراسل ضمن المصادر التي رُسمت خريطتها حاليًا. ولا تكفي لقطة الشاشة وحدها لإثبات اكتمال الدفع.
 
 **الكلمات المفتاحية:** المحافظ الإلكترونية؛ لقطات شاشة الإيصالات؛ الأدلة الجنائية للصور؛ كشف التلاعب؛ التعرف الضوئي على الحروف العربية؛ تحليل المستندات؛ تطبيقات التراسل؛ إعادة ضغط الصور؛ المراجعة الاستكشافية.
 
@@ -303,19 +303,17 @@ The review will prioritize published research and properly licensed datasets. Re
 
 ## 5. Results
 
-This section is intentionally pending. It must be populated from the completed search exports, deduplication records, screening log, and charted evidence. Do not insert estimated PRISMA counts, invented included studies, or assumed trends.
+### 5.1 Search and source-identification status
+The evidence presented in this manuscript was assembled through targeted scholarly discovery and source-level verification documented in the repository. The current project contains an evolving set of candidate records, companion dataset releases, technical resources, and contextual publications. These categories are not interchangeable, and record identifiers must not be interpreted as counts of independent studies. The final search totals and database-specific hit counts are deliberately withheld until verified exports and a reconciled search log are available. No estimated or reconstructed hit counts are used.
 
-### 5.1 Search results
-Pending execution and documentation of database searches.
+### 5.2 Source selection and deduplication status
+Known duplicate versions and mirrors have been linked to their canonical records, and companion dataset releases have been separated from their parent research papers. Cross-batch overlaps have also been reconciled where identified, including the payment-screenshot technical disclosure and the MLLM-Edit and WhatsApp-screenshot review records. However, the complete title/abstract and full-text selection process has not been closed across all records. Consequently, no final PRISMA flow totals or final included-study denominator are reported.
 
-### 5.2 Selection of sources
-Pending deduplication and title/abstract and full-text screening.
+### 5.3 Characteristics of the mapped evidence
+The verified sources span several evidence roles: (i) general image and document forgery detection; (ii) text-centric document and smartphone-screenshot manipulation; (iii) receipt-specific forgery detection and localization; (iv) Arabic OCR and receipt understanding; (v) AI-generated document and receipt benchmarks; (vi) image recompression and messaging transfer; and (vii) conceptual payment verification disclosures. Most sources provide component or adjacent-domain evidence rather than direct validation of Arabic mobile-wallet screenshots. Dataset cards, code repositories, technical blogs, and defensive disclosures are retained as supporting resources but are not counted as independent peer-reviewed studies.
 
-### 5.3 Characteristics of included sources
-Pending data charting.
-
-### 5.4 Evidence mapped to review questions
-Pending evidence synthesis.
+### 5.4 Evidence mapped to the review questions
+The current evidence map indicates that screenshot text-forgery localization, receipt text manipulation, Arabic receipt OCR, general image-forensics methods, and messaging-related image transformations have each been studied. Their intersection remains insufficiently validated in the sources verified to date. In particular, the mapped evidence does not establish a reproducible end-to-end evaluation that simultaneously uses Arabic mobile-wallet screenshots, realistic manipulation ground truth, controlled messaging-app transfer pathways, and authoritative provider-side transaction records.
 
 ### 5.5 Preliminary evidence-informed mapping of discovery-stage sources
 
@@ -426,7 +424,7 @@ Wang et al. introduce Tampered-SROIE for tampered scene-text detection in retail
 
 ## 6. Discussion
 
-The discussion must be written after the results are established. It should interpret the evidence map without exceeding what the included sources support. In particular, it should distinguish generic image-forensics performance from evidence obtained on wallet-receipt screenshots, and distinguish Arabic OCR accuracy from accurate extraction and interpretation of transaction fields.
+The discussion interprets the verified evidence map rather than a completed systematic selection corpus. It therefore distinguishes direct screenshot evidence from adjacent receipt/document evidence and component resources, and avoids estimating the prevalence of methods across the entire literature. Arabic OCR accuracy is distinguished from accurate extraction and interpretation of transaction fields, while image-integrity analysis is distinguished from transaction verification.
 
 The discussion should examine whether studies use realistic screenshot acquisition and forwarding conditions, whether manipulation examples reflect plausible threats, whether datasets are representative, and whether evaluation designs prevent leakage. It should also consider how legitimate variation in wallet interfaces, languages, currencies, and application versions affects false-positive risk.
 
@@ -544,39 +542,43 @@ The strongest verification path remains an authorized transaction lookup through
 
 ## 7. Implications for future research
 
-Potential future research directions to assess against the completed evidence map include:
-- A carefully governed dataset of consented or synthetic Arabic receipt-like interfaces with documented provenance.
-- Evaluation under controlled screenshot, crop, resize, and forwarding transformations.
-- Field-level Arabic OCR evaluation, including mixed-direction strings and multiple numeral systems.
-- Transparent comparison of image-forensic signals before and after recompression.
-- Fusion methods that preserve uncertainty and avoid treating OCR confidence as authenticity.
-- Independent verification workflows that rely on authorized transaction records rather than visual appearance alone.
+The mapped evidence supports a focused research agenda rather than an immediate claim of a deployable detector:
 
-These are candidate directions, not findings of the review.
+1. **Build a target-domain dataset.** Develop a governed collection of consented or carefully simulated Arabic wallet-receipt interfaces, with clear provenance and separation of native screenshots, exported images, photographed screens, and scanned receipts.
+2. **Establish defensible ground truth.** Record the source artifact and each derivative; annotate altered regions and fields; distinguish malicious manipulation from benign editing; and validate transaction state only through authorized provider-side records where consent and access permit.
+3. **Evaluate the full transformation chain.** Test controlled resizing, cropping, format conversion, screenshot capture, and messaging-app pathways while recording application/device versions and cryptographic hashes.
+4. **Measure Arabic field extraction.** Report OCR character/word error and field-level exact match separately for Arabic-Indic digits, Western digits, mixed-direction identifiers, labels, amounts, dates, and recipient names.
+5. **Prevent data leakage and shortcut learning.** Split by source transaction/template and provider/interface family; audit duplicate originals, grayscale or metadata shortcuts, and synthetic-generator fingerprints; and report external validation.
+6. **Separate model outputs.** Report image-level detection, region localization, OCR, semantic consistency, and provider verification as distinct outputs with uncertainty and abstention behavior.
+7. **Evaluate human consequences.** Measure false-positive rates under benign sharing transformations and avoid automated accusations or payment adjudication based on image-only evidence.
+
+These priorities follow from limitations observed across the mapped screenshot, receipt, OCR, and generative-document resources; they are recommendations for future empirical work, not claims that such a system has already been validated.
 
 ## 8. Limitations
 
-The final limitations section must reflect the actual search coverage, language restrictions, database access, publication types, indexing delays, and screening process. It should also acknowledge that methods developed for general images or documents may not transfer to wallet screenshots, and that a scoping review maps evidence but does not by itself establish the operational accuracy of a proposed detector.
+This manuscript reports a verified evidence map, not a closed PRISMA-ScR review. Its principal limitations are therefore methodological and domain-related.
 
-### Additional limitations to resolve before submission
+First, the search record is incomplete for a final scoping review. Targeted open-web and source-level verification has been documented, but the manuscript does not have verified institutional exports and complete search histories for every planned bibliographic database. No database hit counts or final selection totals can therefore be reported. The absence of such totals must not be interpreted as zero results.
 
-The current manuscript is limited by the fact that the full review process has not yet been completed. The verified starting literature is not a screened corpus, and the preliminary synthesis cannot support claims about the prevalence of methods, the number of relevant studies, or the overall state of evidence.
+Second, the full-text assessment is uneven. Some primary studies and supplements were inspected in full, whereas other records are supported by publisher abstracts, repository documentation, dataset cards, or technical disclosures only. These evidence levels are explicitly distinguished in the source notes and charting records. Findings from abstracts or dataset cards should not be treated as equivalent to a complete methodological appraisal.
 
-The planned search sources may differ in coverage, indexing delay, access conditions, and search syntax. Some full texts may be unavailable. Non-English work may be missed if translation resources are limited. Grey literature may contain useful technical observations but can vary in review status and reproducibility. These limitations must be reported in relation to the actual searches and selection decisions.
+Third, the evidence is heterogeneous. Natural photographs, scanned paper receipts, rendered documents, native smartphone screenshots, and messaging-app derivatives have different acquisition and processing characteristics. Their datasets, labels, and metrics cannot be pooled as though they represent one common target domain. The same caution applies to binary image classification, pixel localization, OCR recognition, and transaction-state verification.
 
-The target object itself is heterogeneous. “Mobile-wallet receipt screenshot” may refer to a native screenshot, an exported receipt image, a photograph of a screen, a PDF converted to an image, or a derivative shared through a messaging service. Studies that do not document acquisition and processing history may be difficult to compare. This heterogeneity should be reflected in the evidence map rather than hidden through broad grouping.
+Fourth, the current mapped Arabic resources primarily support OCR and document understanding rather than forensic manipulation detection in wallet screenshots. Adjacent multilingual and general-document benchmarks may inform method selection but do not establish Arabic-wallet performance. The geographic, provider, dialect, currency, and interface coverage of the available resources is also limited or not consistently reported.
 
-Finally, the scoping-review design maps concepts, methods, and gaps; it does not automatically estimate diagnostic accuracy or establish a clinically or legally validated decision threshold. If the evidence base is sufficiently homogeneous for quantitative comparison, any such analysis would require a separately justified method and should not be improvised from incompatible metrics.
+Fifth, messaging-platform behavior is version- and pathway-dependent. A result obtained for one image format, device, application version, or send mode cannot be generalized to all WhatsApp or Telegram transfers. Recompression may occur during benign sharing and is not, by itself, evidence of fraud.
+
+Finally, a scoping evidence map does not establish operational diagnostic accuracy or a legally valid decision threshold. No screenshot-only method can establish that a payment settled. Transaction truth requires an authorized and authoritative provider-side record, interpreted according to the provider's transaction-state semantics.
 
 ## 9. Conclusion
 
-A screenshot of a mobile-wallet receipt should be treated as a visual artifact rather than conclusive proof of a completed payment. A meaningful assessment may require complementary image-forensic, OCR, structural, and independent verification evidence. The final conclusions of this scoping review will be written only after the documented evidence map has been completed.
+The evidence mapped in this manuscript shows that the technical components relevant to Arabic mobile-wallet receipt screenshot assessment exist, but they have been evaluated in separate and materially different settings. Smartphone screenshot-forgery datasets provide the closest evidence for localized text manipulation in interface captures. Receipt-forgery datasets demonstrate methods for detecting altered text and document regions, but are largely based on scanned retail receipts. Arabic OCR and receipt-understanding resources support recognition and structured extraction, yet do not establish whether a wallet screenshot is genuine. General image-forensics studies show that recompression and messaging transfer can affect forensic performance, but the reported results are not specific to Arabic payment interfaces.
 
-### Final conclusion requirements
+Accordingly, the principal research gap is not the absence of image forensics or Arabic OCR as individual fields. It is the lack, within the sources verified for this evidence map, of an integrated and reproducibly evaluated approach that combines Arabic wallet-interface data, realistic manipulation ground truth, controlled messaging-app transformations, and independent transaction-state verification. Future work should address this gap through a privacy-preserving benchmark and a layered evaluation protocol.
 
-The final conclusion should answer the review questions using the completed evidence map. It should state which techniques have direct evidence on the target image class, which are supported only by adjacent domains, and which remain untested. It should distinguish the ability to detect image-processing traces from the ability to verify a financial transaction. It should also identify the most defensible next empirical step, if supported by the reviewed evidence.
+A screenshot should remain a visual artifact, not conclusive proof that a payment was completed. Image analysis can identify indicators consistent with alteration and support triage; OCR can extract displayed fields; structural checks can identify inconsistencies. None of these alone establishes transaction settlement. That requires confirmation against an authoritative payment-provider record or equivalent authorized system of record.
 
-Until the review is completed, the defensible position is limited: Arabic OCR, image-forensic analysis, and messaging-related image transformation are established research areas, but their combined reliability for detecting manipulation in Arabic mobile-wallet receipt screenshots has not yet been established by the small preliminary source set documented here.
+This conclusion is limited to the evidence mapped and verified in the current repository. It is not a claim that no relevant study exists outside the searched and retrieved sources, and it does not imply that the scoping-review search, screening, or PRISMA-ScR process is complete.
 
 ## Declarations
 
