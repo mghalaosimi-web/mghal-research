@@ -19,11 +19,11 @@ Map and characterize the available evidence on methods that may help identify ma
 - `screening/screening-log-template.csv`: record-level screening log template.
 - `extraction/data-charting-form.csv`: data-charting fields.
 - `analysis/evidence-taxonomy.md`: planned evidence classification and synthesis framework.
-- `references/references.bib`: verified references only; currently intentionally empty.
+- `references/references.bib`: three verified starting references; expand after systematic searching.
 - `output/`: generated documents; generated files are not committed automatically.
 
 ## Current status
-No database search counts, deduplication counts, screening totals, included-study counts, or synthesized findings are asserted in this repository yet. Populate those only from preserved search exports and completed screening records.
+Three foundational references have been verified and added. No database search counts, deduplication counts, screening totals, included-study counts, or synthesized findings are asserted in this repository yet. Populate those only from preserved search exports and completed screening records.
 
 ## Research integrity
 This review must not claim that screenshot-only forensic analysis proves a payment occurred. Independent transaction confirmation through the wallet provider or an authorized payment system is a separate verification layer. Avoid using real receipts or identifiable financial data without authorization and appropriate safeguards.
