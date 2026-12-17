@@ -41,7 +41,7 @@ Jiaqi Wu, Yuchen Zhou, Dennis Tsang Ng, Xingyu Shen, Kidus Zewde, Ankit Raj, Tom
 - 3,066 GPT-Image-2 forgeries, each paired with its authentic counterpart and pixel mask; 2,648 receipts and 418 forms.
 - Sources: WildReceipt 1,336 English receipts; CORD v2 983 Indonesian receipts; SROIE 329 English receipts; XFUND 418 forms in German, Italian, Spanish, French, Portuguese, Chinese, and Japanese.
 - No Arabic or mobile-wallet screenshot source is identified.
-- 4,062 candidate specifications were available; 3,066 passed endpoint geometric constraints (75.5%). Acceptance varied markedly by source: CORD 98.3%, WildReceipt 78.8%, SROIE 34.8%, XFUND 99.5%. This creates a shape/source-selection concern, especially for long receipts.
+- The v2 card states a 4,062-spec catalogue; this differs by one from the v1 paper's source-count sum of 4,061 (see above). Of the 4,062 v2 catalogue entries, 3,066 passed endpoint geometric constraints (75.5%). Acceptance varied markedly by source: CORD 98.3%, WildReceipt 78.8%, SROIE 34.8%, XFUND 99.5%. This creates a shape/source-selection concern, especially for long receipts.
 - Dataset card v2.0.2 states 2,453 training and 613 testing forged images. The accompanying paper/card baseline evaluation is **zero-shot over the full paired set** (3,066 forged + 3,066 authentic across TrainingSet + TestingSet), not a detector trained on the 2,453/613 split. The split is provided for future fine-tuning. Do not describe the full-set zero-shot baseline as a held-out 613-image test-only evaluation.
 - Current dataset licence is CC BY-NC-SA 4.0. v2.0.2 corrects an earlier conflicting `dataset_info.json` licence field and metadata/box issues; older zip metadata must not override the current card.
 
