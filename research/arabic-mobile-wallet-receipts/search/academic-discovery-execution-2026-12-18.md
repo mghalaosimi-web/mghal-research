@@ -54,3 +54,30 @@ The following records were checked against publisher, conference/proceedings, of
 - No total unique-record count is reported because the search interface did not provide a complete export and cross-query record-level deduplication cannot be completed reliably from ranked snippets alone.
 - No PRISMA duplicate-removal, title/abstract exclusion, full-text exclusion, or included-study count is inferred from these public search hits.
 - The next required input to complete the formal search phase is the actual database export files (RIS, BibTeX, or CSV) from the databases listed above, especially Scopus, Web of Science, IEEE Xplore, and ACM DL.
+
+
+## Supplementary targeted discovery and publisher verification — 18 December 2026
+
+A second targeted pass was run after the initial nine-query discovery log. It used the research-paper index for topical discovery, then inspected primary arXiv full text, ACM conference metadata, official Hugging Face dataset cards, IEEE Xplore, and the STFD author repository. This was a supplementary retrieval pass, **not** a systematic search of subscription databases and not a new PRISMA identification count.
+
+### Targeted research-index queries
+1. Arabic mobile wallet payment receipt screenshot manipulation detection digital image forensics Arabic OCR messaging application recompression.
+2. Receipt document forgery detection altered receipt datasets text manipulation localization financial documents.
+3. Smartphone screenshot text forgery localization STFD mobile payment receipt ICASSP 2023.
+
+### Additional primary sources verified
+- AIForge-Doc v1.0.2 official dataset card: https://huggingface.co/datasets/Scam-AI/AIForge-Doc-v1
+- AIForge-Doc v2.0.2 official dataset card: https://huggingface.co/datasets/Scam-AI/AIForge-Doc-v2
+- “When the Forger Is the Judge,” arXiv:2604.25213, full text and appendices.
+- “EviForensics,” arXiv:2612.26038, full text and appendices.
+- “Open-Set Visual Text Forensics via Sparse-Constraint Rectified Flow,” ACM MM 2026, DOI 10.1145/3767308.3836003; arXiv:2608.02258.
+- “SEED: Simple ViT and Evolving Harness for Explainable Text Forgery Detection,” ACM MM 2026, DOI 10.1145/3767308.3837701; arXiv:2606.21138v2.
+- IEEE Xplore primary record for STFD: https://ieeexplore.ieee.org/abstract/document/10095070/ . The full abstract and bibliographic record were retrieved, but the complete publisher PDF was not retrieved; official repository/dataset documentation remains the detailed source for STFD dataset properties.
+
+### Critical corrections discovered
+- AIForge-Doc v1.0.2 currently distributes 3,970 paired forged/authentic images, not the original paper's 4,061 construction count. v1.0.1 removed 91 entries and fixed a serious paired-authentic train/test leakage in v1.0.0; 527 training forgeries had their authentic original in the test authentic folder. The original v1 baseline values are not directly comparable with corrected v1.0.1/v1.0.2 data.
+- AIForge-Doc v1.0.2 contains a grayscale shortcut (57.5% balanced accuracy overall, 81.0% SROIE); source-specific and grayscale-converted evaluation is required.
+- AIForge-Doc v2.0.2 provides 3,066 forged images, 2,453 train / 613 test, paired with authentic originals. The paper's zero-shot baseline evaluates all 3,066 pairs across both supplied partitions; it is not a test-only 613-pair evaluation. The dataset card documents cross-generation overlap, within-v2 duplicate-page rows, and a grayscale shortcut.
+- AIForge-Doc v1 and v2 dataset cards specify CC BY-NC-SA 4.0; earlier metadata files had inconsistent licence fields. Always verify the actual release version.
+- The AIForge v2 self-judge's reported 0.532 is balanced accuracy from a binary response, not a continuous-score ROC-AUC directly comparable to TruFor/DocTamper.
+- No new official Scopus, Web of Science, IEEE Xplore systematic-query, ACM DL systematic-query, or other subscription-database export was obtained in this pass. No PRISMA totals are updated.
