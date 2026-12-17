@@ -70,3 +70,6 @@ The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) we
 - The v1 paper's 4,061 construction count differs from the current v1.0.2 release count of 3,970. The original v1.0.0 baseline metrics were calculated on a leaked unpaired authentic pool and must not be presented as corrected-release performance.
 - The current v1/v2 dataset cards specify CC BY-NC-SA 4.0; older dataset_info files/releases may contain inconsistent licence metadata. Use the current release card and verify the version of any downloaded archive.
 - The current STFD original ICASSP paper is accessible at the IEEE record with full abstract and limited page content, but the complete publisher PDF was not retrieved. It remains not fully charted from the original paper; official repository/dataset documentation is charted.
+
+
+| REC-036 — MLLM-Edit | NeurIPS 2026 Evaluations and Datasets Track | OpenReview full paper PDF, official project repository, and Hugging Face dataset card | Full paper sections on text/screenshot sources, editor pipeline, annotation, four protocols, Protocol 1 results, and checklist inspected | Final eligibility/quality appraisal; exact receipt/screenshot subtype counts are not separately reported; no Arabic/wallet-specific subset identified |
