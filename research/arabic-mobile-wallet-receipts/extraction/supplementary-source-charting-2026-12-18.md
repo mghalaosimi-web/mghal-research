@@ -187,3 +187,17 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 
 
 **AIForge specification-count discrepancy:** The v1 paper's source-count table sums to 4,061 specifications (XFUND 419), while the v2 paper and current v2 dataset card state a 4,062-spec catalogue (XFUND 420). The discrepancy is unresolved. Preserve the version-specific source counts and do not harmonize them without an author correction or canonical manifest.
+
+
+## 14. REC-036 — MLLM-Edit (NeurIPS 2026; full-text charted)
+
+- **Citation:** Z. Yu, Y. Tian, J. Zhang, J. Ni, L. Zhu, A. Kot, and X. Jiang, “MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing,” *Proceedings of the 40th Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track*. Official paper: https://openreview.net/pdf?id=KwlZaWL5xN.
+- **Dataset:** Text images from 20 sources include photographed receipts, IDs, scene text, documents, posters; screenshot images span Android, iOS, HarmonyOS, Linux, macOS, Windows; scanned documents/forms also included. The exact number of receipts, payment receipts, or wallet screenshots is not separately reported in the inspected sources; Arabic coverage is not established.
+- **Scale/editors:** 18 MLLM-based editors (8 open-source, 10 closed-source); insertion, removal, replacement. Repository lists v1 20,026 open-source + 24,260 closed-source images (44,286) and v2 197,927 images from five open-source editors, 242,213 tampered images across versions.
+- **Design:** v1 is mainly for evaluation; v2 for training. Four protocols test traditional, mask-guided, fully synthetic, and MLLM-based editing. Fully synthetic protocol uses image-level detection only.
+- **Masks:** SIFT/RANSAC geometric alignment, difference estimation, 21 non-uniform thresholds, morphological refinement, human verification.
+- **Results:** Under Protocol 1, TruFor detection F1/AUC is .302/.597 on MLLM-Edit-v1 natural images and .192/.487 on text images; localization F1/AUC is .165/.653 on natural and .065/.713 on text. These are author-reported results on this benchmark, not Arabic wallet data.
+- **Quality limitations:** Authors report no error bars/significance tests due to multi-seed compute cost. Ten annotators were compensated; the checklist reports no formal IRB approval, while describing consent and internal ethical review.
+- **License:** Official repo allows non-commercial academic research; commercial use and competition entries require permission; redistribution/re-hosting is prohibited.
+- **Transferability:** Strong close/component evidence because it contains text images and screenshots and studies MLLM-based semantic edits; not a mobile-wallet or Arabic benchmark, no identified payment-specific screenshot subset, no WhatsApp/Telegram recompression test.
+- **Screening:** Retain as close/component evidence; paper and dataset belong to one family. Do not count the dataset card as a separate study.
