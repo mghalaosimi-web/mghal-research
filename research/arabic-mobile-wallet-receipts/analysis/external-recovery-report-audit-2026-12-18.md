@@ -1,0 +1,101 @@
+# External Recovery Report Audit and Reconciliation
+
+**Audit date:** 2026-12-18  
+**Input:** User-supplied Gemini handoff package, including the report, recovered-record list, duplicate decisions, screening decisions, extraction table, and full-text access log.  
+**Purpose:** Preserve the external recovery work while preventing unsupported PRISMA counts, metadata errors, and unverified study-level claims from entering the manuscript.
+
+## 1. What the handoff contributes
+
+The handoff reports 30 supplementary records (REC-001–REC-030), two duplicate records removed (REC-002 and REC-026), one companion dataset record linked to a paper (REC-007 linked to REC-006), 28 records screened, 13 title/abstract Includes, 12 Awaiting classification, and three title/abstract Excludes.
+
+It reports two full texts read completely (REC-001 and REC-003), one partial full-text extraction (REC-004), and one abstract/header-only review (REC-005). These are handoff-reported activities, not independently audited screening operations. The six subscription databases did not yield official exports or verified hit counts.
+
+## 2. Reconciliation issues to resolve before PRISMA publication
+
+### 2.1 Screening category inconsistency
+
+The narrative category table places REC-015 (TruFor) under Close evidence, while supplementary_screening.csv places it under Component evidence. The screening register should use one classification consistently. The more defensible classification is Component evidence because TruFor is a general image-forgery detector rather than a receipt- or payment-specific study.
+
+### 2.2 Full-text status accounting is incomplete
+
+The report says 25 reports were sought, but the listed status groups account for only 18:
+- 2 complete full texts;
+- 1 partial full text;
+- 1 abstract/header-only record;
+- 11 open URLs not yet read in full;
+- 3 paywalled/metadata-only records.
+
+Seven of the 25 sought reports are not assigned a clear retrieval/read status in the narrative reconciliation. REC-015 is listed as paywalled although a CVF Open Access copy exists and should be checked before classifying it as not retrieved.
+
+Required action: create one row per sought report and assign exactly one mutually exclusive status: full text retrieved and assessed; full text retrieved but not yet assessed; partial text only; abstract only; not retrieved; or awaiting retrieval. Do not publish a PRISMA flow until all 25 rows reconcile.
+
+### 2.3 Records, reports, and studies are not interchangeable
+
+The 28 screened items are records/reports, not necessarily 28 independent studies. REC-007 is a dataset/preprint companion to REC-006 and should remain linked to the same study family where appropriate. The PRISMA record flow may count the retrieved record if it was separately identified, but the included-study count must not double-count the companion dataset artifact.
+
+### 2.4 Subscription database counts remain unavailable
+
+The handoff explicitly reports no official Scopus, Web of Science, IEEE Xplore, ACM DL, ScienceDirect, or SpringerLink exports and no verified hit counts for those sources. The 30 supplementary records must not be represented as records retrieved from those subscription databases. The database search component and its PRISMA identification counts remain incomplete unless official exports or auditable direct search logs are supplied.
+
+### 2.5 The 13 title/abstract Includes are not 13 final included studies
+
+The report's own full-text table indicates only three records assessed at full-text stage, with REC-004 only partially reviewed. Therefore the reported three “included so far” are provisional evidence candidates, not a completed final included-study set. REC-005 is abstract/header-only and cannot yet support detailed data-charting claims.
+
+## 3. Bibliographic corrections and verification flags
+
+- **REC-001 / DOCFORGE-BENCH:** The current arXiv metadata lists the title as “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis” and authors Zengqi Zhao, Weidi Xia, En Wei, Yan Zhang, Jane Mo, Tiannan Zhang, Yuanqin Dai, Zexi Chen, Yiran Tao, and Simiao Ren. Use the current arXiv v3 record as canonical; do not use the alternate author list in any mirror. The source abstract confirms 14 methods, eight datasets, sparse manipulated-pixel ratios, and threshold-calibration findings. https://arxiv.org/abs/2603.01433
+- **REC-003 / FSTS:** This is a NeurIPS 2025 Datasets and Benchmarks Track paper, not merely an arXiv preprint. The proceedings record supplies DOI 10.52202/085713-5085. Add the proceedings DOI and cite the NeurIPS proceedings version as the canonical publication. https://proceedings.neurips.cc/paper_files/paper/2025/hash/df34ea73a7e2108b816194200f1442be-Abstract-Datasets_and_Benchmarks_Track.html
+- **REC-004 / AIForge-Doc:** The arXiv record has DOI 10.48550/arXiv.2602.20569 and a later v2 revision dated 25 October 2026. The handoff extracted only selected sections/tables, so its metrics remain partially charted rather than independently full-text-audited. Check the latest arXiv version and dataset card errata before using numeric results. https://arxiv.org/abs/2602.20569 and https://huggingface.co/datasets/Scam-AI/AIForge-Doc-v1
+- **REC-005 / ReceiptSense:** The canonical arXiv identifier is arXiv:2406.04493, originally submitted in June 2024 and revised as v2 in September 2025. The correct title is “ReceiptSense: Beyond Traditional OCR -- A Dataset for Receipt Understanding”; do not cite it as “CORU: Comprehensive Post-OCR Parsing...” unless that title is separately substantiated. The report's year 2025 reflects the v2 revision, whereas the arXiv record identifier retains 2024. Choose and explain a consistent citation convention. It is Arabic-English retail receipt understanding, not a forgery dataset. https://arxiv.org/abs/2406.04493
+- **REC-008 / STFD:** The paper is a published ICASSP 2023 conference paper. Use the conference DOI already present in the manuscript bibliography (10.1109/ICASSP49357.2023.10095070), not a resource-center page identifier. Its existence and scope are corroborated by the IEEE resource page and official project repository.
+- **REC-015 / TruFor:** The report calls it paywalled despite an open CVF proceedings copy being available. Retrieve and inspect the CVF version before assigning a not-retrieved status.
+- **REC-021 / SECUREPAY:** The paper itself states that it is at the proposed research and development stage and that complete experimental results are not available. It must not be treated as empirical validation or as evidence of achieved accuracy. Its DOI is 10.5281/zenodo.24286180. Retain as a proposal/grey-literature context item only if the protocol permits such sources; otherwise exclude with a documented reason. https://ijctjournal.org/securepay-explainable-cross-modal-ai-framework-upi-payment-evidence/
+- **REC-011, REC-012, REC-013, REC-016–REC-020, REC-022–REC-024, REC-027–REC-030:** Author lists, publication status, DOI, peer-review status, and/or full-text details are incomplete in the supplied package. Keep these as provisional records until verified against their primary records.
+
+## 4. Evidence that can be used cautiously in synthesis
+
+1. **Document-forgery benchmark evidence:** DOCFORGE-BENCH reports zero-shot evaluation of 14 methods over eight document datasets and identifies severe fixed-threshold calibration problems when manipulated pixels are sparse. This supports a methodological discussion of why Pixel-AUC alone is insufficient and why receipt-domain threshold calibration matters. It does not establish performance on Arabic wallet screenshots.
+2. **Smartphone screenshot evidence:** FSTS is a peer-reviewed NeurIPS 2025 paper and includes evaluation on STFD smartphone screenshots and receipt-related datasets. This is strong adjacent/direct evidence for screenshot text-forgery localization, but it does not establish Arabic-language or messaging-app recompression performance.
+3. **AI-generated document tampering:** AIForge-Doc is a recent arXiv benchmark focused on diffusion-model inpainting of financial/form documents. Treat its metrics as preprint-reported and verify the latest version, data card, split integrity, and known errata before making quantitative claims.
+4. **Arabic receipt OCR:** ReceiptSense is relevant component evidence for Arabic-English retail receipt OCR and field understanding. It does not contain forgery labels and must not be described as a tampering-detection benchmark.
+5. **Payment evidence proposals:** SECUREPAY describes a proposed cross-modal workflow for payment screenshots, QR intent, and transaction anomalies, but explicitly lacks completed experimental results. It is not empirical proof of effectiveness.
+
+## 5. Provisional count ledger (not a final PRISMA flow)
+
+| Quantity | Handoff value | Audit disposition |
+|---|---:|---|
+| Supplementary records recovered | 30 | Retain as handoff-reported count; source-level record audit pending |
+| Duplicate records removed | 2 | Provisional; decisions REC-002 and REC-026 are plausible |
+| Unique records after duplicate removal | 28 | Arithmetic checks: 30 - 2 = 28 |
+| Companion dataset record linked | 1 | REC-007; do not count as a separate study without a study-family decision |
+| Title/abstract Includes | 13 | Provisional screening decisions only |
+| Title/abstract Awaiting | 12 | Provisional; full-text/quality checks pending |
+| Title/abstract Excludes | 3 | Provisional decisions; retain reasons |
+| Reports sought | 25 | Derived as 13 + 12; reconcile report-level units and companion records |
+| Complete full texts read | 2 | Handoff-reported; no independent audit yet |
+| Partial full text | 1 | Handoff-reported |
+| Abstract/header only | 1 | Handoff-reported; not sufficient for full data extraction |
+| Final included studies | NOT ESTABLISHED | Do not report N=3 as final; current three are provisional candidates |
+
+The table above is an audit ledger, not a PRISMA flow diagram. Do not combine these values with the earlier repository screening totals until the prior register and record identifiers have been reconciled.
+
+## 6. Required next actions
+
+1. Reconcile the 25 report-level retrieval statuses and identify the seven unaccounted reports.
+2. Retrieve and fully inspect the CVF copy of TruFor (REC-015).
+3. Complete full-text screening for all 13 Include and 12 Awaiting candidates, or document a defensible final eligibility decision for each.
+4. Verify every DOI, complete author list, year/version, venue, and publication type against the primary source.
+5. Correct REC-015's relevance category and the ReceiptSense title/year convention.
+6. Merge this supplementary register with the repository's existing 19-record register only after record-level matching; do not add counts arithmetically without deduplication across batches.
+7. Recompute PRISMA counts from the reconciled record-level ledger, distinguishing records, reports, and studies.
+8. Complete data charting for every eligible study. The current detailed extraction of REC-001, REC-003, and REC-004 is a starting point, not a complete review.
+
+## 7. Primary-source verification links
+
+- DOCFORGE-BENCH: https://arxiv.org/abs/2603.01433
+- FSTS / NeurIPS 2025: https://proceedings.neurips.cc/paper_files/paper/2025/hash/df34ea73a7e2108b816194200f1442be-Abstract-Datasets_and_Benchmarks_Track.html
+- AIForge-Doc: https://arxiv.org/abs/2602.20569
+- AIForge-Doc dataset card: https://huggingface.co/datasets/Scam-AI/AIForge-Doc-v1
+- ReceiptSense: https://arxiv.org/abs/2406.04493
+- STFD official project: https://github.com/ZeqinYu/STFL-Net
+- SECUREPAY: https://ijctjournal.org/securepay-explainable-cross-modal-ai-framework-upi-payment-evidence/
