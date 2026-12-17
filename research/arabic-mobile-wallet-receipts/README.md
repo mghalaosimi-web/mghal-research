@@ -50,3 +50,6 @@ A screenshot-only forensic analysis cannot prove that a payment occurred. Indepe
 ## Supplementary recovery package (18 Dec 2026)
 
 A user-supplied external recovery report has been archived and audited at [analysis/external-recovery-report-audit-2026-12-18.md](analysis/external-recovery-report-audit-2026-12-18.md). It reports 30 supplementary records and provisional screening counts. These counts have **not** been merged with the earlier repository register or promoted to final PRISMA values. Seven report-level full-text statuses remain unaccounted for in the handoff, and several metadata and eligibility checks remain open. The manuscript now includes cautious synthesis of DOCFORGE-BENCH, FSTS, and AIForge-Doc; this does not mean the scoping review is complete.
+
+
+A record-level retrieval log is now available at [extraction/fulltext-access-log-2026-12-18.md](extraction/fulltext-access-log-2026-12-18.md), with primary-source notes for DocTamper, STFD, and TruFor at [analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md](analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md). REC-015 is retrievable from Zenodo; the original ICASSP paper for REC-008 remains not fully charted. The 25 “Include + Awaiting” total must not be mislabeled as 25 reports sought.
