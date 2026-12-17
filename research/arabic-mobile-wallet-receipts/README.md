@@ -109,3 +109,6 @@ Cross-batch duplicates were reconciled: REC-045=REC-036, REC-048=REC-037, REC-04
 REC-053 adds a full-text-reviewed preprint on fully AI-generated receipts (935 generated and 300 authentic images), with five MLLM evaluators and a 30-annotator study. It is classified as close evidence, not Arabic-wallet or screenshot-manipulation validation. See [REC-053 source audit](analysis/source-note-gpt4o-receipt-2026-12-18.md).
 
 REC-053 (GPT4o-Receipt) is included as close evidence for fully AI-generated receipts. Its results are not treated as Arabic wallet or screenshot-manipulation validation; its arithmetic/factual error labels are not independently verified.
+
+
+REC-005 (ReceiptSense/CORU) and REC-011 (KITAB-Bench) have now been read in full. ReceiptSense is retained as Arabic-English retail receipt OCR/QA component evidence (not forgery evidence); its arXiv v2 PDF still has unfilled ACM publication fields, so the project cites the arXiv record only. KITAB-Bench is retained as broader Arabic OCR/document-understanding component evidence; the paper does not report a receipt-specific subset. See [Arabic receipt OCR full-text audit](analysis/source-note-arabic-receipt-ocr-datasets-2026-12-18.md).
