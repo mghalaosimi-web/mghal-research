@@ -96,3 +96,6 @@ The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) we
 | REC-051 Mubsir OCR | ACL Anthology full PDF | Full paper inspected; NAKBA corpus, validation/blind splits, metrics, and metadata/PDF author-name discrepancy recorded | Exclude from core receipt/financial evidence; retain contextual HTR note |
 
 All six full-text assessments above are based on the linked primary PDFs, not merely abstract pages. The ACL handwriting papers are not used to infer receipt-OCR performance.
+
+
+| REC-053 — GPT4o-Receipt | arXiv v1 full PDF | Full paper inspected: two-stage generation pipeline, 935 AI receipts / 300 authentic, 159 merchant categories, five MLLM evaluators, 30 annotators, detection results, calibration and limitations charted | Include — Close evidence; not Arabic/wallet or post-capture screenshot tampering |
