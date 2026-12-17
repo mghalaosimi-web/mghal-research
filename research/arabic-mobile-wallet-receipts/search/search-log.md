@@ -251,3 +251,10 @@ The following records were selected for preliminary methodological context, not 
   - Mareen et al.: full article reports complementary detector fusion using GAN architecture and notes limited generalization.
   - Chen et al. 2017: publisher record confirms JPEG–resampling–JPEG operation-chain detection using TBAG and DCTR features.
 - Status: publisher-level/full-text source inspection for selected sources and updated partial charting; no complete extraction of all 19 records, no database export screening, and no final PRISMA count.
+
+
+## Supplementary public discovery execution — 2026-12-18
+
+A research-filtered public discovery search was executed for nine queries. The interface returned 56 ranked search-result items in total (overlapping and mixed-relevance results). This is not a database-record count and must not be used as a PRISMA identification count. Exact query strings, per-query displayed hit counts, limitations, and publisher/proceedings verification are recorded in `search/academic-discovery-execution-2026-12-18.md`.
+
+**Important:** Scopus, Web of Science, ScienceDirect, and systematic query runs in IEEE Xplore/ACM DL were not executed. Publisher pages were used to verify selected records, not to claim database searches. No RIS/BibTeX/CSV export from a bibliographic database was available; export-level deduplication remains unperformed.
