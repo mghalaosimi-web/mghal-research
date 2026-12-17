@@ -341,6 +341,17 @@ The 2026 FORENSIQ paper adds a recent example of fusing visual forensics, OCR co
 
 Across these starting sources, the central unresolved question is not whether OCR, image forensics, or compression analysis exist as separate research areas. It is how well these methods work together on the specific compound object represented by an Arabic mobile-wallet receipt screenshot after realistic capture and sharing transformations. This question remains open pending the full search, screening, and extraction process.
 
+
+### 5.6 Supplementary evidence on screenshot text forgery and semantic receipt analysis
+
+A targeted supplementary discovery pass identified STFD/STFL-Net, a study that moves the evidence map beyond scanned receipts into smartphone screenshots. Yu et al. describe a dual-stream screenshot text-forgery localization method combining RGB and OCR information. The official project documentation identifies real-device screenshot contexts including mobile payment and online banking, and documents copy-move, splicing, removal, insertion, and replacement categories with corresponding localization masks [21]. This is directly relevant to screenshot-level threat modeling, but the available source material does not establish Arabic-language coverage or a wallet-provider-specific evaluation. The dataset must therefore be treated as a close screenshot-forensics resource, not as an Arabic mobile-wallet benchmark.
+
+A separate ICDAR 2023 paper by Martínez Tornés et al. addresses forged receipts through domain-specific ontology-based entities and relations. Its abstract describes comparing raw textual content, extracted entities, and triple-based semantic representations [22]. This provides a complementary semantic route to receipt fraud detection. It is a distinct paper from the Find it again! receipt dataset paper [16], despite overlapping authors and conference proceedings. Its dataset relationship and evaluation design require full-chapter extraction before any quantitative comparison is made.
+
+The supplementary search also identified a newer peer-reviewed Arabic OCR survey in ACM Computing Surveys [23]. It broadens the Arabic OCR context beyond the earlier survey [2], but remains component evidence: a general Arabic OCR survey cannot establish field-level accuracy on wallet screenshots or authenticity of the image from which text is extracted. The final issue metadata should be verified against the ACM version of record before submission.
+
+Taken together, these additions sharpen the evidence gap. Screenshot text-forgery localization, receipt-level semantic fraud analysis, and Arabic OCR research each exist, but the inspected records do not yet demonstrate a validated integrated system tested on Arabic mobile-wallet screenshots after controlled messaging-app transformations and checked against authoritative transaction records.
+
 ## 6. Discussion
 
 The discussion must be written after the results are established. It should interpret the evidence map without exceeding what the included sources support. In particular, it should distinguish generic image-forensics performance from evidence obtained on wallet-receipt screenshots, and distinguish Arabic OCR accuracy from accurate extraction and interpretation of transaction fields.
@@ -563,4 +574,10 @@ The supplementary discovery pass also identified a technical disclosure that exp
 
 [20] U. Seetharaman and S. Bulusu, “Payment Screenshot Verification for Fraud Prevention,” *Technical Disclosure Commons, Defensive Publications Series*, Oct. 25, 2024. [Online]. Available: https://www.tdcommons.org/dpubs_series/7477.
 
-**Reference verification note:** Bibliographic metadata for references [1]–[19] was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. Reference [20] is a grey-literature technical disclosure and is not a peer-reviewed empirical study. CORU and GAIDA are arXiv preprints; NIST IR 8387 is a technical report. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
+[21] Z. Yu, B. Li, Y. Lin, J. Zeng, and J. Zeng, “Learning to Locate the Text Forgery in Smartphone Screenshots,” in *ICASSP 2023—2023 IEEE International Conference on Acoustics, Speech and Signal Processing*, pp. 1–5, 2023, doi: 10.1109/ICASSP49357.2023.10095070.
+
+[22] B. Martínez Tornés, E. Boros, P. Gomez-Krämer, A. Doucet, and J.-M. Ogier, “Detecting Forged Receipts with Domain-Specific Ontology-Based Entities & Relations,” in *Document Analysis and Recognition—ICDAR 2023*, pp. 184–199, 2023, doi: 10.1007/978-3-031-41682-8_12.
+
+[23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, 2026, doi: 10.1145/3768150.
+
+**Reference verification note:** Bibliographic metadata for references [1]–[19] was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. Reference [20] is a grey-literature technical disclosure and is not a peer-reviewed empirical study. References [21] and [22] are peer-reviewed conference papers; reference [23] is an ACM Computing Surveys article. Full-text charting of references [21]–[23] remains incomplete. CORU and GAIDA are arXiv preprints; NIST IR 8387 is a technical report. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
