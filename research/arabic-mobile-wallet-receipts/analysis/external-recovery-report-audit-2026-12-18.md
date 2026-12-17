@@ -115,3 +115,8 @@ Two important records previously marked as pending detailed extraction have now 
 - **REC-015 TruFor (CVPR 2023):** The full arXiv paper, IEEE record, and Zenodo paper copy were inspected. The paper explicitly evaluates Facebook/WhatsApp uploaded images; TruFor fixed-threshold F1 on WhatsApp is 0.713 (CASIAv1), 0.465 (DSO-1), and 0.461 (CocoGlide). These are general image-forgery datasets, not wallet-receipt results. The paper also reports the model's limitation that it cannot detect fully generated images and requires pixel-level supervision for its separate training phases.
 
 The supplementary extraction worksheet and primary-source note contain the full charting fields and transferability caveats. This changes the full-text status of REC-003 and REC-015, but does not resolve final eligibility, full database searching, all remaining records, or final PRISMA counts.
+
+
+## 10. Additional full-text retrieval — REC-001 and REC-004
+
+The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) were retrieved on 2026-12-18. Preliminary charting now records the benchmark design and calibration failure reported by DOCFORGE-BENCH, and the source-dataset composition, numeric-field inpainting pipeline, train/test split, and headline baseline results reported by AIForge-Doc. These remain preprint-level evidence. Exhaustive result-table extraction, quality appraisal, and independent verification of all metrics remain incomplete; the log therefore does not classify either source as fully charted in every field.
