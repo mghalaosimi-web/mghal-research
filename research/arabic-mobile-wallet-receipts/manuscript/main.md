@@ -402,7 +402,7 @@ The discussion must be written after the results are established. It should inte
 
 The discussion should examine whether studies use realistic screenshot acquisition and forwarding conditions, whether manipulation examples reflect plausible threats, whether datasets are representative, and whether evaluation designs prevent leakage. It should also consider how legitimate variation in wallet interfaces, languages, currencies, and application versions affects false-positive risk.
 
-#### 6.1.1 Cross-domain evidence synthesis and transferability
+### 6.1 Cross-domain evidence synthesis and transferability
 
 #### 6.1.1 The evidence is distributed across complementary datasets
 
