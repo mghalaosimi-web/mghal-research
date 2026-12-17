@@ -66,3 +66,6 @@ REC-003 (FSTS, NeurIPS 2025) and REC-015 (TruFor, CVPR 2023) now have full-text 
 Full-text charting was added for REC-031 (AIForge-Doc v2), REC-033 (EviForensics), REC-034 (SC-RF), and REC-035 (SEED). REC-032 is versioned dataset-release documentation linked to REC-004/REC-031, not an independent study. The AIForge-Doc v1.0.2/v2.0.2 release cards were audited for train/test leakage, version-specific sample counts, colour shortcuts, source overlap, split definitions, and licensing. The v1.0.0 baseline metrics must not be treated as results on the corrected v1.0.2 release.
 
 This increases the number of selected sources with substantive charting but does not establish the final eligible set. Formal database exports, cross-source deduplication, complete screening, remaining full-text retrieval, and final PRISMA counts remain outstanding.
+
+
+REC-036 (MLLM-Edit, NeurIPS 2026) has also received full-text charting. It is classified as close/component evidence because it includes photographed receipts and screenshots among its text-image sources, but the paper does not identify an Arabic or wallet-specific subset and does not evaluate messaging-app forwarding. This selected-source addition does not change final PRISMA counts.
