@@ -74,7 +74,7 @@ The first recovery batch has REC-001 through REC-030. A later supplementary pass
 - REC-034: SC-RF (ACM MM 2026; DOI 10.1145/3767308.3836003).
 - REC-035: SEED (ACM MM 2026; DOI 10.1145/3767308.3837701).
 - REC-036: MLLM-Edit (NeurIPS 2026), a large MLLM-editing benchmark with photographed receipts and screenshot sources; close/component evidence, not direct Arabic-wallet evidence.
-- REC-037: JASTE-hosted WhatsApp screenshot forensic workflow technical review; full PDF charted, no empirical results, ISSN/date placeholders and venue verification pending.
+- REC-037: JASTE-hosted WhatsApp screenshot forensic workflow technical review; full PDF charted, no empirical results; journal self-reports double-blind peer review and is listed in Garuda, but article-level review dates/ISSN remain placeholders.
 - REC-038: 2026 Arabic OCR UAE technical benchmark; not peer-reviewed and explicitly excludes receipts/invoices/forms.
 - REC-039: Egyptian Receipts OCR synthetic dataset; HF viewer shows 8.5k rows vs narrative about 50k; licence unclear.
 - REC-040: Alhazen-OCR Arabic dataset; 52,726 train / 1,000 eval, mostly synthetic docs/invoices/handwriting; no forgery labels.
@@ -90,7 +90,7 @@ Critical facts that must survive any rewrite:
 8. STFD's IEEE record and full abstract are now retrieved, but the complete original ICASSP PDF has not yet been retrieved/charted. Do not claim full-text completion.
 9. DOCFORGE-BENCH v3 has an author-metadata discrepancy between arXiv metadata and the retrieved PDF; it also has table-denominator and calibration-scope caveats documented in the source audit.
 10. No final PRISMA counts have been approved. Do not convert provisional screening states into reports-sought or included-study totals.
-12. REC-037's JASTE PDF contains unfilled ISSN and editorial-date placeholders and no experiment or performance data; verify venue/peer review before any final inclusion. REC-038's Arabic OCR benchmark does not test receipts/invoices/forms. REC-039 and REC-040 are dataset artifacts only, not independent studies.
+12. REC-037's JASTE PDF contains unfilled ISSN and editorial-date placeholders and no experiment or performance data; the journal self-reports double-blind review and Garuda lists it, but article-level review history is not independently confirmed. REC-038's Arabic OCR benchmark does not test receipts/invoices/forms. REC-039 and REC-040 are dataset artifacts only, not independent studies.
 
 ## 5. Execute the remaining systematic database searches
 
