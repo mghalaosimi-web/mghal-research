@@ -207,7 +207,7 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 
 ### REC-037 — WhatsApp screenshot forensic workflow article
 - **Citation:** M. Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis,” *Journal of Applied Science and Technology in Engineering*, vol. 1, no. 1, pp. 21–30, Feb. 2026. Full PDF: https://jurnal.aretelitera.com/jaste/article/view/44/10.
-- **Source type:** Journal-hosted technical review; independent peer-review/indexing status not verified.
+- **Source type:** Journal-hosted technical review. The journal self-reports double-blind peer review and is listed in Garuda; Garuda records E-ISSN 31645739, no print ISSN, and no DOI. The PDF's ISSN and editorial-date placeholders mean the article's individual review history cannot be independently confirmed.
 - **Content:** Proposes preservation, hashing, metadata, ELA, clone/noise/compression analysis, OCR, interface consistency, and corroboration with native WhatsApp artifacts.
 - **Key caution:** States ELA is recompression-sensitive and not definitive. No dataset, experiment, sample size, measured performance, or validated detector is reported.
 - **Production-metadata concerns:** PDF shows P-ISSN/E-ISSN placeholders “XXXX-XXXX” and received/revised/accepted/published date placeholders “DD Month 2026”; article PDF journal title differs slightly from issue landing page; no DOI identified.
