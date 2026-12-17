@@ -84,3 +84,11 @@ A second targeted pass was run after the initial nine-query discovery log. It us
 
 
 - NeurIPS 2026 MLLM-Edit benchmark (OpenReview paper and official project repository): https://openreview.net/pdf?id=KwlZaWL5xN ; https://github.com/ZeqinYu/MLLM-Edit. The full text and dataset card were charted as REC-036. It includes receipt and screenshot image sources but does not enumerate wallet/payment-specific or Arabic counts.
+
+
+### WhatsApp and Arabic OCR supplementary retrieval
+- REC-037: full PDF retrieved from JASTE-hosted article page; journal metadata/peer-review status requires verification.
+- REC-038: 2026 Arabic OCR technical report and code repository; no receipts/forms/invoices in its described evaluation set.
+- REC-039: synthetic Egyptian Arabic receipt OCR dataset; viewer currently exposes 8.5k rows while narrative says about 50k; licence unclear.
+- REC-040: Alhazen-OCR dataset card; 52,726 train / 1,000 eval, mostly synthetic documents/invoices/handwriting.
+- Centific “Arabic Receipt OCR Image Dataset” vendor listing was inspected only at public listing level; sample size, licence, annotations, and reproducibility were not disclosed. It is not included as a confirmed resource.
