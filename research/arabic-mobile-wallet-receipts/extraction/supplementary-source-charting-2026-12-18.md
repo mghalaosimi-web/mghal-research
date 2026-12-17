@@ -358,3 +358,15 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **Critical limitations:** Line-rectangle masks are not pixel-tight; no same-value regeneration control means the task can include synthetic pixels as well as changed values; only two generators; train uses one generator; corpus-level overlap exists across splits except SROIE and Ghega; whole-page regeneration excludes small pages and has few receipts; clean AIForge-Doc outside test has only 309 pairs and is mostly SROIE; some large images are excluded for memory limits.
 - **Release note:** Project/code and dataset pages are live. DocILE source pixels are not redistributed due to source terms; the repository documents an authorized regeneration path. The Hugging Face card does not populate a dataset license field, so do not infer the dataset license from the paper's arXiv license.
 - **Status:** Full paper, supplement, project page, repository and dataset card inspected; Include — Close evidence.
+
+
+## 20. REC-015 — TruFor (full-text charting)
+
+- **Citation:** F. Guillaro, D. Cozzolino, A. Sud, N. Dufour, and L. Verdoliva, “TruFor: Leveraging All-Round Clues for Trustworthy Image Forgery Detection and Localization,” CVPR 2023, pp. 20606–20615, DOI 10.1109/CVPR52729.2023.01974.
+- **Full paper:** https://zenodo.org/records/8139135/files/Guillaro_TruFor_Leveraging_All-Round_Clues_for_Trustworthy_Image_Forgery_Detection_and_CVPR_2023_paper.pdf
+- **Method:** RGB semantic features + Noiseprint++ noise-sensitive fingerprint; outputs localization map, global integrity score, and confidence map. Noiseprint++ self-supervised training uses pristine images and 512 editing-history pipelines; anomaly/localization and detection are separately trained.
+- **Evaluation sources:** CASIAv1+, Coverage, Columbia, NIST16, DSO-1, VIPP, 2,000 sampled OpenForensics images, and 512 GLIDE-generated CocoGlide images. Classic manipulation sets collectively include 1,530 fake and 1,412 real images.
+- **Reported average:** Localization F1 0.785 (best threshold) / 0.696 (fixed 0.5); image-level detection AUC 0.857 and balanced accuracy 0.781.
+- **WhatsApp/Facebook robustness:** Three datasets (CASIAv1+, DSO-1, CocoGlide) were uploaded/downloaded via Facebook and WhatsApp. Fixed-threshold pixel F1: CASIAv1+ 0.716 Fb / 0.713 Wa; DSO-1 0.685 Fb / 0.465 Wa; CocoGlide 0.460 Fb / 0.461 Wa. The result is dataset-dependent and demonstrates that platform recompression can materially affect localization.
+- **Limitations:** The paper explicitly says TruFor cannot detect fully generated images. It requires pixel-level supervision for the localization/anomaly map; no Arabic, wallet, receipt, or Telegram evaluation.
+- **Status:** Full paper inspected; Include — Component evidence for generic image forensics and WhatsApp robustness.
