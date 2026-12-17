@@ -32,8 +32,8 @@ The research repository was inspected and updated directly. The work below is sa
 
 ## Repository integrity snapshot
 
-- Manuscript references: 45 numbered entries, sequential [1]–[45].
-- Canonical BibTeX: 45 entries with 45 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
+- Manuscript references: 46 numbered entries, sequential [1]–[46].
+- Canonical BibTeX: 46 entries with 46 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
 - Records tracked: REC-001 through REC-052. This is a record/resource range, **not 52 independent studies**.
 - Dataset artifacts are linked to their paper families and must not be counted as independent studies.
 - No final PRISMA included-study total was created.
@@ -109,3 +109,6 @@ REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) has been read in full, charted, crit
 
 
 - REC-015 TruFor: full CVPR 2023 PDF inspected. Its Facebook/WhatsApp robustness experiment is charted, including the dataset-dependent DSO-1 drop (fixed-threshold F1 0.685 to 0.465). The paper explicitly states that the method cannot detect fully generated images.
+
+- REC-023 Tampered-SROIE: publisher abstract, DOI metadata, and official author repository verified; 986 receipt images and reported class F1 values charted. The record is not marked full-text reviewed.
+- The manuscript and canonical BibTeX now contain 46 sequential references / 46 unique keys.
