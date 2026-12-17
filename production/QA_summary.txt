@@ -1,12 +1,17 @@
-Production QA — Internal Al-Manar College copy
-PDF pages: 21
+Production QA — Al-Manar English-only manuscript
+PDF pages: 23
+English manuscript word count: 0
 Unique bibliography entries: 46
 Unique in-text citation numbers: 46
 Reference numbers missing from citations: []
 Citation numbers missing from bibliography: []
-Arabic abstract preserved: True
+Arabic-script characters in manuscript source after normalization: 9736
+Arabic-script characters extracted from PDF: 11054
+Tables rendered from Markdown: 1
 Official logo SHA-256: 2928e724a560457a13716ad5115b6ab92f777920ba0659b422978d8417a765fd
-DOCX bytes: 618131
-PDF bytes: 394806
-Scope caveat: manuscript remains an evidence map; PRISMA-ScR searches/screening are not complete and no final included-study count is claimed.
-Visual page-by-page inspection: pending external rendered-page review.
+DOCX bytes: 616982
+PDF bytes: 457568
+Front matter: dedicated cover, contents field, lists of tables/figures fields, abstract, index terms, author details.
+Logo treatment: original supplied JPEG placed on opaque white cell; no transparency conversion or logo redesign.
+Scope caveat: search/screening remain incomplete; no final included-study count is claimed.
+Visual page-by-page inspection: pending; automated production is not visual acceptance.
