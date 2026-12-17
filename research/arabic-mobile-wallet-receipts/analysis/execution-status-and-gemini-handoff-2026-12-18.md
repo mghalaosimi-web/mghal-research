@@ -32,8 +32,8 @@ The research repository was inspected and updated directly. The work below is sa
 
 ## Repository integrity snapshot
 
-- Manuscript references: 43 numbered entries, sequential [1]–[43].
-- Canonical BibTeX: 43 entries with 43 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
+- Manuscript references: 45 numbered entries, sequential [1]–[45].
+- Canonical BibTeX: 45 entries with 45 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
 - Records tracked: REC-001 through REC-052. This is a record/resource range, **not 52 independent studies**.
 - Dataset artifacts are linked to their paper families and must not be counted as independent studies.
 - No final PRISMA included-study total was created.
@@ -102,3 +102,7 @@ REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) has been read in full, charted, crit
 - REC-005 ReceiptSense/CORU: full arXiv v2 paper and dataset documentation inspected. Retained as Arabic-English retail receipt OCR/QA component evidence; no forgery labels or wallet-specific subset. The PDF's ACM publication fields remain placeholders, so the bibliography cites arXiv v2 only.
 - REC-011 KITAB-Bench: full 19-page ACL 2025 paper inspected. The canonical citation uses all ten author names and DOI from ACL Anthology metadata; PDF title-page name forms differ for several authors and are documented. No receipt-specific subset or forgery labels are reported.
 - The PRISMA reconciliation records nine full-text papers inspected in the supplementary full-text pass, including REC-005, REC-011, and REC-024.
+
+- REC-020 LogicLens: full 11-page arXiv paper inspected; retained as close evidence with T-SROIE receipt evaluation and explicit detection/localization divergence.
+- REC-054 DocTwin: full arXiv paper, supplement, project page, repository, and dataset card inspected; retained as close evidence for paired generative-document evaluation and cross-generator generalization.
+- The manuscript and canonical BibTeX now contain 45 sequential references / 45 unique keys.
