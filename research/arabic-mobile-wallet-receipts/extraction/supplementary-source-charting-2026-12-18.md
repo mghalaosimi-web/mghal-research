@@ -308,3 +308,28 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **Interpretation:** The paper describes a visual–arithmetic asymmetry: human raters distinguish visual realism, while some MLLMs identify arithmetic/factual inconsistencies in receipt content.
 - **Critical appraisal:** One generation pipeline; 300 real receipts from two external public datasets; primarily English North American/UK receipts; no Arabic, wallet UI, or messaging-app transfer test. Arithmetic/factual error rates in Table III are explicitly model assessments, not independently verified ground-truth labels. Human demographics were not systematically collected; model API results may drift.
 - **Status:** Full PDF inspected; Include — Close evidence. It studies fully generated receipts, not post-capture pixel manipulation of authentic wallet screenshots.
+
+
+## 16. REC-005 — ReceiptSense / CORU (full-text charting)
+
+- **Citation:** A. Abdallah, M. Mounis, M. Abdalla, M. S. Kasem, M. Mahmoud, I. Abdelhalim, M. Elkasaby, Y. ElBendary, and A. Jatowt, “ReceiptSense: Beyond Traditional OCR -- A Dataset for Receipt Understanding,” arXiv:2406.04493v2, revised 10 Sep 2025, doi: 10.48550/arXiv.2406.04493.
+- **Sources:** https://arxiv.org/html/2406.04493v2 ; https://github.com/Update-For-Integrated-Business-AI/CORU ; https://huggingface.co/datasets/abdoelsayed/CORU
+- **Data:** 20,000 key-information receipts (12,600/3,700/3,700 train/validation/test); 30,000 OCR-annotated images (21,000/4,500/4,500); 10,000 item annotations (7,000/1,500/1,500); 1,265 receipt QA images with 40 questions each (50,600 QA pairs). These are separate task components and must not be summed as unique receipt photographs.
+- **Language:** 53.6% Arabic, 26.2% English, 20.3% mixed language (rounded values total 100.1%).
+- **Provenance/privacy:** Authors state that more than 100,000 source receipts were collected through DISCO with explicit user consent, then a four-step PII redaction process was applied. This is author-reported provenance, not a transaction-provider verification process.
+- **Results:** Tesseract OCR 15.56% CER / 30.78% WER; attention-gated CNN-BiGRU 14.85% / 27.22%; specialized OCR model 7.83% / 27.24%; Azura OCR 6.39% / 25.97%. GPT-4o Receipt QA 37.7% precision, 36.4% recall, 35.0% exact match, and 29.1% contains.
+- **Publication caveat:** arXiv v2 is dated 10 Sep 2025. The PDF front matter still contains placeholder ACM conference title, DOI, and ISBN fields. The project README claims acceptance/publication but no canonical proceedings record was verified in the reviewed sources. Use the arXiv citation only and do not label this a peer-reviewed ACM article.
+- **License caveat:** arXiv displays CC BY 4.0 for the paper; the Hugging Face dataset card does not populate a dataset license field. Do not assume the dataset inherits the paper license.
+- **Limitations:** Retail receipt OCR/understanding, not wallet screenshots; no forgery masks/labels, no messaging-app recompression, and no transaction settlement evidence. The Hugging Face viewer reports a split-format mismatch, while direct project downloads are documented.
+- **Status:** Full paper and dataset documentation inspected; Include — Component evidence.
+
+## 17. REC-011 — KITAB-Bench (full-text charting)
+
+- **Citation:** A. Heakl, M. A. Sohail, M. Ranjan, R. Elbadry, G. S. Ahmad, M. El-Geish, O. Maher, Z. Shen, F. S. Khan, and S. Khan, “KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding,” *Findings of ACL 2025*, pp. 22006–22024, doi: 10.18653/v1/2025.findings-acl.1135.
+- **Sources:** https://aclanthology.org/2025.findings-acl.1135/ ; https://aclanthology.org/2025.findings-acl.1135.pdf
+- **Dataset:** 8,809 samples across nine domains and 36 subdomains, including 21 chart types. Domain counts: PDF-to-Markdown 33; layout 2,100; line detection 378; line recognition 378; table recognition 456; image-to-text 3,760; charts-to-DataFrame 576; diagram-to-JSON 226; VQA 902.
+- **Data provenance:** Image-to-text combines historical, handwritten, and scene-text sources. Layout includes BCE-Arabic and DocLayNet, including financial/academic/legal/patent document layouts. Chart, diagram, table, and VQA subsets include LLM-assisted synthetic content with human/native-Arabic-speaker validation. The benchmark does not report a receipt-only subset count.
+- **Results:** Authors report an average 60% CER improvement for VLMs compared with traditional OCR systems. Gemini-2.0-Flash achieves 65% accuracy on PDF-to-Markdown. Errors include Arabic numeral recognition, complex fonts, elongation, and table structure.
+- **Author metadata:** ACL Anthology metadata is the canonical citation and lists the full ten author names; the PDF title page prints abbreviated/different forms for some authors (e.g., Abdullah Sohail, Rania Hossam, Ghazi Ahmad, Fahad Khan). Preserve this discrepancy in the source note.
+- **Limitations:** Arabic OCR/document understanding only; no manipulation labels, wallet UI, messaging-app recompression, or transaction verification.
+- **Status:** Full 19-page ACL paper inspected; Include — Component evidence.
