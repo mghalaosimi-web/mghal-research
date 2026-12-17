@@ -63,147 +63,6 @@ Image-forensic analysis, OCR, semantic validation, and independent transaction v
 ### 1.5 Review rationale
 Relevant evidence may be dispersed across image forensics, document analysis, Arabic language technology, mobile interface research, and digital payment verification. A scoping review is appropriate for mapping the range of methods, datasets, evaluation conditions, and gaps before proposing any future empirical system. The review will not claim that a detector can conclusively prove payment from a screenshot alone.
 
-## 2. Review objectives and questions
-
-The primary objective is to map and characterize research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots.
-
-The review questions are:
-1. Which image-forensic techniques have been studied for screenshots or document-like images?
-2. Which methods and datasets support Arabic OCR in document, financial, or mobile-interface contexts?
-3. How do recompression, resizing, cropping, screenshot capture, and messaging-app forwarding affect forensic traces and OCR?
-4. Which semantic, layout, and cross-field consistency checks have been proposed for receipt-like documents?
-5. What evidence exists for combining image forensics, OCR, and semantic validation?
-6. Which datasets, ground-truth methods, and evaluation metrics are used?
-7. What gaps limit reliable application to Arabic mobile-wallet receipts?
-
-## 3. Methods
-
-### 3.1 Review design and reporting
-This work is designed as a scoping review. Reporting will be guided by PRISMA-ScR, whose published checklist specifies 20 essential and 2 optional reporting items [1]. The protocol and the completed review must be distinguished: this manuscript draft records the intended approach, while final flow counts and findings will be added only after the corresponding procedures are executed and documented.
-
-### 3.2 Eligibility criteria
-Eligible sources include peer-reviewed articles, conference papers, theses, and technically substantive reports addressing image manipulation detection, screenshot or document forensics, Arabic OCR, transformations affecting images, receipt or financial-document analysis, or related verification methods. English- and Arabic-language sources may be included.
-
-Sources will be excluded when they are promotional without substantive methods, unrelated to the review questions, duplicates, or bibliographically unidentifiable. Transferability to Arabic mobile-wallet receipts will be charted rather than used as an automatic exclusion criterion.
-
-### 3.3 Information sources
-Planned sources include Scopus, Web of Science Core Collection, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, Google Scholar, Crossref, and Semantic Scholar. Actual access, platform, date, coverage, query, filters, result count, and export details will be recorded separately for each source.
-
-### 3.4 Search strategy
-Search concepts will combine terms relating to image manipulation and authentication; screenshots, receipts, invoices, and financial documents; Arabic OCR and multilingual document recognition; image recompression and messaging applications; and semantic or transaction verification. Search syntax will be adapted to each database. The exact query as executed will be preserved in the search log. Candidate query fragments in the protocol are not evidence of completed searches.
-
-### 3.5 Selection of sources
-Records will be exported and preserved, deduplicated using available identifiers and manual checks, and screened against the predefined criteria. Potentially eligible full texts will be retrieved and assessed. Full-text exclusions will be assigned explicit reasons. The number of records at each stage will be reported only after the record-level log is complete and internally reconciled.
-
-### 3.6 Data charting
-A predefined charting form will capture bibliographic identity, study design, context, language, image/document type, manipulation or threat model, forensic method, OCR method, Arabic and mixed-script support, transformation conditions, dataset provenance, ground truth, evaluation metrics, findings, limitations, and relevance to the review layers. The form may be refined after piloting, with changes documented.
-
-### 3.7 Evidence synthesis
-The review will use descriptive mapping and narrative synthesis. Evidence will be grouped by image forensics, screenshot/interface context, Arabic OCR, messaging-related transformations, semantic and structural validation, dataset and evaluation design, and independent transaction verification. Quantitative summaries will be reported only where extracted data supports them. Meta-analysis is not planned at this stage.
-
-### 3.8 Methodological considerations
-The review will chart dataset provenance, ground-truth reliability, manipulation realism, train/test separation, external validation, and metric suitability. Formal risk-of-bias appraisal will be considered only if a suitable tool and rationale are established before assessment.
-
-### 3.9 Ethics and privacy
-The review will prioritize published research and properly licensed datasets. Real wallet receipts may contain names, phone numbers, account identifiers, transaction references, balances, or QR codes. Such data must not be collected or published without lawful authorization and appropriate safeguards. Any illustrative synthetic material in future work must be labelled synthetic.
-
-## 4. Results
-
-This section is intentionally pending. It must be populated from the completed search exports, deduplication records, screening log, and charted evidence. Do not insert estimated PRISMA counts, invented included studies, or assumed trends.
-
-### 4.1 Search results
-Pending execution and documentation of database searches.
-
-### 4.2 Selection of sources
-Pending deduplication and title/abstract and full-text screening.
-
-### 4.3 Characteristics of included sources
-Pending data charting.
-
-### 4.4 Evidence mapped to review questions
-Pending evidence synthesis.
-
-## 5. Discussion
-
-The discussion must be written after the results are established. It should interpret the evidence map without exceeding what the included sources support. In particular, it should distinguish generic image-forensics performance from evidence obtained on wallet-receipt screenshots, and distinguish Arabic OCR accuracy from accurate extraction and interpretation of transaction fields.
-
-The discussion should examine whether studies use realistic screenshot acquisition and forwarding conditions, whether manipulation examples reflect plausible threats, whether datasets are representative, and whether evaluation designs prevent leakage. It should also consider how legitimate variation in wallet interfaces, languages, currencies, and application versions affects false-positive risk.
-
-## 6. Implications for future research
-
-Potential future research directions to assess against the completed evidence map include:
-- A carefully governed dataset of consented or synthetic Arabic receipt-like interfaces with documented provenance.
-- Evaluation under controlled screenshot, crop, resize, and forwarding transformations.
-- Field-level Arabic OCR evaluation, including mixed-direction strings and multiple numeral systems.
-- Transparent comparison of image-forensic signals before and after recompression.
-- Fusion methods that preserve uncertainty and avoid treating OCR confidence as authenticity.
-- Independent verification workflows that rely on authorized transaction records rather than visual appearance alone.
-
-These are candidate directions, not findings of the review.
-
-## 7. Limitations
-
-The final limitations section must reflect the actual search coverage, language restrictions, database access, publication types, indexing delays, and screening process. It should also acknowledge that methods developed for general images or documents may not transfer to wallet screenshots, and that a scoping review maps evidence but does not by itself establish the operational accuracy of a proposed detector.
-
-## 8. Conclusion
-
-A screenshot of a mobile-wallet receipt should be treated as a visual artifact rather than conclusive proof of a completed payment. A meaningful assessment may require complementary image-forensic, OCR, structural, and independent verification evidence. The final conclusions of this scoping review will be written only after the documented evidence map has been completed.
-
-## Declarations
-
-### Ethics approval
-Not applicable to the review of published literature unless required by the institution or target journal. Confirm the applicable institutional and journal requirements before submission.
-
-### Consent to participate
-Not applicable to a review of published literature. Reassess if primary human-participant data are introduced.
-
-### Consent for publication
-Not applicable at protocol-drafting stage. Confirm permissions for any third-party figures or materials.
-
-### Data availability
-Search exports, screening decisions, and charting data will be described here after the review is conducted, subject to database licensing and applicable restrictions.
-
-### Funding
-To be completed accurately by the author.
-
-### Conflicts of interest
-To be completed accurately by the author.
-
-### Author contributions
-To be completed according to the actual contributions and the target journal's policy.
-
-### Acknowledgements
-To be completed if applicable.
-
-### Use of AI-assisted tools
-The author must disclose tool assistance in accordance with the target journal's current policy and remain responsible for verification, originality, interpretation, and final content.
-
-## References
-
-[1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
-
-[2] S. Faizullah, M. S. Ayub, S. Hussain, and M. A. Khan, “A Survey of OCR in Arabic Language: Applications, Techniques, and Challenges,” *Applied Sciences*, vol. 13, no. 7, Art. no. 4584, 2023, doi: 10.3390/app13074584.
-
-[3] A. Heakl et al., “KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding,” in *Findings of the Association for Computational Linguistics: ACL 2025*, pp. 22006–22024, 2025, doi: 10.18653/v1/2025.findings-acl.1135.
-
-[4] L. Zheng, Y. Zhang, and V. L. L. Thing, “A Survey on Image Tampering and Its Detection in Real-World Photos,” *Journal of Visual Communication and Image Representation*, vol. 58, pp. 380–399, 2019, doi: 10.1016/j.jvcir.2018.12.022.
-
-[5] H. Mareen, L. De Neve, P. Lambert, and G. Van Wallendael, “Harmonizing Image Forgery Detection and Localization: Fusion of Complementary Approaches,” *Journal of Imaging*, vol. 10, no. 1, Art. no. 4, 2024, doi: 10.3390/jimaging10010004.
-
-[6] P. Duszejko, T. Walczyna, and Z. Piotrowski, “Detection of Manipulations in Digital Images: A Review of Passive and Active Methods Utilizing Deep Learning,” *Applied Sciences*, vol. 15, no. 2, Art. no. 881, 2025, doi: 10.3390/app15020881.
-
-[7] F. Anwar, A. Fadlil, and I. Riadi, “Image Quality Analysis of PNG Images on WhatsApp Messenger Sending,” *Telematika*, vol. 14, no. 1, pp. 1–12, 2021, doi: 10.35671/telematika.v14i1.1114.
-
-[8] Y.-L. Chen and C.-T. Hsu, “Detecting Recompression of JPEG Images via Periodicity Analysis of Compression Artifacts for Tampering Detection,” *IEEE Transactions on Information Forensics and Security*, vol. 6, no. 2, pp. 396–406, 2011, doi: 10.1109/TIFS.2011.2106121.
-
-[9] Z. Chen, Y. Zhao, and R. Ni, “Detection of Operation Chain: JPEG-Resampling-JPEG,” *Signal Processing: Image Communication*, vol. 57, pp. 8–20, 2017, doi: 10.1016/j.image.2017.04.008.
-
-[10] A. Abdallah, M. Abdalla, M. S. Kasem, M. Mahmoud, I. Abdelhalim, M. Elkasaby, Y. ElBendary, and A. Jatowt, “CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset,” *arXiv preprint* arXiv:2406.04493, 2024, doi: 10.48550/arXiv.2406.04493.
-
-[11] B. Guttman, D. R. White, and T. Walraven, *Digital Evidence Preservation: Considerations for Evidence Handlers*, NIST Interagency Report 8387, National Institute of Standards and Technology, 2022, doi: 10.6028/NIST.IR.8387.
-
-**Reference verification note:** These three records were checked against PubMed/PRISMA, the publisher's Applied Sciences article page, and ACL Anthology metadata. They are starting references, not the complete evidence base. Additional topic-specific sources must be discovered, screened, and verified before submission.
-
 ## 1.6 Distinguishing authenticity, integrity, and transaction truth
 
 The terms *authenticity*, *integrity*, and *transaction truth* are related but should not be used as synonyms. In this review, image integrity refers to whether the available file appears to have undergone alteration after a defined point in its lifecycle. Image authenticity concerns whether the visual content is plausibly attributable to the claimed capture or production process. Transaction truth concerns whether the represented payment event actually occurred and reached the state claimed by the receipt.
@@ -308,9 +167,17 @@ Localization tasks require region-level or pixel-level measures, such as interse
 
 Data leakage is a central concern. If near-duplicate screenshots, templates, or derivatives of the same underlying receipt appear in both training and test partitions, performance may be inflated. Splits should be grouped by source transaction, template, wallet application, capture device, or other relevant dependency. External validation across unseen providers and versions is necessary before claiming generalization.
 
-## 3. Analytical framework for mapping the evidence
+### 2.13 Social-media benchmark evidence and its transfer limits
 
-### 3.1 Evidence layers
+A recent benchmark study, FIDD-6000, specifically examines image-forgery detection and localization under social-media-related degradation. The authors report a dataset of 6,000 images, including authentic and manipulated examples with pixel-level masks, and evaluate 15 localization methods. They report that conventional forensic methods often perform poorly after platform-related compression and transformations; the best true-positive rate reported among the evaluated methods was 83.34% for one method under the study's benchmark conditions [13]. These findings reinforce the need to evaluate forensic methods after realistic post-processing rather than only on pristine images.
+
+FIDD-6000 is not a benchmark of Arabic text, wallet receipts, or payment screenshots. Its images and threat model are broader social-media content. Its results therefore provide contextual evidence about transformation robustness, not direct evidence of performance on the target receipt class. The review should record this as methodological transfer rather than direct applicability.
+
+
+
+### 2.14 Analytical framework for mapping the evidence
+
+#### 2.1 Evidence layers
 
 The review will map each included study to one or more of the following layers:
 
@@ -323,7 +190,7 @@ The review will map each included study to one or more of the following layers:
 
 A study may contribute to more than one layer. The map should not imply that evidence at a lower layer automatically establishes a higher-layer claim. For example, a stable OCR output does not establish pixel integrity; pixel integrity does not establish provenance; and provenance of a screenshot does not necessarily establish settlement.
 
-### 3.2 Transferability scale
+#### 2.2 Transferability scale
 
 To prevent overstatement, each study's applicability to the target problem should be charted using a descriptive transferability scale:
 
@@ -335,13 +202,13 @@ To prevent overstatement, each study's applicability to the target problem shoul
 
 This is a review-specific mapping aid, not a validated quality score. The rationale for every assignment must be recorded, and two reviewers should resolve disagreements where feasible.
 
-### 3.3 Evidence-strength dimensions
+#### 2.3 Evidence-strength dimensions
 
 The review should avoid ranking studies solely by publication venue or model complexity. Instead, it will chart dimensions that influence the strength and applicability of evidence: dataset transparency, ground-truth provenance, realism of manipulations, diversity of benign transformations, independent test data, external validation, reproducibility, calibration, and reporting completeness.
 
 A technically sophisticated model trained on a narrow synthetic dataset may provide weaker evidence for real-world wallet screenshots than a simpler method tested under transparent, realistic, independently validated conditions. The synthesis should make this distinction explicit.
 
-### 3.4 Proposed end-to-end conceptual workflow
+#### 2.4 Proposed end-to-end conceptual workflow
 
 The conceptual workflow begins by preserving the received file and recording its source and handling history. The image is then characterized without destructive modification: file type, dimensions, color mode, metadata, and hash are recorded. A copy may be used for analysis while the original is preserved.
 
@@ -349,7 +216,67 @@ The next stage performs complementary examinations. Image-forensic methods asses
 
 The workflow should allow an “inconclusive” outcome. A robust evidence system must not force every image into genuine or fraudulent categories when the available file is too degraded, the processing history is unknown, or the methods disagree. The final report should state what was examined, which methods were applied, what they can support, and what remains unverified.
 
-## 4. Evidence-informed synthesis of the verified starting literature
+## 3. Review objectives and questions
+
+The primary objective is to map and characterize research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots.
+
+The review questions are:
+1. Which image-forensic techniques have been studied for screenshots or document-like images?
+2. Which methods and datasets support Arabic OCR in document, financial, or mobile-interface contexts?
+3. How do recompression, resizing, cropping, screenshot capture, and messaging-app forwarding affect forensic traces and OCR?
+4. Which semantic, layout, and cross-field consistency checks have been proposed for receipt-like documents?
+5. What evidence exists for combining image forensics, OCR, and semantic validation?
+6. Which datasets, ground-truth methods, and evaluation metrics are used?
+7. What gaps limit reliable application to Arabic mobile-wallet receipts?
+
+## 4. Methods
+
+### 4.1 Review design and reporting
+This work is designed as a scoping review. Reporting will be guided by PRISMA-ScR, whose published checklist specifies 20 essential and 2 optional reporting items [1]. The protocol and the completed review must be distinguished: this manuscript draft records the intended approach, while final flow counts and findings will be added only after the corresponding procedures are executed and documented.
+
+### 4.2 Eligibility criteria
+Eligible sources include peer-reviewed articles, conference papers, theses, and technically substantive reports addressing image manipulation detection, screenshot or document forensics, Arabic OCR, transformations affecting images, receipt or financial-document analysis, or related verification methods. English- and Arabic-language sources may be included.
+
+Sources will be excluded when they are promotional without substantive methods, unrelated to the review questions, duplicates, or bibliographically unidentifiable. Transferability to Arabic mobile-wallet receipts will be charted rather than used as an automatic exclusion criterion.
+
+### 4.3 Information sources
+Planned sources include Scopus, Web of Science Core Collection, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, Google Scholar, Crossref, and Semantic Scholar. Actual access, platform, date, coverage, query, filters, result count, and export details will be recorded separately for each source.
+
+### 4.4 Search strategy
+Search concepts will combine terms relating to image manipulation and authentication; screenshots, receipts, invoices, and financial documents; Arabic OCR and multilingual document recognition; image recompression and messaging applications; and semantic or transaction verification. Search syntax will be adapted to each database. The exact query as executed will be preserved in the search log. Candidate query fragments in the protocol are not evidence of completed searches.
+
+### 4.5 Selection of sources
+Records will be exported and preserved, deduplicated using available identifiers and manual checks, and screened against the predefined criteria. Potentially eligible full texts will be retrieved and assessed. Full-text exclusions will be assigned explicit reasons. The number of records at each stage will be reported only after the record-level log is complete and internally reconciled.
+
+### 4.6 Data charting
+A predefined charting form will capture bibliographic identity, study design, context, language, image/document type, manipulation or threat model, forensic method, OCR method, Arabic and mixed-script support, transformation conditions, dataset provenance, ground truth, evaluation metrics, findings, limitations, and relevance to the review layers. The form may be refined after piloting, with changes documented.
+
+### 4.7 Evidence synthesis
+The review will use descriptive mapping and narrative synthesis. Evidence will be grouped by image forensics, screenshot/interface context, Arabic OCR, messaging-related transformations, semantic and structural validation, dataset and evaluation design, and independent transaction verification. Quantitative summaries will be reported only where extracted data supports them. Meta-analysis is not planned at this stage.
+
+### 4.8 Methodological considerations
+The review will chart dataset provenance, ground-truth reliability, manipulation realism, train/test separation, external validation, and metric suitability. Formal risk-of-bias appraisal will be considered only if a suitable tool and rationale are established before assessment.
+
+### 4.9 Ethics and privacy
+The review will prioritize published research and properly licensed datasets. Real wallet receipts may contain names, phone numbers, account identifiers, transaction references, balances, or QR codes. Such data must not be collected or published without lawful authorization and appropriate safeguards. Any illustrative synthetic material in future work must be labelled synthetic.
+
+## 5. Results
+
+This section is intentionally pending. It must be populated from the completed search exports, deduplication records, screening log, and charted evidence. Do not insert estimated PRISMA counts, invented included studies, or assumed trends.
+
+### 4.1 Search results
+Pending execution and documentation of database searches.
+
+### 4.2 Selection of sources
+Pending deduplication and title/abstract and full-text screening.
+
+### 4.3 Characteristics of included sources
+Pending data charting.
+
+### 4.4 Evidence mapped to review questions
+Pending evidence synthesis.
+
+### 5.5 Preliminary evidence-informed mapping of discovery-stage sources
 
 This section is a preliminary narrative synthesis of the small set of sources verified during manuscript development. It is not the final scoping-review Results section and must not be interpreted as the output of completed database screening.
 
@@ -363,49 +290,71 @@ The WhatsApp PNG transfer study by Anwar et al. offers a platform-specific examp
 
 Across these starting sources, the central unresolved question is not whether OCR, image forensics, or compression analysis exist as separate research areas. It is how well these methods work together on the specific compound object represented by an Arabic mobile-wallet receipt screenshot after realistic capture and sharing transformations. This question remains open pending the full search, screening, and extraction process.
 
-## 5. Discussion framework and implications
+## 6. Discussion
 
-### 5.1 The gap between component performance and system validity
+The discussion must be written after the results are established. It should interpret the evidence map without exceeding what the included sources support. In particular, it should distinguish generic image-forensics performance from evidence obtained on wallet-receipt screenshots, and distinguish Arabic OCR accuracy from accurate extraction and interpretation of transaction fields.
+
+The discussion should examine whether studies use realistic screenshot acquisition and forwarding conditions, whether manipulation examples reflect plausible threats, whether datasets are representative, and whether evaluation designs prevent leakage. It should also consider how legitimate variation in wallet interfaces, languages, currencies, and application versions affects false-positive risk.
+
+### 6.1 Additional discussion themes for the completed evidence map
+
+#### 6.1 The gap between component performance and system validity
 
 A recurring risk in applied AI research is to infer end-to-end reliability from strong component-level metrics. High OCR accuracy does not establish that a receipt is genuine. High image-manipulation classification accuracy on a benchmark does not establish performance on wallet screenshots. Good image similarity after transfer does not establish preservation of all semantically important fields. The target problem requires evaluation at multiple levels and against distinct ground truths.
 
 The completed review should therefore report component performance separately and identify whether any study evaluates a complete workflow. Where no direct study is found, the gap should be stated as an absence in the searched evidence base, with the search scope and limitations clearly described—not as proof that no such work exists anywhere.
 
-### 5.2 Benign transformations and fairness to legitimate users
+#### 6.2 Benign transformations and fairness to legitimate users
 
 Legitimate images may be resized, compressed, cropped for convenience, or forwarded multiple times. A detector that treats every such transformation as suspicious could produce unacceptable false positives. Evaluation datasets should include benign transformations alongside manipulations and should cover multiple devices, interface versions, image formats, and sharing pathways.
 
 The operational threshold should reflect the cost of errors. A system used for triage may appropriately flag an image for manual review, whereas a system that labels a person dishonest or rejects a payment claim requires a much stronger evidentiary basis. The review should distinguish decision-support tools from automated adjudication.
 
-### 5.3 Interface diversity and temporal drift
+#### 6.3 Interface diversity and temporal drift
 
 Wallet applications change their visual design, field labels, typography, localization, and transaction-state wording. A model may learn a particular template rather than general indicators of manipulation. It may then fail when a provider updates its interface or introduces a new receipt format. Dataset documentation should include provider, application version, locale, operating system, capture method, and collection period where disclosure is safe and lawful.
 
 Temporal evaluation is especially important. Training and test sets should not simply contain random images from the same small collection. Where possible, later interface versions or separately collected transactions should be held out to assess drift.
 
-### 5.4 Multilingual and mixed-direction content
+#### 6.4 Multilingual and mixed-direction content
 
 Arabic receipts may contain Arabic labels, English brand names, Western digits, Arabic-Indic digits, Latin transaction identifiers, and currency symbols. Directionality errors can reorder visual strings or misassociate labels and values. Evaluation should include both recognition and field-level interpretation, with original strings preserved for audit. A normalization pipeline should be documented and reversible where possible.
 
-### 5.5 Evidence handling and reporting
+#### 6.5 Evidence handling and reporting
 
 An image analysis report should avoid categorical claims unsupported by the method. It should distinguish observations (“the file contains evidence consistent with recompression”) from interpretations (“the image may have undergone additional processing”) and conclusions (“the available evidence is insufficient to determine whether the transaction occurred”). It should record file hashes, analysis copies, software versions, processing steps, and limitations.
 
 Where the original file is unavailable and only a screenshot forwarded through a messaging service remains, the report should state that limitation. The inability to recover metadata or identify a compression history should not be converted into a presumption of fraud.
 
-### 5.6 Implications for dataset construction
+#### 6.6 Implications for dataset construction
 
 A future dataset should be designed around ethical and technical validity. Synthetic receipts can provide controlled variation without exposing real financial identifiers, but synthetic data may not reproduce all characteristics of real applications. Consented real-world examples may improve realism but require strict minimization, de-identification, access controls, and institutional review where applicable.
 
 The dataset should preserve a record of the source artifact, each transformation, and the corresponding ground-truth labels. Each derivative should be linked to its parent artifact so that train/test leakage can be prevented. Manipulation labels should identify the affected field or region and the operation class, while benign transformation labels should capture ordinary sharing and editing operations.
 
-### 5.7 Implications for system design
+#### 6.7 Implications for system design
 
 A future system should be designed as an evidence-assessment aid rather than an autonomous fraud judge. It should produce separate findings for file properties, forensic indicators, OCR output, structural checks, and external verification status. Uncertainty and missing evidence should be visible. If the image is too degraded or the methods disagree, the system should abstain rather than force a binary answer.
 
 The strongest verification path remains an authorized transaction lookup through the wallet provider or payment infrastructure. Image analysis can help identify inconsistencies or prioritize review, but it cannot substitute for the authoritative transaction record.
 
-## 6. Expanded limitations to be resolved in the completed review
+## 7. Implications for future research
+
+Potential future research directions to assess against the completed evidence map include:
+- A carefully governed dataset of consented or synthetic Arabic receipt-like interfaces with documented provenance.
+- Evaluation under controlled screenshot, crop, resize, and forwarding transformations.
+- Field-level Arabic OCR evaluation, including mixed-direction strings and multiple numeral systems.
+- Transparent comparison of image-forensic signals before and after recompression.
+- Fusion methods that preserve uncertainty and avoid treating OCR confidence as authenticity.
+- Independent verification workflows that rely on authorized transaction records rather than visual appearance alone.
+
+These are candidate directions, not findings of the review.
+
+## 8. Limitations
+
+The final limitations section must reflect the actual search coverage, language restrictions, database access, publication types, indexing delays, and screening process. It should also acknowledge that methods developed for general images or documents may not transfer to wallet screenshots, and that a scoping review maps evidence but does not by itself establish the operational accuracy of a proposed detector.
+
+### Additional limitations to resolve before submission
 
 The current manuscript is limited by the fact that the full review process has not yet been completed. The verified starting literature is not a screened corpus, and the preliminary synthesis cannot support claims about the prevalence of methods, the number of relevant studies, or the overall state of evidence.
 
@@ -415,35 +364,71 @@ The target object itself is heterogeneous. “Mobile-wallet receipt screenshot�
 
 Finally, the scoping-review design maps concepts, methods, and gaps; it does not automatically estimate diagnostic accuracy or establish a clinically or legally validated decision threshold. If the evidence base is sufficiently homogeneous for quantitative comparison, any such analysis would require a separately justified method and should not be improvised from incompatible metrics.
 
-## 7. Conclusion framework
+## 9. Conclusion
+
+A screenshot of a mobile-wallet receipt should be treated as a visual artifact rather than conclusive proof of a completed payment. A meaningful assessment may require complementary image-forensic, OCR, structural, and independent verification evidence. The final conclusions of this scoping review will be written only after the documented evidence map has been completed.
+
+### Final conclusion requirements
 
 The final conclusion should answer the review questions using the completed evidence map. It should state which techniques have direct evidence on the target image class, which are supported only by adjacent domains, and which remain untested. It should distinguish the ability to detect image-processing traces from the ability to verify a financial transaction. It should also identify the most defensible next empirical step, if supported by the reviewed evidence.
 
 Until the review is completed, the defensible position is limited: Arabic OCR, image-forensic analysis, and messaging-related image transformation are established research areas, but their combined reliability for detecting manipulation in Arabic mobile-wallet receipt screenshots has not yet been established by the small preliminary source set documented here.
 
+## Declarations
 
-### 2.10 Arabic receipt datasets and the limits of transfer
+### Ethics approval
+Not applicable to the review of published literature unless required by the institution or target journal. Confirm the applicable institutional and journal requirements before submission.
 
-Receipt-understanding datasets are especially relevant because they connect OCR with document structure and field extraction. The CORU work describes a multilingual Arabic-English receipt dataset with annotations for receipt detection, OCR, and post-OCR information extraction [10]. The paper reports a substantial collection of retail receipts and annotated fields such as merchant, date, receipt number, items, and totals. This is closer to the document-understanding side of the present problem than general Arabic text benchmarks.
+### Consent to participate
+Not applicable to a review of published literature. Reassess if primary human-participant data are introduced.
 
-Nevertheless, retail purchase receipts and mobile-wallet transaction confirmations are not equivalent document classes. A retail receipt typically represents purchased goods and totals, whereas a wallet receipt may represent a transfer, account movement, payment request, or transaction status. Their fields, interface layouts, semantics, and fraud scenarios differ. A dataset's Arabic language coverage does not by itself establish coverage of wallet interfaces, screenshot capture, or messaging transformations. CORU should therefore be treated as a potentially useful adjacent resource for OCR and field extraction, not as a direct benchmark for wallet screenshot manipulation.
+### Consent for publication
+Not applicable at protocol-drafting stage. Confirm permissions for any third-party figures or materials.
 
-A separate Arabic document OCR dataset resource describes 10,000 images across multiple document classes, including receipts and invoices, with page, text-line, and transcription annotations. Because the available source is a dataset-hosting page rather than a peer-reviewed study, it should be catalogued as a dataset resource or grey-literature item and its license, provenance, annotation policy, and version should be checked before use. Dataset availability does not establish suitability for financial transaction verification.
+### Data availability
+Search exports, screening decisions, and charting data will be described here after the review is conducted, subject to database licensing and applicable restrictions.
 
-### 2.11 Preservation, hashing, and chain of custody
+### Funding
+To be completed accurately by the author.
 
-Digital evidence preservation guidance emphasizes documenting the source of a file, preserving original copies, recording transfers, and using hashes to detect byte-level changes. NIST's guidance for evidence handlers discusses the special challenges of preserving digital files and recommends documentation of the source and handling history, together with appropriate hash management [11]. Such guidance is important because image analysis can itself alter files if processing is performed on the only available copy.
+### Conflicts of interest
+To be completed accurately by the author.
 
-A hash is a compact representation of file bytes. If two files have matching cryptographic hashes, this supports the conclusion that the files are byte-identical with respect to the hash algorithm and its collision-resistance assumptions. If hashes differ, the files are not byte-identical, but the difference does not reveal whether the cause was benign conversion, compression, metadata rewriting, corruption, or deliberate editing. A hash cannot prove that the image content was truthful before the hash was calculated.
+### Author contributions
+To be completed according to the actual contributions and the target journal's policy.
 
-For a reproducible examination, the received artifact should be preserved unchanged, hashed on acquisition, and copied to a working location. Every derivative used for OCR, enhancement, or forensic analysis should be recorded as a derivative rather than silently replacing the original. The report should state the algorithm, tool, version, time of calculation, and file identifier. Where possible, the analysis record should retain the original and derivative hashes and a description of each transformation.
+### Acknowledgements
+To be completed if applicable.
 
-The chain-of-custody concept also has limits in informal settings. A person forwarding a screenshot may not know whether the sender captured it directly, edited it, or received it from another person. The analyst should document what is known and explicitly identify unknown stages. A well-documented handling process from the point of receipt improves reproducibility, but it cannot retroactively authenticate earlier stages that were not observed.
+### Use of AI-assisted tools
+The author must disclose tool assistance in accordance with the target journal's current policy and remain responsible for verification, originality, interpretation, and final content.
 
-### 2.12 Receipt understanding is not transaction authentication
+## References
 
-Receipt understanding systems are designed to detect and extract document content, including merchant names, dates, totals, line items, and identifiers. Their success is measured by recognition, localization, and information-extraction performance. These outputs are useful for converting a visual receipt into structured data, but they do not answer whether the represented transaction was authorized, completed, reversed, or settled.
+[1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
 
-The distinction is particularly important for wallet screenshots. A system may correctly extract a transaction number and amount from a fabricated screenshot. It may also correctly parse a genuine screenshot whose transaction was later reversed. The system has performed document understanding successfully in both cases, but neither result establishes the current financial state. A wallet provider's authenticated transaction record or another authorized source is needed for that determination.
+[2] S. Faizullah, M. S. Ayub, S. Hussain, and M. A. Khan, “A Survey of OCR in Arabic Language: Applications, Techniques, and Challenges,” *Applied Sciences*, vol. 13, no. 7, Art. no. 4584, 2023, doi: 10.3390/app13074584.
 
-Accordingly, studies of receipt OCR and receipt understanding will be mapped to the text and structure layers, not automatically counted as studies of fraud detection or payment verification. This classification will help avoid overstating the relevance of adjacent document-AI datasets.
+[3] A. Heakl et al., “KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding,” in *Findings of the Association for Computational Linguistics: ACL 2025*, pp. 22006–22024, 2025, doi: 10.18653/v1/2025.findings-acl.1135.
+
+[4] L. Zheng, Y. Zhang, and V. L. L. Thing, “A Survey on Image Tampering and Its Detection in Real-World Photos,” *Journal of Visual Communication and Image Representation*, vol. 58, pp. 380–399, 2019, doi: 10.1016/j.jvcir.2018.12.022.
+
+[5] H. Mareen, L. De Neve, P. Lambert, and G. Van Wallendael, “Harmonizing Image Forgery Detection and Localization: Fusion of Complementary Approaches,” *Journal of Imaging*, vol. 10, no. 1, Art. no. 4, 2024, doi: 10.3390/jimaging10010004.
+
+[6] P. Duszejko, T. Walczyna, and Z. Piotrowski, “Detection of Manipulations in Digital Images: A Review of Passive and Active Methods Utilizing Deep Learning,” *Applied Sciences*, vol. 15, no. 2, Art. no. 881, 2025, doi: 10.3390/app15020881.
+
+[7] F. Anwar, A. Fadlil, and I. Riadi, “Image Quality Analysis of PNG Images on WhatsApp Messenger Sending,” *Telematika*, vol. 14, no. 1, pp. 1–12, 2021, doi: 10.35671/telematika.v14i1.1114.
+
+[8] Y.-L. Chen and C.-T. Hsu, “Detecting Recompression of JPEG Images via Periodicity Analysis of Compression Artifacts for Tampering Detection,” *IEEE Transactions on Information Forensics and Security*, vol. 6, no. 2, pp. 396–406, 2011, doi: 10.1109/TIFS.2011.2106121.
+
+[9] Z. Chen, Y. Zhao, and R. Ni, “Detection of Operation Chain: JPEG-Resampling-JPEG,” *Signal Processing: Image Communication*, vol. 57, pp. 8–20, 2017, doi: 10.1016/j.image.2017.04.008.
+
+[10] A. Abdallah, M. Abdalla, M. S. Kasem, M. Mahmoud, I. Abdelhalim, M. Elkasaby, Y. ElBendary, and A. Jatowt, “CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset,” *arXiv preprint* arXiv:2406.04493, 2024, doi: 10.48550/arXiv.2406.04493.
+
+[11] B. Guttman, D. R. White, and T. Walraven, *Digital Evidence Preservation: Considerations for Evidence Handlers*, NIST Interagency Report 8387, National Institute of Standards and Technology, 2022, doi: 10.6028/NIST.IR.8387.
+
+[12] F. Z. Mehrjardi, A. M. Latif, M. S. Zarchi, and R. Sheikhpour, “A Survey on Deep Learning-Based Image Forgery Detection,” *Pattern Recognition*, vol. 144, Art. no. 109778, 2023, doi: 10.1016/j.patcog.2023.109778.
+
+[13] M. M. R. Rana, M. A. Rahman, K. H. Talukder, S. M. Galib, and N. Siddique, “A Benchmark for Image Forgery Detection and Localization on Social Media Images,” *Journal of Sensor and Actuator Networks*, vol. 15, no. 3, Art. no. 40, 2026, doi: 10.3390/jsan15030040.
+
+**Reference verification note:** Bibliographic metadata for all thirteen listed records was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. CORU is an arXiv preprint and NIST IR 8387 is a technical report; they are not peer-reviewed journal articles. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
