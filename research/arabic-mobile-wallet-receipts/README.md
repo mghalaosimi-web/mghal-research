@@ -30,11 +30,11 @@ Map and characterize the available evidence on methods that may help identify ma
 - `analysis/evidence-map-and-prisma-status-2026-12-18.md`: evidence map and transparent PRISMA-flow readiness assessment.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
 - `analysis/source-notes-*.md`: critical source notes and transferability limitations.
-- `references/references.bib`: 23 BibTeX entries; all keys currently unique.
+- `references/references.bib`: 28 BibTeX entries; all keys currently unique.
 - `output/`: generated documents; generated files are not committed automatically.
 
 ## Current status — 2026-12-18
-- 23 numbered references in the manuscript; 23 BibTeX entries with unique keys.
+- 28 numbered references in the manuscript; 28 BibTeX entries with unique keys.
 - Nine research-filtered public discovery queries were executed, returning 56 ranked interface-result items. These are not academic-database record counts and were not used as PRISMA identification counts.
 - Selected publisher, proceedings, official project, and dataset records were verified, including STFD (smartphone screenshot text forgery), ontology-based receipt fraud detection, Arabic OCR surveys, CORU/ReceiptSense, Find it again!, and WhatsApp PNG transfer research.
 - Supplementary source-level title/abstract decisions and source charting were added.
@@ -53,3 +53,10 @@ A user-supplied external recovery report has been archived and audited at [analy
 
 
 A record-level retrieval log is now available at [extraction/fulltext-access-log-2026-12-18.md](extraction/fulltext-access-log-2026-12-18.md), with primary-source notes for DocTamper, STFD, and TruFor at [analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md](analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md). REC-015 is retrievable from Zenodo; the original ICASSP paper for REC-008 remains not fully charted. The 25 “Include + Awaiting” total must not be mislabeled as 25 reports sought.
+
+
+## Full-text charting update — 2026-12-18
+
+The complete NeurIPS 2025 FSTS paper and appendix (REC-003) and the full TruFor paper (REC-015) have now been charted. The extraction includes FSTS's real-world tampering collection and cross-domain results, plus TruFor's explicit WhatsApp/Facebook robustness experiment and limitations. See `extraction/supplementary-source-charting-2026-12-18.md`, `extraction/fulltext-access-log-2026-12-18.md`, and `analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md`.
+
+This is progress on selected-source charting only. It does not close the outstanding database searches, remaining full-text assessments, final eligibility decisions, or PRISMA flow reconciliation.
