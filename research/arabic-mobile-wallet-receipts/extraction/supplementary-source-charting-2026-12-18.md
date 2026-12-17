@@ -333,3 +333,28 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **Author metadata:** ACL Anthology metadata is the canonical citation and lists the full ten author names; the PDF title page prints abbreviated/different forms for some authors (e.g., Abdullah Sohail, Rania Hossam, Ghazi Ahmad, Fahad Khan). Preserve this discrepancy in the source note.
 - **Limitations:** Arabic OCR/document understanding only; no manipulation labels, wallet UI, messaging-app recompression, or transaction verification.
 - **Status:** Full 19-page ACL paper inspected; Include — Component evidence.
+
+
+## 18. REC-020 — LogicLens (full-text charting)
+
+- **Citation:** F. Zeng, C. Miao, J. Huang, Z. Tan, S. Gong, X. Yu, Y. Wang, H. Tan, W. Yao, and J. Li, “LogicLens: Visual-Logical Co-Reasoning for Text-Centric Forgery Analysis,” arXiv:2512.21482v1, submitted 25 Dec 2025, doi: 10.48550/arXiv.2512.21482.
+- **Primary source:** https://arxiv.org/pdf/2512.21482v1
+- **Method:** 7B MLLM jointly performs detection, pixel-level grounding, and explanation using visual cues plus logical/semantic consistency checks. RealText annotations are generated through PR² (Perceiver, Reasoner, Reviewer), using public-source filtering and LLM agents.
+- **Dataset:** RealText 5,397 images, including 905 dense-text images; 986-image T-SROIE receipt benchmark; T-IC13 462 images; OSFT 2,938 images; DocTamper 170,000 samples used for localization context.
+- **Results:** On T-SROIE, LogicLens reports detection accuracy 98.8% and F1 99.4%, but grounding mIoU is 9.1 and grounding mF1 11.0; explanation CSS 84.9, BERTScore F1 77.0, combined macro score 62.5. This demonstrates why detection and localization must not be conflated.
+- **Generalization:** T-IC13 zero-shot results report a 79.8 combined macro score; the authors claim relative gains over a specialized framework and GPT-4o.
+- **Critical caveats:** RealText annotation generation is LLM-driven; dataset/model/code are announced for future public release, not included as a completed release in the reviewed source. T-SROIE is not an Arabic wallet interface; no messaging-app recompression or Arabic-script result is reported.
+- **Status:** Full 11-page PDF inspected; Include — Close evidence.
+
+## 19. REC-054 — DocTwin (full paper, supplement and release audit)
+
+- **Citation:** Q. Yan, R. Y. Chen, C. Zhang, D. Cociorva, and X. E. Wang, “DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection,” arXiv:2612.17277v1, submitted 10 Dec 2026, doi: 10.48550/arXiv.2612.17277.
+- **Primary source:** https://arxiv.org/pdf/2612.17277
+- **Project/code/data:** https://jackie-2000.github.io/doctwin.github.io/ ; https://github.com/UCSB-AI/DocTwin ; https://huggingface.co/datasets/rippleripple/DocTwin
+- **Dataset:** 43,365 images, including 27,314 forgeries with genuine twins; 32,015 train, 3,726 validation, 7,624 test. Six source corpora: CORD, SROIE, WildReceipt (receipts); DocILE (business documents); XFUND (forms in seven languages); Ghega (patents/datasheets).
+- **Receipt/language scope:** The three receipt corpora are CORD, SROIE, and WildReceipt. The paper does not identify an Arabic receipt corpus or mobile-wallet interface. XFUND forms are a separate seven-language source family.
+- **Attack construction:** Two generators (FLUX.2-klein and Qwen-Image-Edit); F1 whole-page regeneration, F2 one-field splice, F3 semantically coupled multi-field splice. The twin protocol matches each forgery to a genuine page, reducing source/size/compression shortcuts.
+- **Results:** Twelve zero-shot models and two trained models. Claude Opus 5 has average AUC 0.769 but FAR 0.326; DocTwin-Det reaches AUC 0.873 and FAR 0.061. Qwen3-VL-8B fine-tuning raises AUC 0.520→0.661 and localization accuracy 41.4%→75.3%. On the held-out generator, DocTwin-Det drops to AUC 0.65 on one-field splices and 0.68 on coupled edits. Cross-dataset AUC is 0.67 when DocTwin training transfers to a clean AIForge-Doc subset, versus 0.55 in the reverse direction.
+- **Critical limitations:** Line-rectangle masks are not pixel-tight; no same-value regeneration control means the task can include synthetic pixels as well as changed values; only two generators; train uses one generator; corpus-level overlap exists across splits except SROIE and Ghega; whole-page regeneration excludes small pages and has few receipts; clean AIForge-Doc outside test has only 309 pairs and is mostly SROIE; some large images are excluded for memory limits.
+- **Release note:** Project/code and dataset pages are live. DocILE source pixels are not redistributed due to source terms; the repository documents an authorized regeneration path. The Hugging Face card does not populate a dataset license field, so do not infer the dataset license from the paper's arXiv license.
+- **Status:** Full paper, supplement, project page, repository and dataset card inspected; Include — Close evidence.
