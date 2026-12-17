@@ -2,7 +2,7 @@ prisma_stage,metric,count,status,audit_note
 Identification,"Subscription DB official exports (Scopus, WoS, IEEE, ACM, ScienceDirect, SpringerLink)",NOT AVAILABLE,BLOCKED / NO VERIFIED EXPORTS,"No hit counts are inferred from web snippets or secondary search pages."
 Identification,Existing GitHub repo records (REC-031 to REC-041),11,VERIFIED AS EXISTING RECORD IDS,"Existing records inspected and cross-matched before delta merge."
 Identification,Prior open-source batch in workspace (REC-001 to REC-030),30,REPORTED IN PRIOR WORKSPACE,"Prior count retained as historical baseline; do not merge without its source export."
-Identification,"Proposed delta IDs REC-042 to REC-054",12,RECONCILED BY RECORD IDENTITY,"7 new source records (REC-042,043,044,050,051,053,054); 4 cross-batch duplicates (REC-045=036, REC-048=037, REC-049=041, REC-052=038); 2 dataset release artifacts (REC-046/047) already represented by REC-032."
+Identification,"Proposed delta IDs REC-042 to REC-054",13,RECONCILED BY RECORD IDENTITY,"7 new source records (REC-042,043,044,050,051,053,054); 4 cross-batch duplicates (REC-045=036, REC-048=037, REC-049=041, REC-052=038); 2 dataset release artifacts (REC-046/047) already represented by REC-032."
 Deduplication,"Known cross-batch duplicate references",4,IDENTIFIED—MERGE TO EXISTING,"REC-045=REC-036; REC-048=REC-037; REC-049=REC-041; REC-052=REC-038."
 Deduplication,"AIForge-Doc dataset release references",2,LINK TO REC-032,"REC-046 and REC-047 are versioned dataset cards, not independent papers or studies."
 Deduplication,"Companion dataset/preprint artifacts",3,EXCLUDE FROM INDEPENDENT STUDY COUNT,"REC-007 linked to REC-006; REC-046/047 linked to AIForge family REC-004/REC-031 and dataset artifact REC-032."
