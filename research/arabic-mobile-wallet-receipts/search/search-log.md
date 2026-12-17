@@ -180,3 +180,16 @@ The following records were selected for preliminary methodological context, not 
 - Relevance: General Arabic OCR/document-layout resource potentially useful for baseline development.
 - Transferability limits: Receipt count is not separately specified on the public page; no mobile-wallet examples or manipulation labels are described. This is a dataset resource, not a peer-reviewed forgery-detection study.
 - Status: Dataset discovery and metadata check only.
+
+ 
+### Entry 10 — Multimodal financial document forgery
+- Platform/interface: General web search followed by inspection of the IEEE Xplore record; author and proceedings details cross-checked against conference-related author disclosure and proceedings indexing.
+- Date: 2026-12-18.
+- Exact discovery query: `"A Multi-Modal Approach to Automated Financial Document Forgery Detection Using CNN and Semantic Validation" IEEE DOI`.
+- Primary record: C. S. Gowtham, T. Gurusankeerth, G. L. Priya, and A. Samraj, ICDCA 2026, DOI 10.1109/ICDCA69396.2026.11620092.
+- Reported framework: visual forensics, triple-engine OCR consensus, arithmetic semantic validation, and vendor registry/context fusion.
+- Reported evaluation: 3,786 invoices; IEEE record reports 85.0% accuracy and AUC 0.926.
+- Dataset construction caution: the record states that real-world forged corporate invoices were unavailable; 1,972 counterfeit samples were synthetically generated using copy-move, region splicing, and multi-stage JPEG recompression, alongside 1,814 authentic SROIE/CORD samples.
+- Relevance: close adjacent evidence for multimodal financial-document forgery analysis and system fusion.
+- Transferability limits: synthetic counterfeits; invoice-specific arithmetic/vendor checks; no Arabic wallet screenshot or messaging-app transfer validation; no provider-side transaction ground truth. Metrics are author-reported and not independently reproduced here.
+- Status: Discovery and critical metadata/abstract inspection only; no formal eligibility decision or PRISMA inclusion count.
