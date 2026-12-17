@@ -9,7 +9,7 @@
 ## Abstract
 
 ### Background
-Screenshots of mobile-wallet receipts are frequently treated as visual evidence of digital payments, yet an image of a receipt is not itself an authoritative transaction record. Editing, recompression, resizing, cropping, and text-rendering effects may complicate visual inspection. Arabic-language interfaces introduce additional text-recognition and layout challenges.
+Screenshots of mobile-wallet receipts are frequently treated as visual evidence of digital payments, yet an image of a receipt is not itself an authoritative transaction record. Editing, recompression, resizing, cropping, and text-rendering effects may complicate visual inspection. Arabic-language interfaces introduce additional text-recognition and layout challenges. Existing Arabic OCR surveys describe script-specific recognition issues, while a recent multi-domain benchmark provides a newer evaluation resource for Arabic document understanding [2], [3].
 
 ### Objective
 This scoping review aims to map research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots, focusing on digital image forensics, Arabic optical character recognition (OCR), transformations introduced by messaging applications, and semantic or structural validation.
@@ -79,7 +79,7 @@ The review questions are:
 ## 3. Methods
 
 ### 3.1 Review design and reporting
-This work is designed as a scoping review. Reporting will be guided by PRISMA-ScR. The protocol and the completed review must be distinguished: this manuscript draft records the intended approach, while final flow counts and findings will be added only after the corresponding procedures are executed and documented.
+This work is designed as a scoping review. Reporting will be guided by PRISMA-ScR, whose published checklist specifies 20 essential and 2 optional reporting items [1]. The protocol and the completed review must be distinguished: this manuscript draft records the intended approach, while final flow counts and findings will be added only after the corresponding procedures are executed and documented.
 
 ### 3.2 Eligibility criteria
 Eligible sources include peer-reviewed articles, conference papers, theses, and technically substantive reports addressing image manipulation detection, screenshot or document forensics, Arabic OCR, transformations affecting images, receipt or financial-document analysis, or related verification methods. English- and Arabic-language sources may be included.
@@ -180,4 +180,10 @@ The author must disclose tool assistance in accordance with the target journal's
 
 ## References
 
-The project reference file is currently empty pending source discovery and bibliographic verification. Do not submit this manuscript with an empty reference list. Add citations only after checking each source and its metadata against an authoritative record.
+[1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
+
+[2] S. Faizullah, M. S. Ayub, S. Hussain, and M. A. Khan, “A Survey of OCR in Arabic Language: Applications, Techniques, and Challenges,” *Applied Sciences*, vol. 13, no. 7, Art. no. 4584, 2023, doi: 10.3390/app13074584.
+
+[3] A. Heakl et al., “KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding,” in *Findings of the Association for Computational Linguistics: ACL 2025*, pp. 22006–22024, 2025, doi: 10.18653/v1/2025.findings-acl.1135.
+
+**Reference verification note:** These three records were checked against PubMed/PRISMA, the publisher's Applied Sciences article page, and ACL Anthology metadata. They are starting references, not the complete evidence base. Additional topic-specific sources must be discovered, screened, and verified before submission.
