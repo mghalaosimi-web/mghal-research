@@ -86,3 +86,15 @@ The decisions above are preliminary source-level triage based on the 19 referenc
 
 
 | REC-036 | Yu et al., “MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing” (NeurIPS 2026) | Retain — close/component evidence | Full paper and official dataset repo inspected; 20 text-image sources include receipts and screenshot images across six OS families, 18 MLLM editors; no identified Arabic/wallet-specific count; no messaging-app transfer test | Final appraisal; link dataset as same research family, do not count card separately |
+
+
+## G. WhatsApp and Arabic OCR supplementary records — 18 December 2026
+
+| ID | Record/resource | Preliminary decision | Reason / limitation | Next action |
+|---|---|---|---|---|
+| REC-037 | Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis” (JASTE-hosted article, Feb. 2026) | Retain as contextual technical review; peer-review status unverified | Full PDF proposes a layered workflow and cautions ELA; no original dataset, experiment, sample, or metrics; PDF has ISSN/date placeholders and journal-title inconsistency | Verify journal ISSN, editorial/peer-review process and indexing; do not treat as empirical validation |
+| REC-038 | Ribeaud, “Arabic OCR in the UAE: 14 engines on UAE laws and real scans” (technical report/repository, 2026) | Retain as contextual OCR resource, not peer-reviewed study | 44-page common real scan/photo comparison; no receipt/invoice/form evaluation | Map CER/reading-order methodology; no forgery evidence |
+| REC-039 | Egyptian Receipts OCR Dataset (Hugging Face) | Retain as dataset artifact only | Synthetic Arabic/English receipts; viewer 8.5k rows vs narrative about 50k; licence unclear; no wallet/transaction truth | Verify release count and licence; do not count as study |
+| REC-040 | Alhazen-OCR dataset (Hugging Face) | Retain as dataset artifact only | 52,726 train / 1,000 eval; mostly synthetic docs/invoices and handwriting; no receipt forgery masks | Map as Arabic OCR resource; not a study |
+
+No PRISMA study count is changed by adding dataset artifacts. REC-037 may or may not meet the protocol's technical-report inclusion threshold after venue and peer-review verification.
