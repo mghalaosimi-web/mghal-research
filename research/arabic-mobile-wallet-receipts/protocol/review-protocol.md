@@ -102,5 +102,13 @@ Use public research materials and properly licensed datasets. Do not collect or 
 ## 14. Reporting
 Use PRISMA-ScR as the reporting framework. Complete the checklist and flow diagram from the actual review records. Any protocol amendments, deviations, search updates, and limitations must be reported.
 
+## 15.1 Continuation and stopping-point record
+
+The current manuscript is an evidence-map draft based on targeted discovery and verified source-level retrieval. It is not a completed execution of the protocol. The next team must preserve the protocol's eligibility criteria unless a reasoned amendment is recorded before applying the changed criteria.
+
+The next execution stage is: (a) run and archive database searches, including Scopus, Web of Science, ScienceDirect, IEEE Xplore, and ACM Digital Library where access is available; (b) search Arabic-language scholarly indexes and regional repositories with recorded query translations; (c) import raw exports and deduplicate; (d) complete screening with exclusion reasons; (e) update full-text retrieval and data charting; and (f) calculate PRISMA-ScR flow values from the final audit trail. Inaccessible databases must be reported as access limitations, not as searched databases or zero-result sources.
+
+After this review is closed, a separate empirical protocol may be developed for a privacy-preserving Arabic mobile-wallet screenshot benchmark. That empirical study would require its own research questions, ethics/privacy assessment, data provenance, consent/licensing, ground-truth procedure, manipulation taxonomy, messaging-transfer protocol, leakage-resistant split, and evaluation plan. It must not be represented as part of this scoping review unless the review protocol is formally amended and the scope remains appropriate.
+
 ## 15. Protocol status
 This is a working protocol. It describes planned methods; it is not evidence that searches, screening, or synthesis have been completed. Record the date and rationale for each substantive amendment in the project change log.
