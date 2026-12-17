@@ -103,7 +103,7 @@ REC-041 adds a direct conceptual technical disclosure on verifying payment scree
 
 REC-042 (Gardella), REC-043 (DanceText), and REC-044 (FR³) were read in full and classified as scanned-document, close multilingual AI-counterfeit, and adjacent receipt-restoration evidence. REC-024 (ADCD-Net) was promoted to Include — Component after its full ICCV paper and supplement were inspected. REC-050 and REC-051 are verified Arabic handwriting-recognition papers but are excluded from the core receipt/financial-document evidence set.
 
-Cross-batch duplicates were reconciled: REC-045=REC-036, REC-048=REC-037, REC-049=REC-041, and REC-052=REC-038. REC-046/047 are AIForge-Doc dataset artifacts already represented by REC-032. The manuscript now contains 43 sequential numbered references and the canonical BibTeX contains 43 unique entries. This remains a provisional evidence map; no final PRISMA included-study total is asserted.
+Cross-batch duplicates were reconciled: REC-045=REC-036, REC-048=REC-037, REC-049=REC-041, and REC-052=REC-038. REC-046/047 are AIForge-Doc dataset artifacts already represented by REC-032. The manuscript now contains 45 sequential numbered references and the canonical BibTeX contains 45 unique entries. This remains a provisional evidence map; no final PRISMA included-study total is asserted.
 
 
 REC-053 adds a full-text-reviewed preprint on fully AI-generated receipts (935 generated and 300 authentic images), with five MLLM evaluators and a 30-annotator study. It is classified as close evidence, not Arabic-wallet or screenshot-manipulation validation. See [REC-053 source audit](analysis/source-note-gpt4o-receipt-2026-12-18.md).
@@ -112,3 +112,6 @@ REC-053 (GPT4o-Receipt) is included as close evidence for fully AI-generated rec
 
 
 REC-005 (ReceiptSense/CORU) and REC-011 (KITAB-Bench) have now been read in full. ReceiptSense is retained as Arabic-English retail receipt OCR/QA component evidence (not forgery evidence); its arXiv v2 PDF still has unfilled ACM publication fields, so the project cites the arXiv record only. KITAB-Bench is retained as broader Arabic OCR/document-understanding component evidence; the paper does not report a receipt-specific subset. See [Arabic receipt OCR full-text audit](analysis/source-note-arabic-receipt-ocr-datasets-2026-12-18.md).
+
+
+REC-020 (LogicLens) and REC-054 (DocTwin) have been full-text reviewed. LogicLens evaluates T-SROIE receipts but has a large detection/localization gap; DocTwin adds matched genuine twins across six document corpora and demonstrates cross-generator challenges. Both are close evidence, not Arabic mobile-wallet validation. See [LogicLens/DocTwin audit](analysis/source-note-logiclens-doctwin-2026-12-18.md).
