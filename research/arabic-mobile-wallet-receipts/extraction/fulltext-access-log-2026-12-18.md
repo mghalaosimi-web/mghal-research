@@ -82,3 +82,17 @@ The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) we
 
 
 | REC-041 — Payment Screenshot Verification for Fraud Prevention | Technical Disclosure Commons defensive publication and full PDF | Full disclosure page and PDF inspected | Direct conceptual workflow for extracting screenshot fields and comparing with authoritative payment-platform records; no experiment, sample, algorithm, or performance metrics; CC BY 4.0 | Retain as direct conceptual evidence, not peer-reviewed empirical study or patent grant |
+
+
+## Full-text retrieval update — CVF and ACL supplementary records
+
+| Record | Primary source | Retrieval / assessment status | Screening treatment |
+|---|---|---|---|
+| REC-024 ADCD-Net | ICCV 2025 full PDF and supplement | Full paper and supplementary material inspected; datasets, method, distortion protocols, cross-domain tables, pristine false-alarm test, and limitations charted | Promote to Include — Component evidence |
+| REC-042 Gardella et al. | ICCV 2025 Workshops / VisionDocs full PDF | Full PDF inspected; SUPATLANTIQUE sample, word-level metrics, noise/chromatic methods, and limitations charted | Include — Component evidence |
+| REC-043 Qu et al. / DanceText | CVPR 2026 full PDF and supplement | Full paper and supplement inspected; dataset construction, language list, eight test subsets, cross-language/cross-generator results, generator-count inconsistency, and limitations charted | Include — Close evidence; no Arabic wallet subset claim |
+| REC-044 Guan et al. / FR³ | CVPR 2026 Workshops full PDF | Full paper inspected; receipt dataset construction, 200 validation groups, 1,000 test images, restoration/financial QA tasks and limitations charted | Include as adjacent receipt-processing component; not a forgery detector |
+| REC-050 Ketaba-OCR | ACL Anthology full PDF | Full paper inspected; Arabic historical manuscript HTR design, dataset, metrics, and domain identified | Exclude from core receipt/financial evidence; retain contextual HTR note |
+| REC-051 Mubsir OCR | ACL Anthology full PDF | Full paper inspected; NAKBA corpus, validation/blind splits, metrics, and metadata/PDF author-name discrepancy recorded | Exclude from core receipt/financial evidence; retain contextual HTR note |
+
+All six full-text assessments above are based on the linked primary PDFs, not merely abstract pages. The ACL handwriting papers are not used to infer receipt-OCR performance.
