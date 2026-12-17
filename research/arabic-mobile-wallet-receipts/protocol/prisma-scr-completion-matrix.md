@@ -11,10 +11,10 @@
 | 4 | Objectives and questions | Drafted | Review objectives and questions are specified. |
 | 5 | Protocol and registration | Partial | Protocol file exists; registration status and any amendments must be stated. |
 | 6 | Eligibility criteria | Drafted | Include/exclude criteria exist; finalize any date/publication-type limits before search execution. |
-| 7 | Information sources | Pending execution | Planned databases are listed; record which were actually accessible and searched, with dates. |
-| 8 | Search | Not completed | Candidate query pack exists; run and preserve the complete strategy for at least one database, preferably all accessible databases. |
-| 9 | Selection of sources | Partial — preliminary triage only | A 19-record source-level screening register and identity reconciliation log now exist. Database-export screening, full-text eligibility decisions, and reviewer reconciliation remain outstanding. |
-| 10 | Data charting process | Partial — worksheet defined | A detailed charting worksheet now exists; it has not yet been piloted across sources or populated as a complete extraction dataset. |
+| 7 | Information sources | Partial — public discovery only | Nine research-filtered public discovery queries executed on 2026-12-18; publisher/proceedings pages used for selected-record verification. Scopus, WoS, ScienceDirect and systematic IEEE/ACM database queries remain unexecuted. |
+| 8 | Search | Partial — supplementary discovery logged | Exact public discovery queries and displayed hit counts are preserved in academic-discovery-execution-2026-12-18.md. No reproducible bibliographic database export is available; formal database search strategies remain unexecuted. |
+| 9 | Selection of sources | Partial — source-level triage only | Existing records plus new candidates have preliminary decisions; no complete exported record set, full title/abstract screening, or full-text eligibility log exists. |
+| 10 | Data charting process | Partial — selected-source charting | Initial source charting and supplementary STFD/ontology/OCR charting exist; the full eligible set has not been retrieved and charted. |
 | 11 | Data items | Drafted | Extraction form defines the principal variables; confirm final form after pilot. |
 | 12* | Critical appraisal of individual sources | Not planned as formal appraisal | If a formal appraisal is introduced, justify the tool and explain how results inform synthesis; otherwise state not performed. |
 | 13 | Synthesis of results | Planned | Narrative mapping and descriptive summaries specified; execute only after charting. |
