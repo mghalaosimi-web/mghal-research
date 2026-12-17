@@ -76,6 +76,7 @@ The STFD IEEE Xplore record now has a retrieved full abstract and bibliographic 
 - [Preliminary critical appraisal matrix](analysis/critical-appraisal-matrix-preliminary-2026-12-18.md)
 - [AIForge-Doc release audit and new 2026 studies](analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md)
 - [WhatsApp screenshot forensics and Arabic OCR resources](analysis/source-note-whatsapp-and-arabic-ocr-resources-2026-12-18.md)
+- [Direct payment screenshot verification disclosure](analysis/source-note-payment-screenshot-verification-2026-12-18.md)
 - [Gemini final execution handoff prompt](handoff/gemini-final-execution-prompt-2026-12-18.md)
 - [Execution status and remaining blockers](analysis/execution-status-and-gemini-handoff-2026-12-18.md)
 
@@ -86,3 +87,6 @@ The Gemini handoff lists the remaining tasks that require institutional database
 
 
 Additional REC-037–REC-040 records cover a WhatsApp screenshot technical review, a 2026 Arabic OCR benchmark, and two Arabic OCR dataset artifacts. They are classified as contextual or resource evidence, not automatically as independent studies. See [WhatsApp and Arabic OCR resource notes](analysis/source-note-whatsapp-and-arabic-ocr-resources-2026-12-18.md).
+
+
+REC-041 adds a direct conceptual technical disclosure on verifying payment screenshots against payment-platform records. It is not an empirical detector study, but it supports the distinction between screenshot/image analysis and transaction-level verification.
