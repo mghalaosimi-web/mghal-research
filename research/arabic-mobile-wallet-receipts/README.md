@@ -30,11 +30,11 @@ Map and characterize the available evidence on methods that may help identify ma
 - `analysis/evidence-map-and-prisma-status-2026-12-18.md`: evidence map and transparent PRISMA-flow readiness assessment.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
 - `analysis/source-notes-*.md`: critical source notes and transferability limitations.
-- `references/references.bib`: 33 BibTeX entries; all keys currently unique.
+- `references/references.bib`: 34 BibTeX entries; all keys currently unique.
 - `output/`: generated documents; generated files are not committed automatically.
 
 ## Current status — 2026-12-18
-- 33 numbered references in the manuscript; 33 BibTeX entries with unique keys.
+- 34 numbered references in the manuscript; 33 BibTeX entries with unique keys.
 - Nine research-filtered public discovery queries were executed, returning 56 ranked interface-result items. These are not academic-database record counts and were not used as PRISMA identification counts.
 - Selected publisher, proceedings, official project, and dataset records were verified, including STFD (smartphone screenshot text forgery), ontology-based receipt fraud detection, Arabic OCR surveys, CORU/ReceiptSense, Find it again!, and WhatsApp PNG transfer research.
 - Supplementary source-level title/abstract decisions and source charting were added.
@@ -78,3 +78,6 @@ The STFD IEEE Xplore record now has a retrieved full abstract and bibliographic 
 - [Gemini final execution handoff prompt](handoff/gemini-final-execution-prompt-2026-12-18.md)
 
 The Gemini handoff lists the remaining tasks that require institutional database access, broader systematic searching, additional full-text retrieval, and final PRISMA reconciliation. It instructs the next researcher to inspect existing work first and not overwrite completed evidence or invent counts.
+
+
+**REC-036 — MLLM-Edit (NeurIPS 2026)** was added as close/component evidence. Its benchmark includes photographed receipts and screenshots from multiple operating systems and 18 MLLM editors, but does not identify Arabic or mobile-wallet subsets. See the supplementary charting and the critical appraisal matrix.
