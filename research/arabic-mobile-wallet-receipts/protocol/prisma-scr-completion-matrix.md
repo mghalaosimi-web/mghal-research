@@ -69,3 +69,6 @@ This increases the number of selected sources with substantive charting but does
 
 
 REC-036 (MLLM-Edit, NeurIPS 2026) has also received full-text charting. It is classified as close/component evidence because it includes photographed receipts and screenshots among its text-image sources, but the paper does not identify an Arabic or wallet-specific subset and does not evaluate messaging-app forwarding. This selected-source addition does not change final PRISMA counts.
+
+
+REC-037–REC-040 have been added to the contextual evidence/resource map. REC-037 is a WhatsApp screenshot workflow technical review without empirical validation and with publication metadata requiring verification. REC-038 is a non-peer-reviewed Arabic OCR benchmark that does not evaluate receipts or invoices. REC-039 and REC-040 are dataset artifacts, not independent studies. These records do not change PRISMA study counts; final eligibility remains pending.
