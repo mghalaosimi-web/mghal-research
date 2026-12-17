@@ -58,6 +58,8 @@ Read these files first; they contain completed work and should not be overwritte
 - `analysis/external-recovery-report-audit-2026-12-18.md`
 - `analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md`
 - `analysis/critical-appraisal-matrix-preliminary-2026-12-18.md`
+- `analysis/source-note-whatsapp-and-arabic-ocr-resources-2026-12-18.md`
+- `analysis/execution-status-and-gemini-handoff-2026-12-18.md`
 - `manuscript/main.md`
 - `references/references.bib`
 
