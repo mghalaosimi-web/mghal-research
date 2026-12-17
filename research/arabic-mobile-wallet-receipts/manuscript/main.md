@@ -517,6 +517,11 @@ The preliminary evidence map demonstrates that relevant components exist across 
 
 This synthesis remains provisional until the protocol's planned database searches, deduplication, eligibility screening, and data charting are completed. The sources discussed in this section are preliminary records and must not be counted as included studies or used to populate a PRISMA flow diagram before those steps are performed.
 
+
+The supplementary discovery pass also identified a technical disclosure that explicitly proposes comparing fields extracted from payment screenshots with payment-platform information [20]. Because the accessible record does not provide a reproducible experimental protocol or performance evaluation, it is retained as grey-literature context rather than empirical evidence. A separate 2026 article proposes layered WhatsApp screenshot triage using hashes, metadata, ELA, OCR, and interface consistency; however, only its abstract-level record was inspected and its venue/full-text quality remains pending verification. It is therefore not treated as a confirmed included study at this stage. These records reinforce the need to distinguish a proposed workflow from a validated method.
+
+[20] U. Seetharaman and S. Bulusu, “Payment Screenshot Verification for Fraud Prevention,” *Technical Disclosure Commons, Defensive Publications Series*, Oct. 25, 2024. [Online]. Available: https://www.tdcommons.org/dpubs_series/7477.
+
 ## References
 
 [1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
