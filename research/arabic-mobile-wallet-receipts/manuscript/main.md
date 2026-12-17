@@ -352,53 +352,167 @@ The supplementary search also identified a newer peer-reviewed Arabic OCR survey
 
 Taken together, these additions sharpen the evidence gap. Screenshot text-forgery localization, receipt-level semantic fraud analysis, and Arabic OCR research each exist, but the inspected records do not yet demonstrate a validated integrated system tested on Arabic mobile-wallet screenshots after controlled messaging-app transformations and checked against authoritative transaction records.
 
+### 5.7 Supplementary benchmark evidence recovered in December 2026
+
+The supplementary recovery package adds three recent benchmarks that materially sharpen the evidence map. DOCFORGE-BENCH evaluates 14 pretrained detectors across eight document datasets without domain adaptation and reports a calibration problem associated with the very small proportion of manipulated pixels in document images [24]. The authors report that TruFor reaches Pixel-F1 0.664 on T-SROIE, 0.689 on MixTamper, and 0.522 on FSTS-1.5k, but falls below 0.2 on the other five datasets; no method reaches their stated generalization criterion of Pixel-F1 at least 0.3 on six of eight datasets. ReceiptForgery's test split contains 35 forged and 183 authentic images, but pixel-level metrics are computed only on the 35 forged images using rasterized bounding-box annotations, and image-level AUROC is deferred. The calibration case study covers only 8 of 112 method-dataset pairs. These design details matter when interpreting its receipt-specific results: they support threshold-aware evaluation, not a claim of validated mobile-wallet screenshot detection.
+
+The FSTS study is a peer-reviewed NeurIPS 2025 Datasets and Benchmarks Track paper [25]. It models human editing traces and evaluates text-forgery localization across real-world document and screenshot datasets, including STFD smartphone screenshots and receipt-related data. This strengthens the evidence that realistic manipulation synthesis and domain adaptation can improve screenshot-forgery localization. It does not, however, demonstrate Arabic-script coverage or quantify robustness after WhatsApp or Telegram recompression.
+
+AIForge-Doc provides adjacent evidence on diffusion-model inpainting of numeric fields in financial documents and forms [26]. A critical release audit changes how its results must be interpreted. The original paper describes 4,061 forgery specifications, but the current official v1.0.2 release contains 3,970 paired forged/authentic images after v1.0.1 removed 91 records and corrected a serious train/test leakage in the original v1.0.0 authentic pool: 527 training forgeries had their untouched original in the test authentic folder. The dataset card explicitly warns that the paper's original TruFor AUC 0.751 and other baseline results were computed on v1.0.0 and are not directly comparable with the corrected release [30]. The current release also has a grayscale shortcut (57.5% balanced accuracy overall and 81.0% on SROIE), requiring grayscale and source-stratified ablations [30]. Its source corpora include Indonesian and English receipts and seven XFUND languages, but no Arabic wallet screenshots.
+
+The follow-up AIForge-Doc v2 study evaluates GPT-Image-2-generated document forgeries and reports zero-shot AUC values of 0.599 for TruFor and 0.585 for DocTamper; the GPT-Image-2 self-judge's reported 0.532 is a binary balanced-accuracy statistic, not a continuous-score ROC-AUC [29]. Its 3,066 examples comprise 2,648 receipts and 418 forms from Indonesian, English, and seven other non-Arabic languages. The zero-shot evaluation uses the full paired dataset across the supplied training and testing partitions, rather than only the held-out 613-example testing split; the split is supplied for future fine-tuning [29], [30]. The current v2.0.2 card documents cross-generation source-page overlap, six within-v2 duplicate-page test rows, and a grayscale shortcut, and provides a source-aware cross-generation split. There is also an unresolved one-spec discrepancy: the v1 paper's source counts sum to 4,061, while the v2 paper/card describe a 4,062-spec catalogue. These limitations should accompany any use of its results [29], [30].
+
+Three further 2026 studies extend the component evidence. EviForensics shows that a forensic VLM reasoner may follow a displayed score or misleading textual advice rather than inspect the image; its counterfactual tests therefore support evidence-grounding safeguards, but its benchmarks are not Arabic-wallet receipts [31]. The ACM MM 2026 SC-RF study reports zero-shot text-forgery localization across DocTamper, Tampered-IC13, and OSTF, with mean F1/IoU/AUC of 0.904/0.809/0.888; these are text/document benchmarks, not wallet-specific validation [32]. SEED, a third-place ACM MM 2026 challenge system, combines DINOv3/LoRA localization with structured forensic reporting and synthetic training examples; its authors also report overfitting and improved cross-domain behavior after reducing model capacity [33]. Neither paper establishes Arabic mobile-wallet or messaging-app robustness. MLLM-Edit, a NeurIPS 2026 benchmark, further broadens this component evidence: its text-image sources include photographed receipts and screenshots from multiple operating systems, and its 18 MLLM editors generate insertion, removal, and replacement edits. The project lists 44,286 evaluation-version images and 197,927 training-version images, but does not separately report Arabic, payment-receipt, or wallet-screenshot counts. Its results show traditional detectors degrade on MLLM-edited text images; the paper reports no error bars or significance tests [34]. The dataset is non-commercial and redistribution is prohibited.
+
+Taken together, these sources support a more precise gap statement: relevant work now exists on smartphone screenshot text forgery, receipt forgery, Arabic-English receipt understanding, and AI-generated document tampering, but the supplied evidence does not establish a validated benchmark combining Arabic mobile-wallet screenshots, realistic wallet-specific edits, and post-sharing transformations through messaging applications. This is a gap in the intersection of these dimensions, not a claim that each component has never been studied.
+
+
+A full-text check of the CVF Open Access paper introducing DocTamper confirms that its 170,000-image dataset comprises English and Chinese documents and includes copy-move, splicing, and generation manipulations. The paper combines visual and DCT-frequency features and proposes curriculum learning for compression robustness [27]. It is relevant to document text-forgery methods and compression-aware evaluation, but it does not provide Arabic mobile-wallet screenshot validation. Full-text charting of TruFor confirms that it explicitly evaluates robustness after Facebook and WhatsApp uploads on three general image-forgery datasets. Its fixed-threshold pixel F1 on WhatsApp is 0.713 for CASIAv1, 0.465 for DSO-1, and 0.461 for CocoGlide; these are not wallet-receipt or Arabic-script results. The model combines RGB and Noiseprint++ features and produces anomaly, confidence, and image-integrity outputs. The authors note that it cannot detect fully generated images and requires pixel-level supervision in separate training phases [28].
+
+
+### 5.8 Full-text evidence from scanned-document forensics, multilingual AI counterfeits, and financial receipt restoration
+
+Three newly retrieved CVF papers add distinct, non-interchangeable evidence roles. Gardella et al. evaluate inserted-character detection in scanned documents using scanner-noise and chromatic-artifact cues. Their SUPATLANTIQUE retouching experiment contains 34 scanned documents and 6,229 words from 11 flatbed scanners. The chromatic method reports word-level F1 0.6286, while the noise method reports 0.3485; both are evaluated on a small, imbalanced scanned-document subset, not on native screenshots or Arabic wallet interfaces [39]. This evidence supports the need for document-specific forensic methods, while its scanner-dependent traces should not be assumed to persist in digitally rendered screenshots.
+
+Qu et al. introduce DanceText and DS-Net for AI-counterfeited text-image detection. The paper reports 144,657 authentic images, 793,731 counterfeit images, 1,160,762 counterfeit text instances, 108 image categories, six languages including Arabic, and eight test subsets. It also reports 12,000 manually created counterfeits produced using four commercial applications [40]. The paper shows performance degradation under cross-generator and cross-language testing, particularly for localization, and reports the greatest difficulty on examples created with real-world applications. A paper receipt appears as a generation example, but the inspected paper does not quantify a receipt-only or mobile-wallet subset, nor does it report Arabic-wallet performance. The paper also contains an internal count discrepancy: one passage says 48 generators, whereas its table/highlights report 49; the construction text enumerates 45 text-image generators plus four commercial applications [40]. DanceText is therefore close multilingual evidence, not direct validation for Arabic mobile-wallet receipts.
+
+The NTIRE FR³ challenge paper studies restoration and financial reasoning on degraded receipts rather than forgery detection. Its dataset includes 200 validation groups and 1,000 degraded test receipt images; the receipt contents were manually designed, printed, photographed with smartphones, and then subjected to controlled degradations [41]. The task evaluates restoration quality and calculation-oriented question answering. It is useful for receipt-image quality and preservation of numerical information, but it supplies no manipulated-versus-authentic labels and does not establish transaction truth [41].
+
+The full ICCV 2025 ADCD-Net paper and supplement were also inspected. ADCD-Net adaptively combines RGB and DCT forensic traces, uses hierarchical content disentanglement, and estimates pristine background features. It is trained on DocTamper and evaluated on cross-domain document test sets, with additional crop, shift, resize, compression, blur, and noise experiments. The authors report a 20.79% average gain over compared methods across five distortion types and a 1.2% false-alarm rate on a separate set of 1,000 pristine documents [42]. These are document-forgery localization results; no Arabic wallet or messaging-app evaluation is reported.
+
+Two additional ACL Anthology papers, Ketaba-OCR and Mubsir OCR, were read in full. Both concern historical Arabic handwriting recognition on the NAKBA manuscript corpus, not receipts or financial documents. They are excluded from the core evidence set; their manuscript CER/WER figures are not treated as receipt-OCR performance. Their metadata and exclusion rationale are retained in the supplementary source audit.
+
+### 5.9 Additional source-specific interpretive cautions
+
+The full NeurIPS 2025 FSTS paper and appendix were also charted. FSTS models editing-operation distributions from 16,750 human-performed tampering instances collected from 67 participants. Under its synthetic-to-real protocol, TruFor trained on FSTS-T achieved mean pixel F1 0.477 and AUC 0.912 across five real-world test datasets, compared with 0.198 and 0.785 when trained on DocT-T; on STFD, the corresponding TruFor values were F1 0.190/AUC 0.865 versus 0.091/0.787. These are author-reported cross-domain results, not independent replications, and STFD is not shown to be an Arabic or Yemen-specific wallet dataset [25]. FSTS's authors also identify finite scenario coverage and the resource cost of collecting editing histories as limitations [25].
+
+
+**Bibliographic verification note:** The current arXiv metadata author list for DOCFORGE-BENCH differs from the author block and author-contact table in the retrieved PDF (notably “Peter Wei”/“Yiyi Zhang” versus “En Wei”/“Yiran Tao”). This discrepancy is recorded in the source audit and must be reconciled before final bibliography freeze [24].
+
+
+**AIForge dataset-version caution:** The v1.0.2 and v2.0.2 dataset cards are release artifacts, not independent studies. They document corrected splits, data leakage, colour confounds, source overlap, and licensing details that materially constrain the interpretation of the associated preprint results [30].
+
+**MLLM-Edit transferability caution:** The NeurIPS 2026 MLLM-Edit benchmark includes receipts and screenshots among 20 text-image sources, but the inspected paper/repository do not enumerate Arabic, payment-receipt, or wallet-specific subsets. It should be treated as close/component evidence, not as direct validation for Arabic mobile-wallet screenshots [34].
+
+A 2026 JASTE-hosted technical review proposes a layered WhatsApp screenshot workflow combining preservation, metadata, ELA, clone/noise analysis, OCR, interface consistency, and corroboration; it explicitly warns that ELA is sensitive to recompression. However, the full text contains no original dataset or measured performance, and its PDF has unfilled ISSN/editorial-date fields, although the journal self-reports double-blind peer review and is listed in Garuda, the article's individual review dates remain placeholders [35]. A separate 2026 Arabic OCR benchmark reports results on UAE legal pages and real scans/photos, but explicitly excludes receipts, invoices, and forms; its common real-page comparison covers 44 pages rather than the full 96-page real subset [36]. Two additional Arabic OCR resources are synthetic: the Egyptian Receipts OCR viewer displays 8.5k rows while its narrative claims about 50k images, and the Alhazen-OCR card reports 52,726 training and 1,000 evaluation rows, largely synthetic documents/invoices and handwriting. Neither supplies forgery masks or wallet screenshots [37], [38]. A directly relevant 2024 defensive publication proposes a two-layer verification design: extract transaction ID, timestamp, payer/payee, and amount from a payment screenshot, then compare them with the authoritative payment-platform record (using UPI as an example). It also describes recipient-initiated, consent-based verification and integration with messaging/payment apps [20]. This is a conceptual disclosure rather than a validated detector: it reports no dataset, implementation, experiments, or measured performance, and it does not test Arabic wallets or messaging-app recompression.
+
 ## 6. Discussion
 
 The discussion must be written after the results are established. It should interpret the evidence map without exceeding what the included sources support. In particular, it should distinguish generic image-forensics performance from evidence obtained on wallet-receipt screenshots, and distinguish Arabic OCR accuracy from accurate extraction and interpretation of transaction fields.
 
 The discussion should examine whether studies use realistic screenshot acquisition and forwarding conditions, whether manipulation examples reflect plausible threats, whether datasets are representative, and whether evaluation designs prevent leakage. It should also consider how legitimate variation in wallet interfaces, languages, currencies, and application versions affects false-positive risk.
 
-### 6.1 Additional discussion themes for the completed evidence map
+#### 6.1.1 Cross-domain evidence synthesis and transferability
 
-#### 6.2 The gap between component performance and system validity
+#### 6.1.1 The evidence is distributed across complementary datasets
+
+The available resources should not be treated as interchangeable benchmarks. CORU/ReceiptSense provides a substantial Arabic-English retail-receipt understanding resource, with annotations designed for OCR, line-level recognition, and structured extraction [10]. Its contribution is linguistic and structural: it can support investigation of Arabic receipt text, field association, and post-OCR parsing. It does not, on the cited record, provide manipulated-versus-authentic labels for wallet screenshots. It therefore cannot establish forensic detection performance.
+
+AraReceipt, described in the GAIDA preprint, is a smaller Arabic retail-receipt annotation resource with 100 images and 25 key-information classes [14]. Its value lies in human-reviewed field annotation and the discussion of human-in-the-loop data preparation. The reported single-annotator workflow is a limitation: without independent annotation or agreement statistics, label reliability cannot be quantified from the reported process. The dataset is also not a wallet screenshot forgery benchmark. It should be used as component evidence, not direct evidence for the target task.
+
+Find it again! is closer to document forgery because it explicitly labels altered receipt images and annotates modified regions and entities. The project describes 988 SROIE-derived scanned receipts, including 163 with realistic fraudulent modifications [16]. This is valuable for receipt-level manipulation detection and localization, but its source material is scanned retail receipts. Its results cannot be assumed to transfer to native mobile screenshots, Arabic interfaces, or wallet-specific transaction semantics. The distinction between a scanned paper receipt and a digitally rendered application screen is not cosmetic: acquisition artifacts, text rasterization, compression history, layout regularity, and provenance differ.
+
+The ICPR 2018 Fraud Document Contest receipt subset used in forged-text research provides another component: localized alterations to receipt text, including short numerical price strings [17]. It highlights the need to evaluate text-region manipulation rather than relying only on whole-image classification. Yet a character-level or cropped-region task does not automatically represent an entire wallet interface, and it does not test Arabic script or authoritative transaction status.
+
+FORENSIQ describes a multimodal financial-document architecture combining visual signals, OCR consensus, arithmetic validation, and contextual vendor information [19]. This is a useful architectural precedent for evidence fusion. However, the reported evaluation includes synthetically generated counterfeit invoices because real forged corporate invoices were unavailable in the study's stated setting. Invoice arithmetic and vendor registries also differ from person-to-person wallet transfers, where recipient identity, transaction state, reference identifiers, reversals, and provider-side records may matter more than line-item totals. Its reported metrics must remain attributed to that benchmark and must not be presented as expected performance on wallet screenshots.
+
+#### 6.1.2 Why cross-domain transfer is a central validity threat
+
+A model trained on scanned receipts may learn paper texture, scanner noise, print characteristics, or layout conventions that are absent from a native screenshot. A model trained on social-media photographs may learn camera and scene statistics that do not exist in a digitally rendered interface. A model trained on synthetic invoice manipulations may learn the generator's editing signatures rather than the diversity of real-world edits. These are forms of domain shift and dataset-construction bias.
+
+For this reason, any future empirical study should report results separately by acquisition pathway: native screenshot, screenshot exported or saved by the wallet application, image forwarded through a messaging application, screenshot photographed from another display, and scanned paper receipt. These categories should not be pooled without an explicit rationale. The same applies to manipulation type, image format, resolution, language/script, and platform transformation.
+
+Dataset splits should be made at the source-document or transaction-template level where possible, not merely by randomly splitting near-duplicate images. Otherwise, the same interface template, merchant layout, or original image may leak across training and test partitions. A credible evaluation should include a held-out wallet/provider or interface family and a held-out transformation pathway. If such external validation is unavailable, the limitation should be explicit.
+
+#### 6.1.3 A layered evaluation model
+
+The evidence supports separating four evaluation targets:
+
+1. **Visual integrity:** whether image-level or region-level evidence is consistent with manipulation. Appropriate outputs include image-level classification and pixel/region localization, each evaluated with its own metrics.
+2. **Textual fidelity:** whether extracted Arabic and mixed-script fields are recognized correctly. OCR should be evaluated using character- or word-level error measures and field-level exact-match rates, with separate reporting for Arabic-Indic digits, Western digits, mixed-direction strings, and low-resolution text.
+3. **Semantic and structural consistency:** whether labels and values form a plausible record under a documented provider-specific schema. This layer must account for legitimate variations, localization, pending/failed/reversed states, and software-version differences. A consistency score is not proof of authenticity.
+4. **Transaction truth:** whether the claimed transfer exists and has the stated status in an authoritative provider record or authorized payment-system source. This cannot be inferred from pixels alone.
+
+The layers should be evaluated independently before any fusion score is proposed. Otherwise, a system may conceal a weak OCR component behind a strong visual classifier, or appear to verify payment when it only checks internal consistency. A deployment interface should communicate uncertainty and the evidence layer actually assessed rather than output an unqualified “real payment” verdict.
+
+#### 6.1.4 Messaging transformations require controlled, versioned experiments
+
+A messaging application should be treated as a transformation pipeline whose behavior may vary with platform version, device, file type, image dimensions, upload method, and user settings. A study that observes a change in one PNG-transfer pathway cannot support a universal claim about all WhatsApp transfers, much less Telegram, Signal, or future versions [7]. Compression artifacts can be relevant to forensic analysis, but recompression is also a routine benign operation. It is neither necessary nor sufficient evidence of fraud [8], [9].
+
+A reproducible experiment should preserve the original file, compute cryptographic hashes before and after each transfer, record the application and operating-system versions, record whether the image was sent as a photo or file/document, and retain the received derivative without additional editing. Each transformation should be repeated across devices and settings. The analysis should measure both image-quality change and detector performance, because a transformation may degrade human readability without affecting a detector, or preserve visual appearance while disrupting forensic traces.
+
+#### 6.1.5 Minimum reporting requirements for a future wallet-specific benchmark
+
+A benchmark intended to close the identified domain gap should document:
+
+- lawful collection, consent, privacy controls, and removal of personal or financial identifiers;
+- wallet/provider and interface version, with a policy for software updates;
+- acquisition pathway and full transformation history;
+- authentic, manipulated, and benignly edited examples, with clear operational definitions;
+- manipulation-region and affected-field annotations, with independent review and agreement reporting;
+- realistic class balance and a transparent account of any synthetic examples;
+- source-level split controls and external validation;
+- image-level, region-level, OCR, and field-level metrics, with confidence intervals where appropriate;
+- robustness tests across compression, resizing, cropping, screenshot export, and messaging transfer;
+- an explicit separation between image manipulation detection and provider-side transaction verification.
+
+A dataset should not be described as representative of real fraud merely because its images look realistic. The provenance of authentic examples, the method used to construct manipulated examples, and the validation of ground-truth labels are all material to the strength of the resulting evidence.
+
+#### 6.1.6 Implications for the present review
+
+The preliminary evidence map demonstrates that relevant components exist across Arabic receipt understanding, receipt forgery detection, forged-text localization, general image forensics, and compression analysis. It does not yet establish a complete, validated solution for Arabic mobile-wallet screenshots. The strongest receipt-specific forgery resource identified in the discovery stage is still a scanned retail-receipt dataset [16], while Arabic resources identified to date primarily address OCR or annotation rather than manipulation labels [10], [14], [18]. The most defensible conclusion at this stage is therefore a structured transferability gap, not a claim that no relevant research exists.
+
+This synthesis remains provisional until the protocol's planned database searches, deduplication, eligibility screening, and data charting are completed. The sources discussed in this section are preliminary records and must not be counted as included studies or used to populate a PRISMA flow diagram before those steps are performed.
+
+
+The supplementary discovery pass also identified a technical disclosure that explicitly proposes comparing fields extracted from payment screenshots with payment-platform information [20]. Because the accessible record does not provide a reproducible experimental protocol or performance evaluation, it is retained as grey-literature context rather than empirical evidence. A separate 2026 article proposes layered WhatsApp screenshot triage using hashes, metadata, ELA, OCR, and interface consistency; however, only its abstract-level record was inspected and its venue/full-text quality remains pending verification. It is therefore not treated as a confirmed included study at this stage. These records reinforce the need to distinguish a proposed workflow from a validated method.
+
+
+
+
+
+### 6.2 Additional discussion themes for the completed evidence map
+
+#### 6.2.1 The gap between component performance and system validity
 
 A recurring risk in applied AI research is to infer end-to-end reliability from strong component-level metrics. High OCR accuracy does not establish that a receipt is genuine. High image-manipulation classification accuracy on a benchmark does not establish performance on wallet screenshots. Good image similarity after transfer does not establish preservation of all semantically important fields. The target problem requires evaluation at multiple levels and against distinct ground truths.
 
 The completed review should therefore report component performance separately and identify whether any study evaluates a complete workflow. Where no direct study is found, the gap should be stated as an absence in the searched evidence base, with the search scope and limitations clearly described—not as proof that no such work exists anywhere.
 
-#### 6.3 Benign transformations and fairness to legitimate users
+#### 6.2.2 Benign transformations and fairness to legitimate users
 
 Legitimate images may be resized, compressed, cropped for convenience, or forwarded multiple times. A detector that treats every such transformation as suspicious could produce unacceptable false positives. Evaluation datasets should include benign transformations alongside manipulations and should cover multiple devices, interface versions, image formats, and sharing pathways.
 
 The operational threshold should reflect the cost of errors. A system used for triage may appropriately flag an image for manual review, whereas a system that labels a person dishonest or rejects a payment claim requires a much stronger evidentiary basis. The review should distinguish decision-support tools from automated adjudication.
 
-#### 6.4 Interface diversity and temporal drift
+#### 6.2.3 Interface diversity and temporal drift
 
 Wallet applications change their visual design, field labels, typography, localization, and transaction-state wording. A model may learn a particular template rather than general indicators of manipulation. It may then fail when a provider updates its interface or introduces a new receipt format. Dataset documentation should include provider, application version, locale, operating system, capture method, and collection period where disclosure is safe and lawful.
 
 Temporal evaluation is especially important. Training and test sets should not simply contain random images from the same small collection. Where possible, later interface versions or separately collected transactions should be held out to assess drift.
 
-#### 6.5 Multilingual and mixed-direction content
+#### 6.2.4 Multilingual and mixed-direction content
 
 Arabic receipts may contain Arabic labels, English brand names, Western digits, Arabic-Indic digits, Latin transaction identifiers, and currency symbols. Directionality errors can reorder visual strings or misassociate labels and values. Evaluation should include both recognition and field-level interpretation, with original strings preserved for audit. A normalization pipeline should be documented and reversible where possible.
 
-#### 6.6 Evidence handling and reporting
+#### 6.2.5 Evidence handling and reporting
 
 An image analysis report should avoid categorical claims unsupported by the method. It should distinguish observations (“the file contains evidence consistent with recompression”) from interpretations (“the image may have undergone additional processing”) and conclusions (“the available evidence is insufficient to determine whether the transaction occurred”). It should record file hashes, analysis copies, software versions, processing steps, and limitations.
 
 Where the original file is unavailable and only a screenshot forwarded through a messaging service remains, the report should state that limitation. The inability to recover metadata or identify a compression history should not be converted into a presumption of fraud.
 
-#### 6.7 Implications for dataset construction
+#### 6.2.6 Implications for dataset construction
 
 A future dataset should be designed around ethical and technical validity. Synthetic receipts can provide controlled variation without exposing real financial identifiers, but synthetic data may not reproduce all characteristics of real applications. Consented real-world examples may improve realism but require strict minimization, de-identification, access controls, and institutional review where applicable.
 
 The dataset should preserve a record of the source artifact, each transformation, and the corresponding ground-truth labels. Each derivative should be linked to its parent artifact so that train/test leakage can be prevented. Manipulation labels should identify the affected field or region and the operation class, while benign transformation labels should capture ordinary sharing and editing operations.
 
-#### 6.8 Implications for system design
+#### 6.2.7 Implications for system design
 
 A future system should be designed as an evidence-assessment aid rather than an autonomous fraud judge. It should produce separate findings for file properties, forensic indicators, OCR output, structural checks, and external verification status. Uncertainty and missing evidence should be visible. If the image is too degraded or the methods disagree, the system should abstain rather than force a binary answer.
 
 The strongest verification path remains an authorized transaction lookup through the wallet provider or payment infrastructure. Image analysis can help identify inconsistencies or prioritize review, but it cannot substitute for the authoritative transaction record.
+
 
 ## 7. Implications for future research
 
@@ -466,91 +580,8 @@ To be completed if applicable.
 The author must disclose tool assistance in accordance with the target journal's current policy and remain responsible for verification, originality, interpretation, and final content.
 
 
-## 6. Cross-domain evidence synthesis and transferability
-
-### 6.1 The evidence is distributed across complementary datasets
-
-The available resources should not be treated as interchangeable benchmarks. CORU/ReceiptSense provides a substantial Arabic-English retail-receipt understanding resource, with annotations designed for OCR, line-level recognition, and structured extraction [10]. Its contribution is linguistic and structural: it can support investigation of Arabic receipt text, field association, and post-OCR parsing. It does not, on the cited record, provide manipulated-versus-authentic labels for wallet screenshots. It therefore cannot establish forensic detection performance.
-
-AraReceipt, described in the GAIDA preprint, is a smaller Arabic retail-receipt annotation resource with 100 images and 25 key-information classes [14]. Its value lies in human-reviewed field annotation and the discussion of human-in-the-loop data preparation. The reported single-annotator workflow is a limitation: without independent annotation or agreement statistics, label reliability cannot be quantified from the reported process. The dataset is also not a wallet screenshot forgery benchmark. It should be used as component evidence, not direct evidence for the target task.
-
-Find it again! is closer to document forgery because it explicitly labels altered receipt images and annotates modified regions and entities. The project describes 988 SROIE-derived scanned receipts, including 163 with realistic fraudulent modifications [16]. This is valuable for receipt-level manipulation detection and localization, but its source material is scanned retail receipts. Its results cannot be assumed to transfer to native mobile screenshots, Arabic interfaces, or wallet-specific transaction semantics. The distinction between a scanned paper receipt and a digitally rendered application screen is not cosmetic: acquisition artifacts, text rasterization, compression history, layout regularity, and provenance differ.
-
-The ICPR 2018 Fraud Document Contest receipt subset used in forged-text research provides another component: localized alterations to receipt text, including short numerical price strings [17]. It highlights the need to evaluate text-region manipulation rather than relying only on whole-image classification. Yet a character-level or cropped-region task does not automatically represent an entire wallet interface, and it does not test Arabic script or authoritative transaction status.
-
-FORENSIQ describes a multimodal financial-document architecture combining visual signals, OCR consensus, arithmetic validation, and contextual vendor information [19]. This is a useful architectural precedent for evidence fusion. However, the reported evaluation includes synthetically generated counterfeit invoices because real forged corporate invoices were unavailable in the study's stated setting. Invoice arithmetic and vendor registries also differ from person-to-person wallet transfers, where recipient identity, transaction state, reference identifiers, reversals, and provider-side records may matter more than line-item totals. Its reported metrics must remain attributed to that benchmark and must not be presented as expected performance on wallet screenshots.
-
-### 6.2 Why cross-domain transfer is a central validity threat
-
-A model trained on scanned receipts may learn paper texture, scanner noise, print characteristics, or layout conventions that are absent from a native screenshot. A model trained on social-media photographs may learn camera and scene statistics that do not exist in a digitally rendered interface. A model trained on synthetic invoice manipulations may learn the generator's editing signatures rather than the diversity of real-world edits. These are forms of domain shift and dataset-construction bias.
-
-For this reason, any future empirical study should report results separately by acquisition pathway: native screenshot, screenshot exported or saved by the wallet application, image forwarded through a messaging application, screenshot photographed from another display, and scanned paper receipt. These categories should not be pooled without an explicit rationale. The same applies to manipulation type, image format, resolution, language/script, and platform transformation.
-
-Dataset splits should be made at the source-document or transaction-template level where possible, not merely by randomly splitting near-duplicate images. Otherwise, the same interface template, merchant layout, or original image may leak across training and test partitions. A credible evaluation should include a held-out wallet/provider or interface family and a held-out transformation pathway. If such external validation is unavailable, the limitation should be explicit.
-
-### 6.3 A layered evaluation model
-
-The evidence supports separating four evaluation targets:
-
-1. **Visual integrity:** whether image-level or region-level evidence is consistent with manipulation. Appropriate outputs include image-level classification and pixel/region localization, each evaluated with its own metrics.
-2. **Textual fidelity:** whether extracted Arabic and mixed-script fields are recognized correctly. OCR should be evaluated using character- or word-level error measures and field-level exact-match rates, with separate reporting for Arabic-Indic digits, Western digits, mixed-direction strings, and low-resolution text.
-3. **Semantic and structural consistency:** whether labels and values form a plausible record under a documented provider-specific schema. This layer must account for legitimate variations, localization, pending/failed/reversed states, and software-version differences. A consistency score is not proof of authenticity.
-4. **Transaction truth:** whether the claimed transfer exists and has the stated status in an authoritative provider record or authorized payment-system source. This cannot be inferred from pixels alone.
-
-The layers should be evaluated independently before any fusion score is proposed. Otherwise, a system may conceal a weak OCR component behind a strong visual classifier, or appear to verify payment when it only checks internal consistency. A deployment interface should communicate uncertainty and the evidence layer actually assessed rather than output an unqualified “real payment” verdict.
-
-### 6.4 Messaging transformations require controlled, versioned experiments
-
-A messaging application should be treated as a transformation pipeline whose behavior may vary with platform version, device, file type, image dimensions, upload method, and user settings. A study that observes a change in one PNG-transfer pathway cannot support a universal claim about all WhatsApp transfers, much less Telegram, Signal, or future versions [7]. Compression artifacts can be relevant to forensic analysis, but recompression is also a routine benign operation. It is neither necessary nor sufficient evidence of fraud [8], [9].
-
-A reproducible experiment should preserve the original file, compute cryptographic hashes before and after each transfer, record the application and operating-system versions, record whether the image was sent as a photo or file/document, and retain the received derivative without additional editing. Each transformation should be repeated across devices and settings. The analysis should measure both image-quality change and detector performance, because a transformation may degrade human readability without affecting a detector, or preserve visual appearance while disrupting forensic traces.
-
-### 6.5 Minimum reporting requirements for a future wallet-specific benchmark
-
-A benchmark intended to close the identified domain gap should document:
-
-- lawful collection, consent, privacy controls, and removal of personal or financial identifiers;
-- wallet/provider and interface version, with a policy for software updates;
-- acquisition pathway and full transformation history;
-- authentic, manipulated, and benignly edited examples, with clear operational definitions;
-- manipulation-region and affected-field annotations, with independent review and agreement reporting;
-- realistic class balance and a transparent account of any synthetic examples;
-- source-level split controls and external validation;
-- image-level, region-level, OCR, and field-level metrics, with confidence intervals where appropriate;
-- robustness tests across compression, resizing, cropping, screenshot export, and messaging transfer;
-- an explicit separation between image manipulation detection and provider-side transaction verification.
-
-A dataset should not be described as representative of real fraud merely because its images look realistic. The provenance of authentic examples, the method used to construct manipulated examples, and the validation of ground-truth labels are all material to the strength of the resulting evidence.
-
-### 6.6 Implications for the present review
-
-The preliminary evidence map demonstrates that relevant components exist across Arabic receipt understanding, receipt forgery detection, forged-text localization, general image forensics, and compression analysis. It does not yet establish a complete, validated solution for Arabic mobile-wallet screenshots. The strongest receipt-specific forgery resource identified in the discovery stage is still a scanned retail-receipt dataset [16], while Arabic resources identified to date primarily address OCR or annotation rather than manipulation labels [10], [14], [18]. The most defensible conclusion at this stage is therefore a structured transferability gap, not a claim that no relevant research exists.
-
-This synthesis remains provisional until the protocol's planned database searches, deduplication, eligibility screening, and data charting are completed. The sources discussed in this section are preliminary records and must not be counted as included studies or used to populate a PRISMA flow diagram before those steps are performed.
-
-
-The supplementary discovery pass also identified a technical disclosure that explicitly proposes comparing fields extracted from payment screenshots with payment-platform information [20]. Because the accessible record does not provide a reproducible experimental protocol or performance evaluation, it is retained as grey-literature context rather than empirical evidence. A separate 2026 article proposes layered WhatsApp screenshot triage using hashes, metadata, ELA, OCR, and interface consistency; however, only its abstract-level record was inspected and its venue/full-text quality remains pending verification. It is therefore not treated as a confirmed included study at this stage. These records reinforce the need to distinguish a proposed workflow from a validated method.
-
-
-
-### 5.7 Supplementary benchmark evidence recovered in December 2026
-
-The supplementary recovery package adds three recent benchmarks that materially sharpen the evidence map. DOCFORGE-BENCH evaluates 14 pretrained detectors across eight document datasets without domain adaptation and reports a calibration problem associated with the very small proportion of manipulated pixels in document images [24]. The authors report that TruFor reaches Pixel-F1 0.664 on T-SROIE, 0.689 on MixTamper, and 0.522 on FSTS-1.5k, but falls below 0.2 on the other five datasets; no method reaches their stated generalization criterion of Pixel-F1 at least 0.3 on six of eight datasets. ReceiptForgery's test split contains 35 forged and 183 authentic images, but pixel-level metrics are computed only on the 35 forged images using rasterized bounding-box annotations, and image-level AUROC is deferred. The calibration case study covers only 8 of 112 method-dataset pairs. These design details matter when interpreting its receipt-specific results: they support threshold-aware evaluation, not a claim of validated mobile-wallet screenshot detection.
-
-The FSTS study is a peer-reviewed NeurIPS 2025 Datasets and Benchmarks Track paper [25]. It models human editing traces and evaluates text-forgery localization across real-world document and screenshot datasets, including STFD smartphone screenshots and receipt-related data. This strengthens the evidence that realistic manipulation synthesis and domain adaptation can improve screenshot-forgery localization. It does not, however, demonstrate Arabic-script coverage or quantify robustness after WhatsApp or Telegram recompression.
-
-AIForge-Doc provides adjacent evidence on diffusion-model inpainting of numeric fields in financial documents and forms [26]. A critical release audit changes how its results must be interpreted. The original paper describes 4,061 forgery specifications, but the current official v1.0.2 release contains 3,970 paired forged/authentic images after v1.0.1 removed 91 records and corrected a serious train/test leakage in the original v1.0.0 authentic pool: 527 training forgeries had their untouched original in the test authentic folder. The dataset card explicitly warns that the paper's original TruFor AUC 0.751 and other baseline results were computed on v1.0.0 and are not directly comparable with the corrected release [30]. The current release also has a grayscale shortcut (57.5% balanced accuracy overall and 81.0% on SROIE), requiring grayscale and source-stratified ablations [30]. Its source corpora include Indonesian and English receipts and seven XFUND languages, but no Arabic wallet screenshots.
-
-The follow-up AIForge-Doc v2 study evaluates GPT-Image-2-generated document forgeries and reports zero-shot AUC values of 0.599 for TruFor and 0.585 for DocTamper; the GPT-Image-2 self-judge's reported 0.532 is a binary balanced-accuracy statistic, not a continuous-score ROC-AUC [29]. Its 3,066 examples comprise 2,648 receipts and 418 forms from Indonesian, English, and seven other non-Arabic languages. The zero-shot evaluation uses the full paired dataset across the supplied training and testing partitions, rather than only the held-out 613-example testing split; the split is supplied for future fine-tuning [29], [30]. The current v2.0.2 card documents cross-generation source-page overlap, six within-v2 duplicate-page test rows, and a grayscale shortcut, and provides a source-aware cross-generation split. There is also an unresolved one-spec discrepancy: the v1 paper's source counts sum to 4,061, while the v2 paper/card describe a 4,062-spec catalogue. These limitations should accompany any use of its results [29], [30].
-
-Three further 2026 studies extend the component evidence. EviForensics shows that a forensic VLM reasoner may follow a displayed score or misleading textual advice rather than inspect the image; its counterfactual tests therefore support evidence-grounding safeguards, but its benchmarks are not Arabic-wallet receipts [31]. The ACM MM 2026 SC-RF study reports zero-shot text-forgery localization across DocTamper, Tampered-IC13, and OSTF, with mean F1/IoU/AUC of 0.904/0.809/0.888; these are text/document benchmarks, not wallet-specific validation [32]. SEED, a third-place ACM MM 2026 challenge system, combines DINOv3/LoRA localization with structured forensic reporting and synthetic training examples; its authors also report overfitting and improved cross-domain behavior after reducing model capacity [33]. Neither paper establishes Arabic mobile-wallet or messaging-app robustness. MLLM-Edit, a NeurIPS 2026 benchmark, further broadens this component evidence: its text-image sources include photographed receipts and screenshots from multiple operating systems, and its 18 MLLM editors generate insertion, removal, and replacement edits. The project lists 44,286 evaluation-version images and 197,927 training-version images, but does not separately report Arabic, payment-receipt, or wallet-screenshot counts. Its results show traditional detectors degrade on MLLM-edited text images; the paper reports no error bars or significance tests [34]. The dataset is non-commercial and redistribution is prohibited.
-
-Taken together, these sources support a more precise gap statement: relevant work now exists on smartphone screenshot text forgery, receipt forgery, Arabic-English receipt understanding, and AI-generated document tampering, but the supplied evidence does not establish a validated benchmark combining Arabic mobile-wallet screenshots, realistic wallet-specific edits, and post-sharing transformations through messaging applications. This is a gap in the intersection of these dimensions, not a claim that each component has never been studied.
-
-
-A full-text check of the CVF Open Access paper introducing DocTamper confirms that its 170,000-image dataset comprises English and Chinese documents and includes copy-move, splicing, and generation manipulations. The paper combines visual and DCT-frequency features and proposes curriculum learning for compression robustness [27]. It is relevant to document text-forgery methods and compression-aware evaluation, but it does not provide Arabic mobile-wallet screenshot validation. Full-text charting of TruFor confirms that it explicitly evaluates robustness after Facebook and WhatsApp uploads on three general image-forgery datasets. Its fixed-threshold pixel F1 on WhatsApp is 0.713 for CASIAv1, 0.465 for DSO-1, and 0.461 for CocoGlide; these are not wallet-receipt or Arabic-script results. The model combines RGB and Noiseprint++ features and produces anomaly, confidence, and image-integrity outputs. The authors note that it cannot detect fully generated images and requires pixel-level supervision in separate training phases [28].
-
 ## References
+
 
 [1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
 
@@ -598,9 +629,6 @@ A full-text check of the CVF Open Access paper introducing DocTamper confirms th
 
 [23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, 2026, doi: 10.1145/3768150.
 
-**Reference verification note:** Bibliographic metadata for references [1]–[19] was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. Reference [20] is a grey-literature technical disclosure and is not a peer-reviewed empirical study. References [21] and [22] are peer-reviewed conference papers; reference [23] is an ACM Computing Surveys article. References [24], [26], [29], and [31] are arXiv preprints; reference [25] is a peer-reviewed NeurIPS 2025 paper; references [27] and [28] are peer-reviewed CVPR 2023 papers; references [32] and [33] are peer-reviewed ACM MM 2026 papers; reference [30] comprises official dataset-release cards, not independent studies; reference [35] is a contextual technical review with venue/peer-review verification pending; reference [36] is a non-peer-reviewed technical OCR benchmark; references [37] and [38] are dataset cards, not independent studies. The original full text of reference [21] remains incompletely retrieved; references [22]–[23] still require final full-text/quality reconciliation. Full screening, database exports, and final eligibility reconciliation remain pending. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
-
-
 [24] Z. Zhao, W. Xia, E. Wei, Y. Zhang, J. Mo, T. Zhang, Y. Dai, Z. Chen, Y. Tao, and S. Ren, “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis,” *arXiv preprint* arXiv:2603.01433, 2026. [Online]. Available: https://arxiv.org/abs/2603.01433.
 
 [25] Z. Yu, H. Xie, J. Zhang, J. Ni, W. Su, and J. Huang, “Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis,” in *Advances in Neural Information Processing Systems 38, Datasets and Benchmarks Track*, 2025, doi: 10.52202/085713-5085.
@@ -632,16 +660,12 @@ A full-text check of the CVF Open Access paper introducing DocTamper confirms th
 
 [38] context212, “Alhazen-OCR Data,” Hugging Face dataset card, 2026. [Online]. Available: https://huggingface.co/datasets/context212/context212-alhazen-ocr. Arabic OCR resource; primarily synthetic documents/invoices and handwriting, without forgery labels.
 
+[39] M. Gardella, J. Umpierrez, A. Tadros, S. Mowlavi, N. Bottaioli, D. Belzarena, G. Facciolo, R. Y. He, J.-M. Morel, and R. Grompone von Gioi, “Scanned documents forensics: detecting inserted characters through noise and chromatic artifacts,” in *Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW), VisionDocs*, pp. 7574–7584, 2025. [Online]. Available: https://openaccess.thecvf.com/content/ICCV2025W/VisionDocs/papers/Gardella_Scanned_documents_forensics_detecting_inserted_characters_through_noise_and_chromatic_ICCVW_2025_paper.pdf.
 
+[40] C. Qu, Y. Zhong, X. Zhu, J. Li, C. Jiang, J. Liu, and L. Jin, “Detect Any AI-Counterfeited Text Image,” in *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, 2026. [Online]. Available: https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.pdf.
 
-The full NeurIPS 2025 FSTS paper and appendix were also charted. FSTS models editing-operation distributions from 16,750 human-performed tampering instances collected from 67 participants. Under its synthetic-to-real protocol, TruFor trained on FSTS-T achieved mean pixel F1 0.477 and AUC 0.912 across five real-world test datasets, compared with 0.198 and 0.785 when trained on DocT-T; on STFD, the corresponding TruFor values were F1 0.190/AUC 0.865 versus 0.091/0.787. These are author-reported cross-domain results, not independent replications, and STFD is not shown to be an Arabic or Yemen-specific wallet dataset [25]. FSTS's authors also identify finite scenario coverage and the resource cost of collecting editing histories as limitations [25].
+[41] B. Guan et al., “NTIRE 2026 Challenge on End-to-End Financial Receipt Restoration and Reasoning from Degraded Images: Datasets, Methods and Results,” in *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)*, 2026. [Online]. Available: https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Guan_NTIRE_2026_Challenge_on_End-to-End_Financial_Receipt_Restoration_and_Reasoning_CVPRW_2026_paper.pdf.
 
+[42] K. Wong, J. Zhou, H. Wu, Y.-W. Si, and J. Zhou, “ADCD-Net: Robust Document Image Forgery Localization via Adaptive DCT Feature and Hierarchical Content Disentanglement,” in *Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)*, pp. 19280–19289, 2025. [Online]. Available: https://openaccess.thecvf.com/content/ICCV2025/papers/Wong_ADCD-Net_Robust_Document_Image_Forgery_Localization_via_Adaptive_DCT_Feature_ICCV_2025_paper.pdf.
 
-**Bibliographic verification note:** The current arXiv metadata author list for DOCFORGE-BENCH differs from the author block and author-contact table in the retrieved PDF (notably “Peter Wei”/“Yiyi Zhang” versus “En Wei”/“Yiran Tao”). This discrepancy is recorded in the source audit and must be reconciled before final bibliography freeze [24].
-
-
-**AIForge dataset-version caution:** The v1.0.2 and v2.0.2 dataset cards are release artifacts, not independent studies. They document corrected splits, data leakage, colour confounds, source overlap, and licensing details that materially constrain the interpretation of the associated preprint results [30].
-
-**MLLM-Edit transferability caution:** The NeurIPS 2026 MLLM-Edit benchmark includes receipts and screenshots among 20 text-image sources, but the inspected paper/repository do not enumerate Arabic, payment-receipt, or wallet-specific subsets. It should be treated as close/component evidence, not as direct validation for Arabic mobile-wallet screenshots [34].
-
-A 2026 JASTE-hosted technical review proposes a layered WhatsApp screenshot workflow combining preservation, metadata, ELA, clone/noise analysis, OCR, interface consistency, and corroboration; it explicitly warns that ELA is sensitive to recompression. However, the full text contains no original dataset or measured performance, and its PDF has unfilled ISSN/editorial-date fields, although the journal self-reports double-blind peer review and is listed in Garuda, the article's individual review dates remain placeholders [35]. A separate 2026 Arabic OCR benchmark reports results on UAE legal pages and real scans/photos, but explicitly excludes receipts, invoices, and forms; its common real-page comparison covers 44 pages rather than the full 96-page real subset [36]. Two additional Arabic OCR resources are synthetic: the Egyptian Receipts OCR viewer displays 8.5k rows while its narrative claims about 50k images, and the Alhazen-OCR card reports 52,726 training and 1,000 evaluation rows, largely synthetic documents/invoices and handwriting. Neither supplies forgery masks or wallet screenshots [37], [38]. A directly relevant 2024 defensive publication proposes a two-layer verification design: extract transaction ID, timestamp, payer/payee, and amount from a payment screenshot, then compare them with the authoritative payment-platform record (using UPI as an example). It also describes recipient-initiated, consent-based verification and integration with messaging/payment apps [20]. This is a conceptual disclosure rather than a validated detector: it reports no dataset, implementation, experiments, or measured performance, and it does not test Arabic wallets or messaging-app recompression.
+**Reference verification note:** Bibliographic metadata for references [1]–[19] was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. Reference [20] is a grey-literature technical disclosure and is not a peer-reviewed empirical study. References [21] and [22] are peer-reviewed conference papers; reference [23] is an ACM Computing Surveys article. References [24], [26], [29], and [31] are arXiv preprints; reference [25] is a peer-reviewed NeurIPS 2025 paper; references [27] and [28] are peer-reviewed CVPR 2023 papers; references [32] and [33] are peer-reviewed ACM MM 2026 papers; reference [30] comprises official dataset-release cards, not independent studies; reference [35] is a contextual technical review with venue/peer-review verification pending; reference [36] is a non-peer-reviewed technical OCR benchmark; references [37] and [38] are dataset cards, not independent studies. The original full text of reference [21] remains incompletely retrieved; references [22]–[23] still require final full-text/quality reconciliation. References [39]–[42] have been inspected at full-text level and are classified as scanned-document, multilingual AI-text, receipt-restoration, and general document-localization evidence, respectively. Full screening, database exports, and final eligibility reconciliation remain pending. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
