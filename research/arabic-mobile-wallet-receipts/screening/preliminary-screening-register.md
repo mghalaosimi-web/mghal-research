@@ -122,3 +122,12 @@ No PRISMA study count is changed by adding dataset artifacts. REC-037 may or may
 **Cross-batch integrity:** REC-045 = REC-036; REC-048 = REC-037; REC-049 = REC-041; REC-052 = REC-038. REC-046 and REC-047 are dataset release artifacts already covered by REC-032. No new records overwrite REC-031–REC-041.
 
 **Interpretation:** The three new core/adjacent papers REC-042–REC-044 add scanned-document forensics, multilingual AI-counterfeit text detection, and receipt restoration/financial reasoning. They answer different questions and must not be presented as direct validation of Arabic mobile-wallet screenshots.
+
+
+## I. Additional full-text source — REC-053
+
+| ID | Record | Screening decision | Primary-source assessment | Counting / next action |
+|---|---|---|---|---|
+| REC-053 | Zhang et al., GPT4o-Receipt (arXiv:2603.11442, 2026) | **Include — Close evidence** | Full PDF inspected. 1,235 receipts: 935 GPT-4o/GPT-Image-1-generated and 300 authentic public-source images; 159 merchant categories; five MLLM evaluators and 30 human annotators. | Distinct study on fully AI-synthesized receipts. Primarily English North American/UK; no Arabic/wallet subset or messaging-app test. Arithmetic error assessments are not independently verified ground truth. |
+
+REC-053 is distinct from REC-004/REC-031/REC-032: it studies full-image receipt synthesis and arithmetic/factual consistency, whereas AIForge-Doc studies inpainting-based document tampering and has separate dataset versions.
