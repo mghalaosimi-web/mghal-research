@@ -53,3 +53,29 @@ Record whether a study uses provider-side transaction records, APIs, signed rece
 - **Non-evidence for transaction truth:** image-only findings without authoritative provider-side transaction records.
 
 Assign the label from the actual dataset and evaluation—not from the paper title or the authors' broad motivation.
+
+
+## Cross-domain transferability controls
+
+The target object is a digitally rendered Arabic wallet interface, not simply a receipt-shaped image. Chart each candidate resource against the following independent axes before assigning relevance:
+
+| Axis | Values to record | Why it matters |
+|---|---|---|
+| Acquisition | native screenshot; exported image; camera recapture; scan; unknown | Determines which image-formation traces can exist |
+| Document domain | wallet receipt; retail receipt; invoice; identity/administrative document; natural photograph | Prevents false equivalence between visual domains |
+| Language | Arabic; Arabic-English; other; unspecified | Captures script and mixed-direction effects |
+| Manipulation labels | authentic/altered; region masks; field labels; synthetic labels; none | Determines what can actually be evaluated |
+| Ground truth | provider transaction record; source-original comparison; annotator judgment; synthetic generation; unknown | Separates image labels from transaction truth |
+| Transformation history | controlled and versioned; partially known; unknown | Needed to interpret recompression and forwarding effects |
+| Evaluation split | source-level; template-level; random image-level; unclear | Detects possible leakage and overoptimistic metrics |
+| External validation | provider-held-out; platform-held-out; transformation-held-out; none | Tests generalization beyond the training distribution |
+
+Do not combine these axes into a single quality score without a justified weighting scheme. A large OCR corpus can be valuable for Arabic text extraction while providing no evidence about forgery detection. A forgery corpus can support manipulation localization while providing no evidence about Arabic OCR. A system that reports strong invoice classification can inform architecture while remaining unvalidated for wallet screenshots.
+
+## Minimum benchmark design proposal (future work, not a completed experiment)
+
+A target-domain benchmark should be designed prospectively and ethically. It should contain consented, de-identified native screenshots from multiple wallet interface versions; controlled benign transformations; independently annotated manipulated variants created under a documented protocol; and authoritative provider-side transaction labels only where access is authorized. The benchmark should preserve original files and hashes, store transformation manifests, separate training/validation/test sources by provider or template, and report image-level detection, region localization, OCR field accuracy, calibration, false-positive rates, and external robustness independently.
+
+Synthetic examples may be useful for controlled ablation tests, but their proportion and generation procedure must be disclosed. They should never be silently mixed with naturally occurring examples or described as real fraud. A separate challenge set should test messaging-app transfer pathways with application version, operating system, file type, send mode, and received-file hash recorded.
+
+The benchmark must not expose personal identifiers, account numbers, phone numbers, transaction references, or balances. Access controls, consent, retention limits, and a secure deletion process should be defined before collection.
