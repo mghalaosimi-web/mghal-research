@@ -15,6 +15,7 @@ Map and characterize the available evidence on methods that may help identify ma
 ## Project map
 - `manuscript/main.md`: consolidated manuscript source.
 - `protocol/review-protocol.md`: review question, eligibility criteria, and planned methods.
+- `protocol/prisma-scr-completion-matrix.md`: item-by-item reporting completion tracker.
 - `search/search-log.md`: database-specific search plan and execution log.
 - `search/search-strategies.md`: database-specific candidate queries and execution requirements (not yet executed).
 - `screening/screening-log-template.csv`: record-level screening log template.
