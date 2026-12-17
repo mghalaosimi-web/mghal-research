@@ -99,3 +99,9 @@ The table above is an audit ledger, not a PRISMA flow diagram. Do not combine th
 - ReceiptSense: https://arxiv.org/abs/2406.04493
 - STFD official project: https://github.com/ZeqinYu/STFL-Net
 - SECUREPAY: https://ijctjournal.org/securepay-explainable-cross-modal-ai-framework-upi-payment-evidence/
+
+## 8.1 Retrieval audit correction — 18 December 2026
+
+The subsequent primary-source pass located the CVF Open Access full paper for REC-006 (DocTamper/DTD) and an open Zenodo conference-paper copy for REC-015 (TruFor). REC-015 must no longer be labelled paywalled/not retrieved; it is retrievable, although detailed extraction remains pending. REC-008 (STFD) is supported by the official author repository/dataset card and the NeurIPS 2025 FSTS paper, but the original ICASSP 2023 full paper has not yet been fully charted.
+
+The earlier report's arithmetic “reports sought = 25” is not justified by the supplied status ledger. The 13 Include decisions are candidates retained for full-text retrieval; the 12 Awaiting-classification decisions have not all been shown to have undergone retrieval attempts. Therefore the 12 Awaiting records must not be automatically added to “reports sought.” The 25 figure is a count of Include + Awaiting screening states, not a verified PRISMA report-retrieval count. Use the record-level log in `extraction/fulltext-access-log-2026-12-18.md` and keep reports sought, reports retrieved, reports assessed, and awaiting classification as separate fields.
