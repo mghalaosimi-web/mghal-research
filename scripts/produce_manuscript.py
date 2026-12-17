@@ -171,3 +171,5 @@ tp.save(OUT/"Standalone_Title_Page.docx")
 # PDF conversion using LibreOffice installed in runner
 subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx"),str(OUT/"Standalone_Title_Page.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 print("OUTPUTS",*[p.name+":"+str(p.stat().st_size) for p in OUT.iterdir() if p.is_file()])
+
+# Production script revision trigger.
