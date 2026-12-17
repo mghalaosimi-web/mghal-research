@@ -115,3 +115,6 @@ REC-005 (ReceiptSense/CORU) and REC-011 (KITAB-Bench) have now been read in full
 
 
 REC-020 (LogicLens) and REC-054 (DocTwin) have been full-text reviewed. LogicLens evaluates T-SROIE receipts but has a large detection/localization gap; DocTwin adds matched genuine twins across six document corpora and demonstrates cross-generator challenges. Both are close evidence, not Arabic mobile-wallet validation. See [LogicLens/DocTwin audit](analysis/source-note-logiclens-doctwin-2026-12-18.md).
+
+
+REC-015 TruFor has been fully read and its social-platform robustness results charted. It explicitly tests Facebook and WhatsApp image laundering; on DSO-1 its fixed-threshold localization F1 is 0.685 for Facebook and 0.465 for WhatsApp. The paper also states that TruFor cannot detect fully generated images. See [TruFor full-text audit](analysis/source-note-trufor-fulltext-2026-12-18.md).
