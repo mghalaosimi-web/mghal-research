@@ -9,8 +9,8 @@ Arabic-script characters in manuscript source after normalization: 0
 Arabic-script characters extracted from PDF: 0
 Tables rendered from Markdown: 1
 Official logo SHA-256: 2928e724a560457a13716ad5115b6ab92f777920ba0659b422978d8417a765fd
-DOCX bytes: 616982
-PDF bytes: 457568
+DOCX bytes: 617148
+PDF bytes: 458582
 Front matter: dedicated cover, contents field, lists of tables/figures fields, abstract, index terms, author details.
 Logo treatment: original supplied JPEG placed on opaque white cell; no transparency conversion or logo redesign.
 Scope caveat: search/screening remain incomplete; no final included-study count is claimed.
