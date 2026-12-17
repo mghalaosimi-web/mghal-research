@@ -9,11 +9,11 @@ Arabic-script characters in manuscript source after normalization: 0
 Arabic-script characters extracted from PDF: 0
 Tables rendered from Markdown: 1
 Official logo SHA-256: 2928e724a560457a13716ad5115b6ab92f777920ba0659b422978d8417a765fd
-DOCX bytes: 617148
-PDF bytes: 458582
+DOCX bytes: 617145
+PDF bytes: 458662
 Front matter: dedicated cover, populated static contents with page references, list of tables, figures status, abstract, index terms, author details.
 Contents: 11 section entries with page references.
-Table index: Table 1. Cross-domain evidence summary.
+Table index: Table 1. Cross-domain evidence summary — page 16.
 Figures: none present in source manuscript.
 Logo treatment: original supplied JPEG placed on opaque white cell; no transparency conversion or logo redesign.
 Scope caveat: search/screening remain incomplete; no final included-study count is claimed.
