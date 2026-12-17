@@ -32,11 +32,11 @@ The research repository was inspected and updated directly. The work below is sa
 
 ## Repository integrity snapshot
 
-- Manuscript references: 38 numbered entries.
-- BibTeX: 38 entries; key uniqueness and reference mapping must be rechecked after any Gemini edits.
-- Records tracked: REC-001 through REC-041. This is a record/resource range, **not 40 independent studies**.
+- Manuscript references: 42 numbered entries, sequential [1]–[42].
+- Canonical BibTeX: 42 entries with 42 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
+- Records tracked: REC-001 through REC-052. This is a record/resource range, **not 52 independent studies**.
 - Dataset artifacts are linked to their paper families and must not be counted as independent studies.
-- No final PRISMA counts were created.
+- No final PRISMA included-study total was created.
 - The manuscript and screening register remain provisional pending database exports and final eligibility.
 
 ## Files created/updated in this pass
@@ -75,3 +75,16 @@ Use the complete executable instructions in:
 `handoff/gemini-final-execution-prompt-2026-12-18.md`
 
 Gemini must inspect the repository first, execute every task possible with authorized access, preserve all corrections above, and report blockers precisely. It must not fabricate database results or PRISMA numbers.
+
+
+## Supplementary CVF/ACL audit update — 18 December 2026
+
+- REC-024 ADCD-Net: full ICCV paper and supplement inspected; promoted to Include — Component evidence.
+- REC-042 Gardella et al.: full ICCVW paper inspected; retained as scanned-document character-insertion component evidence.
+- REC-043 Qu et al. / DanceText: full CVPR paper and supplement inspected. DanceText lists Arabic among six languages, but no Arabic mobile-wallet/receipt subset is separately quantified. The paper's 48-vs-49 generator count discrepancy is recorded.
+- REC-044 Guan et al. / FR³: full CVPRW paper inspected; receipt restoration and financial QA, not forgery detection.
+- REC-050 Ketaba-OCR and REC-051 Mubsir OCR: full ACL Anthology PDFs inspected; both concern historical Arabic handwriting and are excluded from the core receipt/financial-document evidence set.
+- Duplicate reconciliation: REC-045=REC-036; REC-048=REC-037; REC-049=REC-041; REC-052=REC-038. REC-046/047 remain dataset artifacts already represented by REC-032.
+- The manuscript and canonical BibTeX now contain 42 sequential references/unique keys. The supplementary source audit is analysis/source-note-cvf-acl-supplementary-studies-2026-12-18.md.
+
+The manuscript remains a provisional scoping-review draft. No database hit counts, final included-study total, or PRISMA flow numbers have been invented.
