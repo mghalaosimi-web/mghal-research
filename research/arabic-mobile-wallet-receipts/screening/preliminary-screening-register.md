@@ -98,3 +98,6 @@ The decisions above are preliminary source-level triage based on the 19 referenc
 | REC-040 | Alhazen-OCR dataset (Hugging Face) | Retain as dataset artifact only | 52,726 train / 1,000 eval; mostly synthetic docs/invoices and handwriting; no receipt forgery masks | Map as Arabic OCR resource; not a study |
 
 No PRISMA study count is changed by adding dataset artifacts. REC-037 may or may not meet the protocol's technical-report inclusion threshold after venue and peer-review verification.
+
+
+| REC-041 | Seetharaman & Bulusu, “Payment Screenshot Verification for Fraud Prevention” (Technical Disclosure Commons, 25 Oct. 2024) | Retain — direct conceptual/technical evidence | Explicitly addresses manipulated payment confirmation screenshots sent via messaging apps; proposes extracting transaction fields and cross-checking provider-side payment records. CC BY 4.0. No dataset, implementation, detector, experiments, or measured results. | Include in conceptual evidence map; do not count as empirical detector study or peer-reviewed paper |
