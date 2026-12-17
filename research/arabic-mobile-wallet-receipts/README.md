@@ -16,6 +16,7 @@ Map and characterize the available evidence on methods that may help identify ma
 - `manuscript/main.md`: consolidated manuscript source.
 - `protocol/review-protocol.md`: review question, eligibility criteria, and planned methods.
 - `search/search-log.md`: database-specific search plan and execution log.
+- `search/search-strategies.md`: database-specific candidate queries and execution requirements (not yet executed).
 - `screening/screening-log-template.csv`: record-level screening log template.
 - `extraction/data-charting-form.csv`: data-charting fields.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
