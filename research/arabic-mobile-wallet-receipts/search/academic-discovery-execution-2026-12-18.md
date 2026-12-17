@@ -22,7 +22,7 @@ All nine queries below were executed using the research-filtered public discover
 | 8 | "Toward Real-world Text Image Forgery Localization" NeurIPS 2025 dataset | 0 | Exact-phrase query did not return a result in this index |
 | 9 | "Advancements and Challenges in Arabic Optical Character Recognition" DOI | 8 | Identified ACM Computing Surveys article and preprint metadata |
 
-**Total displayed search-result items across these nine runs: 66.** This is a raw interface-hit total (with overlap and irrelevant hits), not a unique-record count, not a database-result count, and not a PRISMA identification count. Search-result pages did not provide complete RIS/BibTeX/CSV exports.
+**Total displayed search-result items across these nine runs: 56.** This is a raw interface-hit total (with overlap and irrelevant hits), not a unique-record count, not a database-result count, and not a PRISMA identification count. Search-result pages did not provide complete RIS/BibTeX/CSV exports.
 
 ## Targeted record verification performed
 
