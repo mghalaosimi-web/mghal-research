@@ -75,3 +75,15 @@ REC-037–REC-040 have been added to the contextual evidence/resource map. REC-0
 
 
 REC-041 (Seetharaman & Bulusu, Technical Disclosure Commons, 2024) is retained as direct conceptual evidence for screenshot field extraction and provider-side payment-record corroboration. It is a defensive publication without empirical validation, not a peer-reviewed study or patent grant; it does not alter empirical-study counts.
+
+
+## Supplementary primary-source review — 18 December 2026
+
+- REC-024 ADCD-Net: full ICCV paper and supplement inspected; promoted to Include — Component evidence.
+- REC-042 Gardella et al.: full ICCVW paper inspected; retained as scanned-document character-insertion component evidence.
+- REC-043 Qu et al.: full CVPR paper and supplement inspected; retained as close evidence. DanceText lists six languages including Arabic, but no separately quantified Arabic mobile-wallet subset is reported. The 48-vs-49 generator count inconsistency is preserved.
+- REC-044 Guan et al. FR³: full CVPRW paper inspected; retained as receipt restoration/financial reasoning component evidence, not forgery detection.
+- REC-050 Ketaba-OCR and REC-051 Mubsir OCR: full ACL Anthology papers inspected and excluded from the core receipt/financial-document evidence set because both address historical Arabic handwriting rather than receipts.
+- Cross-batch duplicates: REC-045 = REC-036; REC-048 = REC-037; REC-049 = REC-041; REC-052 = REC-038. REC-046/047 are dataset artifacts already represented by REC-032.
+
+These source-level decisions refine the evidence map but do not create final PRISMA selection totals. No counts are inferred from unexported database searches.
