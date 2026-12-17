@@ -133,3 +133,21 @@ Further full-text inspection of the arXiv HTML/PDF clarified several points that
 - **Bibliographic discrepancy:** the current arXiv metadata author list includes “Peter Wei” and “Yiyi Zhang,” while the PDF author block and its own contact table list “En Wei” and “Yiran Tao.” The author-contact table also lists En Wei and Yiran Tao. The canonical author list must be reconciled against the authors' maintained version-of-record before finalizing the bibliography; do not silently normalize this conflict.
 
 These issues do not invalidate the benchmark, but they affect how its aggregate metrics, calibration claims, and bibliographic record should be reported.
+
+
+## 12. Critical AIForge-Doc release audit and new 2026 text-forensics papers
+
+A current-version check of the official AIForge-Doc Hugging Face dataset cards materially changed the interpretation of REC-004 and added REC-031–REC-035.
+
+### REC-004 / AIForge-Doc v1 release correction
+The paper's original 4,061 specifications and headline results refer to the v1.0.0 dataset. The current v1.0.2 release contains 3,970 paired forged/authentic images (3,189 train, 781 test). The v1.0.1 correction removed 91 entries and fixed severe train/test leakage: v1.0.0 had 527 training forgeries whose untouched authentic originals appeared in the test authentic pool. The current card explicitly warns that published v1 baseline metrics are not directly comparable with v1.0.1 or later. The current release also has a measurable grayscale shortcut (57.5% balanced accuracy overall, 81.0% SROIE), repeated authentic pages within splits, and source-level imbalance. The current licence is CC BY-NC-SA 4.0, not the older inconsistent CC BY 4.0 metadata. These facts are now recorded in the new source note and supplementary chart.
+
+### REC-031 / AIForge-Doc v2
+The full arXiv paper and current v2.0.2 dataset card are charted. Its zero-shot detector baseline evaluates all 3,066 forged + 3,066 authentic pairs across the full supplied package, not only the 613-pair testing split. TruFor AUC is 0.599, DocTamper 0.585; the self-judge's 0.532 is binary balanced accuracy, not continuous ROC-AUC. The card documents cross-generation source overlap (479/613 v2 test rows share pages from v1 training), six within-v2 duplicate-page test rows, a grayscale shortcut, source-selection imbalance, and current CC BY-NC-SA 4.0 terms. It has no Arabic or mobile-wallet screenshot subset.
+
+### REC-033 to REC-035
+- EviForensics (arXiv:2612.26038) adds full-text component evidence on evidence-grounded forensic VLM reasoning, with important source-overlap/transfer caveats.
+- SC-RF (ACM MM 2026, DOI 10.1145/3767308.3836003) adds peer-reviewed open-set visual text localization evidence across DocTamper, T-IC13, and OSTF.
+- SEED (ACM MM 2026, DOI 10.1145/3767308.3837701) adds a peer-reviewed challenge-system paper on joint text-forgery detection/localization and structured reporting.
+
+These additions expand selected-source charting only. They do not constitute a systematic database export, complete title/abstract screening, final eligibility decision, or PRISMA flow update.
