@@ -83,3 +83,6 @@ These additions do not resolve database-export deduplication across Scopus, Web 
 REC-042 (Gardella), REC-043 (Qu/DanceText), and REC-044 (Guan/FR³) are distinct publications with different research questions and are retained in separate evidence roles. REC-050 (Ketaba-OCR) and REC-051 (Mubsir OCR) are distinct workshop system papers, but both are excluded from the core receipt/financial-document evidence set because they evaluate historical handwriting recognition rather than receipts or screenshot forensics.
 
 The AIForge-Doc dataset cards REC-046/047 and DocTamper companion artifact REC-007 remain linked resources, not independent studies. No PRISMA totals are derived from these identity decisions.
+
+
+REC-053 (GPT4o-Receipt) is a distinct preprint/dataset from AIForge-Doc (REC-004/REC-031/REC-032). Both are from an overlapping research group but examine different generation mechanisms and questions: full-image receipt synthesis versus inpainting-based document tampering. Do not merge them as duplicates.
