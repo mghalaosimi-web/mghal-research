@@ -12,3 +12,4 @@ Eligibility,"Full-text source papers inspected in this delta pass",5,VERIFIED,"R
 Eligibility,"REC-024 ADCD-Net",1,COMPONENT EVIDENCE—FULL TEXT READ,"ICCV 2025 paper and supplement charted; no wallet-specific claim."
 Eligibility,"STFD ICASSP 2023 original paper",NOT AVAILABLE,NOT USED AS FULL-TEXT EVIDENCE,"Only the verified project/dataset documentation and secondary corroboration are used; no unsupported full-paper findings are included."
 Included (Final Review),"Final total studies included across entire review",NOT AVAILABLE,NOT RELEASED,"The final number remains intentionally unreported until the entire record-level screening and source-family reconciliation are complete. Do not infer a total from discovery batches."
+"Screening","REC-053 GPT4o-Receipt","1","FULL TEXT READ; INCLUDE CLOSE EVIDENCE","Distinct arXiv preprint on fully AI-generated receipts; not Arabic/mobile-wallet or post-capture manipulation evidence."
