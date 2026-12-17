@@ -106,3 +106,6 @@ All six full-text assessments above are based on the linked primary PDFs, not me
 
 
 | REC-015 TruFor | CVPR 2023 full PDF via Zenodo; IEEE record and official project checked | Full paper inspected; training design, 8 evaluation sources, localization/detection results, Facebook/WhatsApp laundering Table 4, and inability to detect fully generated images charted | Include — Component evidence; WhatsApp results are generic image-forgery tests, not Arabic wallet receipts |
+
+
+| REC-023 Tampered-SROIE | Publisher abstract, DOI metadata and official author GitHub repository | Abstract and repository verified; 986 images, 626/360 train/test, RGB-frequency model, reported class F1 values charted. Full article not inspected and no full-text claims made. | Include — Close/component evidence; abstract-level only |
