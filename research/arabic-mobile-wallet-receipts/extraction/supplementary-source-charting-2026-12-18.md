@@ -235,3 +235,14 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **Decision:** Contextual OCR resource only, not an independent study.
 
 **Resource distinction:** REC-038 to REC-040 should be mapped as contextual OCR resources and not mixed into empirical image-forgery study counts. REC-037 is a technical review with unverified venue status and no empirical validation.
+
+
+## 16. REC-041 — Payment Screenshot Verification for Fraud Prevention (defensive technical disclosure)
+
+- **Citation:** U. Seetharaman and S. Bulusu, “Payment Screenshot Verification for Fraud Prevention,” *Technical Disclosure Commons, Defensive Publications Series*, 25 Oct. 2024. Full disclosure: https://www.tdcommons.org/dpubs_series/7477 ; PDF: https://www.tdcommons.org/cgi/viewcontent.cgi?article=8659&context=dpubs_series.
+- **Type/status:** Defensive technical disclosure under CC BY 4.0; not a peer-reviewed research paper and not a patent grant.
+- **Target:** Explicitly discusses manipulated/synthetic payment confirmation screenshots sent by payers to merchants/payees through messaging applications.
+- **Proposed pipeline:** Extract transaction ID, timestamp, payer/payee, amount, and other fields using image analysis (a vision-capable LLM is given as an example); retrieve the corresponding payment record from the payment platform (UPI is the example); compare the authoritative record with extracted screenshot fields.
+- **Access/control model:** Recipient-initiated verification, user permission for payment-record access, selective per-screenshot checks, optional on-device model, integration in payment/messaging apps, reporting/flagging, and monitoring.
+- **Evidence limits:** No dataset, detector architecture, implementation, experiment, sample, measured precision/recall, or error rates. No Arabic/Yemeni wallet evaluation. Messaging apps are generic; no WhatsApp/Telegram recompression experiment.
+- **Screening:** Retain as **direct conceptual/technical evidence** with low empirical weight. It supports the distinction between image-level consistency and transaction-level truth; do not count it as an empirical detector study.
