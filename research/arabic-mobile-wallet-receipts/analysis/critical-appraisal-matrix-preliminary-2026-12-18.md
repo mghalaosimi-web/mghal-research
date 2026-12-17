@@ -32,3 +32,6 @@
 - Do not create a summed score unless the protocol justifies it.
 - Separate publication quality, dataset quality, and target-domain applicability.
 - Have a second reviewer verify all appraisal decisions where possible; otherwise disclose single-reviewer appraisal and its limitation.
+
+
+| REC-036 MLLM-Edit | Peer-reviewed NeurIPS 2026 benchmark paper | Large benchmark across 18 MLLM editors; text-image sources include receipts and screenshots; four cross-paradigm protocols; semi-automatic mask alignment/refinement with human verification | Exact receipt/screenshot subtype counts and Arabic coverage not reported in inspected sections; no payment-specific subset identified; no messaging-app test; no error bars/significance tests; no formal IRB approval reported; dataset redistribution prohibited | Close/component evidence for MLLM-based editing of text images/screenshots; not direct Arabic-wallet evidence | Moderate within benchmark scope; transferability to target domain uncertain |
