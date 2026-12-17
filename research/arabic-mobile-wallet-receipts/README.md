@@ -19,11 +19,11 @@ Map and characterize the available evidence on methods that may help identify ma
 - `screening/screening-log-template.csv`: record-level screening log template.
 - `extraction/data-charting-form.csv`: data-charting fields.
 - `analysis/evidence-taxonomy.md`: planned evidence classification and synthesis framework.
-- `references/references.bib`: eleven verified starting references; expand after systematic searching.
+- `references/references.bib`: thirteen verified starting references; expand after systematic searching.
 - `output/`: generated documents; generated files are not committed automatically.
 
 ## Current status
-Eleven foundational references have been verified and added. The manuscript now includes an expanded technical background, threat model, evidence-layer framework, and preliminary narrative synthesis. The full database search, screening, and extraction are still pending. No database search counts, deduplication counts, screening totals, included-study counts, or synthesized findings are asserted in this repository yet. Populate those only from preserved search exports and completed screening records.
+Thirteen foundational references have been verified and added. The manuscript now includes an expanded technical background, threat model, evidence-layer framework, and preliminary narrative synthesis. Supplementary web discovery and source verification have been logged, but the formal database search, deduplication, screening, and extraction are still pending. This manuscript is not yet a submission-ready completed scoping review. No database search counts, deduplication counts, screening totals, included-study counts, or synthesized findings are asserted in this repository yet. Populate those only from preserved search exports and completed screening records.
 
 ## Research integrity
 This review must not claim that screenshot-only forensic analysis proves a payment occurred. Independent transaction confirmation through the wallet provider or an authorized payment system is a separate verification layer. Avoid using real receipts or identifiable financial data without authorization and appropriate safeguards.
