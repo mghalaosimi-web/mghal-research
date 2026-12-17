@@ -61,7 +61,7 @@ Read these files first; they contain completed work and should not be overwritte
 - `manuscript/main.md`
 - `references/references.bib`
 
-The repository currently has 33 numbered manuscript references and 33 BibTeX entries. Re-verify this; do not assume it is still true after your edits.
+The repository currently has 34 numbered manuscript references and 34 BibTeX entries. Re-verify this; do not assume it is still true after your edits.
 
 ## 4. Current known record set and critical cautions
 
@@ -71,6 +71,7 @@ The first recovery batch has REC-001 through REC-030. A later supplementary pass
 - REC-033: EviForensics (arXiv:2612.26038).
 - REC-034: SC-RF (ACM MM 2026; DOI 10.1145/3767308.3836003).
 - REC-035: SEED (ACM MM 2026; DOI 10.1145/3767308.3837701).
+- REC-036: MLLM-Edit (NeurIPS 2026), a large MLLM-editing benchmark with photographed receipts and screenshot sources; close/component evidence, not direct Arabic-wallet evidence.
 
 Critical facts that must survive any rewrite:
 1. AIForge-Doc v1.0.2 has 3,970 paired forged/authentic images (3,189 train / 781 test), not 4,061 current-release images. v1.0.1 removed 91 records and fixed a serious v1.0.0 train/test leakage: 527 training forgeries had their authentic originals in the test authentic pool. Original paper baselines (e.g. TruFor AUC 0.751) were computed on v1.0.0 and are not directly comparable to corrected v1.0.1/v1.0.2. The v1 paper's source-count sum is 4,061, while the v2 paper/card use a 4,062-spec catalogue (XFUND 419 vs. 420); this one-spec discrepancy remains unresolved.
@@ -120,8 +121,8 @@ If a database export cannot be downloaded, preserve a reproducible record of the
 
 ## 6. Reconcile all records and deduplicate
 
-- Merge the 30 initial records and REC-031–REC-035 with all new database results.
-- Preserve original IDs; assign new IDs sequentially starting REC-036.
+- Merge the 30 initial records and REC-031–REC-036 with all new database results.
+- Preserve original IDs; assign new IDs sequentially starting REC-037.
 - Normalize DOI, title, author names, publication year, venue, publication type, URL, language, and study family.
 - Deduplicate using DOI, exact/normalized title, author/year, and manual inspection.
 - Distinguish duplicate versions/preprints from companion dataset papers and independent follow-up studies.
