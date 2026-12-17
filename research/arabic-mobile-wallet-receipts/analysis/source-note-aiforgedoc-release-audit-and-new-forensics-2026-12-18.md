@@ -104,3 +104,32 @@ Kahim Wong, Kemou Li, Yiming Chen, Haiwei Wu, and Jiantao Zhou, “SEED: Simple 
 3. AIForge v2's headline detector numbers are zero-shot over the full paired dataset (training + testing partitions), not a conventional held-out test-only evaluation. Cross-generation transfer requires the provided source-aware split and grayscale/source-stratified checks.
 4. AUC, pixel F1, IoU, and balanced accuracy answer different questions. Do not compare the self-judge's binary balanced-accuracy statistic with continuous-score ROC-AUC as if they were identical.
 5. No reviewed source establishes that an image or OCR output proves a payment transaction. Provider-side transaction records remain a separate evidentiary layer.
+
+
+## 7. REC-036 — MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing
+
+**Citation:** Zeqin Yu, Ye Tian, Jian Zhang, Jiangqun Ni, Lanyun Zhu, Alex Kot, and Xudong Jiang, “MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing,” *Proceedings of the 40th Conference on Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track*. Official OpenReview paper: https://openreview.net/pdf?id=KwlZaWL5xN. Author project: https://github.com/ZeqinYu/MLLM-Edit. Dataset card: https://huggingface.co/datasets/Zegkim/MLLM-Edit.
+
+### Scope and dataset
+- Benchmark addresses prompt-driven MLLM image editing, where editors may re-render both target and non-target regions, weakening the relation between semantic edits and local forensic pixel traces.
+- Text images come from 20 sources and include photographed receipts, identity documents, scene text, documents, and posters; screenshot images cover Android, iOS, HarmonyOS, Linux, macOS, and Windows; scanned images include documents, tables, forms, certificates, and reports.
+- The paper does not publish a separately identified count for receipts, mobile-payment receipts, or wallet screenshots in the inspected sections. It does not establish Arabic coverage.
+- 18 MLLM editors: 8 open-source and 10 closed-source; 3 manipulation types: insertion, removal, replacement.
+- Project repository lists MLLM-Edit-v1 with 20,026 images from open-source editors and 24,260 from closed-source editors (44,286 total), and MLLM-Edit-v2 with 197,927 images from five open-source editors. Thus the repository lists 242,213 tampered images across both versions; the paper describes the benchmark as over 240k.
+- v1 is primarily used for evaluation; v2 provides larger subsets for training. The benchmark uses paired originals, prompts, editor identity, image type, tampering type, and pixel masks for retained localization samples.
+
+### Annotation and evaluation
+- Mask annotation uses SIFT/RANSAC geometric alignment, image differencing, 21 non-uniform thresholds, morphology/connected-component refinement, and human verification.
+- Ten annotators (professional researchers and trained volunteers) performed mask verification and were compensated. The paper's checklist states that no formal IRB approval was obtained; it reports informed consent and internal ethical review.
+- Four evaluation protocols cover traditional editing, mask-guided editing, fully synthetic generation, and MLLM-based editing. Fully synthetic evaluation is image-level only.
+- Under Protocol 1, existing traditional-editing-trained methods degrade on MLLM-Edit-v1. For TruFor, detection F1/AUC is 0.302/0.597 on natural images and 0.192/0.487 on text images; localization F1/AUC is 0.165/0.653 on natural and 0.065/0.713 on text. These are author-reported benchmark results, not Arabic-wallet measurements.
+- The paper explicitly reports no error bars or statistical significance tests because multi-seed retraining across all settings was computationally expensive.
+
+### Licensing and limitations
+- The official project README states non-commercial academic research use; commercial use and competition/challenge submissions require prior permission; redistribution or re-hosting of the dataset/annotations is prohibited.
+- No separate Arabic, mobile-wallet, or mobile-payment receipt subset is identified in the inspected paper/card.
+- It does not test WhatsApp/Telegram forwarding or controlled messaging-app recompression.
+- The exact number of receipt images and screenshot images is not separately enumerated in the inspected sources; do not invent these counts.
+- The benchmark is a strong component/close evidence source for MLLM-based editing of text images and screenshots, but not direct evidence for Arabic mobile-wallet receipts.
+
+**Screening classification:** Retain as **close/component evidence** (NeurIPS 2026 peer-reviewed benchmark paper). Link the paper and dataset as one research family; do not count the dataset card as an independent study.
