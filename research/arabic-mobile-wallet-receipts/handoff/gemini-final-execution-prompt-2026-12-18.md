@@ -61,7 +61,7 @@ Read these files first; they contain completed work and should not be overwritte
 - `manuscript/main.md`
 - `references/references.bib`
 
-The repository currently has 34 numbered manuscript references and 34 BibTeX entries. Re-verify this; do not assume it is still true after your edits.
+The repository currently has 38 numbered manuscript references and 38 BibTeX entries. Re-verify this; do not assume it is still true after your edits.
 
 ## 4. Current known record set and critical cautions
 
@@ -72,6 +72,10 @@ The first recovery batch has REC-001 through REC-030. A later supplementary pass
 - REC-034: SC-RF (ACM MM 2026; DOI 10.1145/3767308.3836003).
 - REC-035: SEED (ACM MM 2026; DOI 10.1145/3767308.3837701).
 - REC-036: MLLM-Edit (NeurIPS 2026), a large MLLM-editing benchmark with photographed receipts and screenshot sources; close/component evidence, not direct Arabic-wallet evidence.
+- REC-037: JASTE-hosted WhatsApp screenshot forensic workflow technical review; full PDF charted, no empirical results, ISSN/date placeholders and venue verification pending.
+- REC-038: 2026 Arabic OCR UAE technical benchmark; not peer-reviewed and explicitly excludes receipts/invoices/forms.
+- REC-039: Egyptian Receipts OCR synthetic dataset; HF viewer shows 8.5k rows vs narrative about 50k; licence unclear.
+- REC-040: Alhazen-OCR Arabic dataset; 52,726 train / 1,000 eval, mostly synthetic docs/invoices/handwriting; no forgery labels.
 
 Critical facts that must survive any rewrite:
 1. AIForge-Doc v1.0.2 has 3,970 paired forged/authentic images (3,189 train / 781 test), not 4,061 current-release images. v1.0.1 removed 91 records and fixed a serious v1.0.0 train/test leakage: 527 training forgeries had their authentic originals in the test authentic pool. Original paper baselines (e.g. TruFor AUC 0.751) were computed on v1.0.0 and are not directly comparable to corrected v1.0.1/v1.0.2. The v1 paper's source-count sum is 4,061, while the v2 paper/card use a 4,062-spec catalogue (XFUND 419 vs. 420); this one-spec discrepancy remains unresolved.
@@ -84,6 +88,7 @@ Critical facts that must survive any rewrite:
 8. STFD's IEEE record and full abstract are now retrieved, but the complete original ICASSP PDF has not yet been retrieved/charted. Do not claim full-text completion.
 9. DOCFORGE-BENCH v3 has an author-metadata discrepancy between arXiv metadata and the retrieved PDF; it also has table-denominator and calibration-scope caveats documented in the source audit.
 10. No final PRISMA counts have been approved. Do not convert provisional screening states into reports-sought or included-study totals.
+12. REC-037's JASTE PDF contains unfilled ISSN and editorial-date placeholders and no experiment or performance data; verify venue/peer review before any final inclusion. REC-038's Arabic OCR benchmark does not test receipts/invoices/forms. REC-039 and REC-040 are dataset artifacts only, not independent studies.
 
 ## 5. Execute the remaining systematic database searches
 
@@ -121,8 +126,8 @@ If a database export cannot be downloaded, preserve a reproducible record of the
 
 ## 6. Reconcile all records and deduplicate
 
-- Merge the 30 initial records and REC-031–REC-036 with all new database results.
-- Preserve original IDs; assign new IDs sequentially starting REC-037.
+- Merge the 30 initial records and REC-031–REC-040 with all new database results.
+- Preserve original IDs; assign new IDs sequentially starting REC-041.
 - Normalize DOI, title, author names, publication year, venue, publication type, URL, language, and study family.
 - Deduplicate using DOI, exact/normalized title, author/year, and manual inspection.
 - Distinguish duplicate versions/preprints from companion dataset papers and independent follow-up studies.
