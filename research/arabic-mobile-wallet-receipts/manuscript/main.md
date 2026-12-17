@@ -520,7 +520,6 @@ This synthesis remains provisional until the protocol's planned database searche
 
 The supplementary discovery pass also identified a technical disclosure that explicitly proposes comparing fields extracted from payment screenshots with payment-platform information [20]. Because the accessible record does not provide a reproducible experimental protocol or performance evaluation, it is retained as grey-literature context rather than empirical evidence. A separate 2026 article proposes layered WhatsApp screenshot triage using hashes, metadata, ELA, OCR, and interface consistency; however, only its abstract-level record was inspected and its venue/full-text quality remains pending verification. It is therefore not treated as a confirmed included study at this stage. These records reinforce the need to distinguish a proposed workflow from a validated method.
 
-[20] U. Seetharaman and S. Bulusu, “Payment Screenshot Verification for Fraud Prevention,” *Technical Disclosure Commons, Defensive Publications Series*, Oct. 25, 2024. [Online]. Available: https://www.tdcommons.org/dpubs_series/7477.
 
 ## References
 
@@ -561,5 +560,7 @@ The supplementary discovery pass also identified a technical disclosure that exp
 [18] Humans in the Loop, “Arabic Documents OCR Dataset,” open-access dataset, 10,000 images, CC0 1.0. [Online]. Available: https://humansintheloop.org/resources/datasets/arabic-documents-ocr-dataset/. Accessed: Dec. 18, 2026.
 
 [19] C. S. Gowtham, T. Gurusankeerth, G. L. Priya, and A. Samraj, “A Multi-Modal Approach to Automated Financial Document Forgery Detection Using CNN and Semantic Validation,” in *2026 International Conference on Data Science for Cyber-Physical Systems Resilience using Advanced Applications (ICDCA)*, 2026, doi: 10.1109/ICDCA69396.2026.11620092.
+
+[20] U. Seetharaman and S. Bulusu, “Payment Screenshot Verification for Fraud Prevention,” *Technical Disclosure Commons, Defensive Publications Series*, Oct. 25, 2024. [Online]. Available: https://www.tdcommons.org/dpubs_series/7477.
 
 **Reference verification note:** Bibliographic metadata for all nineteen listed records was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. CORU is an arXiv preprint and NIST IR 8387 is a technical report; they are not peer-reviewed journal articles. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
