@@ -64,3 +64,6 @@ These additions do not resolve database-export deduplication across Scopus, Web 
 | REC-038 | Arabic OCR in the UAE technical benchmark/repository | Technical evaluation resource, not a peer-reviewed paper | Map as contextual OCR resource; no independent study count |
 | REC-039 | Egyptian Receipts OCR Dataset | Synthetic dataset artifact | Resource only; do not count as a study |
 | REC-040 | Alhazen-OCR dataset | Arabic OCR dataset artifact | Resource only; do not count as a study |
+
+
+| REC-041 | Seetharaman & Bulusu, “Payment Screenshot Verification for Fraud Prevention” | Defensive technical disclosure with direct payment screenshot verification concept; no empirical dataset/results | Retain as direct conceptual evidence, not a peer-reviewed empirical study; do not count as a detector evaluation |
