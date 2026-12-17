@@ -30,11 +30,11 @@ Map and characterize the available evidence on methods that may help identify ma
 - `analysis/evidence-map-and-prisma-status-2026-12-18.md`: evidence map and transparent PRISMA-flow readiness assessment.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
 - `analysis/source-notes-*.md`: critical source notes and transferability limitations.
-- `references/references.bib`: 28 BibTeX entries; all keys currently unique.
+- `references/references.bib`: 33 BibTeX entries; all keys currently unique.
 - `output/`: generated documents; generated files are not committed automatically.
 
 ## Current status — 2026-12-18
-- 28 numbered references in the manuscript; 28 BibTeX entries with unique keys.
+- 33 numbered references in the manuscript; 33 BibTeX entries with unique keys.
 - Nine research-filtered public discovery queries were executed, returning 56 ranked interface-result items. These are not academic-database record counts and were not used as PRISMA identification counts.
 - Selected publisher, proceedings, official project, and dataset records were verified, including STFD (smartphone screenshot text forgery), ontology-based receipt fraud detection, Arabic OCR surveys, CORU/ReceiptSense, Find it again!, and WhatsApp PNG transfer research.
 - Supplementary source-level title/abstract decisions and source charting were added.
@@ -60,3 +60,12 @@ A record-level retrieval log is now available at [extraction/fulltext-access-log
 The complete NeurIPS 2025 FSTS paper and appendix (REC-003) and the full TruFor paper (REC-015) have now been charted. The extraction includes FSTS's real-world tampering collection and cross-domain results, plus TruFor's explicit WhatsApp/Facebook robustness experiment and limitations. See `extraction/supplementary-source-charting-2026-12-18.md`, `extraction/fulltext-access-log-2026-12-18.md`, and `analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md`.
 
 This is progress on selected-source charting only. It does not close the outstanding database searches, remaining full-text assessments, final eligibility decisions, or PRISMA flow reconciliation.
+
+
+## Critical dataset-release audit and additional 2026 evidence — 2026-12-18
+
+The official AIForge-Doc v1.0.2 and v2.0.2 dataset cards were inspected. This materially corrects earlier source charting: v1.0.2 has 3,970 paired images, and the v1.0.0 published baseline metrics were computed on a release with train/test leakage and are not directly comparable to corrected releases. Both dataset families document colour shortcuts, source overlap, and licence/version cautions. The full audit is in [analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md](analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md).
+
+Additional full-text charting was completed for AIForge-Doc v2 (REC-031), EviForensics (REC-033), SC-RF (REC-034), and SEED (REC-035). REC-032 represents dataset-card artifacts, not an independent study. See [extraction/supplementary-source-charting-2026-12-18.md](extraction/supplementary-source-charting-2026-12-18.md), [extraction/fulltext-access-log-2026-12-18.md](extraction/fulltext-access-log-2026-12-18.md), and [screening/deduplication-log.md](screening/deduplication-log.md).
+
+The STFD IEEE Xplore record now has a retrieved full abstract and bibliographic metadata, but the complete ICASSP PDF remains not retrieved. No systematic subscription-database exports were obtained, and no PRISMA counts have been inferred. This remains an expanded evidence map, not a completed scoping review.
