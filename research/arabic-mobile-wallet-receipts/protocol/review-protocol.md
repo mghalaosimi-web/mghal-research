@@ -73,6 +73,10 @@ Build database-specific queries by combining:
 
 Do not assume one long query will work identically across databases. Adapt syntax and fields, then preserve the exact executed string.
 
+## 8.1 Database-specific query appendix
+
+Candidate database-specific Boolean queries, supplementary Arabic-language variants, and execution-log requirements are maintained in `search/search-strategies.md`. These strings are prepared for execution only; they must not be described as executed searches until each database run has been performed and its results exported.
+
 ## 9. Study selection
 1. Export all retrieved records with available metadata.
 2. Preserve original exports unchanged.
