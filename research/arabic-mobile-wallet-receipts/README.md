@@ -7,7 +7,7 @@
 **Review type:** Scoping review  
 **Reporting guidance:** PRISMA-ScR  
 **Citation style:** IEEE (provisional; confirm against target journal)  
-**Status:** Protocol/manuscript development with preliminary source-level triage and partial charting. Formal database searches, export-level deduplication, full-text selection, complete charting, and final synthesis remain incomplete.
+**Status:** Protocol/manuscript development with preliminary source-level triage and partial charting. Supplementary public discovery and selected-source verification have been executed; formal database searches, export-level deduplication, complete title/abstract screening, full-text selection, complete charting, and final synthesis remain incomplete.
 
 ## Research objective
 Map and characterize the available evidence on methods that may help identify manipulation of screenshots of Arabic-language mobile-wallet receipts, with attention to image-forensic signals, Arabic OCR, semantic and structural consistency, and transformations introduced by messaging applications.
@@ -16,14 +16,14 @@ Map and characterize the available evidence on methods that may help identify ma
 - `manuscript/main.md`: consolidated manuscript source.
 - `protocol/review-protocol.md`: review question, eligibility criteria, and planned methods.
 - `protocol/prisma-scr-completion-matrix.md`: item-by-item reporting completion tracker.
-- `search/search-log.md`: database-specific search plan and execution log.
+- `search/search-log.md`: search plan and execution log, including the supplementary public discovery pass.\n- `search/academic-discovery-execution-2026-12-18.md`: exact executed public-discovery queries, returned interface-hit counts, access limitations, and database execution status.
 - `search/search-strategies.md`: database-specific candidate queries and execution requirements (not yet executed).
 - `screening/screening-log-template.csv`: record-level screening log template.
-- `screening/preliminary-screening-register.md`: preliminary triage decisions for 19 existing references and three newly discovered records.
+- `screening/preliminary-screening-register.md`: preliminary source-level triage of existing and newly identified records.\n- `screening/supplementary-title-abstract-decisions.csv`: explicit decisions for new screenshot-forgery, receipt-semantic, and Arabic OCR candidates.
 - `screening/deduplication-log.md`: source identity and duplicate-family decisions; not a database-export duplicate count.
 - `extraction/data-charting-form.csv`: data-charting fields.
 - `extraction/data-charting-worksheet.md`: expanded extraction schema.
-- `extraction/preliminary-source-charting.md`: partial source-level extraction for six key resources.
+- `extraction/preliminary-source-charting.md`: partial source-level extraction for the initial key resources.\n- `extraction/supplementary-source-charting-2026-12-18.md`: supplementary charting of STFD, ontology-based receipt fraud, Arabic OCR survey, and Arabic text-integrity sources.\n- `analysis/evidence-map-and-prisma-status-2026-12-18.md`: updated evidence map and transparent PRISMA-flow readiness assessment.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
 - `analysis/methodological-risk-register.md`: review-process and evidence-interpretation risks, controls, and release gate.
 - `analysis/source-notes-*.md`: critical source appraisals and transferability limitations, including FIDD-6000, Bill Safe, GAIDA/AraReceipt, Find it again!, FORENSIQ, and payment/WhatsApp screenshot records.
