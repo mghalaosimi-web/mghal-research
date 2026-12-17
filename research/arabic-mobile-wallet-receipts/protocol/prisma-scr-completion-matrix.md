@@ -87,3 +87,14 @@ REC-041 (Seetharaman & Bulusu, Technical Disclosure Commons, 2024) is retained a
 - Cross-batch duplicates: REC-045 = REC-036; REC-048 = REC-037; REC-049 = REC-041; REC-052 = REC-038. REC-046/047 are dataset artifacts already represented by REC-032.
 
 These source-level decisions refine the evidence map but do not create final PRISMA selection totals. No counts are inferred from unexported database searches.
+
+
+## Additional source-level updates — 18 December 2026
+
+- REC-015 TruFor: full CVPR paper inspected; WhatsApp/Facebook laundering robustness results charted.
+- REC-020 LogicLens: full arXiv paper inspected; T-SROIE receipt detection and localization gap charted.
+- REC-023 Tampered-SROIE: publisher abstract and official author repository verified; not marked full-text read.
+- REC-053 GPT4o-Receipt: full arXiv paper inspected; close evidence for fully AI-generated receipts.
+- REC-054 DocTwin: full arXiv paper, supplement, code repository and dataset card inspected; paired generative-document benchmark charted.
+
+The final included-study total remains unreleased until all record-level eligibility decisions and study-family reconciliations are complete.
