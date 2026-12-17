@@ -48,7 +48,7 @@ This note records a supplementary pass for recent WhatsApp screenshot-forensics 
 - Hugging Face viewer currently displays **8.5k rows** in a single train split. The descriptive text says “about 50,000 synthetic Egyptian receipt images”; this discrepancy is unresolved and the 50,000 figure must not be treated as the currently visible row count.
 - The card explicitly labels the data synthetic. The visible records show rendered Egyptian Arabic/English receipts with exact text, line/word polygons, field structures, line items, receipt fields, and style metadata. Example metadata includes JPEG quality, scale, angle, and layout mode.
 - Viewer fields include annotation_source=synthetic_exact and a verified field whose visible class is false; this should not be described as human-verified real-world data.
-- The dataset covers synthetic retail receipt/invoice-like categories and governorates; it does not establish real-world wallet app screenshots or actual transaction provenance.
+- The dataset covers synthetic retail receipt/invoice-like categories and governorates; its description includes bank slips and Fawry-style payment examples, but these are generated/fictitious, not real wallet app screenshots or actual transaction records.
 - The card's license field was not populated in the inspected page; obtain explicit licence confirmation before reuse or redistribution.
 
 **Screening:** Dataset artifact only, not an independent study. Retain as a possible Arabic receipt OCR resource with synthetic-only, count, and licence caveats.
