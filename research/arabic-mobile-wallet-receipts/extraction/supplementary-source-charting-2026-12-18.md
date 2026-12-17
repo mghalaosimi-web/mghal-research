@@ -67,3 +67,34 @@ A separate primary-source note now records the full verification details and lim
 - **TruFor:** Gemini's paywalled/not-retrieved label was corrected. Zenodo hosts an open 1.5 MB conference-paper copy. Detailed methods/results extraction remains pending.
 
 Do not treat the availability of a PDF or dataset card as a completed data-charting record.
+
+
+## 6. REC-015 — TruFor (full-text charting completed 2026-12-18)
+
+- **Citation:** F. Guillaro, D. Cozzolino, A. Sud, N. Dufour, and L. Verdoliva, “TruFor: Leveraging All-Round Clues for Trustworthy Image Forgery Detection and Localization,” CVPR 2023, pp. 20606–20615, DOI 10.1109/CVPR52729.2023.01974; arXiv:2212.10957.
+- **Study type/task:** General image-forgery detection and localization; adjacent evidence, not a wallet-receipt model.
+- **Method:** RGB + Noiseprint++ noise-sensitive fingerprint fusion; anomaly map, confidence map, and global integrity score.
+- **Training corpus:** 24,757 pristine images from Flickr/DPReview, spanning 1,475 camera models and 43 brands for Noiseprint++ training. Localization/confidence components trained on datasets associated with CAT-Net v2.
+- **Evaluation corpus:** CASIA v1, Coverage, Columbia, NIST16, DSO-1, VIPP, 2,000 sampled OpenForensics images, and 512 CocoGlide diffusion-edited images. The six conventional datasets comprise 1,530 fake and 1,412 real images.
+- **Metrics:** Pixel-level F1 (best and fixed 0.5 thresholds); image-level AUC and balanced accuracy. Reported mean image-level AUC 0.857 and balanced accuracy 0.781.
+- **Social-network robustness:** Authors explicitly evaluate Facebook/WhatsApp uploaded versions of CASIAv1, DSO-1, and CocoGlide. TruFor fixed-threshold F1 (Facebook/WhatsApp): CASIAv1 0.716/0.713; DSO-1 0.685/0.465; CocoGlide 0.460/0.461. These are author-reported results on general image-forgery datasets, not Arabic wallet receipts.
+- **Limitations:** Cannot detect fully generated images; separate training phases for anomaly map and detection score require pixel-level supervision. Threshold calibration is important; authors warn accuracy is threshold-sensitive.
+- **Review relevance:** Strong methodological precedent for evaluating forensic robustness after social-network compression/resizing. It does not establish WhatsApp robustness for Arabic screenshot receipts, wallet-specific UIs, or transaction verification.
+- **Charting status:** Full arXiv HTML paper inspected, including method, dataset, benchmark tables, WhatsApp/Facebook robustness table, and limitations. The open Zenodo conference-paper copy is also verified.
+- **Primary sources:** https://arxiv.org/abs/2212.10957 ; https://zenodo.org/records/8139135 ; https://doi.org/10.1109/CVPR52729.2023.01974
+
+## 7. REC-003 — FSTS (NeurIPS 2025) full proceedings-paper charting
+
+- **Citation:** Z. Yu, H. Xie, J. Zhang, J. Ni, W. Su, and J. Huang, “Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis,” NeurIPS 2025 Datasets and Benchmarks Track, DOI 10.52202/085713-5085.
+- **Study type/task:** Peer-reviewed benchmark/data-synthesis study for text-image forgery localization (T-IFL).
+- **Data collection:** 67 experts/volunteers produced 16,750 real-world tampering instances across five manipulation types; editing histories were recorded through video, PSD, and editing logs.
+- **Synthesis method:** Hierarchical modeling of individual- and population-level operation/parameter distributions, then sampling those parameters to synthesize forged text images. The five types are copy-move, splicing, removal, insertion, and replacement; post-processing includes operations such as blur, filtering, color adjustment, and JPEG recompression.
+- **Evaluation:** Four protocols: synthetic-to-synthetic; synthetic-to-real; real-to-real; and synthetic pretraining plus real fine-tuning. Models include general image-forgery methods (including TruFor) and text-image methods (DTD and STFL-Net).
+- **Real-world test sets:** FSTS-1.5k (1,488 held-out real images), AFAC, CertificatePS, STFD, and FindIt. The paper reports STFD as 4,094 smartphone screenshot images and 30,269 cropped patches; its screenshot scenarios include money-transfer receipts, chat records, and news pages.
+- **Key result for TruFor under Protocol 2:** When trained on FSTS-T rather than DocT-T, average pixel F1 increases from 0.198 to 0.477 and AUC from 0.785 to 0.912 across the paper's five real-world test sets. On STFD specifically, TruFor F1 rises from 0.091 to 0.190 and AUC from 0.787 to 0.865. These are author-reported results in Table 2.
+- **Interpretation:** FSTS-trained data improved cross-domain performance in this protocol, but STFD remains a heterogeneous screenshot dataset rather than a confirmed Arabic/Yemeni wallet-only benchmark. FSTS does not test messaging-app transfer as a dedicated experimental factor in this paper.
+- **Limitations:** Authors state that the modeled tampering behaviors cover a finite set of scenarios and that collecting/editing-trace histories is resource-intensive; underrepresented manipulation variations may remain.
+- **Charting status:** NeurIPS proceedings full PDF and appendix inspected, including dataset details, protocols, Tables 2–3, extended Tables 5–7, and limitations. Note: the proceedings text has minor author-name spelling variation in some discovery indexes; the publisher/proceedings title and author list should govern the bibliography.
+- **Primary source:** https://proceedings.neurips.cc/paper_files/paper/2025/file/df34ea73a7e2108b816194200f1442be-Paper-Datasets_and_Benchmarks_Track.pdf
+
+**Synthesis caution:** FSTS and TruFor are related through FSTS's comparative evaluation of TruFor, but they are separate publications/studies. Dataset artifacts (e.g., STFD) should not be counted as independent studies merely because multiple papers evaluate or release them.
