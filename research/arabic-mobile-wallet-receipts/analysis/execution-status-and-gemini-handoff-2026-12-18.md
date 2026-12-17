@@ -95,3 +95,10 @@ The manuscript remains a provisional scoping-review draft. No database hit count
 REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) was retrieved and read in full. The source is retained as close evidence for fully AI-generated receipts. It is not Arabic/mobile-wallet or post-capture screenshot manipulation evidence. Its arithmetic/factual error table reports model assessments, not independently verified ground truth. The canonical manuscript and BibTeX now include reference [43].
 
 REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) has been read in full, charted, critically appraised, added to the manuscript as reference [43], and classified as close evidence for fully AI-generated receipts.
+
+
+## REC-005 and REC-011 full-text update
+
+- REC-005 ReceiptSense/CORU: full arXiv v2 paper and dataset documentation inspected. Retained as Arabic-English retail receipt OCR/QA component evidence; no forgery labels or wallet-specific subset. The PDF's ACM publication fields remain placeholders, so the bibliography cites arXiv v2 only.
+- REC-011 KITAB-Bench: full 19-page ACL 2025 paper inspected. The canonical citation uses all ten author names and DOI from ACL Anthology metadata; PDF title-page name forms differ for several authors and are documented. No receipt-specific subset or forgery labels are reported.
+- The PRISMA reconciliation records nine full-text papers inspected in the supplementary full-text pass, including REC-005, REC-011, and REC-024.
