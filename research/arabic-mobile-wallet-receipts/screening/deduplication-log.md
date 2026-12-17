@@ -43,3 +43,15 @@
 - PRISMA duplicates removed: **not reportable**.
 
 - Current manuscript bibliography: 23 numbered references; BibTeX has 23 entries with unique keys.\n- Public discovery interface returned 56 ranked result items across nine queries; these are not export records and were not exhaustively deduplicated.\n\nDo not use the count of identity relationships above as a PRISMA duplicate-removal count.
+
+
+## Additional research-family reconciliation — 18 December 2026
+
+| Records | Relationship | Counting decision |
+|---|---|---|
+| REC-004 AIForge-Doc v1 paper; REC-031 AIForge-Doc v2 paper | Same author/research family and shared source specifications, but distinct measurement questions and generators | Retain as two distinct papers if eligibility criteria include AI-generated document forgery; analyze as one linked research family to avoid treating shared datasets as independent replications |
+| REC-032 AIForge-Doc v1.0.2/v2.0.2 dataset cards | Versioned release documentation for REC-004/REC-031, including corrections and known properties | Dataset artifacts, not independent studies; do not count in included-study totals |
+| REC-033 EviForensics; REC-034 SC-RF; REC-035 SEED | Distinct 2026 studies/systems on evidence-grounded forensic reasoning or text-centric forgery localization | Retain as component evidence subject to critical appraisal; no direct Arabic-wallet evidence |
+| REC-008 STFD and REC-003 FSTS | FSTS evaluates STFD; STFD is an underlying screenshot dataset, not a separate independent paper in addition to its ICASSP publication | Count papers and dataset artifacts separately; avoid counting STFD dataset release as an independent study |
+
+These additions do not resolve database-export deduplication across Scopus, Web of Science, IEEE Xplore, ACM DL, or other sources.
