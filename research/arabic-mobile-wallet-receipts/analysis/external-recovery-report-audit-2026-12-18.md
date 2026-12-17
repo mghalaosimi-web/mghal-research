@@ -171,3 +171,8 @@ These sources enrich the contextual OCR and messaging-app evidence map. REC-038 
 ### REC-037 venue verification correction
 
 The journal's official “About” and “Peer Review Process” pages state that JASTE uses double-blind review by at least two independent reviewers. Garuda's journal directory lists JASTE and E-ISSN 31645739; Garuda also lists the article. Thus, journal-level peer-review claims and directory presence are now documented. The article PDF itself still contains placeholder ISSN and editorial dates, so its individual review history is not independently verifiable. The source remains a technical review with no empirical results.
+
+
+## 15. REC-041 — direct payment screenshot verification disclosure
+
+The full Technical Disclosure Commons record and PDF were inspected. Seetharaman and Bulusu (25 Oct. 2024) propose extracting transaction ID, timestamp, payer/payee, and amount from a payment screenshot, then cross-checking these values against payment-platform records (UPI is the example). The disclosure explicitly describes screenshots sent through messaging apps, recipient-initiated verification, consent-based access to payment data, and optional on-device processing. It is a CC BY 4.0 defensive publication, not a peer-reviewed study or patent grant. It provides no dataset, implementation, algorithm specification, experiment, or performance metrics. It is therefore direct conceptual evidence with very low empirical weight.
