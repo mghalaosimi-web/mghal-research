@@ -151,7 +151,8 @@ For all potentially eligible studies:
 5. Record full-text exclusion reasons for all excluded full texts.
 
 Special tasks:
-- Continue attempting the complete original ICASSP STFD paper through IEEE, author pages, institutional repositories, and author-hosted versions. If no lawful complete version is available, retain the abstract/repository evidence as partial only.
+- Continue attempting the complete original ICASSP STFD paper through IEEE, author pages, institutional repositories, and author-hosted versions. The author page says parts of STFD were used in the 2022 Real-World Image Forgery Detection Challenge and a portion in ICDAR 2023 DTT challenges without public source disclosure; investigate possible benchmark overlap, but do not call it verified leakage without evidence. If no lawful complete version is available, retain the abstract/repository evidence as partial only.
+- Recheck the author's NeurIPS 2026 paper “MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing” (author page: https://zeqinyu.github.io/aboutme/; OpenReview PDF: https://openreview.net/pdf?id=KwlZaWL5xN). Screen it as contextual/component evidence only unless it contains document/receipt/screenshot data relevant to the protocol.
 - Reconcile DOCFORGE-BENCH v3 authors using the canonical arXiv record, publisher/author page, and PDF; report unresolved conflicts rather than guessing.
 - Verify the current AIForge dataset cards and any version changes before citing counts, splits, metrics, or licenses.
 - Verify whether REC-005 ReceiptSense has a peer-reviewed version or remains an arXiv preprint.
