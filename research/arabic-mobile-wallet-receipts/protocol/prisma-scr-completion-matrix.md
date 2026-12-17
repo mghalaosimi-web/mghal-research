@@ -6,7 +6,7 @@
 | Item | Reporting requirement (short description) | Current status | Evidence / action required |
 |---:|---|---|---|
 | 1 | Identify the report as a scoping review | Drafted | Title identifies the review type; final title page formatting remains. |
-| 2 | Structured abstract | Incomplete | Background/objective/methods drafted; results and conclusion must follow completed review. |
+| 2 | Structured abstract | Drafted — evidence-map version | English and Arabic abstracts now summarize the verified evidence map and explicitly disclose that the full PRISMA-ScR selection process is incomplete. |
 | 3 | Rationale | Drafted | Introduction explains the fragmented evidence domains and target-domain distinction. |
 | 4 | Objectives and questions | Drafted | Review objectives and questions are specified. |
 | 5 | Protocol and registration | Partial | Protocol file exists; registration status and any amendments must be stated. |
@@ -17,14 +17,14 @@
 | 10 | Data charting process | Partial — expanded full-text charting | Full-text charting completed for selected REC-003 FSTS and REC-015 TruFor; REC-006 core methods/results also charted. Other retained candidates remain incomplete, and final eligible set is not yet established. |
 | 11 | Data items | Drafted | Extraction form defines the principal variables; confirm final form after pilot. |
 | 12* | Critical appraisal of individual sources | Not planned as formal appraisal | If a formal appraisal is introduced, justify the tool and explain how results inform synthesis; otherwise state not performed. |
-| 13 | Synthesis of results | Planned | Narrative mapping and descriptive summaries specified; execute only after charting. |
+| 13 | Synthesis of results | Partial — narrative evidence-map synthesis drafted | Qualitative cross-domain synthesis and evidence summary table added; final synthesis remains contingent on complete selection and charting. |
 | 14 | Selection of sources: numbers | Not completed | Derive all counts from preserved exports, deduplication and screening records; create flow diagram. |
 | 15 | Characteristics of sources | Not completed | Populate from included-source charting only. |
 | 16* | Critical appraisal within sources | Not applicable unless item 12 is adopted | Do not report appraisal results unless appraisal is actually performed. |
-| 17 | Results of individual sources | Not completed | Present charted results for included sources, with accurate citations. |
-| 18 | Synthesis of results | Not completed | Map findings to review questions; distinguish direct, adjacent, component and contextual evidence. |
+| 17 | Results of individual sources | Partial — selected sources charted | Results narrative includes selected full-text and abstract-level records with evidence-level caveats; complete eligible-source coverage remains outstanding. |
+| 18 | Synthesis of results | Partial — evidence map synthesized | Distinguishes direct screenshot, adjacent receipt/document, OCR component, messaging, AI-generated document, and contextual payment-verification evidence. Final synthesis requires completed screening/charting. |
 | 19 | Limitations of the evidence | Partial | Provisional transferability limits are discussed; revise based on actual search coverage and included sources. |
-| 20 | Conclusions | Not completed | Finalize only after results and evidence synthesis. |
+| 20 | Conclusions | Drafted — bounded evidence-map conclusion | Conclusion states the current transferability gap and limits its claims to verified sources; must be revisited after full screening and PRISMA reconciliation. |
 | 21 | Funding | Pending author confirmation | State actual funding and funder role; do not infer. |
 | 22 | Conflicts of interest | Pending author confirmation | State the author's actual disclosures; do not infer. |
 
