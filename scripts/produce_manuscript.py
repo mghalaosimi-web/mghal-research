@@ -17,7 +17,7 @@ LOGO_URL="https://mus.edu.ye/wp-content/uploads/2026/10/55-scaled.png"
 req=urllib.request.Request(LOGO_URL, headers={"User-Agent":"Mozilla/5.0 (compatible; MGHAL-ManuscriptBot/1.0)"})
 with urllib.request.urlopen(req, timeout=45) as response:
     logo_bytes=response.read()
-if len(logo_bytes) < 1000 or not (logo_bytes.startswith(b"\\x89PNG\\r\\n\\x1a\\n") or logo_bytes.startswith(b"\\xff\\xd8")):
+if len(logo_bytes) < 1000 or not (logo_bytes.startswith(b"\x89PNG\r\n\x1a\n") or logo_bytes.startswith(b"\xff\xd8")):
     raise RuntimeError(f"Official college logo download returned invalid image data ({len(logo_bytes)} bytes)")
 LOGO.write_bytes(logo_bytes)
 raw=SRC.read_text(encoding="utf-8")
@@ -90,7 +90,7 @@ p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY; add_run(p,abstrac
 kw=re.search(r"\*\*Keywords:\*\*\s*(.*)",abstract)
 p=doc.add_paragraph(); p.paragraph_format.space_after=Pt(7); add_run(p,"INDEX TERMS  ",True,False,9,BLUE); add_run(p,(kw.group(1).strip() if kw else "Arabic OCR, digital image forensics, forgery detection, messaging-app recompression, mobile-wallet receipts, PRISMA-ScR, scoping review."),False,False,9)
 # Preserve the complete Arabic abstract as a first-page, full-width block.
-ar_match=re.search(r"## الملخص العربي\\s*(.*?)\\n## 1\\. Introduction",raw,re.S)
+ar_match=re.search(r"## الملخص العربي\s*(.*?)\n## 1\. Introduction",raw,re.S)
 if not ar_match: raise RuntimeError("Arabic abstract section was not found in manuscript source")
 ar_lines=ar_match.group(1).strip().splitlines()
 p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(5); add_run(p,"الملخص العربي",True,False,10,BLUE)
@@ -114,7 +114,7 @@ cols=s2._sectPr.xpath("./w:cols")
 if cols:
     cols[0].set(qn("w:num"),"2"); cols[0].set(qn("w:space"),"360")
 # Running header + footer inherited; adjust header text and add small original logo.
-h2=s2.header; ph=h2.paragraphs[0]; ph.clear()
+h2=s2.header; h2.is_linked_to_previous=False; ph=h2.paragraphs[0]; ph.clear()
 add_run(ph,"M. G. Alaosimi et al.: Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots",False,True,8,"666666")
 ph.add_run().add_picture(str(LOGO),height=Cm(0.85))
 # Markdown body after Arabic abstract; preserve all remaining content including tables and references.
@@ -194,8 +194,8 @@ import hashlib
 from pypdf import PdfReader
 docx_path=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx"
 pdf_path=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"
-ref_numbers=sorted(set(re.findall(r"^\\[(\\d+)\\]",raw,re.M)),key=int)
-cite_numbers=sorted(set(int(n) for group in re.findall(r"\\[([0-9,;\\s–-]+)\\]",raw) for n in re.findall(r"\\d+",group)))
+ref_numbers=sorted(set(re.findall(r"^\[(\d+)\]",raw,re.M)),key=int)
+cite_numbers=sorted(set(int(n) for group in re.findall(r"\[([0-9,;\s–-]+)\]",raw) for n in re.findall(r"\d+",group)))
 pdf=PdfReader(str(pdf_path))
 qa=[
     "Production QA — Internal Al-Manar College copy",
@@ -211,7 +211,7 @@ qa=[
     "Scope caveat: manuscript remains an evidence map; PRISMA-ScR searches/screening are not complete and no final included-study count is claimed.",
     "Visual page-by-page inspection: pending external rendered-page review."
 ]
-(OUT/"QA_summary.txt").write_text("\\n".join(qa)+"\\n",encoding="utf-8")
+(OUT/"QA_summary.txt").write_text("\n".join(qa)+"\n",encoding="utf-8")
 print("OUTPUTS",*[p.name+":"+str(p.stat().st_size) for p in OUT.iterdir() if p.is_file()])
 
 # Production script revision trigger.
