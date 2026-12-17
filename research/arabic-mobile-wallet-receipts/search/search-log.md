@@ -136,3 +136,15 @@ The following records were selected for preliminary methodological context, not 
 - Transferability limits: AraReceipt is not a mobile-wallet screenshot corpus and does not provide manipulation/authenticity labels or transaction-ground-truth verification. GAIDA is an arXiv preprint, not a peer-reviewed journal publication in the inspected record. The single-annotator procedure provides no inter-annotator agreement estimate.
 - Results/export: No reproducible search total or export was exposed; no formal screening decision has been made.
 - Status: Supplementary discovery and metadata check only; not a formal database search or an included-study decision.
+
+
+### Entry 6 — Retail receipt forgery detection
+- Platform/interface: General web search followed by inspection of the Springer Nature article page.
+- Date: 2026-12-18.
+- Exact discovery query: `receipt image forgery detection retail bill invoice CNN tampering paper 2025 DOI`.
+- Primary record inspected: Debjani Chakraborty, “Bill Safe: Intelligent Forgery Detection with CNN and Upgrade Sand Cat Swarm Optimization,” *Discover Computing*, vol. 28, article 84 (2025), DOI 10.1007/s10791-025-09602-5.
+- Relevance: A peer-reviewed, adjacent study explicitly addressing manipulation detection in retail bills/receipts and reporting region localization.
+- Transferability limits: The described corpus is retail receipt/bill material, not Arabic mobile-wallet screenshots; no wallet-provider transaction ground truth is established.
+- Critical reporting note: The abstract refers to a private dataset of 5,000 images, while the methods section reports an additional 1,041 images and class totals of 1,212 authentic plus 802 counterfeit images. These totals are not readily reconcilable from the inspected article page and require clarification before quantitative use. Do not repeat the reported 97.1% accuracy as transferable performance.
+- Results/export: No reproducible search total or export was exposed. No formal eligibility decision or screening count has been made.
+- Status: Supplementary discovery and critical source inspection only; not a formal database search or included-study decision.
