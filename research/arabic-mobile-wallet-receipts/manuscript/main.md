@@ -186,6 +186,18 @@ The author must disclose tool assistance in accordance with the target journal's
 
 [3] A. Heakl et al., “KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding,” in *Findings of the Association for Computational Linguistics: ACL 2025*, pp. 22006–22024, 2025, doi: 10.18653/v1/2025.findings-acl.1135.
 
+[4] L. Zheng, Y. Zhang, and V. L. L. Thing, “A Survey on Image Tampering and Its Detection in Real-World Photos,” *Journal of Visual Communication and Image Representation*, vol. 58, pp. 380–399, 2019, doi: 10.1016/j.jvcir.2018.12.022.
+
+[5] H. Mareen, L. De Neve, P. Lambert, and G. Van Wallendael, “Harmonizing Image Forgery Detection and Localization: Fusion of Complementary Approaches,” *Journal of Imaging*, vol. 10, no. 1, Art. no. 4, 2024, doi: 10.3390/jimaging10010004.
+
+[6] P. Duszejko, T. Walczyna, and Z. Piotrowski, “Detection of Manipulations in Digital Images: A Review of Passive and Active Methods Utilizing Deep Learning,” *Applied Sciences*, vol. 15, no. 2, Art. no. 881, 2025, doi: 10.3390/app15020881.
+
+[7] F. Anwar, A. Fadlil, and I. Riadi, “Image Quality Analysis of PNG Images on WhatsApp Messenger Sending,” *Telematika*, vol. 14, no. 1, pp. 1–12, 2021, doi: 10.35671/telematika.v14i1.1114.
+
+[8] Y.-L. Chen and C.-T. Hsu, “Detecting Recompression of JPEG Images via Periodicity Analysis of Compression Artifacts for Tampering Detection,” *IEEE Transactions on Information Forensics and Security*, vol. 6, no. 2, pp. 396–406, 2011, doi: 10.1109/TIFS.2011.2106121.
+
+[9] Z. Chen, Y. Zhao, and R. Ni, “Detection of Operation Chain: JPEG-Resampling-JPEG,” *Signal Processing: Image Communication*, vol. 57, pp. 8–20, 2017, doi: 10.1016/j.image.2017.04.008.
+
 **Reference verification note:** These three records were checked against PubMed/PRISMA, the publisher's Applied Sciences article page, and ACL Anthology metadata. They are starting references, not the complete evidence base. Additional topic-specific sources must be discovered, screened, and verified before submission.
 
 ## 1.6 Distinguishing authenticity, integrity, and transaction truth
