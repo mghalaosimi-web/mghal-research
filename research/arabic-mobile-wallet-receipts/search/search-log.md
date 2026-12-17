@@ -148,3 +148,35 @@ The following records were selected for preliminary methodological context, not 
 - Critical reporting note: The abstract refers to a private dataset of 5,000 images, while the methods section reports an additional 1,041 images and class totals of 1,212 authentic plus 802 counterfeit images. These totals are not readily reconcilable from the inspected article page and require clarification before quantitative use. Do not repeat the reported 97.1% accuracy as transferable performance.
 - Results/export: No reproducible search total or export was exposed. No formal eligibility decision or screening count has been made.
 - Status: Supplementary discovery and critical source inspection only; not a formal database search or included-study decision.
+
+ 
+### Entry 7 — Receipt-specific forgery dataset
+- Platform/interface: General web search and direct inspection of the dataset provider's project page; bibliographic cross-check through DBLP and the ICDAR citation metadata.
+- Date: 2026-12-18.
+- Exact discovery query: `"Receipt Dataset for Document Forgery Detection" Martínez Tornés 2023 ICDAR`.
+- Primary dataset page: Find it again! project page, https://l3i-share.univ-lr.fr/2023Finditagain/.
+- Publication: B. Martínez Tornés et al., “Receipt Dataset for Document Forgery Detection,” ICDAR 2023, vol. 3, pp. 454–469, DOI 10.1007/978-3-031-41682-8_28.
+- Reported corpus: 988 scanned SROIE-derived receipts and transcriptions; 163 contain realistic fraudulent modifications. The provider describes authenticity labels, bounding boxes, modified entity types, and separate annotations for benign modifications on otherwise authentic documents.
+- Relevance: Direct receipt-image forgery resource; unusually close to the target problem at the receipt-document level.
+- Transferability limits: Scanned retail receipts, not Arabic mobile-wallet screenshots. It does not establish wallet-provider transaction truth.
+- Status: Discovery and source verification only; no formal screening decision or PRISMA inclusion count.
+
+### Entry 8 — Forged text detection including receipt price strings
+- Platform/interface: General web search followed by inspection of the Wiley publisher page and institutional bibliographic record.
+- Date: 2026-12-18.
+- Exact discovery query: `"Forged text detection in video, scene, and document images" receipt 602 Nandanwar DOI`.
+- Primary record: L. Nandanwar et al., *IET Image Processing*, vol. 14, no. 17, pp. 4744–4755, 2020, DOI 10.1049/iet-ipr.2020.0590.
+- Reported receipt subset: ICPR 2018 Fraud Document Contest data, 300 original and 302 altered samples. The paper describes character-level alteration in receipt text, including changed numerals/prices.
+- Relevance: Supports the importance of localized text/amount alteration and short numeric strings as a distinct forensic challenge.
+- Transferability limits: Segmented text-region task, not end-to-end wallet screenshot verification; no Arabic-specific wallet evaluation.
+- Status: Discovery and metadata verification only; not a formal screening decision.
+
+### Entry 9 — General Arabic document OCR dataset
+- Platform/interface: General web search and direct inspection of the dataset provider's page.
+- Date: 2026-12-18.
+- Exact discovery query: `Arabic documents OCR dataset 10K receipts invoices CC0 Humans in the Loop`.
+- Primary record: Humans in the Loop, “Arabic Documents OCR Dataset,” https://humansintheloop.org/resources/datasets/arabic-documents-ocr-dataset/.
+- Reported resource: 10,000 images across 12 document categories, including receipts and invoices; page polygons, text-line bounding boxes, and Arabic transcriptions; provider states CC0 1.0.
+- Relevance: General Arabic OCR/document-layout resource potentially useful for baseline development.
+- Transferability limits: Receipt count is not separately specified on the public page; no mobile-wallet examples or manipulation labels are described. This is a dataset resource, not a peer-reviewed forgery-detection study.
+- Status: Dataset discovery and metadata check only.
