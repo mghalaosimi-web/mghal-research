@@ -543,6 +543,9 @@ AIForge-Doc provides a further adjacent benchmark for diffusion-model inpainting
 
 Taken together, these sources support a more precise gap statement: relevant work now exists on smartphone screenshot text forgery, receipt forgery, Arabic-English receipt understanding, and AI-generated document tampering, but the supplied evidence does not establish a validated benchmark combining Arabic mobile-wallet screenshots, realistic wallet-specific edits, and post-sharing transformations through messaging applications. This is a gap in the intersection of these dimensions, not a claim that each component has never been studied.
 
+
+A full-text check of the CVF Open Access paper introducing DocTamper confirms that its 170,000-image dataset comprises English and Chinese documents and includes copy-move, splicing, and generation manipulations. The paper combines visual and DCT-frequency features and proposes curriculum learning for compression robustness [6]. It is relevant to document text-forgery methods and compression-aware evaluation, but it does not provide Arabic mobile-wallet screenshot validation. The same retrieval audit corrected the earlier access label for TruFor: an open conference-paper copy is available through Zenodo, so it should be treated as retrievable rather than paywalled; its detailed charting remains pending [15].
+
 ## References
 
 [1] A. C. Tricco et al., “PRISMA Extension for Scoping Reviews (PRISMA-ScR): Checklist and Explanation,” *Annals of Internal Medicine*, vol. 169, no. 7, pp. 467–473, 2018, doi: 10.7326/M18-0850.
@@ -599,6 +602,3 @@ Taken together, these sources support a more precise gap statement: relevant wor
 [25] Z. Yu, H. Xie, J. Zhang, J. Ni, W. Su, and J. Huang, “Toward Real-world Text Image Forgery Localization: Structured and Interpretable Data Synthesis,” in *Advances in Neural Information Processing Systems 38, Datasets and Benchmarks Track*, 2025, doi: 10.52202/085713-5085.
 
 [26] J. Wu, Y. Zhou, M. Xu, Z. Liang, J. Xue, M. Yang, S. Chen, J. Huan, and S. Ren, “AIForge-Doc: A Benchmark for Detecting AI-Forged Tampering in Financial and Form Documents,” *arXiv preprint* arXiv:2602.20569, 2026, doi: 10.48550/arXiv.2602.20569.
-
-
-A full-text check of the CVF Open Access paper introducing DocTamper confirms that its 170,000-image dataset comprises English and Chinese documents and includes copy-move, splicing, and generation manipulations. The paper combines visual and DCT-frequency features and proposes curriculum learning for compression robustness [6]. It is relevant to document text-forgery methods and compression-aware evaluation, but it does not provide Arabic mobile-wallet screenshot validation. The same retrieval audit corrected the earlier access label for TruFor: an open conference-paper copy is available through Zenodo, so it should be treated as retrievable rather than paywalled; its detailed charting remains pending [15].
