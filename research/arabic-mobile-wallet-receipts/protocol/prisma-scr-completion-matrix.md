@@ -59,3 +59,10 @@ Audit record: analysis/external-recovery-report-audit-2026-12-18.md.
 ## Selected-source full-text charting update — 2026-12-18
 
 REC-003 (FSTS, NeurIPS 2025) and REC-015 (TruFor, CVPR 2023) now have full-text charting records, including quantitative tables and limitations. TruFor explicitly includes a WhatsApp/Facebook upload robustness experiment, while FSTS evaluates real-world screenshot and receipt-adjacent datasets including STFD. These results strengthen the evidence map but remain adjacent to the target domain: no Arabic/Yemen-specific wallet validation is established. Remaining candidates, full database searching, complete eligibility decisions, and final PRISMA counts remain outstanding.
+
+
+## Additional selected-source charting and dataset-release audit — 2026-12-18
+
+Full-text charting was added for REC-031 (AIForge-Doc v2), REC-033 (EviForensics), REC-034 (SC-RF), and REC-035 (SEED). REC-032 is versioned dataset-release documentation linked to REC-004/REC-031, not an independent study. The AIForge-Doc v1.0.2/v2.0.2 release cards were audited for train/test leakage, version-specific sample counts, colour shortcuts, source overlap, split definitions, and licensing. The v1.0.0 baseline metrics must not be treated as results on the corrected v1.0.2 release.
+
+This increases the number of selected sources with substantive charting but does not establish the final eligible set. Formal database exports, cross-source deduplication, complete screening, remaining full-text retrieval, and final PRISMA counts remain outstanding.
