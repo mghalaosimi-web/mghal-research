@@ -120,3 +120,16 @@ The supplementary extraction worksheet and primary-source note contain the full 
 ## 10. Additional full-text retrieval — REC-001 and REC-004
 
 The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) were retrieved on 2026-12-18. Preliminary charting now records the benchmark design and calibration failure reported by DOCFORGE-BENCH, and the source-dataset composition, numeric-field inpainting pipeline, train/test split, and headline baseline results reported by AIForge-Doc. These remain preprint-level evidence. Exhaustive result-table extraction, quality appraisal, and independent verification of all metrics remain incomplete; the log therefore does not classify either source as fully charted in every field.
+
+
+## 11. DOCFORGE-BENCH detailed table and reporting audit
+
+Further full-text inspection of the arXiv HTML/PDF clarified several points that should accompany any use of REC-001:
+
+- TruFor reports Pixel-F1 0.664 on T-SROIE, 0.689 on MixTamper, and 0.522 on FSTS-1.5k, but falls below 0.2 on the other five datasets. ASCFormer leads on T-SROIE (0.779), RTM (0.265), and ReceiptForgery (0.260); CAFTB-Net leads on FSTS-1.5k (0.671). No method meets the authors' own criterion of Pixel-F1 >=0.3 on at least six of eight datasets.
+- ReceiptForgery's test split is 218 images (35 forged, 183 authentic); pixel metrics are calculated only on the 35 forged images and use rasterized bounding-box annotations. The paper explicitly defers image-level AUROC analysis, even though authentic/forged images are available in three datasets.
+- The detailed calibration experiment covers only 8 of 112 method-dataset pairs; systematic threshold-calibration recovery over all pairs is deferred. The abstract's 39–55% recovery statement must not be interpreted as a comprehensive experiment across the full benchmark.
+- The paper describes eight datasets overall, but Table 3's mean Pixel-F1/AUC summary is explicitly averaged over seven datasets; other figures describe eight-dataset averages. These denominators are not interchangeable.
+- **Bibliographic discrepancy:** the current arXiv metadata author list includes “Peter Wei” and “Yiyi Zhang,” while the PDF author block and its own contact table list “En Wei” and “Yiran Tao.” The author-contact table also lists En Wei and Yiran Tao. The canonical author list must be reconciled against the authors' maintained version-of-record before finalizing the bibliography; do not silently normalize this conflict.
+
+These issues do not invalidate the benchmark, but they affect how its aggregate metrics, calibration claims, and bibliographic record should be reported.
