@@ -77,6 +77,7 @@ The STFD IEEE Xplore record now has a retrieved full abstract and bibliographic 
 - [AIForge-Doc release audit and new 2026 studies](analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md)
 - [WhatsApp screenshot forensics and Arabic OCR resources](analysis/source-note-whatsapp-and-arabic-ocr-resources-2026-12-18.md)
 - [Gemini final execution handoff prompt](handoff/gemini-final-execution-prompt-2026-12-18.md)
+- [Execution status and remaining blockers](analysis/execution-status-and-gemini-handoff-2026-12-18.md)
 
 The Gemini handoff lists the remaining tasks that require institutional database access, broader systematic searching, additional full-text retrieval, and final PRISMA reconciliation. It instructs the next researcher to inspect existing work first and not overwrite completed evidence or invent counts.
 
