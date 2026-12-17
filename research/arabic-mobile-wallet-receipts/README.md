@@ -1,0 +1,29 @@
+# Arabic Mobile-Wallet Receipt Screenshot Forensics
+
+**Working title:** Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Scoping Review of Image Forensics, Arabic OCR, and Messaging-App Recompression
+
+**العنوان العربي:** كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: مراجعة استكشافية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل.
+
+**Review type:** Scoping review  
+**Reporting guidance:** PRISMA-ScR  
+**Citation style:** IEEE (provisional; confirm against target journal)  
+**Status:** Protocol and manuscript development. Database searches, screening, extraction, and synthesis are not yet documented as completed.
+
+## Research objective
+Map and characterize the available evidence on methods that may help identify manipulation of screenshots of Arabic-language mobile-wallet receipts, with attention to image-forensic signals, Arabic OCR, semantic and structural consistency, and transformations introduced by messaging applications.
+
+## Project map
+- `manuscript/main.md`: consolidated manuscript source.
+- `protocol/review-protocol.md`: review question, eligibility criteria, and planned methods.
+- `search/search-log.md`: database-specific search plan and execution log.
+- `screening/screening-log-template.csv`: record-level screening log template.
+- `extraction/data-charting-form.csv`: data-charting fields.
+- `analysis/evidence-taxonomy.md`: planned evidence classification and synthesis framework.
+- `references/references.bib`: verified references only; currently intentionally empty.
+- `output/`: generated documents; generated files are not committed automatically.
+
+## Current status
+No database search counts, deduplication counts, screening totals, included-study counts, or synthesized findings are asserted in this repository yet. Populate those only from preserved search exports and completed screening records.
+
+## Research integrity
+This review must not claim that screenshot-only forensic analysis proves a payment occurred. Independent transaction confirmation through the wallet provider or an authorized payment system is a separate verification layer. Avoid using real receipts or identifiable financial data without authorization and appropriate safeguards.
