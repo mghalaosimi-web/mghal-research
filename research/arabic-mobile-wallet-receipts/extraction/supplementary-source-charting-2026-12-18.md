@@ -370,3 +370,16 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **WhatsApp/Facebook robustness:** Three datasets (CASIAv1+, DSO-1, CocoGlide) were uploaded/downloaded via Facebook and WhatsApp. Fixed-threshold pixel F1: CASIAv1+ 0.716 Fb / 0.713 Wa; DSO-1 0.685 Fb / 0.465 Wa; CocoGlide 0.460 Fb / 0.461 Wa. The result is dataset-dependent and demonstrates that platform recompression can materially affect localization.
 - **Limitations:** The paper explicitly says TruFor cannot detect fully generated images. It requires pixel-level supervision for the localization/anomaly map; no Arabic, wallet, receipt, or Telegram evaluation.
 - **Status:** Full paper inspected; Include — Component evidence for generic image forensics and WhatsApp robustness.
+
+
+## 21. REC-023 — Tampered-SROIE (publisher abstract and repository charting)
+
+- **Citation:** Y. Wang, B. Zhang, H. Xie, and Y. Zhang, “Tampered text detection via RGB and frequency relationship modeling,” *Chinese Journal of Network and Information Security*, vol. 8, no. 3, pp. 29–40, 2022, DOI 10.11959/j.issn.2096-109x.2022035.
+- **Sources:** https://github.com/wangyuxin87/Tampered_sroie ; http://www.infocomm-journal.com/cjnis/CN/abstract/article_172502.shtml
+- **Dataset:** Tampered-SROIE, 986 receipt images (626 train, 360 test).
+- **Method:** Separate RGB- and frequency-domain feature extractors plus a Global RGB-Frequency Relationship Module (GRM) to model authenticity relations between text instances in one image.
+- **Reported result:** F-measure 95.97% for real-world text and 96.80% for tampered text; authors report a 1.13% reduction in the detection-accuracy imbalance between the classes.
+- **Verification level:** Publisher abstract and official author repository inspected; full journal article not inspected. Do not claim full-text appraisal.
+- **Limitations:** SROIE retail receipts, not Arabic/mobile-wallet interfaces; no verified WhatsApp/Telegram test or transaction-provider validation; reuse license is not clear from the repository README.
+- **Relationship:** LogicLens REC-020 later uses T-SROIE (986 images); it is a separate study, not a duplicate.
+- **Status:** Include — Close/component evidence at abstract/repository verification level.
