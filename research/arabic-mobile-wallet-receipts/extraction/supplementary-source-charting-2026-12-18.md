@@ -123,10 +123,10 @@ Do not treat the availability of a PDF or dataset card as a completed data-chart
 - **Citation:** J. Wu et al., “AIForge-Doc: A Benchmark for Detecting AI-Forged Tampering in Financial and Form Documents,” arXiv:2602.20569 (2026).
 - **Publication status:** arXiv preprint; treat all metrics as author-reported preprint results unless a peer-reviewed version is verified.
 - **Research task:** Detection/localization of diffusion-model inpainting that changes numeric fields in receipts and structured forms.
-- **Source datasets:** CORD (1,000 Indonesian receipt images), WildReceipt (1,696 English receipt images), SROIE (946 receipt images), and XFUND (419 form images across seven non-English languages). The four source partitions sum to 4,061 images. The paper reports generating 4,061 forged images with pixel-precise masks and an 80/20 train/test split (3,249/812).
+- **Paper construction counts:** The v2 paper describes 4,061 source/forgery specifications in the original v1 construction (CORD 1,000, WildReceipt 1,696, SROIE 946, XFUND 419). **Current released data are different:** the official v1.0.2 dataset card reports 3,970 forged images (train 3,189/test 781), each paired with an authentic image. v1.0.1 removed 91 entries and fixed severe paired-authentic train/test leakage in v1.0.0. Do not treat the paper's original 4,061 count as the current release count.
 - **Manipulation construction:** Selects a high-priority numeric field (financial amount, date, ID, quantity, then other numeric fields), generates a plausible replacement value, and uses context-window AI inpainting. Only the selected field region is pasted back into the source image; the ground-truth mask marks that target region.
 - **Generation tools:** Gemini 2.5 Flash Image and Ideogram v2 Edit were used for mass generation after a wider tool/prompt evaluation. The paper describes human visual inspection as part of quality review.
-- **Baseline results reported by the authors:** TruFor AUC 0.751 on AIForge-Doc (compared by the authors with 0.96 on NIST16); DocTamper AUC 0.563 (compared with 0.98 on its own in-distribution test set), with IoU 0.020 versus 0.71; GPT-4o AUC 0.509. These cross-dataset comparisons are not a matched controlled comparison and must be interpreted cautiously.
+- **Baseline results reported in the v1 paper:** TruFor AUC 0.751, DocTamper AUC 0.563/IoU 0.020, and GPT-4o AUC 0.509. **Critical caveat:** these were computed on the original v1.0.0 split with unpaired authentic pages and known train/test leakage; the official dataset card explicitly says these numbers are not directly comparable to v1.0.1 or later. Do not cite them as current-release performance. The v1.0.2 release also has a grayscale shortcut (57.5% balanced accuracy overall; 81.0% on SROIE), so future evaluation requires grayscale and source-stratified checks.
 - **Review relevance:** Directly relevant to AI-assisted alteration of numeric values in financial receipts and forms. It strengthens the argument that traditional edit traces may not be sufficient when local changes are synthesized by generative inpainting.
 - **Limitations/transferability:** The receipt datasets identified here are Indonesian and English; XFUND contributes seven other languages, but the inspected source description does not identify Arabic. The work is not a mobile-wallet screenshot dataset, does not test WhatsApp/Telegram transfer as a controlled factor, and does not establish transaction truth. The source images and forged versions are benchmark artifacts, not proof of real-world fraud prevalence.
 - **Charting status:** Full arXiv PDF retrieved; source dataset composition, numeric-field selection, inpainting pipeline, split, and headline baseline results preliminarily charted. Full table-by-table extraction, quality appraisal, and independent verification of reported baselines remain pending.
@@ -136,3 +136,46 @@ Do not treat the availability of a PDF or dataset card as a completed data-chart
 
 
 **STFD access clarification (18 Dec 2026):** The official GitHub README publishes the archive extraction password, while the Hugging Face dataset card still asks academic users to request it by email. The card's CC-BY-4.0 metadata coexists with a no-redistribution request. We record this conflict transparently and do not redistribute the data. The official repo's current README should be checked immediately before any future dataset acquisition.
+
+
+## 10. REC-031 — “When the Forger Is the Judge” / AIForge-Doc v2 (full-text charted)
+
+- **Citation:** J. Wu, Y. Zhou, D. T. Ng, X. Shen, K. Zewde, A. Raj, T. Duong, and S. Ren, “When the Forger Is the Judge: GPT-Image-2 Cannot Recognize Its Own Faked Documents,” arXiv:2604.25213, 2026.
+- **Study type:** Measurement study and paired dataset release; arXiv preprint. Full arXiv HTML, appendices, current dataset card v2.0.2, and the dataset's known-properties/change notes inspected.
+- **Dataset:** 3,066 GPT-Image-2 forgeries paired with authentic originals and masks; 2,648 receipts + 418 forms. Sources/languages: WildReceipt 1,336 EN; CORD 983 ID; SROIE 329 EN; XFUND 418 across DE/IT/ES/FR/PT/ZH/JA. No Arabic or wallet-app screenshot subset.
+- **Split/evaluation distinction:** The dataset card gives 2,453 training and 613 testing forged images. The published zero-shot baseline is evaluated over the **full paired dataset** (3,066 forged + 3,066 authentic across both splits), not only the held-out 613-image test split. The split is supplied for future fine-tuning. State this explicitly.
+- **Headline author-reported results:** Human 2AFC 0.501 (95% CI 0.450–0.553; 120 visitors, 365 pair-votes); TruFor AUC 0.599 (0.592–0.606); DocTamper AUC 0.585 (0.571–0.600); GPT-Image-2 self-judge reported 0.532 (0.525–0.537). Appendix D explains the self-judge's binary-output “AUC” is mathematically balanced accuracy, not directly comparable with continuous-score ROC-AUC.
+- **Per-source AUC:** TruFor CORD .498/WildReceipt .791/SROIE .513/XFUND .500; DocTamper .524/.654/.710/.500; self-judge .562/.510/.512/.538.
+- **Calibration:** TruFor .962 on 50 same-domain cross-camera splicing pairs; DocTamper .852 on 100 same-domain cross-document OCR-token/JPEG pairs. These are small author-constructed calibration sets.
+- **Prompt ablation:** 50 forged + 50 authentic subset per prompt; no prompt AUC exceeded .59; chain-of-thought .453 and forensic role-play .586 with 20.8% false positives on authentic samples.
+- **Release audit:** v2.0.2 corrects metadata/box/license notes. 479/613 v2 test forgeries use pages from v1 training split; use `cross_generation_split.csv` (2,411 train/602 test/53 excluded) for cross-generation evaluation. Six v2 test rows duplicate a page in v2 training. Grayscale shortcut: 52.4% overall and 65.3% on SROIE. Current licence CC BY-NC-SA 4.0.
+- **Critical interpretation:** AIForge v2 is not a mobile-wallet/Arabic dataset. Human participants are website-recruited non-experts; no representative population sampling is described. The paper's results are generator- and pipeline-specific.
+
+## 11. REC-033 — EviForensics (arXiv:2612.26038; full-text charted)
+
+- **Citation:** A. K. Pandey and M.-C. Chang, “EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation,” arXiv:2612.26038, 2026.
+- **Study design:** Detector-plus-VLM reasoner with counterfactual interventions; 845 base images and 7,367 variants.
+- **Main finding:** Contradicting only the displayed score reduced a reasoner's accuracy from 89.3% to 12.7%; graying out the image reduced accuracy by only 0.1 point in that baseline condition. Conflict supervision raised full-evidence-swap accuracy from 10.7% to 82.2% (held-out CASIA v1: 20.5% to 75.6%).
+- **Detector:** 31.7M trained parameters; 0.14 s/image; author-reported mean image AUC .861 and pixel F1 .512 across evaluated datasets. A companion scene-text model reports OSTF image AUC .966 vs .709.
+- **Transferability caveat:** The authors' source audit says all text sets except FindIt and TextSleuth are in their training data; only these two are fair transfer comparisons. CAT-Net v2 matches/beats the localizer on those sets; RealTextManipulation remains poorly localized by all methods.
+- **Relevance:** Component evidence about forensic VLM evidence dependence and text localization; not an Arabic receipt or mobile-wallet study. Preprint, not independent replication.
+
+## 12. REC-034 — Open-Set Visual Text Forensics via Sparse-Constraint Rectified Flow (ACM MM 2026)
+
+- **Citation:** J. Zhang, S. Gao, Z. Chen, Y. Liu, and Y. Zhou, “Open-Set Visual Text Forensics via Sparse-Constraint Rectified Flow,” *Proceedings of the 34th ACM International Conference on Multimedia (MM ’26)*, 2026, DOI 10.1145/3767308.3836003; arXiv:2608.02258.
+- **Method:** Sparse-Constraint Rectified Flow and pixel-space Forensic-DiT; RGB, SRM residual, and DCT features; self-supervised artifact injection; anomaly localization via local restoration-cost estimation.
+- **Training data:** Authentic scene-text corpora LSVT, ReCTS, ICDAR 2013/2015/2017, TextOCR, ArT, plus RVL-CDIP document images.
+- **Evaluation:** DocTamper, Tampered-IC13, and OSTF. Zero-shot means self-supervised training on authentic corpora without benchmark-specific supervised fine-tuning.
+- **Author-reported average results:** zero-shot F1/IoU/AUC .904/.809/.888; full-shot .925/.869/.933 across the three benchmarks. An auxiliary local-harmonization stress test degrades existing detectors; it is not a messaging-app experiment.
+- **Relevance:** Strong text/document-forensics component; no Arabic mobile-wallet validation.
+
+## 13. REC-035 — SEED (ACM MM 2026 challenge solution)
+
+- **Citation:** K. Wong, K. Li, Y. Chen, H. Wu, and J. Zhou, “SEED: Simple ViT and Evolving Harness for Explainable Text Forgery Detection,” *Proceedings of the 34th ACM International Conference on Multimedia (MM ’26)*, 2026, DOI 10.1145/3767308.3837701; arXiv:2606.21138v2.
+- **Study type:** Third-place GenText-Forensics Challenge system paper.
+- **Training composition:** RealText-V2: 6,000 authentic + 7,500 forged; additional 25,028 synthetic forgeries across copy-move (5,009), coverage (5,002), inpainting (5,004), insertion (5,004), and splicing (5,009).
+- **Method:** DINOv3 ViT-L/16 with LoRA and an EoMT localization head; joint image-level detection and pixel-level localization; MLLM Meta-Harness generates structured forensic reports.
+- **Limitations:** Authors report overfitting to training-set patterns and improved cross-domain behavior after reducing model capacity/training steps/batch size. Challenge-specific; no Arabic-wallet or messaging-app evaluation.
+- **Relevance:** Component evidence for explainable text-centric document forensics, not direct target-domain evidence.
+
+**Synthesis update:** The 2026 evidence strengthens the case for open-set text localization, sparse-pixel calibration, and skepticism about ungrounded VLM explanations. It also shows that benchmark release versioning and data leakage can materially alter reported results. It does not close the Arabic mobile-wallet × messaging-app × transaction-ground-truth intersection.
