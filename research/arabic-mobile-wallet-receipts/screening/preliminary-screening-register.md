@@ -17,7 +17,7 @@
 |---:|---|---|---|---|
 | [1] | PRISMA-ScR statement (Tricco et al., 2018) | Exclude from topic evidence; retain as reporting guidance | Review-reporting guideline, not evidence about image forensics, OCR, or payment screenshots | Use only to guide reporting checklist |
 | [2] | Arabic OCR survey (Faizullah et al., 2023) | Retain — contextual/component | Directly informs Arabic OCR pipeline and script-specific challenges; survey rather than target-domain detector | Full-text charting of datasets, methods, and limits |
-| [3] | KITAB-Bench (2025) | Retain — component/resource | Arabic OCR/document-understanding benchmark; not wallet screenshot forgery | Verify final venue/version and chart tasks/languages |
+| [3] | KITAB-Bench (2025) | Retain — component/resource | Arabic OCR/document-understanding benchmark; not wallet screenshot forgery | Official ACL Anthology record confirms all 10 authors, Findings ACL 2025, pp. 22006–22024, DOI 10.18653/v1/2025.findings-acl.1135; full-text appraisal remains separate |
 | [4] | Zheng et al. image-tampering survey (2019) | Retain — contextual | Broad image-forensics taxonomy; not receipt- or wallet-specific | Full-text chart methods and limitations |
 | [5] | Mareen et al. (2024) | Retain — component | Image-forgery detection/localization fusion; adjacent technical evidence | Full-text chart fusion design and evaluation |
 | [6] | Duszejko et al. (2025) | Retain — contextual/component | Review of passive/active image-manipulation detection; broad domain | Full-text chart scope and relevant methods |
@@ -101,3 +101,24 @@ No PRISMA study count is changed by adding dataset artifacts. REC-037 may or may
 
 
 | REC-041 | Seetharaman & Bulusu, “Payment Screenshot Verification for Fraud Prevention” (Technical Disclosure Commons, 25 Oct. 2024) | Retain — direct conceptual/technical evidence | Explicitly addresses manipulated payment confirmation screenshots sent via messaging apps; proposes extracting transaction fields and cross-checking provider-side payment records. CC BY 4.0. No dataset, implementation, detector, experiments, or measured results. | Include in conceptual evidence map; do not count as empirical detector study or peer-reviewed paper |
+
+
+## H. Supplementary primary-source full-text screening — 18 December 2026
+
+| ID | Record | Screening decision | Primary-source assessment | Counting / next action |
+|---|---|---|---|---|
+| REC-024 | Wong et al., ADCD-Net (ICCV 2025) | **Include — Component evidence** | Full ICCV paper and supplement inspected. RGB/DCT document-forgery localization; trained on DocTamper and evaluated on cross-domain document sets with compression and geometric distortions. | Existing record enriched, not new. Not Arabic-wallet or messaging-app evidence. |
+| REC-042 | Gardella et al., scanned-document character insertion forensics (ICCVW VisionDocs 2025) | **Include — Component evidence** | Full paper inspected. Word-level tests on 34 scanned documents / 6,229 words from the SUPATLANTIQUE retouching subset; scanner-noise and chromatic methods. | New study; scanned-document evidence only, not native screenshots. |
+| REC-043 | Qu et al., Detect Any AI-Counterfeited Text Image (CVPR 2026) | **Include — Close evidence** | Full paper and supplement inspected. DanceText covers 108 image categories, six listed languages including Arabic, and eight test subsets; no separately quantified Arabic wallet-receipt subset. | New study; preserve the 48-vs-49 generator-count discrepancy and cross-language generalization caveat. |
+| REC-044 | Guan et al., NTIRE FR³ receipt restoration and reasoning (CVPRW 2026) | **Include — Adjacent receipt-processing component** | Full paper inspected. Paired degraded/clean printed-and-photographed receipts; restoration and financial QA, without forgery labels. | New adjacent component source; do not classify as a forgery detector. |
+| REC-045 | MLLM-Edit (2026) | Duplicate of REC-036 | Same paper already charted in the repository. | Merge metadata to REC-036; no new record/study. |
+| REC-046–REC-047 | AIForge-Doc v1.0.2 / v2.0.2 cards | Dataset artifacts already represented by REC-032 | Versioned dataset release cards for REC-004/REC-031. | Link to REC-032; no independent-study count. |
+| REC-048 | Simanjuntak JASTE (2026) | Duplicate of REC-037 | Same article and article URL. | Merge metadata to REC-037; no new record/study. |
+| REC-049 | Seetharaman & Bulusu TDC (2024) | Duplicate of REC-041 | Same defensive disclosure and TDC article 7477. | Merge metadata to REC-041; no new record/study. |
+| REC-050 | Ketaba-OCR (NakbaNLP 2026) | **Exclude from core topic evidence; retain as out-of-scope Arabic HTR context** | Full paper inspected; historical Palestinian memoir handwriting, not receipts or financial documents. | Do not transfer manuscript CER/WER to receipt OCR. DOI 10.63317/3inc2znes52o. |
+| REC-051 | Mubsir OCR (NakbaNLP 2026) | **Exclude from core topic evidence; retain as out-of-scope Arabic HTR context** | Full paper inspected; historical Arabic handwriting on NAKBA corpus, not receipts or financial documents. ACL metadata and PDF author-name renderings differ. | Do not transfer manuscript CER/WER to receipt OCR. DOI 10.63317/44f6f4a6cxma. |
+| REC-052 | Ribeaud Arabic OCR benchmark | Duplicate grey-literature resource of REC-038 | Same non-peer-reviewed benchmark/report. | Merge to REC-038; exclude from peer-reviewed study count. |
+
+**Cross-batch integrity:** REC-045 = REC-036; REC-048 = REC-037; REC-049 = REC-041; REC-052 = REC-038. REC-046 and REC-047 are dataset release artifacts already covered by REC-032. No new records overwrite REC-031–REC-041.
+
+**Interpretation:** The three new core/adjacent papers REC-042–REC-044 add scanned-document forensics, multilingual AI-counterfeit text detection, and receipt restoration/financial reasoning. They answer different questions and must not be presented as direct validation of Arabic mobile-wallet screenshots.
