@@ -23,7 +23,7 @@ The defensible research gap is therefore not that screenshot forgery detection i
 
 ## PRISMA-ScR flow status
 
-A numerical PRISMA flow diagram is **not reportable yet**. The 66 items returned by nine public research-filtered discovery searches are ranked search-result items, not exported bibliographic records. They contain overlaps and irrelevant results, and no complete record-level export was supplied by the search interface. The count must not be inserted into the PRISMA identification box.
+A numerical PRISMA flow diagram is **not reportable yet**. The 56 items returned by nine public research-filtered discovery searches are ranked search-result items, not exported bibliographic records. They contain overlaps and irrelevant results, and no complete record-level export was supplied by the search interface. The count must not be inserted into the PRISMA identification box.
 
 | PRISMA stage | Verified status | Count |
 |---|---|---:|
@@ -32,7 +32,7 @@ A numerical PRISMA flow diagram is **not reportable yet**. The 66 items returned
 | Records identified from IEEE Xplore systematic query | Not searched; publisher record checks only | Not reportable |
 | Records identified from ACM DL systematic query | Not searched; publisher record checks only | Not reportable |
 | Records identified from other databases | Not searched systematically | Not reportable |
-| Supplementary public discovery results | 66 ranked result items across nine queries; not bibliographic records | 66 interface hits only |
+| Supplementary public discovery results | 56 ranked result items across nine queries; not bibliographic records | 56 interface hits only |
 | Unique records after deduplication | No complete export to deduplicate | Not reportable |
 | Title/abstract exclusions | Existing source-level triage only; no complete export screening | Not reportable |
 | Full-text reports sought / not retrieved | Not fully tracked | Not reportable |
