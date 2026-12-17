@@ -149,3 +149,10 @@ REC-053 is distinct from REC-004/REC-031/REC-032: it studies full-image receipt 
 | REC-054 DocTwin | Include — Close evidence | Full paper and supplementary material inspected. 43,365 images with 27,314 forgeries and matched genuine twins; 32,015 train, 3,726 validation, 7,624 test. Six source corpora include CORD/SROIE/WildReceipt receipts, DocILE business documents, XFUND forms, and Ghega technical pages. | Paired generative-document benchmark; no Arabic receipt corpus or wallet interface. Two generators, three attack scopes, and explicit source-shortcut controls. |
 
 REC-020 and REC-054 are distinct papers and are not duplicates of the existing AIForge-Doc records. REC-054 uses AIForge-Doc only as an external transfer benchmark.
+
+
+## L. Full-text reassessment — REC-015 TruFor
+
+| Record | Screening decision | Full-text findings | Evidence boundary |
+|---|---|---|---|
+| REC-015 TruFor | Include — Component evidence | Full CVPR 2023 paper inspected. RGB/Noiseprint++ fusion, confidence map, generic manipulation datasets, and social-platform robustness results charted. Table 4 tests Facebook and WhatsApp uploads/downloads on CASIAv1+, DSO-1, and CocoGlide. | Fixed-threshold pixel F1 on DSO-1 is 0.685 Facebook vs 0.465 WhatsApp. This is generic image-forgery evidence, not Arabic receipt/wallet validation. The authors state that TruFor cannot detect fully generated images. |
