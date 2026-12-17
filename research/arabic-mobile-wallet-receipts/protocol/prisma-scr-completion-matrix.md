@@ -72,3 +72,6 @@ REC-036 (MLLM-Edit, NeurIPS 2026) has also received full-text charting. It is cl
 
 
 REC-037–REC-040 have been added to the contextual evidence/resource map. REC-037 is a WhatsApp screenshot workflow technical review without empirical validation and with publication metadata requiring verification. REC-038 is a non-peer-reviewed Arabic OCR benchmark that does not evaluate receipts or invoices. REC-039 and REC-040 are dataset artifacts, not independent studies. These records do not change PRISMA study counts; final eligibility remains pending.
+
+
+REC-041 (Seetharaman & Bulusu, Technical Disclosure Commons, 2024) is retained as direct conceptual evidence for screenshot field extraction and provider-side payment-record corroboration. It is a defensive publication without empirical validation, not a peer-reviewed study or patent grant; it does not alter empirical-study counts.
