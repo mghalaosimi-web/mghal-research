@@ -156,3 +156,10 @@ REC-020 and REC-054 are distinct papers and are not duplicates of the existing A
 | Record | Screening decision | Full-text findings | Evidence boundary |
 |---|---|---|---|
 | REC-015 TruFor | Include — Component evidence | Full CVPR 2023 paper inspected. RGB/Noiseprint++ fusion, confidence map, generic manipulation datasets, and social-platform robustness results charted. Table 4 tests Facebook and WhatsApp uploads/downloads on CASIAv1+, DSO-1, and CocoGlide. | Fixed-threshold pixel F1 on DSO-1 is 0.685 Facebook vs 0.465 WhatsApp. This is generic image-forgery evidence, not Arabic receipt/wallet validation. The authors state that TruFor cannot detect fully generated images. |
+
+
+## M. REC-023 — Tampered-SROIE receipt text tampering
+
+| Record | Screening decision | Verified source facts | Evidence boundary |
+|---|---|---|---|
+| REC-023 Wang et al. (2022) | Include — Close/component evidence | Publisher abstract and official author repository identify Tampered-SROIE with 986 receipt images (626 train/360 test), RGB/frequency relationship modeling, and reported F1 95.97% real text / 96.80% tampered text. DOI 10.11959/j.issn.2096-109x.2022035; Chinese Journal of Network and Information Security, 8(3), 29–40. | Abstract/repository verified; full paper not inspected. SROIE retail receipts, not Arabic wallets. LogicLens REC-020 later evaluates the same T-SROIE benchmark; these are distinct papers. |
