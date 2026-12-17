@@ -198,6 +198,10 @@ The author must disclose tool assistance in accordance with the target journal's
 
 [9] Z. Chen, Y. Zhao, and R. Ni, “Detection of Operation Chain: JPEG-Resampling-JPEG,” *Signal Processing: Image Communication*, vol. 57, pp. 8–20, 2017, doi: 10.1016/j.image.2017.04.008.
 
+[10] A. Abdallah, M. Abdalla, M. S. Kasem, M. Mahmoud, I. Abdelhalim, M. Elkasaby, Y. ElBendary, and A. Jatowt, “CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset,” *arXiv preprint* arXiv:2406.04493, 2024, doi: 10.48550/arXiv.2406.04493.
+
+[11] B. Guttman, D. R. White, and T. Walraven, *Digital Evidence Preservation: Considerations for Evidence Handlers*, NIST Interagency Report 8387, National Institute of Standards and Technology, 2022, doi: 10.6028/NIST.IR.8387.
+
 **Reference verification note:** These three records were checked against PubMed/PRISMA, the publisher's Applied Sciences article page, and ACL Anthology metadata. They are starting references, not the complete evidence base. Additional topic-specific sources must be discovered, screened, and verified before submission.
 
 ## 1.6 Distinguishing authenticity, integrity, and transaction truth
@@ -416,3 +420,30 @@ Finally, the scoping-review design maps concepts, methods, and gaps; it does not
 The final conclusion should answer the review questions using the completed evidence map. It should state which techniques have direct evidence on the target image class, which are supported only by adjacent domains, and which remain untested. It should distinguish the ability to detect image-processing traces from the ability to verify a financial transaction. It should also identify the most defensible next empirical step, if supported by the reviewed evidence.
 
 Until the review is completed, the defensible position is limited: Arabic OCR, image-forensic analysis, and messaging-related image transformation are established research areas, but their combined reliability for detecting manipulation in Arabic mobile-wallet receipt screenshots has not yet been established by the small preliminary source set documented here.
+
+
+### 2.10 Arabic receipt datasets and the limits of transfer
+
+Receipt-understanding datasets are especially relevant because they connect OCR with document structure and field extraction. The CORU work describes a multilingual Arabic-English receipt dataset with annotations for receipt detection, OCR, and post-OCR information extraction [10]. The paper reports a substantial collection of retail receipts and annotated fields such as merchant, date, receipt number, items, and totals. This is closer to the document-understanding side of the present problem than general Arabic text benchmarks.
+
+Nevertheless, retail purchase receipts and mobile-wallet transaction confirmations are not equivalent document classes. A retail receipt typically represents purchased goods and totals, whereas a wallet receipt may represent a transfer, account movement, payment request, or transaction status. Their fields, interface layouts, semantics, and fraud scenarios differ. A dataset's Arabic language coverage does not by itself establish coverage of wallet interfaces, screenshot capture, or messaging transformations. CORU should therefore be treated as a potentially useful adjacent resource for OCR and field extraction, not as a direct benchmark for wallet screenshot manipulation.
+
+A separate Arabic document OCR dataset resource describes 10,000 images across multiple document classes, including receipts and invoices, with page, text-line, and transcription annotations. Because the available source is a dataset-hosting page rather than a peer-reviewed study, it should be catalogued as a dataset resource or grey-literature item and its license, provenance, annotation policy, and version should be checked before use. Dataset availability does not establish suitability for financial transaction verification.
+
+### 2.11 Preservation, hashing, and chain of custody
+
+Digital evidence preservation guidance emphasizes documenting the source of a file, preserving original copies, recording transfers, and using hashes to detect byte-level changes. NIST's guidance for evidence handlers discusses the special challenges of preserving digital files and recommends documentation of the source and handling history, together with appropriate hash management [11]. Such guidance is important because image analysis can itself alter files if processing is performed on the only available copy.
+
+A hash is a compact representation of file bytes. If two files have matching cryptographic hashes, this supports the conclusion that the files are byte-identical with respect to the hash algorithm and its collision-resistance assumptions. If hashes differ, the files are not byte-identical, but the difference does not reveal whether the cause was benign conversion, compression, metadata rewriting, corruption, or deliberate editing. A hash cannot prove that the image content was truthful before the hash was calculated.
+
+For a reproducible examination, the received artifact should be preserved unchanged, hashed on acquisition, and copied to a working location. Every derivative used for OCR, enhancement, or forensic analysis should be recorded as a derivative rather than silently replacing the original. The report should state the algorithm, tool, version, time of calculation, and file identifier. Where possible, the analysis record should retain the original and derivative hashes and a description of each transformation.
+
+The chain-of-custody concept also has limits in informal settings. A person forwarding a screenshot may not know whether the sender captured it directly, edited it, or received it from another person. The analyst should document what is known and explicitly identify unknown stages. A well-documented handling process from the point of receipt improves reproducibility, but it cannot retroactively authenticate earlier stages that were not observed.
+
+### 2.12 Receipt understanding is not transaction authentication
+
+Receipt understanding systems are designed to detect and extract document content, including merchant names, dates, totals, line items, and identifiers. Their success is measured by recognition, localization, and information-extraction performance. These outputs are useful for converting a visual receipt into structured data, but they do not answer whether the represented transaction was authorized, completed, reversed, or settled.
+
+The distinction is particularly important for wallet screenshots. A system may correctly extract a transaction number and amount from a fabricated screenshot. It may also correctly parse a genuine screenshot whose transaction was later reversed. The system has performed document understanding successfully in both cases, but neither result establishes the current financial state. A wallet provider's authenticated transaction record or another authorized source is needed for that determination.
+
+Accordingly, studies of receipt OCR and receipt understanding will be mapped to the text and structure layers, not automatically counted as studies of fraud detection or payment verification. This classification will help avoid overstating the relevance of adjacent document-AI datasets.
