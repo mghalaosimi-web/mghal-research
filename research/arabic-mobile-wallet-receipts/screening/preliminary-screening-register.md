@@ -1,7 +1,7 @@
 # Preliminary Record Screening Register
 
-**Version:** 0.2  
-**Updated:** 2026-12-18  
+**Version:** 0.3  
+**Updated:** 2026-12-18 — supplementary public discovery  
 **Purpose:** Auditable preliminary screening of the 19 bibliographic records already held in the project, plus newly discovered records. This is a working title/abstract and source-type triage register. It is **not** the final PRISMA selection log and does not establish a final included-study count.
 
 ## Decision vocabulary
@@ -44,6 +44,12 @@
 | N1 | Seetharaman & Bulusu, “Payment Screenshot Verification for Fraud Prevention” (Technical Disclosure Commons, 2024) | Exclude from empirical evidence set; retain as grey-literature context | Directly addresses manipulated payment screenshots and comparison with payment-platform data, but accessible record is a technical disclosure abstract without enough reproducible method/evaluation detail; linked full text could not be inspected in this pass | If full disclosure text becomes accessible, reassess against technical-report eligibility |
 | N2 | Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis” (JASTE, 2026) | Pending verification / retain candidate | Direct screenshot-forensics relevance; accessible metadata/abstract only; journal and full-text methodological quality not yet independently checked | Retrieve full text, verify venue/publisher, inspect references and methods before eligibility decision |
 | N3 | ElNeMeR Receipt Forgery Detector ONNX model card | Exclude from scholarly evidence set; retain only as an implementation lead if needed | Model-card/product description, not a peer-reviewed study or independently validated benchmark; promotional claims cannot establish detector performance | Do not cite as research evidence; optional code/model inspection outside this review |
+
+| N4 | Yu et al., “Learning to Locate the Text Forgery in Smartphone Screenshots” (ICASSP 2023; DOI 10.1109/ICASSP49357.2023.10095070) | Retain — direct screenshot-forgery component | STFD/STFL-Net addresses text manipulation localization in real-device screenshots; official project lists mobile-payment and online-banking contexts and five manipulation types; not specifically Arabic wallet screenshots | Full paper extraction: dataset counts, language distribution, splits, metrics, payment subset and limitations |
+| N5 | Martínez Tornés et al., “Detecting Forged Receipts with Domain-Specific Ontology-Based Entities & Relations” (ICDAR 2023; DOI 10.1007/978-3-031-41682-8_12) | Retain — close receipt-semantic component | Separate ICDAR paper on receipt fraud using raw text, extracted entities and ontology-based triples; distinct DOI/title from the Find it again! dataset paper | Retrieve chapter and verify dataset overlap, evaluation and generalizability |
+| N6 | Kasem et al., “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey” (DOI 10.1145/3768150) | Retain — Arabic OCR component | Peer-reviewed ACM Computing Surveys article; complements the 2023 Arabic OCR survey; not a receipt-forgery detector | Freeze final version-of-record issue year/volume/pages from ACM and chart full text |
+| N7 | Al-Wesabi et al., “A zero watermarking approach for content authentication and tampering detection of Arabic text…” (DOI 10.1016/j.jksuci.2019.11.005) | Retain as contextual component; do not treat as screenshot detector | Arabic text-content authentication via zero-watermarking; distinct from pixel-level screenshot manipulation localization | Verify complete citation and full-text assumptions, especially need for reference text |
+| N8 | “Robust Content Authentication and Tampering Detection of Arabic Text Transmitted Through the Internet” (IEEE record 10351462) | Pending verification | Search result indicates Arabic text integrity/authentication, but DOI and proceedings identity are not yet confirmed | Verify exact IEEE metadata and full text before adding to bibliography |
 
 ## C. Deduplication and record identity decisions
 
