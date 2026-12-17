@@ -70,3 +70,16 @@ No record in this register should be considered fully charted merely because its
 ## E. Screening integrity statement
 
 The decisions above are preliminary source-level triage based on the 19 references already in the manuscript and the additional discovery records listed here. They are not a completed title/abstract screening of database exports, and they are not a full-text selection count. The PRISMA flow diagram must remain unpopulated until database records and screening decisions are available at record level.
+
+
+## F. Additional 2026 sources recovered on 18 December 2026
+
+| ID | Record | Preliminary decision | Reason / limitation | Next action |
+|---|---|---|---|---|
+| REC-031 | Wu et al., “When the Forger Is the Judge: GPT-Image-2 Cannot Recognize Its Own Faked Documents” (arXiv:2604.25213) | Retain — close/adjacent financial-document evidence | Full text charted; GPT-Image-2 document forgeries, not Arabic wallet screenshots. Headline baseline is zero-shot over full paired set; self-judge statistic is balanced accuracy. | Critical appraisal; preserve dataset-version and sampling caveats |
+| REC-032 | AIForge-Doc v1.0.2 and v2.0.2 official dataset cards | Retain as dataset/release documentation; **not an independent study** | Current release cards reveal v1.0.0 leakage, corrected counts, grayscale shortcuts, cross-generation overlap, and licence details. Linked to REC-004 and REC-031. | Cite as dataset artifacts; do not add to independent study count |
+| REC-033 | Pandey & Chang, “EviForensics: Do Forensic Reasoners Check the Image?” (arXiv:2612.26038) | Retain — component evidence | Full text charted; evidence-grounded VLM reasoning and text localization. Not Arabic receipt or wallet-specific. Source overlap constrains transfer claims. | Critical appraisal; distinguish held-out from in-training benchmarks |
+| REC-034 | Zhang et al., “Open-Set Visual Text Forensics via Sparse-Constraint Rectified Flow” (ACM MM 2026; DOI 10.1145/3767308.3836003) | Retain — component evidence | Peer-reviewed text-forgery localization across DocTamper, T-IC13, and OSTF; no Arabic wallet or messaging-app test. | Critical appraisal and transferability mapping |
+| REC-035 | Wong et al., “SEED: Simple ViT and Evolving Harness for Explainable Text Forgery Detection” (ACM MM 2026; DOI 10.1145/3767308.3837701) | Retain — component/system evidence | Peer-reviewed challenge-system paper; RealText-V2 plus synthetic training; not wallet-specific. Authors report overfitting/capacity sensitivity. | Critical appraisal; do not interpret challenge rank as external validation |
+
+**Record-family and counting rule:** REC-004 (AIForge-Doc v1 paper), REC-031 (AIForge-Doc v2 measurement paper), and REC-032 (versioned dataset cards) belong to one research/data family but are not duplicate records: the two papers answer different questions, while the cards are data-release artifacts and must not be counted as independent studies. No PRISMA totals are updated by this supplementary retrieval alone.
