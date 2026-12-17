@@ -69,3 +69,12 @@ The official AIForge-Doc v1.0.2 and v2.0.2 dataset cards were inspected. This ma
 Additional full-text charting was completed for AIForge-Doc v2 (REC-031), EviForensics (REC-033), SC-RF (REC-034), and SEED (REC-035). REC-032 represents dataset-card artifacts, not an independent study. See [extraction/supplementary-source-charting-2026-12-18.md](extraction/supplementary-source-charting-2026-12-18.md), [extraction/fulltext-access-log-2026-12-18.md](extraction/fulltext-access-log-2026-12-18.md), and [screening/deduplication-log.md](screening/deduplication-log.md).
 
 The STFD IEEE Xplore record now has a retrieved full abstract and bibliographic metadata, but the complete ICASSP PDF remains not retrieved. No systematic subscription-database exports were obtained, and no PRISMA counts have been inferred. This remains an expanded evidence map, not a completed scoping review.
+
+
+## Final handoff and preliminary appraisal
+
+- [Preliminary critical appraisal matrix](analysis/critical-appraisal-matrix-preliminary-2026-12-18.md)
+- [AIForge-Doc release audit and new 2026 studies](analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md)
+- [Gemini final execution handoff prompt](handoff/gemini-final-execution-prompt-2026-12-18.md)
+
+The Gemini handoff lists the remaining tasks that require institutional database access, broader systematic searching, additional full-text retrieval, and final PRISMA reconciliation. It instructs the next researcher to inspect existing work first and not overwrite completed evidence or invent counts.
