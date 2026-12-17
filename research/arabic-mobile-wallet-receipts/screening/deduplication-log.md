@@ -55,3 +55,6 @@
 | REC-008 STFD and REC-003 FSTS | FSTS evaluates STFD; STFD is an underlying screenshot dataset, not a separate independent paper in addition to its ICASSP publication | Count papers and dataset artifacts separately; avoid counting STFD dataset release as an independent study |
 
 These additions do not resolve database-export deduplication across Scopus, Web of Science, IEEE Xplore, ACM DL, or other sources.
+
+
+| REC-036 — MLLM-Edit | NeurIPS 2026 benchmark paper and its official dataset repository/card | Distinct benchmark family from AIForge-Doc, though both study MLLM-based document/text-image editing | Retain as one peer-reviewed benchmark study; repository/card are linked artifacts, not independent studies |
