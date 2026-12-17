@@ -103,3 +103,6 @@ All six full-text assessments above are based on the linked primary PDFs, not me
 
 | REC-020 LogicLens | arXiv v1 full PDF | Full 11-page paper inspected; RealText construction, PR² annotation pipeline, T-SROIE 986-image benchmark, detection/localization results and limitations charted | Include — Close evidence; high detection F1 but low grounding metrics; no Arabic/wallet subset |
 | REC-054 DocTwin | arXiv v1 full PDF, supplementary material, project page, GitHub and Hugging Face dataset card | Full paper and supplement inspected; six source corpora, 43,365-image paired dataset, split sizes, two generators, three attack scopes, zero-shot and trained-model results, cross-dataset transfer and limitations charted | Include — Close evidence; no Arabic receipt source or wallet interface |
+
+
+| REC-015 TruFor | CVPR 2023 full PDF via Zenodo; IEEE record and official project checked | Full paper inspected; training design, 8 evaluation sources, localization/detection results, Facebook/WhatsApp laundering Table 4, and inability to detect fully generated images charted | Include — Component evidence; WhatsApp results are generic image-forgery tests, not Arabic wallet receipts |
