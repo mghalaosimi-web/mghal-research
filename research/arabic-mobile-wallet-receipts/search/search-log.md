@@ -212,3 +212,22 @@ The following records were selected for preliminary methodological context, not 
 - Main synthesis update: added a cross-domain evidence synthesis section distinguishing OCR resources, receipt-forgery datasets, localized forged-text data, and multimodal invoice systems. Added explicit domain-shift, dataset leakage, messaging-transformation, and transaction-truth controls.
 - Limitations: General web discovery is not a reproducible search of Scopus, Web of Science, IEEE Xplore, ACM DL, ScienceDirect, or SpringerLink. Search totals and exports were not exposed. No formal deduplication, title/abstract screening, full-text screening, or charting counts were produced.
 - Status: Supplementary discovery and narrative synthesis only; no PRISMA identification or inclusion count may be inferred from this entry.
+
+
+### Entry 12 — Payment-screenshot and WhatsApp-screenshot follow-up
+- Platform/interface: General web search and inspection of publisher/journal pages, Technical Disclosure Commons, and the GAIDA arXiv full-text HTML.
+- Date: 2026-12-18.
+- Exact queries:
+  - `Arabic mobile wallet receipt screenshot forgery detection manipulated payment proof image forensic research dataset`
+  - `receipt document forgery detection dataset Arabic OCR image manipulation papers DOI`
+  - `WhatsApp image recompression forensic detection screenshot JPEG PNG research study`
+  - `"Payment Screenshot Verification for Fraud Prevention" Seetharaman Bulusu full text`
+  - `"Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis" journal peer reviewed`
+- New records:
+  1. Seetharaman and Bulusu, “Payment Screenshot Verification for Fraud Prevention,” Technical Disclosure Commons, 25 October 2024. The abstract directly describes inspecting key screenshot fields and comparing extracted details with payment-platform information. The accessible record does not provide reproducible implementation or evaluation details; linked full text could not be inspected in this pass. Classified as grey-literature context, not empirical included evidence.
+  2. Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis,” Journal of Applied Science and Technology in Engineering, 1(1), 21–30, February 2026. The abstract proposes a layered screenshot triage workflow and explicitly cautions that ELA is not definitive. Full text and venue quality/peer-review status still require independent verification; candidate remains pending.
+  3. ElNeMeR Receipt Forgery Detector ONNX model card. Excluded from scholarly evidence because the accessible record is a model/product card without independent peer-reviewed evaluation.
+- Additional verification: GAIDA arXiv full-text HTML confirms AraReceipt contains 100 Arabic retail receipt images and 25 key-information classes; the authors describe a single-annotator feasibility study and leave controlled multi-annotator evaluation to future work.
+- Deduplication decisions: ReceiptSense/CORU treated as one paper/resource family; GAIDA/AraReceipt as one paper plus dataset artifact; Find it again! paper and project page as one research resource; FORENSIQ metadata pages as one publication.
+- Screening update: created a preliminary 19-record screening register, a deduplication log, and a data-charting worksheet. These are source-level triage artifacts, not final PRISMA counts. No database exports were available, so export-level deduplication and formal PRISMA identification totals remain unavailable.
+- Status: supplementary discovery, source verification, and preliminary screening only.
