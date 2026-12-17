@@ -34,7 +34,7 @@ The research repository was inspected and updated directly. The work below is sa
 
 - Manuscript references: 46 numbered entries, sequential [1]–[46].
 - Canonical BibTeX: 46 entries with 46 unique keys; supplementary delta bibliography: 6 unique source keys (four merged into the canonical bibliography and two retained as out-of-scope HTR context).
-- Records tracked: REC-001 through REC-052. This is a record/resource range, **not 52 independent studies**.
+- Records tracked: REC-001 through REC-054. This is a record/resource range, **not 54 independent studies**; several IDs are enriched existing records, duplicates, or dataset artifacts.
 - Dataset artifacts are linked to their paper families and must not be counted as independent studies.
 - No final PRISMA included-study total was created.
 - The manuscript and screening register remain provisional pending database exports and final eligibility.
