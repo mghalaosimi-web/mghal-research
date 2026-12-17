@@ -84,3 +84,19 @@ The following records were selected for preliminary methodological context, not 
 - Chen et al. (2017), JPEG-resampling-JPEG operation chain, DOI 10.1016/j.image.2017.04.008.
 
 **Important status:** These are discovery-stage records. No formal title/abstract screening, full-text eligibility decisions, deduplication totals, or data-charting counts are represented by this entry. The planned database sources above remain unsearched/unrecorded.
+
+### Entry 3 — Receipt understanding datasets and evidence preservation
+- Platform/interface: General web search followed by direct inspection of arXiv and NIST publication records.
+- Date: 2026-12-18.
+- Exact discovery queries:
+  - `Arabic financial document OCR invoice extraction Arabic receipts OCR`
+  - `NIST digital evidence preservation mobile device screenshots authenticity hash chain of custody guide`
+  - `CORU ReceiptSense receipt understanding dataset 2024 publication venue DOI authors`
+- Records directly inspected:
+  - CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset, arXiv:2406.04493; author list and abstract checked against the arXiv record.
+  - Guttman, White, and Walraven (2022), NIST IR 8387; bibliographic details checked against the NIST publication page.
+  - Arabic Documents OCR Dataset, Humans in the Loop; dataset description and stated license inspected as a dataset-hosting resource, not treated as a peer-reviewed article.
+- Results returned: No reproducible total-results count or export was exposed by the discovery interface.
+- Export filename and format: No export. The two bibliographic records were added to BibTeX and the manuscript; the dataset resource is noted for eligibility and license review.
+- Notes / limitations: CORU is directly relevant to Arabic-English retail receipt understanding, but it is not a mobile-wallet screenshot manipulation benchmark. NIST IR 8387 is a technical report/guidance source, not an empirical detector evaluation. The hosted Arabic document dataset is a resource, not a journal article. These distinctions must be retained during synthesis.
+- Status: Discovery-stage only; not a completed formal database search or full-text screening.
