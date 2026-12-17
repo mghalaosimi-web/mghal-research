@@ -193,3 +193,22 @@ The following records were selected for preliminary methodological context, not 
 - Relevance: close adjacent evidence for multimodal financial-document forgery analysis and system fusion.
 - Transferability limits: synthetic counterfeits; invoice-specific arithmetic/vendor checks; no Arabic wallet screenshot or messaging-app transfer validation; no provider-side transaction ground truth. Metrics are author-reported and not independently reproduced here.
 - Status: Discovery and critical metadata/abstract inspection only; no formal eligibility decision or PRISMA inclusion count.
+
+
+### Entry 11 — Cross-domain receipt-forgery and Arabic OCR follow-up discovery
+- Platform/interface: General web search followed by direct inspection of the IEEE Xplore record, the Find it again! dataset project page, arXiv, and dataset-provider pages.
+- Date: 2026-12-18.
+- Exact discovery queries:
+  - `Arabic receipt forgery detection OCR document image manipulation mobile payment screenshot research dataset`
+  - `receipt document forgery detection image forensics OCR recompression WhatsApp JPEG academic papers`
+- Records inspected or surfaced for source-level triage:
+  - Find it again! receipt-forgery dataset, 988 scanned receipts with 163 modified examples; project page and ICDAR 2023 DOI metadata.
+  - FORENSIQ, IEEE ICDCA 2026, DOI 10.1109/ICDCA69396.2026.11620092; abstract and dataset-construction disclosure.
+  - CORU / ReceiptSense, arXiv:2406.04493; Arabic-English receipt understanding dataset.
+  - GAIDA / AraReceipt, arXiv:2610.26362; 100-image Arabic receipt annotation resource described in the preprint.
+  - Arabic Documents OCR Dataset, Humans in the Loop; provider description.
+  - Nandanwar et al. (2020), forged text detection including receipt price strings, DOI 10.1049/iet-ipr.2020.0590.
+  - Additional surfaced resources included an Arabic receipt OCR dataset hosted on a data marketplace and a GitHub payment-screenshot detector project. These were not treated as peer-reviewed evidence or included-study candidates without further provenance, validation, and methodological appraisal.
+- Main synthesis update: added a cross-domain evidence synthesis section distinguishing OCR resources, receipt-forgery datasets, localized forged-text data, and multimodal invoice systems. Added explicit domain-shift, dataset leakage, messaging-transformation, and transaction-truth controls.
+- Limitations: General web discovery is not a reproducible search of Scopus, Web of Science, IEEE Xplore, ACM DL, ScienceDirect, or SpringerLink. Search totals and exports were not exposed. No formal deduplication, title/abstract screening, full-text screening, or charting counts were produced.
+- Status: Supplementary discovery and narrative synthesis only; no PRISMA identification or inclusion count may be inferred from this entry.
