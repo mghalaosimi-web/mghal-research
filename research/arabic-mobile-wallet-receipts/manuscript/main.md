@@ -624,6 +624,14 @@ A full-text check of the CVF Open Access paper introducing DocTamper confirms th
 
 [34] Z. Yu, Y. Tian, J. Zhang, J. Ni, L. Zhu, A. Kot, and X. Jiang, “MLLM-Edit: Benchmarking Image Forgery Detection and Localization under MLLM-based Editing,” in *Advances in Neural Information Processing Systems (NeurIPS 2026), Evaluations and Datasets Track*, 2026. [Online]. Available: https://openreview.net/pdf?id=KwlZaWL5xN.
 
+[35] M. Simanjuntak, “Digital Image Forensics for Authenticating WhatsApp Screenshots Using Metadata and Error-Level Analysis,” *Journal of Applied Science and Technology in Engineering*, vol. 1, no. 1, pp. 21–30, Feb. 2026. [Online]. Available: https://jurnal.aretelitera.com/jaste/article/view/44. Technical review; venue/peer-review metadata requires verification.
+
+[36] A. Ribeaud, “Arabic OCR in the UAE: 14 Engines, Gemini First on Scans,” technical benchmark report, updated Nov. 30, 2026. [Online]. Available: https://arelion.dev/arabic-ocr/ ; code and results: https://github.com/Antonhansel/arabic-ocr-bench.
+
+[37] masterofaudio2077, “Egyptian Receipts OCR Dataset,” Hugging Face dataset card, 2026. [Online]. Available: https://huggingface.co/datasets/masterofaudio2077/egyptian-receipts-ocr. Synthetic resource; visible viewer count and narrative count differ; licence not confirmed.
+
+[38] context212, “Alhazen-OCR Data,” Hugging Face dataset card, 2026. [Online]. Available: https://huggingface.co/datasets/context212/context212-alhazen-ocr. Arabic OCR resource; primarily synthetic documents/invoices and handwriting, without forgery labels.
+
 
 The full NeurIPS 2025 FSTS paper and appendix were also charted. FSTS models editing-operation distributions from 16,750 human-performed tampering instances collected from 67 participants. Under its synthetic-to-real protocol, TruFor trained on FSTS-T achieved mean pixel F1 0.477 and AUC 0.912 across five real-world test datasets, compared with 0.198 and 0.785 when trained on DocT-T; on STFD, the corresponding TruFor values were F1 0.190/AUC 0.865 versus 0.091/0.787. These are author-reported cross-domain results, not independent replications, and STFD is not shown to be an Arabic or Yemen-specific wallet dataset [25]. FSTS's authors also identify finite scenario coverage and the resource cost of collecting editing histories as limitations [25].
 
@@ -634,3 +642,5 @@ The full NeurIPS 2025 FSTS paper and appendix were also charted. FSTS models edi
 **AIForge dataset-version caution:** The v1.0.2 and v2.0.2 dataset cards are release artifacts, not independent studies. They document corrected splits, data leakage, colour confounds, source overlap, and licensing details that materially constrain the interpretation of the associated preprint results [30].
 
 **MLLM-Edit transferability caution:** The NeurIPS 2026 MLLM-Edit benchmark includes receipts and screenshots among 20 text-image sources, but the inspected paper/repository do not enumerate Arabic, payment-receipt, or wallet-specific subsets. It should be treated as close/component evidence, not as direct validation for Arabic mobile-wallet screenshots [34].
+
+A 2026 JASTE-hosted technical review proposes a layered WhatsApp screenshot workflow combining preservation, metadata, ELA, clone/noise analysis, OCR, interface consistency, and corroboration; it explicitly warns that ELA is sensitive to recompression. However, the full text contains no original dataset or measured performance, and its PDF has unfilled ISSN/editorial-date fields, so its venue and peer-review status require verification [35]. A separate 2026 Arabic OCR benchmark reports results on UAE legal pages and real scans/photos, but explicitly excludes receipts, invoices, and forms; its common real-page comparison covers 44 pages rather than the full 96-page real subset [36]. Two additional Arabic OCR resources are synthetic: the Egyptian Receipts OCR viewer displays 8.5k rows while its narrative claims about 50k images, and the Alhazen-OCR card reports 52,726 training and 1,000 evaluation rows, largely synthetic documents/invoices and handwriting. Neither supplies forgery masks or wallet screenshots [37], [38].
