@@ -56,3 +56,14 @@ The evidence map now contains a more direct screenshot-forgery component than th
 ## Mandatory remaining extraction
 
 For STFD and the ontology-based receipt paper, retrieve full text and extract: dataset counts; language distribution; wallet/provider coverage; authentic/forged construction; train/validation/test split; leakage controls; metrics and confidence intervals; baselines; external validation; and all author-stated limitations. Until then, report these as abstract/project-level charting only.
+
+
+## 5. Full-text verification update: DocTamper, STFD, and TruFor
+
+A separate primary-source note now records the full verification details and limitations: [source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md](../analysis/source-note-supplementary-screenshot-and-document-benchmarks-2026-12-18.md).
+
+- **DocTamper / DTD:** CVF Open Access full paper located and inspected for dataset construction, method, compression, and evaluation setup. Dataset: 170,000 English/Chinese document images; no Arabic wallet-specific subset established.
+- **STFD / STFL-Net:** Official author repository and dataset card inspected. It documents mobile-payment screenshots and five manipulation types with pixel masks. The NeurIPS 2025 FSTS paper independently reports 4,094 images and 30,269 patches and identifies money-transfer receipts among its screenshot scenarios. The original ICASSP paper is not yet fully charted.
+- **TruFor:** Gemini's paywalled/not-retrieved label was corrected. Zenodo hosts an open 1.5 MB conference-paper copy. Detailed methods/results extraction remains pending.
+
+Do not treat the availability of a PDF or dataset card as a completed data-charting record.
