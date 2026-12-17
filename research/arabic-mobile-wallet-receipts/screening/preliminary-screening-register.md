@@ -139,3 +139,13 @@ REC-053 is distinct from REC-004/REC-031/REC-032: it studies full-image receipt 
 |---|---|---|---|
 | REC-005 ReceiptSense / CORU | Include — Component evidence | Full arXiv v2 paper and project dataset documentation inspected. 20,000 key-information receipt records, 30,000 OCR images, 10,000 item annotations, 1,265 QA receipt images with 40 questions each; 53.6% Arabic, 26.2% English, 20.3% mixed. | Retail receipt OCR/understanding only; no forgery labels or mobile-wallet screenshot test. Cite arXiv v2, not a peer-reviewed ACM version, because the PDF retains publication-template placeholders. |
 | REC-011 KITAB-Bench | Include — Component evidence | Full ACL 2025 paper inspected. 8,809 samples, 9 domains, 36 subdomains; includes image-to-text, layout, tables, charts, diagrams, VQA, handwriting, and synthetic task subsets. | Arabic OCR benchmark; no separately quantified receipt subset or manipulation labels. Canonical author citation uses ACL metadata; PDF title page uses shortened/different author-name forms. |
+
+
+## K. Additional full-text review — LogicLens and DocTwin
+
+| Record | Screening decision | Full-text findings | Evidence boundary |
+|---|---|---|---|
+| REC-020 LogicLens | Include — Close evidence | Full arXiv paper inspected. RealText 5,397 images, including 905 dense-text images; external T-SROIE receipt benchmark contains 986 images. On T-SROIE, detection F1 is 99.4%, while grounding mF1 is 11.0 and mIoU 9.1. | Text-centric receipt forgery analysis; PR² annotations are LLM multi-agent generated and dataset release is stated as future work. No Arabic or mobile-wallet subset. |
+| REC-054 DocTwin | Include — Close evidence | Full paper and supplementary material inspected. 43,365 images with 27,314 forgeries and matched genuine twins; 32,015 train, 3,726 validation, 7,624 test. Six source corpora include CORD/SROIE/WildReceipt receipts, DocILE business documents, XFUND forms, and Ghega technical pages. | Paired generative-document benchmark; no Arabic receipt corpus or wallet interface. Two generators, three attack scopes, and explicit source-shortcut controls. |
+
+REC-020 and REC-054 are distinct papers and are not duplicates of the existing AIForge-Doc records. REC-054 uses AIForge-Doc only as an external transfer benchmark.
