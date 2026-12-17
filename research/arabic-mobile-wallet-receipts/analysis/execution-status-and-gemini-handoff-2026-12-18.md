@@ -106,3 +106,6 @@ REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) has been read in full, charted, crit
 - REC-020 LogicLens: full 11-page arXiv paper inspected; retained as close evidence with T-SROIE receipt evaluation and explicit detection/localization divergence.
 - REC-054 DocTwin: full arXiv paper, supplement, project page, repository, and dataset card inspected; retained as close evidence for paired generative-document evaluation and cross-generator generalization.
 - The manuscript and canonical BibTeX now contain 45 sequential references / 45 unique keys.
+
+
+- REC-015 TruFor: full CVPR 2023 PDF inspected. Its Facebook/WhatsApp robustness experiment is charted, including the dataset-dependent DSO-1 drop (fixed-threshold F1 0.685 to 0.465). The paper explicitly states that the method cannot detect fully generated images.
