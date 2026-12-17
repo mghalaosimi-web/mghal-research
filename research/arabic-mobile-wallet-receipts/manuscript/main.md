@@ -422,6 +422,21 @@ This is useful component evidence for messaging-platform recompression, but it i
 
 Wang et al. introduce Tampered-SROIE for tampered scene-text detection in retail receipts. The publisher abstract and author repository report 986 images, with 626 training and 360 test images. Their method combines RGB- and frequency-domain features through a global RGB-frequency relationship module, and the abstract reports F-measures of 95.97% for authentic text and 96.80% for tampered text [46]. This is closer to receipt text tampering than generic natural-image forensics, but it remains an SROIE retail-receipt benchmark rather than an Arabic mobile-wallet dataset. The figures are abstract-reported; the full journal article has not been charted, and no messaging-app or transaction-provider verification is reported [46]. LogicLens later evaluates on the same T-SROIE benchmark, but it is a separate study [44].
 
+
+### 5.15 Cross-domain evidence summary
+
+| Evidence domain | Representative sources | What the evidence supports | What it does not establish |
+|---|---|---|---|
+| Smartphone screenshot text forgery | STFD and FSTS [21], [25] | Localized text-manipulation research on real-device screenshots, including payment-related interface contexts | Arabic-wallet coverage, Yemen-specific data, or controlled messaging-app robustness |
+| Receipt/document text manipulation | Find it again!, Tampered-SROIE, LogicLens [16], [44], [46] | Detection and localization methods evaluated on receipt-derived or document-text benchmarks | Generalization to native wallet screenshots, Arabic fields, or transaction truth |
+| Arabic OCR and receipt understanding | ReceiptSense/CORU, KITAB-Bench, Arabic document OCR resources [3], [10], [14], [18] | Arabic/mixed-language recognition, layout understanding, and structured field extraction | Forgery labels or proof that extracted transaction details are genuine |
+| Messaging-app transformation | WhatsApp PNG transfer study and TruFor [7], [28] | Transfer pathways can alter image data; forensic localization performance can vary after WhatsApp/Facebook processing | A universal transformation profile or wallet-specific detector accuracy |
+| AI-generated document/receipt forgeries | AIForge-Doc, GPT4o-Receipt, DanceText, MLLM-Edit, DocTwin [26], [29], [30], [34], [40], [43], [45] | Benchmarks expose generator-specific, cross-domain, and dataset-construction challenges | Validated detection of post-capture edits in Arabic wallet screenshots |
+| Payment-record corroboration | Seetharaman and Bulusu [20] | A conceptual workflow linking extracted screenshot fields to authoritative payment records | An empirically validated implementation or a screenshot-only proof of settlement |
+| WhatsApp screenshot triage | Simanjuntak [35] | A technical discussion of metadata, ELA, OCR, and corroboration, including recompression caveats | Measured diagnostic performance; the article reports no empirical dataset or experiment |
+
+The evidence roles above are intentionally qualitative. They do not represent counts of included studies, pooled performance estimates, or a completed PRISMA-ScR selection. The same publication may contribute to more than one technical theme, and companion dataset releases are not counted as independent studies.
+
 ## 6. Discussion
 
 The discussion interprets the verified evidence map rather than a completed systematic selection corpus. It therefore distinguishes direct screenshot evidence from adjacent receipt/document evidence and component resources, and avoids estimating the prevalence of methods across the entire literature. Arabic OCR accuracy is distinguished from accurate extraction and interpretation of transaction fields, while image-integrity analysis is distinguished from transaction verification.
