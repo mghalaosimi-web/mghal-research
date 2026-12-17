@@ -8,7 +8,7 @@
 | REC-003 FSTS | Include | NeurIPS proceedings page and full PDF | Primary proceedings version located; paper/appendix searchable | Complete table-by-table extraction; verify all Gemini metrics |
 | REC-004 AIForge-Doc | Include | arXiv HTML and dataset card | Partial extraction only, per handoff | Read full latest version and data card/errata |
 | REC-005 ReceiptSense | Include | arXiv record/HTML | Abstract/header-only extraction in handoff | Read full paper; chart dataset definitions and Arabic subset carefully |
-| REC-006 DTD / DocTamper | Include | CVF Open Access full PDF | Full paper retrieved and inspected for dataset construction, method, compression, and evaluation setup | Finish detailed result-table extraction and quality appraisal |
+| REC-006 DTD / DocTamper | Include | CVF Open Access full PDF | Full paper retrieved; dataset/method/compression sections and core result tables inspected; key F-scores and JPEG-Q IoU values charted | Complete remaining protocol/quality appraisal and verify all secondary tables |
 | REC-008 STFD / STFL-Net | Include | IEEE metadata/abstract; official author repository and dataset card; corroborating NeurIPS appendix | Publisher full text not retrieved in this pass; primary project/dataset documentation inspected; cross-source sample counts verified | Retrieve publisher PDF through author/university access and chart original ICASSP paper |
 | REC-010 VISION | Include | Springer Open Access PDF URL | URL located; full text not charted in this pass | Retrieve and chart only if retained by protocol |
 | REC-011 KITAB-Bench | Include | arXiv record | URL located; full text not charted in this pass | Verify Findings ACL version and chart Arabic OCR relevance |
