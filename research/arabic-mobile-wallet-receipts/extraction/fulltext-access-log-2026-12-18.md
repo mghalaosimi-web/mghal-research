@@ -5,7 +5,7 @@
 | Record | Screening status in handoff | Primary-source access located | Retrieval / assessment status after this pass | Next action |
 |---|---|---|---|---|
 | REC-001 DOCFORGE-BENCH v3 | Include | arXiv HTML | Full text previously reported read; independently rechecked primary metadata | Re-chart full methods/results and verify numeric claims/version |
-| REC-003 FSTS | Include | NeurIPS proceedings page and full PDF | Primary proceedings version located; paper/appendix searchable | Complete table-by-table extraction; verify all Gemini metrics |
+| REC-003 FSTS | Include | NeurIPS proceedings full PDF and appendix | **Full proceedings paper and appendix inspected**; dataset construction, four protocols, Tables 2–3, extended Tables 5–7, and limitations charted | Complete bibliographic reconciliation and quality/transferability appraisal |
 | REC-004 AIForge-Doc | Include | arXiv HTML and dataset card | Partial extraction only, per handoff | Read full latest version and data card/errata |
 | REC-005 ReceiptSense | Include | arXiv record/HTML | Abstract/header-only extraction in handoff | Read full paper; chart dataset definitions and Arabic subset carefully |
 | REC-006 DTD / DocTamper | Include | CVF Open Access full PDF | Full paper retrieved; dataset/method/compression sections and core result tables inspected; key F-scores and JPEG-Q IoU values charted | Complete remaining protocol/quality appraisal and verify all secondary tables |
@@ -14,7 +14,7 @@
 | REC-011 KITAB-Bench | Include | arXiv record | URL located; full text not charted in this pass | Verify Findings ACL version and chart Arabic OCR relevance |
 | REC-012 Baseer | Include | arXiv record | URL located; full text not charted in this pass | Verify title/authors/version and chart |
 | REC-013 Invizo | Include | arXiv HTML URL | URL located; full text not charted in this pass | Verify primary record and peer-review status |
-| REC-015 TruFor | Include | IEEE record and open Zenodo full-paper copy | **Full text is openly retrievable**; Gemini “paywalled/not retrieved” label corrected; detailed extraction still pending | Read full PDF and chart datasets, protocols, metrics, limitations |
+| REC-015 TruFor | Include | arXiv full HTML, IEEE record, open Zenodo conference-paper copy, official implementation | **Full paper charted**: method, training/test datasets, metrics, WhatsApp/Facebook robustness table, and limitations inspected | Complete quality/transferability appraisal; keep as adjacent evidence, not wallet-specific evidence |
 | REC-016 JPEG quantization | Include | arXiv HTML URL | URL located; full text not charted in this pass | Verify title/authors/version and chart applicability |
 | REC-017 scanned-document copy-move | Include | University repository PDF | URL located; full text not charted in this pass | Retrieve and chart method/assumptions |
 | REC-007 DocTamper companion preprint | Awaiting classification | arXiv record | Companion dataset/preprint linked to REC-006; not yet separately sought as an independent study | Decide whether it adds unique methods/data beyond CVPR paper |
@@ -39,3 +39,10 @@
 - REC-015 is not “unretrieved/paywalled”: an open conference-paper copy exists on Zenodo. Its detailed extraction remains pending.
 - REC-007 and REC-023 are related dataset/preprint records; study-family relationships must be resolved before final study counts.
 - Do not produce final PRISMA totals from this table until cross-batch duplicate matching and all eligibility decisions are complete.
+
+
+## Full-text completion update — REC-003 and REC-015
+
+On 2026-12-18, the NeurIPS 2025 FSTS proceedings PDF and appendix were inspected through the publisher proceedings source. Dataset construction, four evaluation protocols, main result Tables 2–3, extended result Tables 5–7, and author-stated limitations were charted. REC-015 TruFor was independently inspected using its full arXiv HTML version, IEEE record, and Zenodo conference-paper record; its social-network robustness table explicitly includes WhatsApp and Facebook uploads. Both records move from “full text located/pending extraction” to “full text charted.” They remain subject to final eligibility, duplicate-family, and critical transferability assessment.
+
+Important interpretation: TruFor's WhatsApp numbers are for general image-forgery datasets, not Arabic wallet screenshots. FSTS uses STFD as a real-world screenshot test set and reports 4,094 images/30,269 patches, but does not establish Arabic/Yemeni wallet-specific coverage or a dedicated messaging-app transfer experiment.
