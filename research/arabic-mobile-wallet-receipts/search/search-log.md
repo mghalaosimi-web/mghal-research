@@ -94,9 +94,33 @@ The following records were selected for preliminary methodological context, not 
   - `CORU ReceiptSense receipt understanding dataset 2024 publication venue DOI authors`
 - Records directly inspected:
   - CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset, arXiv:2406.04493; author list and abstract checked against the arXiv record.
-  - Guttman, White, and Walraven (2022), NIST IR 8387; bibliographic details checked against the NIST publication page.
+  - Guttman, White, Williams, and Walraven (2022), NIST IR 8387; bibliographic details checked against the NIST publication page.
   - Arabic Documents OCR Dataset, Humans in the Loop; dataset description and stated license inspected as a dataset-hosting resource, not treated as a peer-reviewed article.
 - Results returned: No reproducible total-results count or export was exposed by the discovery interface.
 - Export filename and format: No export. The two bibliographic records were added to BibTeX and the manuscript; the dataset resource is noted for eligibility and license review.
 - Notes / limitations: CORU is directly relevant to Arabic-English retail receipt understanding, but it is not a mobile-wallet screenshot manipulation benchmark. NIST IR 8387 is a technical report/guidance source, not an empirical detector evaluation. The hosted Arabic document dataset is a resource, not a journal article. These distinctions must be retained during synthesis.
 - Status: Discovery-stage only; not a completed formal database search or full-text screening.
+
+### Entry 4 — Recent image-forensics benchmarks and primary-source metadata checks
+- Platform/interface: General web search followed by direct inspection of publisher, ACL Anthology, arXiv, and NIST records.
+- Date: 2026-12-18.
+- Exact discovery queries:
+  - `image forgery detection social media image benchmark compression resizing FIDD-6000 2026 DOI`
+  - `deep learning image forgery detection survey Pattern Recognition 2023 109778 DOI`
+  - `PRISMA-ScR checklist official 20 essential 2 optional items`
+  - `Arabic OCR receipt understanding dataset CORU 2406.04493`
+  - `NIST IR 8387 Digital Evidence Preservation authors DOI`
+  - `KITAB-Bench Arabic OCR ACL 2025 22006 22024 DOI`
+  - Bibliographic verification searches for the DOI/title records already listed in references [4]–[9].
+- Primary records inspected:
+  - Rana et al. (2026), FIDD-6000, *Journal of Sensor and Actuator Networks*, 15(3), 40, DOI 10.3390/jsan15030040.
+  - Mehrjardi et al. (2023), *Pattern Recognition*, 144, 109778, DOI 10.1016/j.patcog.2023.109778.
+  - Official PRISMA-ScR statement/checklist page.
+  - ACL Anthology record for KITAB-Bench.
+  - arXiv record for CORU.
+  - NIST publication record for IR 8387; author list includes Barbara Guttman, Douglas R. White, Shannan Williams, and Tracy Walraven.
+  - Publisher or journal records for Zheng et al. (2019), Mareen et al. (2024), Duszejko et al. (2025), Anwar et al. (2021), Chen and Hsu (2011), and Chen et al. (2017).
+- Results returned: Search interface did not provide reproducible total-results counts or export files. Individual bibliographic records and article pages were inspected.
+- Export filename and format: No database export. Bibliographic metadata and narrative notes are preserved in `references/references.bib` and `manuscript/main.md`.
+- Notes / limitations: This remains supplementary web discovery and source verification, not a reproducible search of Scopus, Web of Science, IEEE Xplore, ACM Digital Library, ScienceDirect, or SpringerLink. No deduplication or formal eligibility screening was completed. FIDD-6000 is a social-media image benchmark, not an Arabic wallet-receipt dataset.
+- Status: Discovery and metadata verification only; not a completed scoping-review search and selection process.
