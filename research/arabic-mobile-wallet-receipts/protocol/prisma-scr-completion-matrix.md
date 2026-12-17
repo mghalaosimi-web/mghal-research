@@ -37,3 +37,12 @@ The manuscript must not be labelled a completed scoping review until items 7–1
 ## Integrity rule
 
 Discovery-stage web searches, source notes, and manually verified starting references are not substitutes for database exports, formal screening, or charted included studies. Never convert them into PRISMA counts or claim a completed systematic search.
+
+
+## External recovery package received — 2026-12-18
+
+A supplementary Gemini report and record package was received and audited. It reports 30 recovered records, 2 duplicates removed, 28 records screened, 13 provisional title/abstract Includes, 12 Awaiting classification, and 3 Excludes. These figures are **supplementary handoff counts only** and have not been merged with the earlier 19-record repository register.
+
+The external audit identified an unresolved seven-report gap in the full-text retrieval accounting, a category mismatch for REC-015, an accessible CVF copy of TruFor that was incorrectly described as paywalled, and incomplete metadata for several records. Official subscription-database exports and hit counts remain unavailable. Consequently, final eligibility, complete charting, and final PRISMA counts remain open.
+
+Audit record: analysis/external-recovery-report-audit-2026-12-18.md.
