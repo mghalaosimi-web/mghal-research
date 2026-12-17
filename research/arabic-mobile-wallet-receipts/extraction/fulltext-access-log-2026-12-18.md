@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | REC-001 DOCFORGE-BENCH v3 | Include | arXiv v3 full PDF/HTML | Full PDF retrieved; benchmark design, 14 methods/8 datasets, calibration findings, and limitations preliminarily charted; exhaustive result-table extraction pending | Complete per-dataset/per-method table charting and verify version/metrics |
 | REC-003 FSTS | Include | NeurIPS proceedings full PDF and appendix | **Full proceedings paper and appendix inspected**; dataset construction, four protocols, Tables 2–3, extended Tables 5–7, and limitations charted | Complete bibliographic reconciliation and quality/transferability appraisal |
-| REC-004 AIForge-Doc | Include | arXiv full PDF/HTML and dataset card | Full PDF retrieved; source datasets, 4,061-image construction, numeric-field inpainting pipeline, 80/20 split, and headline baselines preliminarily charted; exhaustive tables/quality appraisal pending | Verify detailed metrics, data release, and all limitations/errata |
+| REC-004 AIForge-Doc v1 | Include | arXiv v2 full text; official Hugging Face v1.0.2 card | Paper methods/results preliminarily charted; **current release audit completed**: 3,970 paired images, 91 records removed after v1.0.0 leakage, corrected licence, grayscale/source confounds. Original paper baselines are not comparable to corrected release. | Final quality appraisal; do not treat v1.0.0 baseline as corrected-release performance |
 | REC-005 ReceiptSense | Include | arXiv record/HTML | Abstract/header-only extraction in handoff | Read full paper; chart dataset definitions and Arabic subset carefully |
 | REC-006 DTD / DocTamper | Include | CVF Open Access full PDF | Full paper retrieved; dataset/method/compression sections and core result tables inspected; key F-scores and JPEG-Q IoU values charted | Complete remaining protocol/quality appraisal and verify all secondary tables |
 | REC-008 STFD / STFL-Net | Include | IEEE metadata/abstract; official author repository and dataset card; corroborating NeurIPS appendix | Publisher full text not retrieved in this pass; primary project/dataset documentation inspected; cross-source sample counts verified | Retrieve publisher PDF through author/university access and chart original ICASSP paper |
@@ -51,3 +51,22 @@ Important interpretation: TruFor's WhatsApp numbers are for general image-forger
 ## Additional full-text retrieval — REC-001 and REC-004
 
 The arXiv full PDFs for DOCFORGE-BENCH v3 (REC-001) and AIForge-Doc (REC-004) were retrieved on 2026-12-18. Both now have preliminary source charting in `supplementary-source-charting-2026-12-18.md`. DOCFORGE-BENCH's calibration findings and AIForge-Doc's receipt/form inpainting pipeline and headline results have been extracted. Neither record is marked as exhaustively table-charted: per-dataset/per-method results and critical appraisal remain outstanding.
+
+
+## Additional primary-source retrieval and charting — 18 December 2026
+
+| New record | Source type / status | Full-text or release inspection | Screening / counting treatment |
+|---|---|---|---|
+| REC-031 — *When the Forger Is the Judge* (arXiv:2604.25213) | arXiv measurement-study preprint; full HTML and appendices inspected | Full dataset construction, four-judge protocol, Tables 2–4, per-source results, prompt ablation, calibration, and limitations charted | Retain as close/adjacent financial-document evidence; distinct paper from REC-004 |
+| REC-032 — AIForge-Doc v1.0.2 and v2.0.2 dataset cards | Official dataset release artifacts, not independent papers | Current README/version notes, split corrections, leakage, source overlap, colour confounds, licensing, and baseline protocol inspected | Resource/artifact linked to REC-004/REC-031; never count as a separate study |
+| REC-033 — EviForensics (arXiv:2612.26038) | arXiv preprint; full text and appendices indexed/inspected | Counterfactual reasoner protocol, localizer, text-localization benchmarks, source-overlap audit, and limitations charted | Retain as component evidence; no Arabic wallet or messaging-app evaluation |
+| REC-034 — SC-RF (arXiv:2608.02258; ACM MM 2026, DOI 10.1145/3767308.3836003) | Peer-reviewed ACM MM 2026 paper; full text inspected | Training/evaluation datasets, zero-shot/full-shot definitions, Table 1, stress test, and method charted | Retain as text/document-forensics component evidence |
+| REC-035 — SEED (arXiv:2606.21138v2; ACM MM 2026, DOI 10.1145/3767308.3837701) | Peer-reviewed ACM MM 2026 challenge-system paper; full text inspected | Challenge framing, training composition, model architecture, localization/report pipeline, and limitations charted | Retain as component/system evidence; not a wallet-specific detector |
+
+### Important corrected interpretations
+
+- REC-031's four-judge baseline uses the full paired AIForge-Doc v2 collection (3,066 forged + 3,066 authentic across the provided train/test partitions) in a zero-shot evaluation. The 2,453/613 split is for future fine-tuning; the headline baseline is not a test-only 613-pair result.
+- REC-031's self-judge score of 0.532 is a binary balanced-accuracy statistic, not a continuous-score ROC-AUC directly comparable to TruFor/DocTamper.
+- The v1 paper's 4,061 construction count differs from the current v1.0.2 release count of 3,970. The original v1.0.0 baseline metrics were calculated on a leaked unpaired authentic pool and must not be presented as corrected-release performance.
+- The current v1/v2 dataset cards specify CC BY-NC-SA 4.0; older dataset_info files/releases may contain inconsistent licence metadata. Use the current release card and verify the version of any downloaded archive.
+- The current STFD original ICASSP paper is accessible at the IEEE record with full abstract and limited page content, but the complete publisher PDF was not retrieved. It remains not fully charted from the original paper; official repository/dataset documentation is charted.
