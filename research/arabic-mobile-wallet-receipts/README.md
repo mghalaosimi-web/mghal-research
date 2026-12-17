@@ -21,6 +21,7 @@ Map and characterize the available evidence on methods that may help identify ma
 - `screening/screening-log-template.csv`: record-level screening log template.
 - `extraction/data-charting-form.csv`: data-charting fields.
 - `analysis/evidence-taxonomy.md`: evidence classification, dataset inventory, and synthesis framework.
+- `analysis/methodological-risk-register.md`: review-process and evidence-interpretation risks, controls, and release gate.
 - `analysis/source-notes-*.md`: critical source appraisals and transferability limitations.
 - `references/references.bib`: nineteen verified starting references; expand after systematic searching.
 - `output/`: generated documents; generated files are not committed automatically.
