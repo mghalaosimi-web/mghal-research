@@ -66,3 +66,20 @@ The 25 records described in the Gemini report are not all demonstrably “report
 - STFD official project: https://github.com/ZeqinYu/STFL-Net
 - STFD dataset card: https://huggingface.co/datasets/Zegkim/STFD
 - TruFor open conference paper record: https://zenodo.org/records/8139135
+
+
+## 6. REC-006 quantitative results charted from the CVF full text
+
+The paper reports the following DTD results in its comparison table (Table 4):
+
+| Evaluation set | Precision | Recall | F-score |
+|---|---:|---:|---:|
+| DocTamper general test | 0.814 | 0.771 | 0.792 |
+| DocTamper-FCD cross-domain | 0.849 | 0.786 | 0.816 |
+| DocTamper-SCD cross-domain | 0.745 | 0.762 | 0.754 |
+
+These are author-reported results under the paper's own experimental protocol, not independent replications. The same paper evaluates compression settings using JPEG quality-factor conditions and reports DTD IoU of 0.83 (Q75) and 0.89 (Q90) on the general test set; 0.75 and 0.83 on FCD; and 0.69 and 0.78 on SCD (Table 7). The authors' setup uses random compression one to three times and quality factors in the 75–100 range during training/evaluation. This is controlled JPEG compression augmentation, not a direct simulation of WhatsApp or Telegram pipelines.
+
+**Interpretation:** The results support compression-aware model training and cross-domain evaluation as methodological considerations. They do not support a claim that DTD is robust to messaging-app recompression, Arabic script, or mobile-wallet receipt formats. The FCD/SCD performance gap also illustrates that performance differs by domain; the general test result should not be treated as universal.
+
+**Evidence location:** CVF paper PDF, Table 4 and Table 7; see https://openaccess.thecvf.com/content/CVPR2023/papers/Qu_Towards_Robust_Tampered_Text_Detection_in_Document_Image_New_Dataset_CVPR_2023_paper.pdf
