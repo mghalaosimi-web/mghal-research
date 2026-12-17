@@ -16,10 +16,11 @@ This note records a supplementary pass for recent WhatsApp screenshot-forensics 
 - No original dataset, experiment, sample size, measured sensitivity/specificity, benchmark, or empirical performance results are presented in the inspected paper.
 - The paper proposes a workflow and validation plan; it does not demonstrate a validated WhatsApp screenshot detector.
 - The PDF contains unfilled production metadata: P-ISSN/E-ISSN shown as “XXXX-XXXX”; received/revised/accepted/published dates shown as “DD Month 2026”.
-- The article PDF header names the journal “Journal of Applied Science and Technology in Engineering”, while the issue landing page describes “Journal of Applied Science and Technology (JASTE)”. No DOI was identified in the article page/PDF.
-- The page identifies Vol. 1, No. 1, February 2026, but independent indexing/peer-review status was not established in this retrieval pass. Do not label it definitively peer-reviewed until verified.
+- The journal website describes a double-blind peer-review process; Garuda lists the journal and the article. Garuda records E-ISSN 31645739, no print ISSN, and no DOI. The PDF's ISSN placeholders therefore conflict with the journal directory metadata.
+- The article PDF header names the journal “Journal of Applied Science and Technology in Engineering”, while the issue landing page shortens it to “Journal of Applied Science and Technology (JASTE)”. No DOI was identified.
+- Treat it as a journal-hosted technical review in a journal that claims peer review and is listed in Garuda, but the article's own review dates are placeholders, so its individual review history cannot be independently confirmed.
 
-**Screening:** Retain as **contextual technical-review evidence**, with low empirical weight and bibliographic/venue verification pending. It is relevant to WhatsApp screenshot workflows but does not test payment receipts, Arabic, or actual message-forwarding pathways.
+**Screening:** Retain as **contextual technical-review evidence**, with low empirical weight. The journal claims double-blind peer review and is listed in Garuda, but article-level review dates remain placeholders. It is relevant to WhatsApp screenshot workflows but does not test payment receipts, Arabic, or actual message-forwarding pathways.
 
 ## REC-038 — Arabic OCR in the UAE: 14 engines on UAE laws and real scans (technical benchmark)
 
@@ -74,3 +75,10 @@ A Centific marketplace listing titled “Arabic Receipt OCR Image Dataset” adv
 - Arabic OCR benchmark scores on laws and printed-page scans cannot be generalized to receipts, payment screenshots, mixed RTL/LTR interfaces, or wallet-specific numerals without target-domain testing.
 - WhatsApp screenshot workflow literature recommends layered preservation and corroboration but, in REC-037, offers no experimental validation.
 - No resource inspected in this pass establishes transaction authenticity; provider-side records remain the independent transaction evidence layer.
+
+
+### Venue verification addendum — 18 December 2026
+
+The JASTE “About” and “Peer Review Process” pages describe a double-blind peer-review process with at least two reviewers. Garuda's journal directory lists JASTE under PT Arete Mahardika Saqhi and records E-ISSN 31645739 (no print ISSN and no DOI); Garuda also lists the specific article. Therefore, the earlier statement that no peer-review information was found is superseded: the journal self-reports peer review and has a Garuda directory record. However, the article PDF still displays placeholder ISSN and editorial dates, and the article's individual review history is not verifiable from the published PDF. The paper remains a technical review without empirical validation.
+
+Sources: https://jurnal.aretelitera.com/jaste/about ; https://jurnal.aretelitera.com/jaste/peer-review-process ; https://garuda.kemdiktisaintek.go.id/documents/detail/6720349 ; https://garuda.kemdiktisaintek.go.id/journal/view/47974?page=1
