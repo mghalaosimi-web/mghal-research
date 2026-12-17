@@ -12,7 +12,7 @@
 - **Manipulation taxonomy:** Copy-move, splicing, removal, insertion, and replacement.
 - **Model approach:** STFL-Net combines an RGB stream with an OCR stream and uses a dual-stream Y-net architecture; the paper description reports multi-teacher knowledge distillation.
 - **Annotations:** Tampered images have corresponding binary masks for manipulated regions.
-- **Dataset access/licensing caution:** The official repository and Hugging Face dataset card describe the STFD release. The dataset card metadata displays CC-BY-4.0, while accompanying text says academic research use and requests that images not be redistributed. These terms must be reconciled from the actual dataset license and repository before reuse or redistribution.
+- **Dataset access/licensing caution:** The Hugging Face dataset card displays CC-BY-4.0 metadata but says academic-research use and asks users not to redistribute images. It asks academic users to request an extraction password by email; the current official GitHub README also publishes the archive extraction password. These differing access instructions and the apparent tension between license metadata and the no-redistribution request should be clarified with the authors before redistribution. This review does not redistribute dataset images.
 - **Relevance:** This is the closest discovered bridge between screenshot text-forgery localization and mobile-payment/online-banking UI contexts. It materially strengthens the review's screenshot-forensics evidence base.
 - **Limitations for this review:** The inspected source does not establish that STFD contains Arabic-language wallet receipts, does not report a dedicated Yemeni wallet subset, and does not establish robustness after every messaging-app transfer pathway. Full paper charting is still required for dataset counts, language distribution, split design, and metrics.
 - **Source locations:** https://github.com/ZeqinYu/STFL-Net ; https://huggingface.co/datasets/Zegkim/STFD ; https://doi.org/10.1109/ICASSP49357.2023.10095070
@@ -133,3 +133,6 @@ Do not treat the availability of a PDF or dataset card as a completed data-chart
 - **Primary source:** https://arxiv.org/abs/2602.20569 ; https://arxiv.org/pdf/2602.20569
 
 **Cross-source implication:** DOCFORGE-BENCH highlights calibration failure under sparse manipulated-pixel prevalence; AIForge-Doc shows that generative inpainting can create targeted numeric edits in receipts/forms that challenge existing detectors. Together with TruFor's social-network robustness experiments and FSTS/STFD screenshot evidence, these studies justify a layered evaluation design—but none alone validates an Arabic mobile-wallet receipt detector.
+
+
+**STFD access clarification (18 Dec 2026):** The official GitHub README publishes the archive extraction password, while the Hugging Face dataset card still asks academic users to request it by email. The card's CC-BY-4.0 metadata coexists with a no-redistribution request. We record this conflict transparently and do not redistribute the data. The official repo's current README should be checked immediately before any future dataset acquisition.
