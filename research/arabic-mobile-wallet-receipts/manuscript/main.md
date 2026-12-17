@@ -199,7 +199,7 @@ FIDD-6000 is not a benchmark of Arabic text, wallet receipts, or payment screens
 
 ### 2.14 Analytical framework for mapping the evidence
 
-#### 2.1 Evidence layers
+#### 2.14.1 Evidence layers
 
 The review will map each included study to one or more of the following layers:
 
@@ -212,7 +212,7 @@ The review will map each included study to one or more of the following layers:
 
 A study may contribute to more than one layer. The map should not imply that evidence at a lower layer automatically establishes a higher-layer claim. For example, a stable OCR output does not establish pixel integrity; pixel integrity does not establish provenance; and provenance of a screenshot does not necessarily establish settlement.
 
-#### 2.2 Transferability scale
+#### 2.14.2 Transferability scale
 
 To prevent overstatement, each study's applicability to the target problem should be charted using a descriptive transferability scale:
 
@@ -224,13 +224,13 @@ To prevent overstatement, each study's applicability to the target problem shoul
 
 This is a review-specific mapping aid, not a validated quality score. The rationale for every assignment must be recorded, and two reviewers should resolve disagreements where feasible.
 
-#### 2.3 Evidence-strength dimensions
+#### 2.14.3 Evidence-strength dimensions
 
 The review should avoid ranking studies solely by publication venue or model complexity. Instead, it will chart dimensions that influence the strength and applicability of evidence: dataset transparency, ground-truth provenance, realism of manipulations, diversity of benign transformations, independent test data, external validation, reproducibility, calibration, and reporting completeness.
 
 A technically sophisticated model trained on a narrow synthetic dataset may provide weaker evidence for real-world wallet screenshots than a simpler method tested under transparent, realistic, independently validated conditions. The synthesis should make this distinction explicit.
 
-#### 2.4 Proposed end-to-end conceptual workflow
+#### 2.14.4 Proposed end-to-end conceptual workflow
 
 The conceptual workflow begins by preserving the received file and recording its source and handling history. The image is then characterized without destructive modification: file type, dimensions, color mode, metadata, and hash are recorded. A copy may be used for analysis while the original is preserved.
 
@@ -253,18 +253,18 @@ The review questions are:
 
 ## 4. Methods
 
-### 5.1 Review design and reporting
+### 4.1 Review design and reporting
 This work is designed as a scoping review. Reporting will be guided by PRISMA-ScR, whose published checklist specifies 20 essential and 2 optional reporting items [1]. The protocol and the completed review must be distinguished: this manuscript draft records the intended approach, while final flow counts and findings will be added only after the corresponding procedures are executed and documented.
 
-### 5.2 Eligibility criteria
+### 4.2 Eligibility criteria
 Eligible sources include peer-reviewed articles, conference papers, theses, and technically substantive reports addressing image manipulation detection, screenshot or document forensics, Arabic OCR, transformations affecting images, receipt or financial-document analysis, or related verification methods. English- and Arabic-language sources may be included.
 
 Sources will be excluded when they are promotional without substantive methods, unrelated to the review questions, duplicates, or bibliographically unidentifiable. Transferability to Arabic mobile-wallet receipts will be charted rather than used as an automatic exclusion criterion.
 
-### 5.3 Information sources
+### 4.3 Information sources
 Planned sources include Scopus, Web of Science Core Collection, IEEE Xplore, ACM Digital Library, ScienceDirect, SpringerLink, Google Scholar, Crossref, and Semantic Scholar. Actual access, platform, date, coverage, query, filters, result count, and export details will be recorded separately for each source.
 
-### 5.4 Search strategy
+### 4.4 Search strategy
 Search concepts will combine terms relating to image manipulation and authentication; screenshots, receipts, invoices, and financial documents; Arabic OCR and multilingual document recognition; image recompression and messaging applications; and semantic or transaction verification. Search syntax will be adapted to each database. The exact query as executed will be preserved in the search log. Candidate query fragments in the protocol are not evidence of completed searches.
 
 ### 4.5 Selection of sources
@@ -320,41 +320,41 @@ The discussion should examine whether studies use realistic screenshot acquisiti
 
 ### 6.1 Additional discussion themes for the completed evidence map
 
-#### 6.1 The gap between component performance and system validity
+#### 6.2 The gap between component performance and system validity
 
 A recurring risk in applied AI research is to infer end-to-end reliability from strong component-level metrics. High OCR accuracy does not establish that a receipt is genuine. High image-manipulation classification accuracy on a benchmark does not establish performance on wallet screenshots. Good image similarity after transfer does not establish preservation of all semantically important fields. The target problem requires evaluation at multiple levels and against distinct ground truths.
 
 The completed review should therefore report component performance separately and identify whether any study evaluates a complete workflow. Where no direct study is found, the gap should be stated as an absence in the searched evidence base, with the search scope and limitations clearly described—not as proof that no such work exists anywhere.
 
-#### 6.2 Benign transformations and fairness to legitimate users
+#### 6.3 Benign transformations and fairness to legitimate users
 
 Legitimate images may be resized, compressed, cropped for convenience, or forwarded multiple times. A detector that treats every such transformation as suspicious could produce unacceptable false positives. Evaluation datasets should include benign transformations alongside manipulations and should cover multiple devices, interface versions, image formats, and sharing pathways.
 
 The operational threshold should reflect the cost of errors. A system used for triage may appropriately flag an image for manual review, whereas a system that labels a person dishonest or rejects a payment claim requires a much stronger evidentiary basis. The review should distinguish decision-support tools from automated adjudication.
 
-#### 6.3 Interface diversity and temporal drift
+#### 6.4 Interface diversity and temporal drift
 
 Wallet applications change their visual design, field labels, typography, localization, and transaction-state wording. A model may learn a particular template rather than general indicators of manipulation. It may then fail when a provider updates its interface or introduces a new receipt format. Dataset documentation should include provider, application version, locale, operating system, capture method, and collection period where disclosure is safe and lawful.
 
 Temporal evaluation is especially important. Training and test sets should not simply contain random images from the same small collection. Where possible, later interface versions or separately collected transactions should be held out to assess drift.
 
-#### 6.4 Multilingual and mixed-direction content
+#### 6.5 Multilingual and mixed-direction content
 
 Arabic receipts may contain Arabic labels, English brand names, Western digits, Arabic-Indic digits, Latin transaction identifiers, and currency symbols. Directionality errors can reorder visual strings or misassociate labels and values. Evaluation should include both recognition and field-level interpretation, with original strings preserved for audit. A normalization pipeline should be documented and reversible where possible.
 
-#### 6.5 Evidence handling and reporting
+#### 6.6 Evidence handling and reporting
 
 An image analysis report should avoid categorical claims unsupported by the method. It should distinguish observations (“the file contains evidence consistent with recompression”) from interpretations (“the image may have undergone additional processing”) and conclusions (“the available evidence is insufficient to determine whether the transaction occurred”). It should record file hashes, analysis copies, software versions, processing steps, and limitations.
 
 Where the original file is unavailable and only a screenshot forwarded through a messaging service remains, the report should state that limitation. The inability to recover metadata or identify a compression history should not be converted into a presumption of fraud.
 
-#### 6.6 Implications for dataset construction
+#### 6.7 Implications for dataset construction
 
 A future dataset should be designed around ethical and technical validity. Synthetic receipts can provide controlled variation without exposing real financial identifiers, but synthetic data may not reproduce all characteristics of real applications. Consented real-world examples may improve realism but require strict minimization, de-identification, access controls, and institutional review where applicable.
 
 The dataset should preserve a record of the source artifact, each transformation, and the corresponding ground-truth labels. Each derivative should be linked to its parent artifact so that train/test leakage can be prevented. Manipulation labels should identify the affected field or region and the operation class, while benign transformation labels should capture ordinary sharing and editing operations.
 
-#### 6.7 Implications for system design
+#### 6.8 Implications for system design
 
 A future system should be designed as an evidence-assessment aid rather than an autonomous fraud judge. It should produce separate findings for file properties, forensic indicators, OCR output, structural checks, and external verification status. Uncertainty and missing evidence should be visible. If the image is too degraded or the methods disagree, the system should abstain rather than force a binary answer.
 
