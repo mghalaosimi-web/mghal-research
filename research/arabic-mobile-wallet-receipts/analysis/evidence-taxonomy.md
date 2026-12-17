@@ -39,6 +39,7 @@ Record whether a study uses provider-side transaction records, APIs, signed rece
 | AraReceipt / GAIDA [14] | Arabic receipt annotation and human-in-the-loop workflow | 100 Arabic retail receipts; 25 key-information classes | Small Arabic field-annotation resource | One annotator reported; not wallet screenshots; no authenticity/manipulation labels |
 | Find it again! [16] | Receipt forgery detection and localization | 988 SROIE-derived receipts; 163 fraudulently modified | Closest identified receipt-forgery dataset | Scanned retail receipts, not Arabic wallet screenshots; no transaction-provider ground truth |
 | ICPR 2018 Fraud Document Contest receipt subset [17] | Character-level forged text / price-string detection | 300 original + 302 altered text samples | Localized numeric/text manipulation | Segmented text regions; not whole-screen or wallet-specific |
+| FORENSIQ [19] | Multimodal financial invoice forgery detection | 3,786 invoices; 1,972 synthetic counterfeits | Layered financial-document architecture | Invoice domain; synthetic forgeries; no Arabic wallet screenshots or provider transaction truth |
 | Arabic Documents OCR Dataset [18] | Arabic document OCR and layout | 10,000 images across 12 categories | General Arabic OCR resource | Receipt subset count unspecified; no manipulation labels |
 | FIDD-6000 [13] | Social-media image forgery detection/localization | 6,000 social-media images (per source) | Platform-transformation context | Not receipt-specific or Arabic-wallet-specific |
 
