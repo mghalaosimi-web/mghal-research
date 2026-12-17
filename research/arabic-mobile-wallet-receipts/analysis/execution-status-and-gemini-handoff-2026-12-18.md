@@ -15,6 +15,7 @@ The research repository was inspected and updated directly. The work below is sa
 - REC-038: 2026 Arabic OCR technical report/repository inspected; no receipt/invoice/form evaluation.
 - REC-039: Egyptian Receipts OCR synthetic dataset card/viewer inspected; count conflict and licence caveat recorded.
 - REC-040: Alhazen-OCR dataset card inspected; resource only, no forgery labels.
+- REC-041: Full Technical Disclosure Commons payment-screenshot verification disclosure inspected; direct conceptual two-layer verification proposal, no empirical validation.
 
 ### Important corrections preserved
 - AIForge-Doc v1.0.2 contains 3,970 paired forged/authentic images (3,189 train / 781 test), not 4,061 current-release images.
@@ -33,7 +34,7 @@ The research repository was inspected and updated directly. The work below is sa
 
 - Manuscript references: 38 numbered entries.
 - BibTeX: 38 entries; key uniqueness and reference mapping must be rechecked after any Gemini edits.
-- Records tracked: REC-001 through REC-040. This is a record/resource range, **not 40 independent studies**.
+- Records tracked: REC-001 through REC-041. This is a record/resource range, **not 40 independent studies**.
 - Dataset artifacts are linked to their paper families and must not be counted as independent studies.
 - No final PRISMA counts were created.
 - The manuscript and screening register remain provisional pending database exports and final eligibility.
@@ -42,6 +43,7 @@ The research repository was inspected and updated directly. The work below is sa
 
 - `analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md`
 - `analysis/source-note-whatsapp-and-arabic-ocr-resources-2026-12-18.md`
+- `analysis/source-note-payment-screenshot-verification-2026-12-18.md`
 - `analysis/critical-appraisal-matrix-preliminary-2026-12-18.md`
 - `analysis/execution-status-and-gemini-handoff-2026-12-18.md`
 - `extraction/supplementary-source-charting-2026-12-18.md`
