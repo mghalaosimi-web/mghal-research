@@ -179,3 +179,8 @@ Do not treat the availability of a PDF or dataset card as a completed data-chart
 - **Relevance:** Component evidence for explainable text-centric document forensics, not direct target-domain evidence.
 
 **Synthesis update:** The 2026 evidence strengthens the case for open-set text localization, sparse-pixel calibration, and skepticism about ungrounded VLM explanations. It also shows that benchmark release versioning and data leakage can materially alter reported results. It does not close the Arabic mobile-wallet × messaging-app × transaction-ground-truth intersection.
+
+
+### STFD follow-up source audit (REC-008; 18 Dec 2026)
+
+The official author page confirms the dataset release date as 6 March 2026 and links the IEEE paper and STFL-Net repository. The repository documents real-device screenshots across Android, HarmonyOS, iOS, and Windows, with PNG/JPEG images and nine usage-scene categories including mobile payment and online banking. It documents five manipulation types with masks. The authors also state that parts of STFD appeared in the 2022 Real-World Image Forgery Detection Challenge and that a portion was used in the ICDAR 2023 DTT challenges without public source disclosure. This is a possible benchmark-overlap warning attributed to the authors, not a verified leakage finding. The complete ICASSP paper PDF remains unavailable in the retrieved primary materials; the full abstract and official dataset documentation are charted, but REC-008 remains partial at the original-paper level.
