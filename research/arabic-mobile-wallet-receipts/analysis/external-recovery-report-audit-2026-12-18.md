@@ -156,3 +156,13 @@ These additions expand selected-source charting only. They do not constitute a s
 ## 13. REC-036 — MLLM-Edit full-text recovery
 
 The NeurIPS 2026 Evaluations and Datasets Track paper and official repository were inspected. MLLM-Edit contains text images from 20 sources, including photographed receipts and screenshots spanning Android, iOS, HarmonyOS, Linux, macOS, and Windows. It uses 18 MLLM editors and insertion/removal/replacement edits. The repository lists 44,286 v1 images and 197,927 v2 images. Exact receipt/payment-receipt/wallet-screenshot counts are not separately reported in the inspected material; Arabic coverage is not established. The paper reports severe performance drops for traditional detectors on MLLM-based text forgeries and no error bars/significance tests. It is retained as close/component evidence, not direct wallet evidence. Dataset redistribution is prohibited by the project terms.
+
+
+## 14. REC-037 to REC-040 — WhatsApp and Arabic OCR resource pass
+
+- **REC-037:** Full JASTE-hosted PDF inspected. It is a technical review proposing metadata/ELA/clone/OCR/interface-consistency and corroboration workflow. It has no original experiment or performance metrics. The PDF contains ISSN and editorial-date placeholders; journal title differs from the issue landing page; peer-review/indexing status remains unverified. ELA caveat is useful, but this is not validated evidence.
+- **REC-038:** A 2026 Arabic OCR technical benchmark reports CER on 44 common real scans/photos (Surya 3.9%, Apple Live Text 5.0%, Apple Vision 8.1%, EasyOCR 18.7%, Tesseract 19.7%, PaddleOCR 33.5%). The author explicitly excludes receipts/invoices/forms; it is not peer-reviewed and not target-domain validation.
+- **REC-039:** Synthetic Egyptian Arabic/English receipt OCR dataset. Hugging Face viewer shows 8.5k rows while the description says about 50k images; licence field was not populated in the inspected card. Do not use as a real-world dataset or assume redistribution rights.
+- **REC-040:** Alhazen-OCR card reports 52,726 training and 1,000 evaluation rows, largely synthetic Arabic documents/invoices plus handwriting. It has no forgery labels or wallet screenshots; source-level licences should be preserved.
+
+These sources enrich the contextual OCR and messaging-app evidence map. REC-038 to REC-040 are dataset/technical resources, not independent peer-reviewed studies. REC-037's journal status needs verification before final inclusion.
