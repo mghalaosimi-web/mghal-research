@@ -97,12 +97,10 @@ run(p,"INTERNAL ACADEMIC DRAFT",True,False,8,"777777")
 # Contents page with native Word fields (updated by Word/LibreOffice when fields refresh).
 doc.add_page_break()
 p=doc.add_paragraph(); run(p,"CONTENTS",True,False,16,BLUE,"Arial")
-p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(8)
-r=p.add_run(); fld=OxmlElement("w:fldSimple"); fld.set(qn("w:instr"),'TOC \\o "1-3" \\h \\z \\u'); r._r.addnext(fld)
+p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(8); run(p,"TOC_ENTRIES_PLACEHOLDER",False,False,9)
 p=doc.add_paragraph(); p.paragraph_format.space_before=Pt(12); run(p,"LIST OF TABLES AND FIGURES",True,False,11,BLUE,"Arial")
-for label,code in [("List of Tables",'TOC \\h \\z \\c "Table"'),("List of Figures",'TOC \\h \\z \\c "Figure"')]:
-    p=doc.add_paragraph(); run(p,label+": ",True,False,9)
-    r=p.add_run(); f=OxmlElement("w:fldSimple"); f.set(qn("w:instr"),code); r._r.addnext(f)
+p=doc.add_paragraph(); run(p,"TABLES_PLACEHOLDER",False,False,9)
+p=doc.add_paragraph(); run(p,"Figures: None.",False,False,9)
 # Front matter / abstract page.
 doc.add_page_break()
 p=doc.add_paragraph(); run(p,"ABSTRACT",True,False,13,BLUE,"Arial")
@@ -153,7 +151,10 @@ while i<len(lines):
             if not all(re.fullmatch(r":?-{2,}:?",x or "-") for x in cells): rows.append(cells)
             i+=1
         if rows:
-            table_count+=1; n=max(map(len,rows)); t=doc.add_table(rows=0,cols=n); t.alignment=WD_TABLE_ALIGNMENT.CENTER
+            table_count+=1
+            cap=doc.add_paragraph(); cap.paragraph_format.keep_with_next=True; cap.paragraph_format.space_before=Pt(5); cap.paragraph_format.space_after=Pt(3)
+            run(cap,"Table 1. Cross-domain evidence summary",True,False,8,BLUE)
+            n=max(map(len,rows)); t=doc.add_table(rows=0,cols=n); t.alignment=WD_TABLE_ALIGNMENT.CENTER
             t.autofit=True
             for ri,data in enumerate(rows):
                 row=t.add_row()
@@ -205,6 +206,28 @@ doc.core_properties.author="Mohammed Ghaleb Alaosimi; Arfat Abdullah Alkamly; Om
 doc.core_properties.subject="English-only scoping review manuscript"
 doc.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 pdf_output=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"
+pdf_output.unlink(missing_ok=True)
+subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+# Populate a real static contents page from the first rendered PDF pass.
+pdf_first=PdfReader(str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"))
+page_texts=[(p.extract_text() or "") for p in pdf_first.pages]
+def norm(value):
+    return re.sub(r"[^a-z0-9]+","",value.lower())
+toc=[]
+for heading in [x[3:].strip() for x in raw.splitlines() if x.startswith("## ") and x[3:].strip().lower() not in ("abstract",)]:
+    key=norm(heading)
+    page_no=next((i+1 for i,txt in enumerate(page_texts) if key and key in norm(txt)),None)
+    toc.append(f"{heading}  ................................  {page_no if page_no else '—'}")
+table_page=next((i+1 for i,txt in enumerate(page_texts) if "evidencedomain" in norm(txt)),None)
+doc2=Document(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
+for para in doc2.paragraphs:
+    if para.text=="TOC_ENTRIES_PLACEHOLDER":
+        para.text="\n".join(toc)
+        for rr in para.runs: rr.font.name="Times New Roman"; rr.font.size=Pt(8.5)
+    elif para.text=="TABLES_PLACEHOLDER":
+        para.text=f"Table 1. Cross-domain evidence summary  ................................  {table_page if table_page else '—'}"
+        for rr in para.runs: rr.font.name="Times New Roman"; rr.font.size=Pt(8.5)
+doc2.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 pdf_output.unlink(missing_ok=True)
 subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 pdf=PdfReader(str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"))
