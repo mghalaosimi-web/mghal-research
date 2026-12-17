@@ -58,3 +58,9 @@ These additions do not resolve database-export deduplication across Scopus, Web 
 
 
 | REC-036 — MLLM-Edit | NeurIPS 2026 benchmark paper and its official dataset repository/card | Distinct benchmark family from AIForge-Doc, though both study MLLM-based document/text-image editing | Retain as one peer-reviewed benchmark study; repository/card are linked artifacts, not independent studies |
+
+
+| REC-037 | JASTE-hosted WhatsApp screenshot workflow technical review | Distinct conceptual review; no empirical dataset identified | Keep separate as contextual review pending venue verification; not an independent empirical experiment |
+| REC-038 | Arabic OCR in the UAE technical benchmark/repository | Technical evaluation resource, not a peer-reviewed paper | Map as contextual OCR resource; no independent study count |
+| REC-039 | Egyptian Receipts OCR Dataset | Synthetic dataset artifact | Resource only; do not count as a study |
+| REC-040 | Alhazen-OCR dataset | Arabic OCR dataset artifact | Resource only; do not count as a study |
