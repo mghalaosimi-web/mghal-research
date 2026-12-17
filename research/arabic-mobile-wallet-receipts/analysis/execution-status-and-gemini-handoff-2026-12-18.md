@@ -1,0 +1,75 @@
+# Execution Status and Gemini Handoff — 18 December 2026
+
+## What was actually executed in this pass
+
+The research repository was inspected and updated directly. The work below is saved in the project directory; it is not a claim that the scoping review is complete.
+
+### New primary-source and resource charting
+- REC-031: Full arXiv paper and current AIForge-Doc v2.0.2 dataset card charted.
+- REC-032: AIForge-Doc v1.0.2/v2.0.2 official dataset-card artifacts audited; not independent studies.
+- REC-033: EviForensics full text charted.
+- REC-034: SC-RF full text charted; ACM MM 2026 DOI verified.
+- REC-035: SEED full text charted; ACM MM 2026 DOI verified.
+- REC-036: MLLM-Edit full NeurIPS 2026 paper and official repository charted.
+- REC-037: Full JASTE-hosted WhatsApp screenshot workflow PDF inspected; no empirical study, venue/peer-review status unverified.
+- REC-038: 2026 Arabic OCR technical report/repository inspected; no receipt/invoice/form evaluation.
+- REC-039: Egyptian Receipts OCR synthetic dataset card/viewer inspected; count conflict and licence caveat recorded.
+- REC-040: Alhazen-OCR dataset card inspected; resource only, no forgery labels.
+
+### Important corrections preserved
+- AIForge-Doc v1.0.2 contains 3,970 paired forged/authentic images (3,189 train / 781 test), not 4,061 current-release images.
+- The v1.0.0 authentic-pool split leaked: 527 training forgeries had their untouched originals in the test authentic pool. v1.0.1 removed 91 entries and corrected the split. Original v1 baseline metrics are not comparable with the corrected release.
+- AIForge v1.0.2 grayscale shortcut: 57.5% balanced accuracy overall and 81.0% on SROIE.
+- AIForge v2 zero-shot baseline uses the full paired collection across both provided partitions (3,066 forged + 3,066 authentic), not only the 613-pair test split. The self-judge 0.532 statistic is binary balanced accuracy, not a continuous ROC-AUC.
+- AIForge catalogue counts differ by one: v1 paper's source counts sum to 4,061; v2 paper/card state 4,062. Unresolved.
+- MLLM-Edit includes receipts and screenshots among 20 text-image sources, but no Arabic or wallet-specific subset is enumerated.
+- STFD is publicly released and has official repo documentation, but the complete original ICASSP paper PDF remains unretrieved. Authors report partial use in 2022/ICDAR 2023 challenges; this is a possible overlap warning, not verified leakage.
+- DOCFORGE-BENCH author metadata conflict, table denominator, and calibration-scope caveats remain visible.
+- JASTE WhatsApp review PDF contains unfilled ISSN/date placeholders and no experiment; peer-review status is unverified.
+- Egyptian Receipts OCR: viewer displays 8.5k rows while narrative claims about 50k; licence field not populated in inspected card.
+- Alhazen-OCR and other OCR dataset cards are resource evidence, not independent forgery studies.
+
+## Repository integrity snapshot
+
+- Manuscript references: 38 numbered entries.
+- BibTeX: 38 entries; key uniqueness and reference mapping must be rechecked after any Gemini edits.
+- Records tracked: REC-001 through REC-040. This is a record/resource range, **not 40 independent studies**.
+- Dataset artifacts are linked to their paper families and must not be counted as independent studies.
+- No final PRISMA counts were created.
+- The manuscript and screening register remain provisional pending database exports and final eligibility.
+
+## Files created/updated in this pass
+
+- `analysis/source-note-aiforgedoc-release-audit-and-new-forensics-2026-12-18.md`
+- `analysis/source-note-whatsapp-and-arabic-ocr-resources-2026-12-18.md`
+- `analysis/critical-appraisal-matrix-preliminary-2026-12-18.md`
+- `analysis/execution-status-and-gemini-handoff-2026-12-18.md`
+- `extraction/supplementary-source-charting-2026-12-18.md`
+- `extraction/fulltext-access-log-2026-12-18.md`
+- `screening/preliminary-screening-register.md`
+- `screening/deduplication-log.md`
+- `search/academic-discovery-execution-2026-12-18.md`
+- `analysis/external-recovery-report-audit-2026-12-18.md`
+- `protocol/prisma-scr-completion-matrix.md`
+- `manuscript/main.md`
+- `references/references.bib`
+- `README.md`
+- `handoff/gemini-final-execution-prompt-2026-12-18.md`
+
+## Work that still requires Gemini or institutional access
+
+1. Execute reproducible searches in Scopus, Web of Science, IEEE Xplore, ACM Digital Library, ScienceDirect, and SpringerLink using authorized institutional access; save actual exports and exact query/hit counts.
+2. Merge all exported records with REC-001–REC-040; deduplicate and screen all unique records.
+3. Retrieve and chart all remaining full texts; continue trying to obtain the complete original ICASSP STFD paper lawfully.
+4. Verify DOCFORGE-BENCH author metadata and the AIForge one-spec catalogue discrepancy against canonical author/manifest sources.
+5. Verify the JASTE journal's ISSN, editorial process, peer-review status, and bibliographic metadata before final eligibility.
+6. Confirm the Egyptian Receipts OCR dataset's true release count and licence with its maintainer.
+7. Complete source-specific critical appraisal for the final eligible set.
+8. Reconcile records/reports/studies and only then calculate final PRISMA-ScR counts and finalize the manuscript/checklist/flow diagram.
+
+## Authoritative handoff
+
+Use the complete executable instructions in:
+`handoff/gemini-final-execution-prompt-2026-12-18.md`
+
+Gemini must inspect the repository first, execute every task possible with authorized access, preserve all corrections above, and report blockers precisely. It must not fabricate database results or PRISMA numbers.
