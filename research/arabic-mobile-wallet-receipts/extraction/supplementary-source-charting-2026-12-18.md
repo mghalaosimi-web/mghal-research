@@ -246,3 +246,54 @@ The official author page confirms the dataset release date as 6 March 2026 and l
 - **Access/control model:** Recipient-initiated verification, user permission for payment-record access, selective per-screenshot checks, optional on-device model, integration in payment/messaging apps, reporting/flagging, and monitoring.
 - **Evidence limits:** No dataset, detector architecture, implementation, experiment, sample, measured precision/recall, or error rates. No Arabic/Yemeni wallet evaluation. Messaging apps are generic; no WhatsApp/Telegram recompression experiment.
 - **Screening:** Retain as **direct conceptual/technical evidence** with low empirical weight. It supports the distinction between image-level consistency and transaction-level truth; do not count it as an empirical detector study.
+
+
+## 9. REC-042 — Gardella et al., scanned-document character insertion forensics (full text)
+
+- **Citation:** M. Gardella, J. Umpierrez, A. Tadros, S. Mowlavi, N. Bottaioli, D. Belzarena, G. Facciolo, R. Y. He, J.-M. Morel, and R. Grompone von Gioi, “Scanned documents forensics: detecting inserted characters through noise and chromatic artifacts,” ICCV 2025 Workshops, VisionDocs, pp. 7574–7584.
+- **Source:** https://openaccess.thecvf.com/content/ICCV2025W/VisionDocs/papers/Gardella_Scanned_documents_forensics_detecting_inserted_characters_through_noise_and_chromatic_ICCVW_2025_paper.pdf
+- **Design / method:** Full-text benchmark and two word-level detectors for inserted characters. The noise method tests local intensity/noise distribution; the chromatic method tests scanner optical color artifacts.
+- **Data:** SUPATLANTIQUE retouching subset only; 34 scanned documents, 6,229 words, 11 flatbed scanners; image dimensions 2481 × 3471. The paper states that the parent resource also contains copy-move and splicing subsets, but only retouching contains the target inserted-character operation.
+- **Results:** Noise method F1 0.3485, precision 1.0000, accuracy 0.9544, recall 0.2988. Chromatic method F1 0.6286, precision 0.9608, accuracy 0.9584, recall 0.5684. TruFor F1 0.2828 in the same table. Word is positive if any character in that word is forged.
+- **Limitations:** Small image count, imbalanced word labels, scanner-specific traces, color-dependent assumptions, and word-extraction errors. This is not native screenshot or mobile-wallet evidence.
+- **Status:** Full PDF inspected; retain as component evidence.
+
+## 10. REC-043 — Qu et al., DanceText / DS-Net (full paper and supplement)
+
+- **Citation:** C. Qu, Y. Zhong, X. Zhu, J. Li, C. Jiang, J. Liu, and L. Jin, “Detect Any AI-Counterfeited Text Image,” CVPR 2026.
+- **Sources:** https://openaccess.thecvf.com/content/CVPR2026/papers/Qu_Detect_Any_AI-Counterfeited_Text_Image_CVPR_2026_paper.pdf ; https://openaccess.thecvf.com/content/CVPR2026/supplemental/Qu_Detect_Any_AI-Counterfeited_CVPR_2026_supplemental.pdf
+- **Code/dataset:** https://github.com/qcf-568/DanceText
+- **Design:** DanceText dataset and DS-Net for image-level classification and region-level localization across full-image generation, regional editing, and regional removal.
+- **Dataset:** 144,657 authentic images across 108 categories; 793,731 counterfeit images and 1,160,762 counterfeit text instances; 65 forgery methods; six languages listed in Figure 1, including Arabic; eight test subsets. The paper also reports 12,000 manually created real-world counterfeits using Meitu, CamScanner, WPS, and Quark.
+- **Receipt scope:** A paper receipt appears as an example in the generation pipeline. No separately quantified receipt-only or mobile-wallet subset, nor Arabic-wallet results, is reported in the inspected main text.
+- **Evaluation:** Cross-generator and cross-language results degrade, particularly localization F1; real-world app-generated counterfeits are especially difficult. DS-Net is reported to mitigate some of these drops, but its results remain benchmark-specific.
+- **Internal consistency:** One passage says 48 generators; the table/highlights say 49. Construction enumerates 45 text-image generators plus four commercial apps. Retain the inconsistency as a source caveat.
+- **Language interpretation:** DanceText itself lists Arabic among six languages. A statement about English-only language scope appears in the motivation discussion of prior datasets, not as a description of DanceText. The inspected paper does not provide an Arabic-specific sample count.
+- **Limitations / transferability:** No separately identified Arabic mobile-wallet receipt subset; no controlled WhatsApp/Telegram transfer experiment; cross-language and unseen-generator performance drops.
+- **Status:** Full PDF and supplementary PDF inspected; retain as close evidence, not direct target-domain validation.
+
+## 11. REC-044 — Guan et al., NTIRE FR³ receipt restoration and reasoning
+
+- **Citation:** B. Guan et al., “NTIRE 2026 Challenge on End-to-End Financial Receipt Restoration and Reasoning from Degraded Images: Datasets, Methods and Results,” CVPR 2026 Workshops.
+- **Full text:** https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Guan_NTIRE_2026_Challenge_on_End-to-End_Financial_Receipt_Restoration_and_Reasoning_CVPRW_2026_paper.pdf
+- **Data construction:** 200 validation groups and 1,000 degraded test receipt images. Receipt contents are manually designed, physically printed, photographed with smartphones, and then subjected to controlled degradation such as blur, noise, fading, and reflections.
+- **Task and metrics:** Restore degraded receipts and answer financial calculation questions; image restoration is evaluated with PSNR/SSIM/LPIPS and financial reasoning with answer accuracy. The challenge reports over 60 registrations and 15 teams in final testing.
+- **Limitations:** No manipulated-versus-authentic labels or forgery-localization task; manually designed receipts are not actual transaction records. The paper informs receipt restoration and OCR-preservation research, not payment authenticity.
+- **Status:** Full PDF inspected; retain as adjacent receipt-processing component evidence.
+
+## 12. REC-024 — ADCD-Net (full paper and supplement)
+
+- **Citation:** K. Wong, J. Zhou, H. Wu, Y.-W. Si, and J. Zhou, “ADCD-Net: Robust Document Image Forgery Localization via Adaptive DCT Feature and Hierarchical Content Disentanglement,” ICCV 2025, pp. 19280–19289.
+- **Sources:** https://openaccess.thecvf.com/content/ICCV2025/papers/Wong_ADCD-Net_Robust_Document_Image_Forgery_Localization_via_Adaptive_DCT_Feature_ICCV_2025_paper.pdf ; supplementary: https://openaccess.thecvf.com/content/ICCV2025/supplemental/Wong_ADCD-Net_Robust_Document_ICCV_2025_supplemental.pdf
+- **Code:** https://github.com/KAHIMWONG/ACDC-Net
+- **Method:** Adaptive fusion of RGB and DCT features using a predicted alignment score; hierarchical content disentanglement reduces text/background feature bias; a pristine prototype enhancement module models untampered background traces.
+- **Evaluation:** Trained on DocTamper; evaluated on Test, FCD, and SCD cross-domain document test sets. The paper reports five principal distortion families and further crop/shift/resize tests. A separate pristine-image false-alarm test uses 1,000 images from the 2023 Tianchi competition dataset.
+- **Results:** The abstract reports an average 20.79% gain over compared methods across five distortions. On the pristine-image set, reported F1 is 0.808 and false-alarm rate 0.012.
+- **Limitations:** No Arabic, wallet, native screenshot, or messaging-app evaluation. Performance is specific to the document benchmark and test protocols.
+- **Status:** Full paper and supplement inspected; REC-024 promoted to Include — Component evidence.
+
+## 13. REC-050 and REC-051 — Arabic handwriting OCR workshop papers (full text; excluded)
+
+- **REC-050 Ketaba-OCR:** Barmandah et al., NakbaNLP 2026, pp. 160–170, DOI 10.63317/3inc2znes52o. Full paper targets historical Palestinian memoir handwriting in Ruq’ah/Naskh; reports CER 0.0819/WER 0.2588 on blind per-line test and 0.0938/0.2996 on corpus-wide leaderboard. This is not receipt OCR.
+- **REC-051 Mubsir OCR:** ACL metadata: Ali Adel Ali, Mona Khaled Ali, Mohamed Emad Sayed, Ibrahim Naser Mostafa; NakbaNLP 2026, pp. 273–278, DOI 10.63317/44f6f4a6cxma. Full paper evaluates historical Arabic handwriting on the NAKBA corpus, with 15,962 training crops, 2,095 annotated validation lines, and 2,671 blind competition images. Reported CER/WER: 8.59%/25.87% validation and 11.00%/31.26% blind test. ACL metadata and PDF author rendering differ for the first and fourth author names.
+- **Counting decision:** Both are distinct workshop papers, but excluded from the core receipt/financial-document evidence set. Their handwriting OCR metrics must not be presented as receipt OCR performance.
