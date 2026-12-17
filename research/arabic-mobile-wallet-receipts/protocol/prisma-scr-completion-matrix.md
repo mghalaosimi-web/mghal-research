@@ -98,3 +98,8 @@ These source-level decisions refine the evidence map but do not create final PRI
 - REC-054 DocTwin: full arXiv paper, supplement, code repository and dataset card inspected; paired generative-document benchmark charted.
 
 The final included-study total remains unreleased until all record-level eligibility decisions and study-family reconciliations are complete.
+
+
+## Research handoff and continuation point — 18 December 2026
+
+The manuscript now contains a dedicated Section 7.1 specifying the stopping point of the current evidence-map stage and a sequenced handoff for subsequent researchers. This does not close the PRISMA-ScR review. Outstanding release gates remain: institutional database searches and exports (including Scopus, Web of Science, ScienceDirect, IEEE Xplore, and ACM Digital Library where access is available); Arabic-language/regional source searching; complete export-level deduplication; title/abstract and full-text screening with exclusion reasons; full charting of all eligible sources; final PRISMA flow counts; and checklist completion. Database access failures must be documented as limitations, never interpreted as zero results. Any later empirical benchmark requires a separate privacy/ethics and ground-truth protocol.
