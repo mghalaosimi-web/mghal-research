@@ -38,7 +38,7 @@ raw=re.sub(r"(?m)^### Author contributions\s*\n.*?(?=^### Acknowledgements)", "#
 raw=re.sub(r"(?m)^### Acknowledgements\s*\n.*?(?=^### Use of AI-assisted tools)", "### Acknowledgements\n"+ack+"\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Ethics approval\s*\n.*?(?=^### Consent to participate)", "### Ethics approval\nNot applicable to this review of published literature; no new human-participant data were collected.\n\n", raw, count=1, flags=re.S)
 # Remove any remaining Arabic-script lines or paragraphs; report the result in QA.
-raw=re.sub(r"(?m)^.*[\u0600-\u06FF].*(?:\n|$)", "", raw)
+raw="\n".join(line for line in raw.splitlines() if not re.search(r"[\u0600-\u06FF]", line))
 BLUE="00629B"; PALE="EAF2F7"; DARK="243746"
 doc=Document()
 sec=doc.sections[0]
@@ -212,12 +212,12 @@ cites=sorted(set(int(n) for group in re.findall(r"\[([0-9,;\s–-]+)\]",raw) for
 qa=[
 "Production QA — Al-Manar English-only manuscript",
 f"PDF pages: {len(pdf.pages)}",
-f"English manuscript word count: {len(re.findall(r'\\b[\\w-]+\\b',raw))}",
+f"English manuscript word count: {len(re.findall(r'\b[\w-]+\b',raw))}",
 f"Unique bibliography entries: {len(refs)}",
 f"Unique in-text citation numbers: {len(cites)}",
 f"Reference numbers missing from citations: {sorted(set(map(int,refs))-set(cites))}",
 f"Citation numbers missing from bibliography: {sorted(set(cites)-set(map(int,refs)))}",
-f"Arabic-script characters in manuscript source after normalization: {len(re.findall(r'[\\u0600-\\u06FF]',raw))}",
+f"Arabic-script characters in manuscript source after normalization: {len(re.findall(r'[\u0600-\u06FF]',raw))}",
 f"Arabic-script characters extracted from PDF: {len(re.findall(r'[\\u0600-\\u06FF]',alltext))}",
 f"Tables rendered from Markdown: {table_count}",
 f"Official logo SHA-256: {hashlib.sha256(LOGO.read_bytes()).hexdigest()}",
