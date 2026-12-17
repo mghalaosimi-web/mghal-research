@@ -88,3 +88,8 @@ Gemini must inspect the repository first, execute every task possible with autho
 - The manuscript and canonical BibTeX now contain 42 sequential references/unique keys. The supplementary source audit is analysis/source-note-cvf-acl-supplementary-studies-2026-12-18.md.
 
 The manuscript remains a provisional scoping-review draft. No database hit counts, final included-study total, or PRISMA flow numbers have been invented.
+
+
+## REC-053 supplementary source update
+
+REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) was retrieved and read in full. The source is retained as close evidence for fully AI-generated receipts. It is not Arabic/mobile-wallet or post-capture screenshot manipulation evidence. Its arithmetic/factual error table reports model assessments, not independently verified ground truth. The canonical manuscript and BibTeX now include reference [43].
