@@ -1,0 +1,28 @@
+name: Produce research manuscript
+on:
+  push:
+    paths:
+      - 'research/arabic-mobile-wallet-receipts/manuscript/main.md'
+      - '.github/workflows/produce-manuscript.yml'
+      - 'scripts/produce_manuscript.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-docx
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice
+      - run: python scripts/produce_manuscript.py
+      - name: Commit production files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add production/
+          git commit -m "Produce formatted research manuscript and title page" || echo "No changes"
+          git push
