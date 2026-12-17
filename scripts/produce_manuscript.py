@@ -12,14 +12,18 @@ ROOT=Path(".")
 SRC=ROOT/"research/arabic-mobile-wallet-receipts/manuscript/main.md"
 OUT=ROOT/"production"
 OUT.mkdir(exist_ok=True)
-LOGO=OUT/"almanar-official-logo.png"
-LOGO_URL="https://mus.edu.ye/wp-content/uploads/2026/10/55-scaled.png"
-req=urllib.request.Request(LOGO_URL, headers={"User-Agent":"Mozilla/5.0 (compatible; MGHAL-ManuscriptBot/1.0)"})
-with urllib.request.urlopen(req, timeout=45) as response:
-    logo_bytes=response.read()
-if len(logo_bytes) < 1000 or not (logo_bytes.startswith(b"\x89PNG\r\n\x1a\n") or logo_bytes.startswith(b"\xff\xd8")):
-    raise RuntimeError(f"Official college logo download returned invalid image data ({len(logo_bytes)} bytes)")
-LOGO.write_bytes(logo_bytes)
+BRANDING=ROOT/"research/arabic-mobile-wallet-receipts/assets/branding"
+LOGO=BRANDING/"Screenshot_٢٠٢٦١٢١٨_٠٢١٣٢٠_Google.jpg"
+COVER_REFERENCE=BRANDING/"1797549154794.png"
+INNER_REFERENCE=BRANDING/"1797549148562.png"
+for asset in (LOGO, COVER_REFERENCE, INNER_REFERENCE):
+    if not asset.is_file() or asset.stat().st_size < 1000:
+        raise RuntimeError(f"Required uploaded branding asset is missing or invalid: {asset}")
+logo_bytes=LOGO.read_bytes()
+if not logo_bytes.startswith(b"\xff\xd8"):
+    raise RuntimeError("The uploaded official Al-Manar logo is not a valid JPEG image")
+# The two manuscript-page images are visual layout references only.
+# Their embedded wording/content is deliberately never copied into this manuscript.
 raw=SRC.read_text(encoding="utf-8")
 title="Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Scoping Review of Image Forensics, Arabic OCR, and Messaging-App Recompression"
 authors=[
@@ -176,19 +180,8 @@ doc.core_properties.title=title
 doc.core_properties.author="Mohammed Ghaleb Alaosimi; Arfat Abdullah Alkamly; Omar Adel Al Hosn"
 doc.core_properties.subject="Scoping review — PRISMA-ScR"
 doc.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
-# Standalone author/title page
-tp=Document(); ts=tp.sections[0]; ts.page_width=Inches(8.5); ts.page_height=Inches(11); ts.top_margin=Inches(.8); ts.left_margin=Inches(.8); ts.right_margin=Inches(.8)
-p=tp.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.RIGHT; p.add_run().add_picture(str(LOGO),height=Cm(2.1))
-p=tp.add_paragraph(); add_run(p,title,True,False,20,BLUE)
-for name,email,orcid in authors:
-    p=tp.add_paragraph(); add_run(p,name,True,False,11); add_run(p," — "+email+" — "+orcid,False,False,9)
-p=tp.add_paragraph(); add_run(p,aff,False,False,9)
-p=tp.add_paragraph(); add_run(p,"*Corresponding author: m.gh.alaosimi@gmail.com",False,False,9)
-p=tp.add_paragraph(); add_run(p,"Acknowledgments",True,False,10,BLUE)
-p=tp.add_paragraph(); add_run(p,ack,False,False,9)
-tp.save(OUT/"Standalone_Title_Page.docx")
 # PDF conversion using LibreOffice installed in runner
-subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx"),str(OUT/"Standalone_Title_Page.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+subprocess.run(["libreoffice","--headless","--convert-to","pdf","--outdir",str(OUT),str(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")],check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE)
 # Machine-readable production QA; visual review is performed separately on rendered pages.
 import hashlib
 from pypdf import PdfReader
