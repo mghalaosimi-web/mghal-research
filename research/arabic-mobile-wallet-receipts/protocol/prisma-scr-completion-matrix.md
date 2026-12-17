@@ -13,8 +13,8 @@
 | 6 | Eligibility criteria | Drafted | Include/exclude criteria exist; finalize any date/publication-type limits before search execution. |
 | 7 | Information sources | Pending execution | Planned databases are listed; record which were actually accessible and searched, with dates. |
 | 8 | Search | Not completed | Candidate query pack exists; run and preserve the complete strategy for at least one database, preferably all accessible databases. |
-| 9 | Selection of sources | Not completed | Export, deduplicate, screen titles/abstracts and full texts; document reviewers and exclusion reasons. |
-| 10 | Data charting process | Partial | Charting form exists; pilot it and record who charted, whether duplicate charting occurred, and any amendments. |
+| 9 | Selection of sources | Partial — preliminary triage only | A 19-record source-level screening register and identity reconciliation log now exist. Database-export screening, full-text eligibility decisions, and reviewer reconciliation remain outstanding. |
+| 10 | Data charting process | Partial — worksheet defined | A detailed charting worksheet now exists; it has not yet been piloted across sources or populated as a complete extraction dataset. |
 | 11 | Data items | Drafted | Extraction form defines the principal variables; confirm final form after pilot. |
 | 12* | Critical appraisal of individual sources | Not planned as formal appraisal | If a formal appraisal is introduced, justify the tool and explain how results inform synthesis; otherwise state not performed. |
 | 13 | Synthesis of results | Planned | Narrative mapping and descriptive summaries specified; execute only after charting. |
