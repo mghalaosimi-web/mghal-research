@@ -45,3 +45,8 @@ Map and characterize the available evidence on methods that may help identify ma
 
 ## Research integrity
 A screenshot-only forensic analysis cannot prove that a payment occurred. Independent transaction confirmation through the wallet provider or an authorized payment system is a separate verification layer. Avoid using real receipts or identifiable financial data without authorization and appropriate safeguards.
+
+
+## Supplementary recovery package (18 Dec 2026)
+
+A user-supplied external recovery report has been archived and audited at [analysis/external-recovery-report-audit-2026-12-18.md](analysis/external-recovery-report-audit-2026-12-18.md). It reports 30 supplementary records and provisional screening counts. These counts have **not** been merged with the earlier repository register or promoted to final PRISMA values. Seven report-level full-text statuses remain unaccounted for in the handoff, and several metadata and eligibility checks remain open. The manuscript now includes cautious synthesis of DOCFORGE-BENCH, FSTS, and AIForge-Doc; this does not mean the scoping review is complete.
