@@ -112,3 +112,14 @@ REC-053 (GPT4o-Receipt, arXiv:2603.11442v1) has been read in full, charted, crit
 
 - REC-023 Tampered-SROIE: publisher abstract, DOI metadata, and official author repository verified; 986 receipt images and reported class F1 values charted. The record is not marked full-text reviewed.
 - The manuscript and canonical BibTeX now contain 46 sequential references / 46 unique keys.
+
+
+## Manuscript synthesis and editorial update — 18 December 2026
+
+- Replaced the abstract's pending Results and Conclusions placeholders with a cautious summary of the verified evidence map; added corresponding Arabic abstract text.
+- Replaced empty Results placeholders with explicit search/source-identification status, selection/deduplication status, mapped evidence characteristics, and evidence-to-question synthesis. No database hit counts or final included-study total were invented.
+- Added a cross-domain evidence summary table distinguishing smartphone screenshot forgery, receipt/document tampering, Arabic OCR, messaging transformations, AI-generated documents/receipts, payment-record corroboration, and WhatsApp screenshot triage.
+- Revised Discussion, future-research implications, Limitations, and Conclusion to reflect the evidence currently charted.
+- Corrected TruFor citations in the WhatsApp robustness subsection to reference [28] (the canonical TruFor citation); reference [15] is Bill Safe.
+- Updated the JASTE description: full article PDF inspected; no empirical dataset or measured performance; journal self-reports double-blind peer review, but individual article review metadata remains unconfirmed because the PDF contains placeholders.
+- The manuscript is still a journal-neutral Markdown draft. Final journal typesetting, title page, author/affiliation details, author contributions, funding/conflict statements, and target-journal compliance require the author's confirmed details and template.
