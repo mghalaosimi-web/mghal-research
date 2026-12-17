@@ -173,6 +173,10 @@ Receipt-understanding datasets connect OCR with document structure and field ext
 
 Retail purchase receipts and mobile-wallet transaction confirmations are nevertheless different document classes. A retail receipt typically describes goods and totals, whereas a wallet receipt may describe a transfer, account movement, payment request, or transaction state. Their fields, interface layouts, semantics, and threat models differ. CORU should therefore be treated as an adjacent resource for OCR and field extraction, not as a direct benchmark for wallet screenshot manipulation.
 
+
+
+**New adjacent evidence — GAIDA and AraReceipt.** Mesabah et al. (2026) describe GAIDA, a human-in-the-loop document-annotation workflow combining OCR proposals, LLM-based semantic pre-annotation, and human correction. The preprint also reports AraReceipt, a manually annotated collection of 100 Arabic retail-receipt images with 25 key-information classes [14]. This is a meaningful addition to the Arabic receipt-understanding landscape, but its scope must not be overstated: AraReceipt is a retail-receipt resource derived from ReceiptSense, not a dataset of mobile-wallet screenshots; its annotations concern document regions and key information, not authentic-versus-manipulated labels; and the authors report annotation by a single annotator without independent review. GAIDA therefore informs the design of a human-reviewed annotation pipeline and the feasibility of Arabic receipt field labeling, but it does not validate a wallet-receipt forgery detector, establish inter-annotator reliability, or prove transaction authenticity. These limitations make it a high-priority adjacent source for the evidence map rather than direct evidence that the review's target problem has been solved.
+
 ### 2.11 Preservation, hashing, and chain of custody
 
 NIST guidance on digital evidence preservation emphasizes documenting the source of a file, preserving original copies, recording handling history, and using hashes to detect byte-level changes [11]. Such practices are relevant because image analysis can alter files if performed on the only available copy.
@@ -453,4 +457,6 @@ The author must disclose tool assistance in accordance with the target journal's
 
 [13] M. M. R. Rana, M. A. Rahman, K. H. Talukder, S. M. Galib, and N. Siddique, “A Benchmark for Image Forgery Detection and Localization on Social Media Images,” *Journal of Sensor and Actuator Networks*, vol. 15, no. 3, Art. no. 40, 2026, doi: 10.3390/jsan15030040.
 
-**Reference verification note:** Bibliographic metadata for all thirteen listed records was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. CORU is an arXiv preprint and NIST IR 8387 is a technical report; they are not peer-reviewed journal articles. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
+[14] I. Mesabah, A. Elhosary, P. Sandulu, D. Obradovic, and S. J. Vollmer, “GAIDA: Generative AI for Human-in-the-Loop Document Annotation,” *arXiv preprint* arXiv:2610.26362, 2026, doi: 10.48550/arXiv.2610.26362.
+
+**Reference verification note:** Bibliographic metadata for all fourteen listed records was checked against publisher, proceedings, preprint, or official standards-body records during manuscript development. CORU is an arXiv preprint and NIST IR 8387 is a technical report; they are not peer-reviewed journal articles. The references support background and methods across adjacent domains. They do not establish a validated detector for Arabic mobile-wallet screenshots.
