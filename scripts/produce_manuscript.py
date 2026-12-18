@@ -32,11 +32,11 @@ contrib=("Mohammed Ghaleb Alaosimi: Conceptualization, Methodology, Project admi
 # Remove Arabic-only material and author-supplied draft placeholders from the English manuscript.
 raw=re.sub(r"(?m)^\*\*Arabic title:\*\*.*\n?","",raw)
 raw=re.sub(r"(?ms)^## الملخص العربي\s.*?(?=^## 1\. Introduction\s*)","",raw)
-raw=re.sub(r"(?m)^### Funding\s*\n.*?(?=^### Conflicts of interest)", "### Funding\nNo funding was received for this research.\n\n", raw, count=1, flags=re.S)
-raw=re.sub(r"(?m)^### Conflicts of interest\s*\n.*?(?=^### Author contributions)", "### Conflicts of interest\nThe authors declare no conflict of interest.\n\n", raw, count=1, flags=re.S)
+raw=re.sub(r"(?m)^### Funding\s*\n.*?(?=^### Conflicts of interest)", "### Funding\nAuthor confirmation required before submission; no funding statement is asserted in this internal draft.\n\n", raw, count=1, flags=re.S)
+raw=re.sub(r"(?m)^### Conflicts of interest\s*\n.*?(?=^### Author contributions)", "### Conflicts of interest\nAuthor confirmation required before submission; no conflict-of-interest declaration is asserted in this internal draft.\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Author contributions\s*\n.*?(?=^### Acknowledgements)", "### Author contributions\n"+contrib+"\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Acknowledgements\s*\n.*?(?=^### Use of AI-assisted tools)", "### Acknowledgements\n"+ack+"\n\n", raw, count=1, flags=re.S)
-raw=re.sub(r"(?m)^### Ethics approval\s*\n.*?(?=^### Consent to participate)", "### Ethics approval\nNot applicable to this review of published literature; no new human-participant data were collected.\n\n", raw, count=1, flags=re.S)
+raw=re.sub(r"(?m)^### Ethics approval\s*\n.*?(?=^### Consent to participate)", "### Ethics approval\nAuthor and institutional confirmation required before submission; this internal draft does not assert an ethics determination.\n\n", raw, count=1, flags=re.S)
 # Remove any remaining Arabic-script lines or paragraphs; report the result in QA.
 raw="\n".join(line for line in raw.splitlines() if not re.search(r"[\u0600-\u06FF]", line))
 BLUE="00629B"; PALE="EAF2F7"; DARK="243746"
@@ -82,7 +82,7 @@ run(p,"DEPARTMENT OF INFORMATION TECHNOLOGY",True,False,9,DARK,"Arial")
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_before=Pt(10); p.paragraph_format.space_after=Pt(20)
 run(p,title,True,False,21,BLUE,"Arial")
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after=Pt(5)
-run(p,"A SCOPING REVIEW MANUSCRIPT",True,False,10,DARK,"Arial")
+run(p,"PRELIMINARY SCOPING EVIDENCE MAP — REVIEW IN PROGRESS",True,False,9,DARK,"Arial")
 for idx,(name,email,orcid) in enumerate(authors):
     p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after=Pt(2)
     run(p,name,True,False,10)
@@ -203,7 +203,7 @@ settings=doc.settings.element
 upd=OxmlElement("w:updateFields"); upd.set(qn("w:val"),"true"); settings.append(upd)
 doc.core_properties.title=title
 doc.core_properties.author="Mohammed Ghaleb Alaosimi; Arfat Abdullah Alkamly; Omar Adel Al Hosn"
-doc.core_properties.subject="English-only scoping review manuscript"
+doc.core_properties.subject="English-only preliminary scoping evidence map; review in progress"
 doc.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 pdf_output=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"
 pdf_output.unlink(missing_ok=True)
