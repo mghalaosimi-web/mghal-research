@@ -253,7 +253,7 @@ The review questions are:
 ## 4. Methods
 
 ### 4.1 Review design and reporting
-This work is designed as a scoping review. Reporting will be guided by PRISMA-ScR, whose published checklist specifies 20 essential and 2 optional reporting items [1]. The protocol and the completed review must be distinguished: this manuscript draft records the intended approach, while final flow counts and findings will be added only after the corresponding procedures are executed and documented.
+This manuscript is a preliminary evidence map intended to inform a scoping review; it is not a completed scoping review. The eventual review will use PRISMA-ScR for reporting, whose published checklist specifies 20 essential and 2 optional reporting items [1]. The current manuscript records the planned methods and verified discovery-stage evidence, while comprehensive searching, screening, charting, and final flow counts remain pending.
 
 ### 4.2 Eligibility criteria
 Eligible sources include peer-reviewed articles, conference papers, theses, and technically substantive reports addressing image manipulation detection, screenshot or document forensics, Arabic OCR, transformations affecting images, receipt or financial-document analysis, or related verification methods. English- and Arabic-language sources may be included.
@@ -297,7 +297,7 @@ The current evidence map indicates that screenshot text-forgery localization, re
 
 ### 5.5 Preliminary evidence-informed mapping of discovery-stage sources
 
-This section is a preliminary narrative synthesis of the small set of sources verified during manuscript development. It is not the final scoping-review Results section and must not be interpreted as the output of completed database screening.
+This section is a preliminary narrative synthesis of sources verified during manuscript development. It is not the final scoping-review Results section and must not be interpreted as the output of completed database screening.
 
 The Arabic OCR literature establishes that text recognition is affected by script structure, document quality, segmentation, and preprocessing. Faizullah et al. provide a broad survey of Arabic OCR methods and challenges [2]. KITAB-Bench extends the evaluation discussion with a multi-domain benchmark and documents limitations in Arabic document understanding [3]. Together, these works justify evaluating OCR on realistic receipt layouts and mixed-direction fields rather than relying only on isolated-character recognition. They do not, by themselves, establish the performance of OCR on mobile-wallet receipts.
 
