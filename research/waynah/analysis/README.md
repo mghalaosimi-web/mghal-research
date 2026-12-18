@@ -27,3 +27,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Source-Claim Verification Log v0.1](source-claim-verification-log-v0.1.md) — records denominator conflicts, source-vintage issues, likely duplicate samples and self-reported platform claims.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.0](fourteen-domain-evidence-coverage-and-gap-matrix-v1.0.md) — cumulative matrix update with the internet-use source-vintage correction and link to the claim audit.
+
+- [Preliminary Methodological Quality Appraisal v0.4](preliminary-methodological-quality-appraisal-v0.4.md) — updates QA-001 after full-text retrieval, without upgrading its external-validity assessment.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.1](fourteen-domain-evidence-coverage-and-gap-matrix-v1.1.md) — records the Al-Hattami retrieval correction and retains the sample-coverage caveat.
