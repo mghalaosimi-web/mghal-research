@@ -1,6 +1,6 @@
 Production QA — Al-Manar English-only manuscript
 PDF pages: 23
-English manuscript word count: 17056
+English manuscript word count: 17058
 Unique bibliography entries: 46
 Unique in-text citation numbers: 46
 Reference numbers missing from citations: []
@@ -9,8 +9,8 @@ Arabic-script characters in manuscript source after normalization: 0
 Arabic-script characters extracted from PDF: 0
 Tables rendered from Markdown: 1
 Official logo SHA-256: 2928e724a560457a13716ad5115b6ab92f777920ba0659b422978d8417a765fd
-DOCX bytes: 617243
-PDF bytes: 459279
+DOCX bytes: 617244
+PDF bytes: 459248
 Front matter: dedicated cover, populated static contents with page references, list of tables, figures status, abstract, index terms, author details.
 Contents: 11 section entries with page references.
 Table index: Table 1. Cross-domain evidence summary — page 16.
