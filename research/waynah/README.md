@@ -7,7 +7,7 @@
 
 ## Current status
 
-**Status:** Workspace initialized; research has not yet been conducted.
+**Status:** Research protocol v1.0 drafted; literature discovery and artifact audit are the next active stages. No empirical results are claimed.
 
 This directory establishes an independent workspace for research related to WAYNAH. It is a project container, not a completed study or a registered protocol.
 
@@ -56,9 +56,15 @@ WAYNAH (وَيْنَه؟) is a digital geographic guide concept intended to help
 - `output/` — generated DOCX/PDF and release artefacts.
 - `archive/` — original submitted packages and immutable source snapshots.
 
-## Initial next step
+## Research protocol
 
-Define and approve the research problem and primary research question. Then create a dated protocol before starting data collection or literature screening.
+The initial research question, objectives, Design Science Research approach, candidate evaluation measures, safeguards, and stage gates are documented in [`protocol/research-protocol-v1.0.md`](protocol/research-protocol-v1.0.md). This is a protocol draft, not evidence that the proposed experiments or literature review have been executed.
+
+## Initial next steps
+
+1. Audit the current WAYNAH codebase and identify the exact implemented artifact and version relevant to the study.
+2. Execute and document the literature searches; preserve exact queries, dates, exports, and screening decisions.
+3. Refine the research gap and freeze the evaluation protocol before collecting outcome measurements.
 
 ## Versioning
 
