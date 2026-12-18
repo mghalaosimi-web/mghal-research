@@ -28,3 +28,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 13 — 2026-12-18](source-retrieval-round-13-2026-12-18.md) — Sana’a mobile-money/e-wallet surveys, MSE cashless-continuity study and UNDP FMIIP programme baselines.
 
 - [Source Retrieval Round 14 — 2026-12-18](source-retrieval-round-14-2026-12-18.md) — higher-education online learning studies from 2019, 2023 and 2025.
+
+- [Market-Scan Round 15 — 2026-12-18](source-retrieval-round-15-2026-12-18.md) — public Yemeni directories/service platforms, freelancing payment commentary, consumer-goods investigations and ITU device-protection guidance.
