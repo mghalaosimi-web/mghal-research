@@ -9,3 +9,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 ## Scholarly extraction
 
 - [Scholarly Evidence Extraction — Round 2](scholarly-evidence-extraction-round-2.md) — structured preliminary extraction from five accessible Yemen-focused full texts (Al Harazi et al. 2023; Alduais & Al-Smadi 2022; Isaac et al. 2019; Al-Selwi 2024; Abdullah 2025). This is not a final inclusion set or pooled synthesis.
+
+- [Evidence Extraction Round 3 — Spatial Access, Digital Inclusion, Logistics and Governance](evidence-extraction-round-3-spatial-digital-inclusion-logistics.md) — structured extraction from two Yemen-specific geospatial studies and selected official/institutional sources. It preserves source classes, indicator vintages and limits.
