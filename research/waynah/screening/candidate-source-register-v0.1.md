@@ -32,16 +32,16 @@ Statuses:
 | V-009 | Netek et al. (2020), *Performance Testing on Vector vs. Raster Map Tiles*, DOI 10.3390/ijgi9020101 | Scholarly article | A, M | Candidate — scholarly | Retrieve full text; assess network/device assumptions |
 | V-010 | *A review of volunteered geographic information quality assessment methods* (2016), DOI 10.1080/13658816.2016.1189556 | Scholarly review | A, L, N | Candidate — scholarly; metadata incomplete | Verify authors, pages, full text and overlap with V-002 |
 | WEB2-001 | Junga (2025), *Fostering Opportunities for E-Commerce Growth in Yemen*, Sana'a Center | Policy research | B, C, D, E, L, M, N | Candidate — official/context | Retrieve full report and trace factual claims to primary evidence |
-| WEB2-002 | Al Harazi et al. (2023), *Unlocking the Potential of E-Commerce in Yemen*, Sustainability 15(18), 13712, DOI 10.3390/su151813712 | Scholarly article | B, C, D, E, L, M | Candidate — scholarly | Full-text appraisal of Grey AHP/TOPSIS, expert/sample design and limitations |
-| WEB2-003 | Alduais & Al-Smadi (2022), *Intention to Use E-Payments... Evidence from Yemen*, Economies 10(10), 259, DOI 10.3390/economies10100259 | Scholarly article | D, B, C, L, M, N | Candidate — scholarly | Full-text appraisal of online survey, sample, geography, model and coverage bias |
+| WEB2-002 | Al Harazi et al. (2023), *Unlocking the Potential of E-Commerce in Yemen*, Sustainability 15(18), 13712, DOI 10.3390/su151813712 | Scholarly article | B, C, D, E, L, M | Full text retrieved; preliminary extraction recorded | Verify expert-panel composition/count, input provenance, sensitivity and reproducibility |
+| WEB2-003 | Alduais & Al-Smadi (2022), *Intention to Use E-Payments... Evidence from Yemen*, Economies 10(10), 259, DOI 10.3390/economies10100259 | Scholarly article | D, B, C, L, M, N | Full text retrieved; preliminary extraction recorded | Appraise online convenience sample, smartphone-user frame, model and coverage bias |
 | WEB2-004 | UNDP, *Yemen Financial Market Infrastructure and Inclusion Project (FMIIP)* | Official project description | D, B, L, M, N | Candidate — official/context | Verify latest project documents, scope, geographic coverage and implementation evidence |
 | WEB2-005 | Central Statistical Organization, *Geographic Information Systems Center* | Official institutional page | A, N | Candidate — official/context | Obtain actual datasets, standards, metadata, access conditions and version dates |
 | WEB2-006 | UN OCHA/CSO, *Yemen Subnational Administrative Boundaries (COD-AB)* | Geospatial dataset lead | A, N | Candidate — official/context; dataset pending | Retrieve source files; inspect PCodes, geometry, license, version and admin levels |
 | WEB2-007a | ACAPS, telecommunications disruptions report (2022) | Institutional report | M, N, A | Candidate — official/context | Retrieve full report; capture date, geographic coverage and underlying sources |
 | WEB2-007b | International Growth Centre Yemen report (2023) | Research/institutional report | M, N, K | Candidate — scholarly/context | Verify title, authors, methods, geography and full text |
-| WEB3-001 | Isaac et al. (2019), *Online learning usage within Yemeni higher education*, DOI 10.1016/j.compedu.2019.02.012 | Scholarly article | F, M, N | Candidate — scholarly | Retrieve full text; verify sample across nine public universities and model details |
-| WEB3-002 | Al-Selwi (2024), *Challenges to E-Learning at Queen Arwa University During COVID19* | Scholarly article | F, M, N | Candidate — scholarly | Appraise qualitative design, sampling, analysis and journal practices |
-| WEB3-003 | Abdullah (2025), *The Potential Difficulties in Applying E-Learning to English Instruction at Yemeni Universities* | Scholarly article | F, M, N | Candidate — scholarly | Retrieve full text; appraise questionnaire, sample and institution-specific scope |
+| WEB3-001 | Isaac et al. (2019), *Online learning usage within Yemeni higher education*, DOI 10.1016/j.compedu.2019.02.012 | Scholarly article | F, M, N | Full text retrieved; preliminary extraction recorded | Appraise 2016–2017 sampling frame, nine-university coverage and model details |
+| WEB3-002 | Al-Selwi (2024), *Challenges to E-Learning at Queen Arwa University During COVID19* | Scholarly article | F, M, N | Full text retrieved; preliminary extraction recorded | Verify participant selection/count, data sources, coding, positionality and analytic audit trail |
+| WEB3-003 | Abdullah (2025), *The Potential Difficulties in Applying E-Learning to English Instruction at Yemeni Universities* | Scholarly article | F, M, N | Full text retrieved; preliminary extraction recorded | Complete instrument validation, response-rate, reliability and detailed results appraisal |
 | WEB3-004 | UNESCO GEM/PEER Yemen Technology profile (archived page) | Official/context | F, M, H | Candidate — official/context; historical | Verify every cited programme/date against newer primary sources |
 | WEB3-005 | Yemen MICS 2022–2023 ICT equipment report PDF URL surfaced in search | Survey report | M, F, H | Retrieval issue | Do not extract from the misdirected PDF route; use verified official landing page and factsheet instead |
 | WEB3-MS-001 | BeeHive tradespeople marketplace public app listing | Platform description | J, L, M | Market-scan lead only | Verify operator, active availability, geography and independent evidence; do not infer quality or adoption |
@@ -85,7 +85,7 @@ This is a source-discovery map, not an assessment of how important a domain is o
 
 ## 5. Next controlled stage
 
-- Retrieve and verify full texts for the scholarly candidates.
+- Continue full-text retrieval for remaining scholarly candidates and retrieve supplementary materials for the five inspected studies.
 - Confirm metadata for all records with incomplete author/title/venue details.
 - Retrieve official geospatial data and full MICS files through valid routes.
 - Execute platform-specific database searches and preserve raw exports.
