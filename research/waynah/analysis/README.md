@@ -24,3 +24,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.8](fourteen-domain-evidence-coverage-and-gap-matrix-v0.8.md) — adds market-scan leads for local services, devices, digital work and marketplaces while keeping operational claims unverified.
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.9](fourteen-domain-evidence-coverage-and-gap-matrix-v0.9.md) — updates tourism/hotel context and postal/logistics service specifications while separating published terms from measured performance.
+
+- [Source-Claim Verification Log v0.1](source-claim-verification-log-v0.1.md) — records denominator conflicts, source-vintage issues, likely duplicate samples and self-reported platform claims.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.0](fourteen-domain-evidence-coverage-and-gap-matrix-v1.0.md) — cumulative matrix update with the internet-use source-vintage correction and link to the claim audit.
