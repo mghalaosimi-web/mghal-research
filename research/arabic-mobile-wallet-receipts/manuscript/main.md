@@ -614,10 +614,10 @@ Author confirmation required before submission; no funding statement is asserted
 Author confirmation required before submission; no conflict-of-interest declaration is asserted in this internal draft.
 
 ### Author contributions
-To be completed according to the actual contributions and the target journal's policy.
+Using the CRediT taxonomy, the contributions are stated as follows: Mohammed Ghaleb Alaosimi: Conceptualization, Methodology, Project administration, Software, Formal analysis, Data curation, Writing – original draft, Writing – review & editing. Arfat Abdullah Alkamly: Investigation, Data curation, Validation, Resources, Writing – review & editing. Omar Adel Al Hosn: Investigation, Validation, Visualization, Formal analysis, Writing – review & editing. The authors should confirm this statement before submission.
 
 ### Acknowledgements
-To be completed if applicable.
+The authors sincerely thank Prof. Dr. Abdul Razzaq Al Ahdal for his academic supervision and guidance throughout this research project.
 
 ### Use of AI-assisted tools
 Disclosure statement to be completed by the authors in accordance with the target journal's current policy. The authors remain responsible for verifying all sources, interpretations, analyses, and final content.
