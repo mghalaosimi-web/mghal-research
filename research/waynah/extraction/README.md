@@ -5,3 +5,7 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 ## Preliminary contextual extraction
 
 - [Contextual Evidence Extraction — Round 1](contextual-evidence-extraction-round-1.md) — extracts selected indicators and legal/contextual provisions from the inspected UNICEF MICS-EAGLE 2024 factsheet, WIPO Lex Law 13/2012 record, World Bank Data360 tourism snapshot, and World Bank Fall 2026 announcement. It is not a full literature extraction set.
+
+## Scholarly extraction
+
+- [Scholarly Evidence Extraction — Round 2](scholarly-evidence-extraction-round-2.md) — structured preliminary extraction from five accessible Yemen-focused full texts (Al Harazi et al. 2023; Alduais & Al-Smadi 2022; Isaac et al. 2019; Al-Selwi 2024; Abdullah 2025). This is not a final inclusion set or pooled synthesis.
