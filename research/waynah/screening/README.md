@@ -5,3 +5,7 @@ Store eligibility criteria, screening decisions, reviewer information, and docum
 ## Candidate inventory
 
 - [Candidate Source Register v0.1](candidate-source-register-v0.1.md) — consolidated pre-screening inventory from discovery rounds 1–4. It is not a formal title/abstract or full-text screening result and contains no PRISMA counts.
+
+## Full-text retrieval
+
+- [Full-Text Retrieval Log v0.1](full-text-retrieval-log-v0.1.md) — records access status and inspection scope for five scholarly candidates. It is not a formal screening count or PRISMA flow.
