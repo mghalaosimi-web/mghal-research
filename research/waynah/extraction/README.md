@@ -41,3 +41,4 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 17 — SME ICT and Social-Commerce Studies](evidence-extraction-round-17-sme-ict-and-social-commerce-studies.md) — distinguishes manufacturing MSE, two-city SME, one-university youth and low-transparency e-commerce sources.
 
 - [Evidence Extraction Round 18 — Professional Services, Tourism, Devices and Digital Services](evidence-extraction-round-18-professional-services-tourism-devices-digital-services.md) — preliminary extraction of official directory/service descriptions, historical hotel-bed statistics, ITU device guidance, OTT market-scan metadata and COD-AB catalogue details.
+- [Evidence Extraction Round 19 — CSO Tourism Data Quality](evidence-extraction-round-19-cso-tourism-data-quality.md) — extracts historical tourism table structure and records geographic, temporal and arithmetic limitations without imputing missing values.
