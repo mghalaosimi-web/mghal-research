@@ -216,3 +216,16 @@ See [Evidence Extraction Round 13](../extraction/evidence-extraction-round-13-ye
 - WEB7-048: Done Express page inspected; company claims 1,000+ partners, 100+ couriers, 20,000+ shipments and COD settlement within 14 days; all self-reported and unaudited.
 
 See [Evidence Extraction Round 14](../extraction/evidence-extraction-round-14-tourism-hotel-delivery-services.md) and [Source Retrieval Round 16](../search/source-retrieval-round-16-2026-12-18.md).
+
+
+## Retrieval status update — Round 17 (2026-12-18)
+
+- WEB7-049: UNdata/ITU internet-use series inspected; latest displayed Yemen observation 2022 = 17.6948%; 2021 = 14.8881%; 2020 = 13.8152%.
+- WEB7-050: FRED mirror of World Bank WDI confirms 2022 = 17.69480 and source indicator IT.NET.USER.P2 (ITU).
+- WEB7-051: DataReportal Digital 2024 reports 17.7% at January 2024 but warns of measurement/publication lag.
+- WEB7-052: DataReportal Digital 2025 reports 17.7% at January 2025 and says the rate remained unchanged; mobile connections are a separate indicator.
+- WEB7-053: DataReportal Digital 2026 reports 17.7% at October 2025 and notes data may be carried forward when country updates are unavailable.
+- WEB7-054: DataReportal notes-on-data page inspected; confirms multi-source estimates, extrapolation, source revisions and carry-forward of latest available rates.
+- WEB7-055: Sana’a Center 2025 e-commerce brief footnote 33 attributes its 17.7% claim to TS2, a secondary source. The figure aligns with the ITU 2022 observation and is not shown to be a new January 2024 survey estimate.
+
+See [Evidence Extraction Round 15](../extraction/evidence-extraction-round-15-internet-use-indicator-provenance.md), [Source Retrieval Round 17](../search/source-retrieval-round-17-2026-12-18.md), and [Source-Claim Verification Log v0.1](../analysis/source-claim-verification-log-v0.1.md).
