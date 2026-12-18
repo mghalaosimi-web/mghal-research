@@ -3,5 +3,6 @@
 ## Governing search protocol
 
 - [Literature Search Protocol v1.0](search-protocol-v1.0.md) — bilingual, fourteen-domain search strategy, source selection, eligibility, deduplication, screening, extraction, synthesis, and execution-log rules. It is a protocol, not evidence that database searches have been executed.
+- [Source Discovery Round 2 — Yemen-specific evidence](source-discovery-round-2-2026-12-18.md) — seven public-web discovery queries and appraisal notes for selected Yemen-specific studies, institutional sources, and geospatial data leads; not a bibliographic database export.
 
 Store database-specific search strategies, exact queries, search dates, filters, result counts, and exported records here. Do not record a search as completed unless it was actually executed.
