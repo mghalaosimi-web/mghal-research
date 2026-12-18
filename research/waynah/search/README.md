@@ -5,5 +5,6 @@
 - [Literature Search Protocol v1.0](search-protocol-v1.0.md) — bilingual, fourteen-domain search strategy, source selection, eligibility, deduplication, screening, extraction, synthesis, and execution-log rules. It is a protocol, not evidence that database searches have been executed.
 - [Source Discovery Round 2 — Yemen-specific evidence](source-discovery-round-2-2026-12-18.md) — seven public-web discovery queries and appraisal notes for selected Yemen-specific studies, institutional sources, and geospatial data leads; not a bibliographic database export.
 - [Targeted Source Discovery Round 3 — Underrepresented domains](source-discovery-round-3-2026-12-18.md) — seven targeted public-web queries, education evidence, ICT survey retrieval lead, and carefully separated market-scan leads; not a bibliographic database export.
+- [Verified Context and Evidence Discovery Round 4](source-discovery-round-4-2026-12-18.md) — verified MICS-EAGLE indicators, World Bank Fall 2026 context, tourism data vintage, and Yemen legal-source lead; includes a correction note for the MICS PDF redirect.
 
 Store database-specific search strategies, exact queries, search dates, filters, result counts, and exported records here. Do not record a search as completed unless it was actually executed.
