@@ -157,3 +157,15 @@ See [Evidence Extraction Round 8](../extraction/evidence-extraction-round-8-wome
 - WEB7-019: Sana’a Center 2025 e-commerce policy brief full PDF retrieved. Distinguish regulation of digital commerce from Central Bank regulation of payment services; trace its 17.7% internet-use statistic before reuse.
 
 See [Evidence Extraction Round 9](../extraction/evidence-extraction-round-9-privacy-cybercrime-ecommerce-law.md) and [Source Retrieval Round 11](../search/source-retrieval-round-11-2026-12-18.md).
+
+
+## Retrieval status update — Round 12 (2026-12-18)
+
+- WEB7-020: Al-Hattami et al. (2023), DOI 10.1080/23311886.2023.2213918. Publisher abstract and methods excerpt inspected; 273 respondents, university lecturers/students only, educated sample; full PDF not retrieved.
+- WEB7-021: Murshed & Ugurlu (2023), DOI 10.20473/jmtt.v16i3.52059. Full PDF retrieved; 395 online social-media users, 80.3% male, 65.6% bachelor's degree; AMOS SEM.
+- WEB7-022: Murshed & Ugurlu (2024), DOI 10.20491/isarder.2024.1785. Full PDF retrieved; 100 pilot plus 395 main online responses; back-translation, CFA/EFA, reliability/validity, ethics approval. Likely same 395-person thesis dataset as WEB7-021; treat as potential overlap pending verification.
+- WEB7-023: Lakwa & Fadhl (2025), DOI 10.47001/IRJIET/2025.901018. Full PDF retrieved; 160 participants associated with three e-commerce companies. Internal table/prose inconsistencies and unclear sampling frame/geography flagged; quantitative reuse requires clarification.
+- WEB7-024: Abdullah et al. (2026), DOI 10.1002/jsc.70079. Full open-access article retrieved; 206 SMEs from 768 frame (31% response), Sana'a-only, plus 20 purposive interviews; ethics and methods described.
+- WEB7-025: Al Harazi et al. (2023), DOI 10.3390/su151813712. Full article retrieved; Grey AHP/TOPSIS expert prioritization; panel size/composition not clearly disclosed in inspected methods.
+
+See [Evidence Extraction Round 10](../extraction/evidence-extraction-round-10-ecommerce-consumer-sme-studies.md), [Source Retrieval Round 12](../search/source-retrieval-round-12-2026-12-18.md), and [Preliminary Quality Appraisal v0.1](../analysis/preliminary-methodological-quality-appraisal-v0.1.md).
