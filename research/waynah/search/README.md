@@ -22,3 +22,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 10 — 2026-12-18](source-retrieval-round-10-2026-12-18.md) — Sana’a Center 2024 women's economic participation report, Yemen COD-AB metadata and ROWAD survey citation trace.
 
 - [Source Retrieval Round 11 — 2026-12-18](source-retrieval-round-11-2026-12-18.md) — Law 13/2012 privacy scope, 2026 cybercrime draft status, Saferworld digital-abuse evidence and Sana’a Center 2025 e-commerce policy brief.
+
+- [Source Retrieval Round 12 — 2026-12-18](source-retrieval-round-12-2026-12-18.md) — Yemen-specific e-commerce consumer, risk, Arabic-scale validation and SME adoption studies (2023–2026).
