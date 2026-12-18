@@ -45,3 +45,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 20 — 2026-12-18](source-retrieval-round-20-2026-12-18.md) — official professional-service portals, historical CSO hotel-capacity table, ITU device-authenticity guidance, OTT market-report lead and COD-AB catalogue metadata. Raw geometry and paid-report data remain unaccessed.
 - [Source Validation Round 21 — CSO Tourism Statistics](source-validation-round-21-cso-tourism-statistics-2026-12-18.md) — inspects the full CSO 2016–2021 tourism report, documents partial five-governorate coverage, missing-data dashes and a 600-bed 2020 category-total discrepancy.
 - [Source Retrieval Round 22 — 2026-12-19](source-retrieval-round-22-2026-12-19.md) — consumer-behavior and mobile-money study retrieval, overlapping-sample warning, and official COD-AB archive download failure log.
+
+- [Academic Database Search Execution Status Log v0.2](database-execution-status-log-v0.2.md) — refreshed 2026-12-19; confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports remain unverified, and records Round 22 public-web retrieval separately.
