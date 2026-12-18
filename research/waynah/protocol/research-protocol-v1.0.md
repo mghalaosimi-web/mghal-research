@@ -8,11 +8,11 @@
 
 ## 1. Working title
 
-**English:** Designing and Evaluating a Low-Bandwidth Hierarchical Geospatial Information System for Local Place Discovery: A Design Science Study in Yemen
+**English:** Design and Evaluation of a Trust-Aware Geospatial Information System for Arabic Local-Place Discovery: A Design Science Case Study in Yemen
 
-**العربية:** تصميم وتقييم نظام معلومات جغرافي هرمي منخفض استهلاك البيانات لاكتشاف الأماكن المحلية: دراسة وفق منهجية علم التصميم في اليمن.
+**العربية:** تصميم وتقييم نظام معلومات جغرافي واعٍ بالثقة لاكتشاف الأماكن المحلية باللغة العربية: دراسة حالة وفق منهجية علم التصميم في اليمن.
 
-The title is provisional and must be refined after the literature review and confirmation of the implemented artifact and available evaluation data.
+The title is provisional and must be refined after the literature review and confirmation of the implemented artifact, available datasets, and defensible evaluation ground truth.
 
 ## 2. Background and problem statement
 
@@ -20,7 +20,7 @@ People seeking local places may encounter fragmented geographic information, inc
 
 WAYNAH is a digital geographic guide initiative intended to organize place information in a structured hierarchy and support discovery in Yemen. Its planned geographic model includes Country → Governorate → District → Uzlah → Place. The initial product focus is Hajjah Governorate. These project characteristics define the context for investigation; they are not, by themselves, evidence that the system has achieved geographic completeness, accuracy, usability, or performance.
 
-The research will investigate how a hierarchical geospatial information architecture can be designed and evaluated for local place discovery under low-bandwidth and intermittent-connectivity conditions.
+The research will investigate how geospatial data quality, spatial validation, Arabic place-name search, and explicit trust/provenance states can be combined and evaluated in a local-place discovery platform. Network-constrained performance may be measured as a secondary operational dimension; offline capability is not assumed.
 
 ## 3. Research problem
 
@@ -35,36 +35,38 @@ The study must determine what existing research and systems already provide, ide
 
 ## 4. Primary research question
 
-**RQ1:** How can a hierarchical geospatial information system be designed and evaluated to support reliable local place discovery under low-bandwidth and intermittent-connectivity conditions in Yemen?
+**RQ1:** How can a trust-aware geospatial information system be designed and evaluated to support reliable Arabic local-place discovery in the Yemen context?
 
 ## 5. Secondary research questions
 
-- **RQ2:** Which data structures and validation rules best represent the Country–Governorate–District–Uzlah–Place hierarchy while preserving geographic and administrative consistency?
-- **RQ3:** Which delivery, caching, and offline-first strategies reduce data transfer and preserve useful place-discovery functionality under constrained connectivity?
-- **RQ4:** How can provenance, verification state, and controlled updates be represented so that users can distinguish verified information from incomplete or unverified records?
-- **RQ5:** Which measurable technical and data-quality indicators provide a reproducible evaluation of the proposed design?
+- **RQ2:** How effectively do Arabic orthographic normalization and fuzzy matching retrieve intended place names across spelling variants and aliases?
+- **RQ3:** How accurately do spatial validation and point-in-polygon rules resolve a place to its administrative context when tested against authoritative reference boundaries?
+- **RQ4:** To what extent do source provenance, observation records, conflict handling, and explicit verification states support assessment of place-record trustworthiness?
+- **RQ5:** What are the search, spatial-query, and data-delivery performance characteristics under reproducible normal and constrained-network test conditions?
 
 ## 6. Aim and objectives
 
-**Aim:** Develop and evaluate a reproducible design framework for a low-bandwidth hierarchical geospatial information system, using WAYNAH as the application context.
+**Aim:** Develop and evaluate a reproducible trust-aware geospatial information design for Arabic local-place discovery, using WAYNAH as the application context.
 
 **Objectives:**
-1. Review literature on geospatial information systems, hierarchical geographic data, low-bandwidth delivery, offline-first systems, and geographic data quality.
+1. Review literature on volunteered geographic information quality, geospatial provenance and trust, Arabic toponym retrieval, spatial validation, and web-map performance.
 2. Define the system requirements and research boundaries from documented WAYNAH artifacts.
-3. Specify a normalized administrative/place data model and geospatial integrity rules.
-4. Specify low-bandwidth delivery, caching, and offline behavior appropriate to the research question.
-5. Implement or identify a stable research artifact whose version and configuration can be recorded.
-6. Design repeatable technical and data-quality experiments.
-7. Evaluate the artifact using measured results, baselines, and explicit limitations.
-8. Publish the protocol, instruments, scripts, anonymized/authorized data extracts, and results where licensing and privacy permit.
+3. Map the implemented geographic schema, spatial integrity rules, Arabic normalization/search pipeline, and trust/provenance models.
+4. Define gold-standard test data and independent reference sources for search and spatial evaluation.
+5. Identify a stable research artifact, commit, database schema, and test configuration.
+6. Design repeatable experiments for search relevance, spatial correctness, data quality, and query performance.
+7. Evaluate the artifact using measured results, suitable baselines, and explicit limitations.
+8. Publish the protocol, instruments, scripts, authorized/anonymized data extracts, and results where licensing and privacy permit.
 
 ## 7. Research design
 
 Use a **Design Science Research (DSR)** approach, supported by:
 - a structured literature review to establish the state of the art and research gap;
-- artifact design and implementation documentation;
-- controlled technical evaluation using repeatable test scenarios;
-- data-quality assessment using explicitly defined rules;
+- artifact inspection and design documentation;
+- a search-relevance evaluation using a human-reviewed query set and gold-standard relevant results;
+- spatial correctness tests against authorized authoritative boundary data;
+- data-quality and provenance assessment using predefined indicators;
+- controlled performance tests using repeatable datasets and network profiles;
 - optional usability evaluation only if participants, ethics requirements, consent, and an appropriate instrument are available.
 
 The study must not be presented as a field experiment or user study unless those activities are actually conducted and documented.
@@ -74,7 +76,8 @@ The study must not be presented as a field experiment or user study unless those
 - **Application context:** WAYNAH.
 - **Initial geographic context:** Hajjah Governorate, Yemen.
 - **Geographic hierarchy:** Country → Governorate → District → Uzlah → Place.
-- **Technical focus:** data modeling, geospatial integrity, low-bandwidth delivery, caching, offline/intermittent connectivity, and information provenance.
+- **Technical focus:** Arabic local-place search, geospatial integrity, administrative context, data quality, provenance, verification states, and measurable web-map/query performance.
+- **Offline behavior:** explicitly outside the implemented-feature claims at protocol stage; the WAYNAH architecture reference lists offline PWA tile caching as exploratory/future work.
 - **Out of scope unless separately justified:** marketplace transactions, delivery operations, commercial reservations, recommendation algorithms, and claims about nationwide coverage.
 
 Hajjah's administrative counts and boundaries must be verified against authoritative sources before they are used as study facts or evaluation denominators.
@@ -83,39 +86,41 @@ Hajjah's administrative counts and boundaries must be verified against authorita
 
 No results are asserted in this protocol. The following are candidate measures to be finalized before testing.
 
-### 9.1 Geospatial and data integrity
-- proportion of records with valid coordinates;
-- coordinate reference system validity and consistency;
-- parent-child administrative hierarchy validity;
-- duplicate place-record rate under a documented matching rule;
-- completeness of required fields;
-- provenance and verification-status completeness;
-- spatial plausibility and boundary-consistency checks where authoritative boundaries are available.
+### 9.1 Arabic search quality
+- Precision@k, Recall@k, Mean Reciprocal Rank (MRR), and nDCG@k on a documented query set;
+- performance across spelling variants, Alef forms, Teh Marbuta/Alef Maksura variants, diacritics, aliases, and ambiguous names;
+- comparison against a clearly specified baseline (for example exact matching or unnormalized trigram search), where implemented and fair.
 
-### 9.2 Low-bandwidth performance
-- transferred payload size per defined user task;
-- time to first useful content;
-- median and 95th-percentile response time under declared network profiles;
-- number and size of network requests;
-- cache hit ratio under a repeatable scenario;
-- task completion behavior when the network is unavailable.
+### 9.2 Spatial and administrative correctness
+- point-in-polygon agreement with an authoritative reference boundary dataset;
+- coordinate validity and SRID consistency;
+- boundary-point and overlapping-polygon behavior;
+- rate of unresolved, multiply matched, or conflicting administrative assignments.
 
-### 9.3 Offline and synchronization integrity
-- availability of previously cached records while offline;
-- preservation of record identity and relationships;
-- conflict detection and resolution behavior;
-- data loss, duplication, or stale-record behavior after reconnection.
+### 9.3 Data quality and provenance
+- completeness of required place attributes;
+- duplicate-candidate precision after human adjudication;
+- proportion of records with traceable source metadata;
+- agreement between verification labels and documented review evidence;
+- conflict detection and resolution traceability.
+
+### 9.4 Operational performance
+- query latency (median and 95th percentile);
+- payload size and request count for defined discovery tasks;
+- response behavior under explicitly declared bandwidth and latency profiles.
+
+Offline availability, cache-hit ratios, and synchronization behavior may only be evaluated if a concrete implementation exists and is independently verified.
 
 Each measure must have an operational definition, test fixture, collection procedure, and reproducible calculation before data collection begins.
 
 ## 10. Candidate experimental scenarios
 
-1. Baseline online browsing under a documented network profile.
-2. Constrained mobile network profile with declared latency, bandwidth, and packet-loss settings.
-3. Offline access to previously cached geographic and place records.
-4. Reconnection after offline changes or interrupted requests.
-5. Validation of malformed coordinates, missing hierarchy links, duplicate records, and unverified place records.
-6. Comparison of list-first delivery against any alternative delivery strategy only if both are implemented and the comparison is fair.
+1. Evaluate Arabic place-name queries against an adjudicated relevance set, including spelling variants and ambiguous names.
+2. Test point-in-polygon resolution using known points inside, outside, and on polygon boundaries, including adjacent or overlapping polygons.
+3. Audit a versioned sample of place records for completeness, coordinate validity, duplicate candidates, provenance, and verification evidence.
+4. Benchmark search and spatial queries using a declared dataset size and repeatable environment.
+5. Measure defined discovery tasks under normal and constrained network profiles; report the environment and do not generalize beyond it.
+6. Test offline behavior only if a verified implementation is found in the audited build; otherwise record it as not implemented/not evaluated.
 
 Record the device/browser, application build, server configuration, dataset version, network-shaping parameters, repetitions, and raw measurements. Do not infer real-world network performance from an undocumented simulation.
 
@@ -153,7 +158,7 @@ The final analysis methods and any inferential statistics must be selected befor
 
 ## 14. Expected scholarly contribution
 
-The intended contribution is a transparent, reproducible design-and-evaluation framework for hierarchical local-place information under constrained connectivity, with a Yemen-focused application context. Whether this is genuinely novel must be established by the literature review; no novelty claim is considered proven at protocol stage.
+The intended contribution is a transparent, reproducible evaluation of how Arabic place-name retrieval, spatial validation, and provenance-aware trust mechanisms can be combined in a Yemen-focused local-place discovery system. Whether this is genuinely novel must be established by the literature review; no novelty claim is considered proven at protocol stage.
 
 ## 15. Planned outputs
 
@@ -184,11 +189,11 @@ No stage is complete merely because its folder or template exists.
 
 ## 17. Immediate next actions
 
-1. Audit the current WAYNAH repository artifacts and identify the exact build, schema, migrations, tests, and implemented offline/low-bandwidth capabilities relevant to this study.
-2. Search academic databases and authoritative sources for the research themes in Section 2.
+1. Freeze the exact WAYNAH commit, schema, migrations, and search/spatial services selected as the research artifact.
+2. Search academic databases and authoritative sources for VGI quality, geospatial trust/provenance, Arabic toponym retrieval, and spatial validation.
 3. Record exact queries, dates, result exports, and screening decisions.
-4. Refine the research gap and finalize the protocol before technical experiments.
-5. Confirm which geographic datasets can legally and reliably support evaluation.
+4. Build or identify an independently adjudicated Arabic place-name query set and authoritative geographic reference dataset.
+5. Refine the research gap and finalize the evaluation protocol before outcome measurements.
 
 ## 18. Protocol change log
 
