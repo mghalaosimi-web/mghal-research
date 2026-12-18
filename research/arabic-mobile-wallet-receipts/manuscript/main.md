@@ -668,7 +668,7 @@ The authors will disclose any AI-assisted tools used in preparing this manuscrip
 
 [21] Z. Yu, B. Li, Y. Lin, J. Zeng, and J. Zeng, “Learning to Locate the Text Forgery in Smartphone Screenshots,” in *ICASSP 2023—2023 IEEE International Conference on Acoustics, Speech and Signal Processing*, pp. 1–5, 2023, doi: 10.1109/ICASSP49357.2023.10095070.
 
-[22] B. Martínez Tornés, E. Boros, P. Gomez-Krämer, A. Doucet, and J.-M. Ogier, “Detecting Forged Receipts with Domain-Specific Ontology-Based Entities & Relations,” in *Document Analysis and Recognition—ICDAR 2023*, pp. 184–199, 2023, doi: 10.1007/978-3-031-41682-8_12.
+[22] B. Martínez Tornés, E. Boros, A. Doucet, P. Gomez-Krämer, and J.-M. Ogier, “Detecting Forged Receipts with Domain-Specific Ontology-Based Entities & Relations,” in *Document Analysis and Recognition—ICDAR 2023*, pp. 184–199, 2023, doi: 10.1007/978-3-031-41682-8_12.
 
 [23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, pp. 109:1–109:37, 2026, doi: 10.1145/3768150.
 
