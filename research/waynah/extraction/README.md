@@ -35,3 +35,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 14 — Tourism, Hotel Resilience and Commercial Delivery](evidence-extraction-round-14-tourism-hotel-delivery-services.md) — qualitative hotel studies, CSO data availability, postal service specifications and commercial provider claims.
 
 - [Evidence Extraction Round 15 — Internet-Use Indicator Provenance](evidence-extraction-round-15-internet-use-indicator-provenance.md) — traces ITU/UNdata 2022 value and DataReportal carry-forward caveats; corrects annual-vintage interpretation.
+
+- [Evidence Extraction Round 16 — Al-Hattami Full-Text Supplement](evidence-extraction-round-16-al-hattami-fulltext-supplement.md) — supersedes the earlier full-text retrieval limitation and records detailed sample/field-period/methods.
