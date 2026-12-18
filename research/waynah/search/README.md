@@ -34,3 +34,6 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 16 — 2026-12-18](source-retrieval-round-16-2026-12-18.md) — hotel-resilience studies, CSO tourism-statistics page, Yemen Post service specifications and Done Express logistics claims.
 
 - [Source Retrieval Round 17 — 2026-12-18](source-retrieval-round-17-2026-12-18.md) — provenance and vintage audit of the repeated 17.7% internet-use indicator.
+
+- [Database-Specific Query Adaptation Guide v1.0](database-query-adaptation-guide-v1.0.md) — adapts the fourteen-domain bilingual search strategy to Scopus, Web of Science, IEEE Xplore, ACM DL, publisher databases and open metadata sources. Templates only; not evidence of execution.
+- [Academic Database Search Execution Status Log v0.1](database-execution-status-log-v0.1.md) — explicitly records which databases have no verifiable formal search/export and separates them from public-web discovery rounds.
