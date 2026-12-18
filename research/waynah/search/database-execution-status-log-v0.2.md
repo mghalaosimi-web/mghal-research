@@ -1,0 +1,97 @@
+# WAYNAH — Academic Database Search Execution Status Log v0.2
+
+**Research ID:** MGHAL-RESEARCH-002  
+**Assessment date:** 2026-12-19  
+**Governing plan:** comprehensive-research-plan-v2.1.md  
+**Governing search protocol:** search-protocol-v1.0.md  
+**Purpose:** Distinguish public-web discovery and targeted source retrieval from formal database searching and bibliographic exports.
+
+## 1. Status definitions
+
+- **Executed and exported:** exact query, date/time, filters, result count and original export file are available.
+- **Executed, no export:** a search was performed and documented, but no complete export is retained.
+- **Targeted record retrieval:** individual papers or records were found/opened; this is not a database-wide search.
+- **Not documented as executed:** no verifiable search-run record and no export exist.
+- **Blocked / access issue:** attempted access was blocked or required credentials; do not count as completed.
+
+## 2. Formal database status
+
+| Database/source | Intended scope | Status in this work | Evidence required to mark complete |
+|---|---|---|---|
+| Scopus | Multidisciplinary peer-reviewed research | Not documented as executed | Saved search history, exact TITLE-ABS-KEY query, filters, date/time, result count and CSV/RIS export |
+| Web of Science Core Collection | Multidisciplinary citation-indexed research | Not documented as executed | Saved search, exact TS query, selected indexes, filters, result count and full export |
+| IEEE Xplore | GIS, geospatial, ICT, platform architecture, security and HCI | Not documented as executed | Exact metadata query, content-type/date filters, result count and export |
+| ACM Digital Library | HCI, information retrieval, platforms, software and digital inclusion | Not documented as executed | Exact title/abstract/keyword query, result count and export |
+| ScienceDirect | Publisher full text and indexed records | Targeted publisher pages/full texts retrieved; no database-wide export | Exact platform search, result count and export |
+| SpringerLink | GIS, spatial analysis, digital services and policy | Targeted article retrieval only; no database-wide export | Exact platform search, result count and export |
+| Google Scholar | Broad discovery and citation chasing | Public-web discovery and individual record retrieval only; no auditable Scholar export | Dated query history, exact query strings, captured result window and export/citation records |
+| Crossref | DOI metadata verification and targeted lookup | Targeted DOI verification; no bulk search export | Exact API/query, filters, date, total result count and JSON/CSV export |
+| OpenAlex | Open scholarly metadata and citation discovery | No complete bulk search/export documented | Exact API query, date, filters, cursor/page count and raw JSON/CSV |
+| Semantic Scholar | Targeted paper retrieval and citation discovery | Individual paper/PDF retrieval; no bulk search export | Exact search, date, result count and export |
+| DOAJ | Open-access journal discovery | Not documented as executed | Exact query, filters, result count and export |
+| Institutional repositories | Yemen theses, reports and primary datasets | Targeted individual retrieval only | Repository-by-repository query log and record exports |
+
+**Critical status:** No Scopus, Web of Science, IEEE Xplore or ACM DL export is recorded in this repository as of this assessment. Do not describe these databases as searched or screened.
+
+## 3. Public-web discovery already performed
+
+The following are exploratory web-search clusters and individual source retrievals, not formal database exports:
+- Yemen-specific e-commerce, online-shopping intention, consumer risk and SME adoption studies (2022–2026).
+- Mobile-money/e-wallet use and financial inclusion studies.
+- Yemen higher-education e-learning use, adoption intention and faculty perception.
+- Geospatial accessibility, road resilience, COD-AB and GIS data-quality sources.
+- Women's economic participation and digital-abuse context.
+- Hotel/tourism resilience and CSO arrivals/departures.
+- Postal service specifications, e-commerce delivery provider claims and commercial last-mile gaps.
+- Consumer electronics, counterfeit goods, warranties and ITU technical guidance.
+- Consumer, payment, privacy, information-access and cybercrime legal sources.
+- Internet-use indicator provenance and DataReportal/ITU vintage.
+
+Individual query/source logs are indexed in search rounds 2–17. These records do not contain complete platform-level result counts or original bibliographic exports.
+
+## 4. Minimum execution record for each formal search run
+
+Each run must record:
+1. search_run_id
+2. database/platform and selected index/collection
+3. date, time and timezone
+4. exact query as submitted, unedited
+5. fields searched (e.g., TITLE-ABS-KEY, TS, All Metadata)
+6. date range, language, document-type and subject filters
+7. result count displayed by the database
+8. number of records exported
+9. export filename and file format
+10. any truncation/export cap or access restriction
+11. operator and reviewer
+12. query revision rationale, if changed
+
+## 5. Export naming and preservation
+
+Recommended pattern:
+DB_YYYY-MM-DD_DOMAIN-RANGE_QUERY-ID_RAW.ext
+
+Examples:
+- SCOPUS_2026-12-19_A-N_Q01_RAW.csv
+- WOS_2026-12-19_A-N_Q01_RAW.txt
+- IEEE_2026-12-19_A-M_Q02_RAW.csv
+- ACM_2026-12-19_A-N_Q03_RAW.bib
+
+Preserve raw exports unchanged. Convert and merge only into working copies. Record file hashes after export. Do not invent empty exports or result counts.
+
+## 6. Next executable step
+
+Use the database-specific query adaptation guide, execute the searches in the authenticated database interfaces available to the research team, export the original records, then run deduplication and formal title/abstract screening. If a database is inaccessible, record the exact access issue and continue with available sources without claiming equivalent coverage.
+
+
+## 7. Status update — 2026-12-19 (Round 22)
+
+The public-web discovery and targeted-retrieval inventory has been extended through Source Retrieval Round 22 and Evidence Extraction Round 20. New records include:
+- Al-Hattami et al. (2023), online purchase interaction intention (273 retained; university-linked online sample).
+- Al-Azazi & Al-Rafeeq (2024), mobile financial technology among women (n=646; Sana'a/Al Amanah case context; full article still pending, abstract-level extraction only).
+- Murshed (2023), online consumer behavior (n=395; online social-media users; potential overlap with a related Murshed & Ugurlu paper).
+- Al-Harazi et al. (2023), e-commerce ecosystem expert prioritization (Grey AHP/TOPSIS; panel size/composition not sufficiently reported in inspected text).
+- COD-AB official catalogue metadata and direct archive resource URLs; direct raw-file retrieval failed in this environment.
+
+**Formal database status is unchanged:** Scopus, Web of Science Core Collection, IEEE Xplore and ACM Digital Library remain **not documented as executed**. No authenticated institutional database sessions, exact platform query histories or original database exports were available in this work session. The new public-web records must not be substituted for these exports.
+
+**Next action:** run the database searches through authenticated institutional access, save raw exports and hashes, then perform deduplication and screening. For COD-AB, retry via the documented HDX CKAN package_show then resource download_url workflow; preserve the raw archive and checksum before GIS inspection. The HDX cookbook documents this metadata/resource workflow: https://data.humdata.org/dataset/2048a947-5714-4220-905b-e662cbcd14c8/resource/3b675846-d01c-4fc9-b577-b7d426d2a598/download/hdx-ckan-api-cookbook.pdf.
