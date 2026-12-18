@@ -670,7 +670,7 @@ Disclosure statement to be completed by the authors in accordance with the targe
 
 [22] B. Martínez Tornés, E. Boros, P. Gomez-Krämer, A. Doucet, and J.-M. Ogier, “Detecting Forged Receipts with Domain-Specific Ontology-Based Entities & Relations,” in *Document Analysis and Recognition—ICDAR 2023*, pp. 184–199, 2023, doi: 10.1007/978-3-031-41682-8_12.
 
-[23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, 2026, doi: 10.1145/3768150.
+[23] M. S. Kasem, M. Mahmoud, and H.-S. Kang, “Advancements and Challenges in Arabic Optical Character Recognition: A Comprehensive Survey,” *ACM Computing Surveys*, vol. 58, no. 4, 2025, doi: 10.1145/3768150.
 
 [24] Z. Zhao, W. Xia, E. Wei, Y. Zhang, J. Mo, T. Zhang, Y. Dai, Z. Chen, Y. Tao, and S. Ren, “DOCFORGE-BENCH: A Comprehensive 0-shot Benchmark for Document Forgery Detection and Analysis,” *arXiv preprint* arXiv:2603.01433, version 3, revised Oct. 24, 2026, doi: 10.48550/arXiv.2603.01433. [Online]. Available: https://arxiv.org/abs/2603.01433.
 
