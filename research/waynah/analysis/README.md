@@ -14,3 +14,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Preliminary Methodological Quality Appraisal v0.1](preliminary-methodological-quality-appraisal-v0.1.md) — narrative risk-of-bias and reporting appraisal for six Yemen-specific empirical studies; not a final checklist score.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.5](fourteen-domain-evidence-coverage-and-gap-matrix-v0.5.md) — incorporates Yemen-specific consumer and SME empirical studies and their sample/duplication/quality caveats.
+
+- [Preliminary Methodological Quality Appraisal v0.2](preliminary-methodological-quality-appraisal-v0.2.md) — adds appraisal of the Sana’a women’s mobile-money survey, Sana’a e-wallet intention sample, 2026 MSE cashless study and official programme/OECD indicators.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.6](fourteen-domain-evidence-coverage-and-gap-matrix-v0.6.md) — updates payment, merchant, SME and inclusion evidence while retaining the national coverage gap.
