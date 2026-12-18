@@ -203,3 +203,16 @@ See [Evidence Extraction Round 12](../extraction/evidence-extraction-round-12-di
 - WEB7-041: ITU-T Q.5054 (2025) consumer-centred anti-counterfeit ICT device framework inspected; international technical recommendation, not Yemen legislation.
 
 See [Evidence Extraction Round 13](../extraction/evidence-extraction-round-13-yemen-digital-marketplace-and-consumer-goods-leads.md) and [Market-Scan Round 15](../search/source-retrieval-round-15-2026-12-18.md).
+
+
+## Retrieval status update — Round 16 (2026-12-18)
+
+- WEB7-042: Alsalemi et al. (2026) four-star hotel resilience across Yemen; publisher abstract inspected; 20 GMs, purposive maximum-variation, May–Nov 2025; no current national four-star hotel registry; full text inaccessible.
+- WEB7-043: Alsalemi et al. (2026) Ibb hotel resilience; publisher abstract inspected; 20 three-/four-star hotel managers; qualitative case study; potential sample overlap with WEB7-042 not established.
+- WEB7-044: CSO arrivals/departures official page inspected; collection method described, but statistical tables and indicator metadata still “Coming soon”.
+- WEB7-045: Yemen Post business goods transport page inspected; provider-published 12–48h within capital/governorate centres and 24–72h between governorates.
+- WEB7-046: Yemen Post personal parcels page inspected; provider-published domestic/international time windows and tracking/insurance terms.
+- WEB7-047: Yemen Post business mail/EMS page inspected; separate 30kg EMS terms and 48–96h domestic window.
+- WEB7-048: Done Express page inspected; company claims 1,000+ partners, 100+ couriers, 20,000+ shipments and COD settlement within 14 days; all self-reported and unaudited.
+
+See [Evidence Extraction Round 14](../extraction/evidence-extraction-round-14-tourism-hotel-delivery-services.md) and [Source Retrieval Round 16](../search/source-retrieval-round-16-2026-12-18.md).
