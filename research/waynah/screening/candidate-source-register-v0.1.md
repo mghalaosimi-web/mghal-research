@@ -126,3 +126,13 @@ See [Evidence Extraction Round 5](../extraction/evidence-extraction-round-5-law-
 - WEB7-006: World Bank LPI 2.0 methodology inspected; 2023–2024 shipment-level indicators and no single composite ranking. No Yemen-specific indicator values extracted yet.
 
 See [Evidence Extraction Round 6](../extraction/evidence-extraction-round-6-payments-ecommerce-cpf-lpi.md) and [Source Retrieval Round 8](../search/source-retrieval-round-8-2026-12-18.md).
+
+
+## Retrieval status update — Round 9 (2026-12-18)
+
+- WEB7-007: Full Central Bank mobile e-money instructions dated 9 August 2023 (Ref. 547/CBY/2023) retrieved and key licensing, trust-account, merchant-payment, interoperability-readiness, security and complaint provisions extracted.
+- WEB7-008: Full 37-page Central Bank Financial Consumer Protection Instructions PDF retrieved; initial scope/objectives/governance sections inspected. Complete article-level extraction pending.
+- WEB7-009: Full 30-page Central Bank electronic KYC instructions dated 9 November 2023 (Ref. 840/CBY/2023) retrieved; scope, prior approval, risk-based due diligence and biometric/technical fallback provisions extracted.
+- WEB7-010: Central Bank official Banking Supervision page and current licensed-bank/2026 exchange-remittance directories inspected. These are not a complete public register of specific e-money/payment-service authorisations; the 2026 exchange list OCR remains unreliable.
+
+See [Evidence Extraction Round 7](../extraction/evidence-extraction-round-7-mobile-e-money-financial-consumer-protection.md) and [Source Retrieval Round 9](../search/source-retrieval-round-9-2026-12-18.md).
