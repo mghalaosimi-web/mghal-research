@@ -14,3 +14,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Discovery Round 6 — 2026-12-18](source-discovery-round-6-2026-12-18.md) — targeted discovery on youth digital work, women's livelihoods, tourism/accommodation and electronics/consumer protection. Evidence classes remain separated.
 
 - [Targeted Source Retrieval Round 7 — 2026-12-18](source-retrieval-round-7-2026-12-18.md) — full-text retrieval of Yemen Consumer Protection Law 46/2008 and its 2010 executive regulation, Sana'a Center women's economic empowerment report, full World Bank Fall 2026 Yemen Economic Monitor, and official COD-AB metadata. Raw COD-AB geometries remain unvalidated.
+
+- [Targeted Source Retrieval Round 8 — 2026-12-18](source-retrieval-round-8-2026-12-18.md) — Yemen electronic payment law, Central Bank notices/decisions from 2024–2026, Resonate! Yemen e-commerce report, World Bank CPF FY2026–2030 and LPI 2.0 methodology.
