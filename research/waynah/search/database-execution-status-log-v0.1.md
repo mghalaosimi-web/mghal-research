@@ -81,3 +81,17 @@ Preserve raw exports unchanged. Convert and merge only into working copies. Reco
 ## 6. Next executable step
 
 Use the database-specific query adaptation guide, execute the searches in the authenticated database interfaces available to the research team, export the original records, then run deduplication and formal title/abstract screening. If a database is inaccessible, record the exact access issue and continue with available sources without claiming equivalent coverage.
+
+
+## 7. Status update — 2026-12-19 (Round 22)
+
+The public-web discovery and targeted-retrieval inventory has been extended through Source Retrieval Round 22 and Evidence Extraction Round 20. New records include:
+- Al-Hattami et al. (2023), online purchase interaction intention (273 retained; university-linked online sample).
+- Al-Azazi & Al-Rafeeq (2024), mobile financial technology among women (n=646; Sana'a/Al Amanah case context; full article still pending, abstract-level extraction only).
+- Murshed (2023), online consumer behavior (n=395; online social-media users; potential overlap with a related Murshed & Ugurlu paper).
+- Al-Harazi et al. (2023), e-commerce ecosystem expert prioritization (Grey AHP/TOPSIS; panel size/composition not sufficiently reported in inspected text).
+- COD-AB official catalogue metadata and direct archive resource URLs; direct raw-file retrieval failed in this environment.
+
+**Formal database status is unchanged:** Scopus, Web of Science Core Collection, IEEE Xplore and ACM Digital Library remain **not documented as executed**. No authenticated institutional database sessions, exact platform query histories or original database exports were available in this work session. The new public-web records must not be substituted for these exports.
+
+**Next action:** run the database searches through authenticated institutional access, save raw exports and hashes, then perform deduplication and screening. For COD-AB, retry via the documented HDX CKAN package_show then resource download_url workflow; preserve the raw archive and checksum before GIS inspection. The HDX cookbook documents this metadata/resource workflow: https://data.humdata.org/dataset/2048a947-5714-4220-905b-e662cbcd14c8/resource/3b675846-d01c-4fc9-b577-b7d426d2a598/download/hdx-ckan-api-cookbook.pdf.
