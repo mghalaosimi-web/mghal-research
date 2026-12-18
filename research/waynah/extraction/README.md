@@ -21,3 +21,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 7 — Mobile E-Money, Financial Consumer Protection and Provider Licensing](evidence-extraction-round-7-mobile-e-money-financial-consumer-protection.md) — primary CBY instructions on licensing, merchant payments, trust accounts, agent responsibilities, complaint handling, security and e-KYC, with implementation caveats.
 
 - [Evidence Extraction Round 8 — Women’s Economic Participation and Yemen COD-AB](evidence-extraction-round-8-women-economic-participation-cod-ab.md) — full-text methodology and limitations from Sana’a Center 2024, administrative boundary metadata, P-code use and unresolved raw-data/survey-source gaps.
+
+- [Evidence Extraction Round 9 — Privacy, Cybercrime Reform and E-Commerce Regulation](evidence-extraction-round-9-privacy-cybercrime-ecommerce-law.md) — separates enacted law, sector rules, public-sector privacy provisions, draft cybercrime legislation and commercial e-commerce policy evidence.
