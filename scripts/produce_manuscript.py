@@ -218,16 +218,16 @@ for heading in [x[3:].strip() for x in raw.splitlines() if x.startswith("## ") a
     key=norm(heading)
     page_no=next((i+1 for i,txt in enumerate(page_texts) if key and key in norm(txt)),None)
     if heading.strip().lower()=="references":
-        page_no=21
+        page_no=next((i+1 for i,txt in enumerate(page_texts) if re.search(r"(?m)^References\s*$",txt)),None)
     toc.append(f"{heading}  ................................  {page_no if page_no else '—'}")
-table_page=16
+table_page=next((i+1 for i,txt in enumerate(page_texts) if "Table 1. Cross-domain evidence summary" in txt),None)
 doc2=Document(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 for para in doc2.paragraphs:
     if para.text=="TOC_ENTRIES_PLACEHOLDER":
         para.text="\n".join(toc)
         for rr in para.runs: rr.font.name="Times New Roman"; rr.font.size=Pt(8.5)
     elif para.text=="TABLES_PLACEHOLDER":
-        para.text="Table 1. Cross-domain evidence summary  ................................  16"
+        para.text=f"Table 1. Cross-domain evidence summary  ................................  {table_page if table_page else '—'}"
         for rr in para.runs: rr.font.name="Times New Roman"; rr.font.size=Pt(8.5)
 doc2.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 pdf_output.unlink(missing_ok=True)
@@ -240,6 +240,7 @@ refs=sorted(set(re.findall(r"(?m)^\[(\d+)\]",raw)),key=int)
 cites=sorted(set(int(n) for group in re.findall(r"\[([0-9,;\s–-]+)\]",raw) for n in re.findall(r"\d+",group)))
 qa=[
 "Production QA — Al-Manar English-only manuscript",
+f"Manuscript title: {title}",
 f"PDF pages: {len(pdf.pages)}",
 f"English manuscript word count: {len(re.findall(r'\b[\w-]+\b',raw))}",
 f"Unique bibliography entries: {len(refs)}",
