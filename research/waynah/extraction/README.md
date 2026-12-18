@@ -23,3 +23,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 8 — Women’s Economic Participation and Yemen COD-AB](evidence-extraction-round-8-women-economic-participation-cod-ab.md) — full-text methodology and limitations from Sana’a Center 2024, administrative boundary metadata, P-code use and unresolved raw-data/survey-source gaps.
 
 - [Evidence Extraction Round 9 — Privacy, Cybercrime Reform and E-Commerce Regulation](evidence-extraction-round-9-privacy-cybercrime-ecommerce-law.md) — separates enacted law, sector rules, public-sector privacy provisions, draft cybercrime legislation and commercial e-commerce policy evidence.
+
+- [Evidence Extraction Round 10 — Yemen E-Commerce Consumer and SME Empirical Studies](evidence-extraction-round-10-ecommerce-consumer-sme-studies.md) — extracts methods, sample boundaries, findings, duplication risks and reporting inconsistencies across studies from 2023–2026.
