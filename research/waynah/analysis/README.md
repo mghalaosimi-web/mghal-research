@@ -17,3 +17,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Preliminary Methodological Quality Appraisal v0.2](preliminary-methodological-quality-appraisal-v0.2.md) — adds appraisal of the Sana’a women’s mobile-money survey, Sana’a e-wallet intention sample, 2026 MSE cashless study and official programme/OECD indicators.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.6](fourteen-domain-evidence-coverage-and-gap-matrix-v0.6.md) — updates payment, merchant, SME and inclusion evidence while retaining the national coverage gap.
+
+- [Preliminary Methodological Quality Appraisal v0.3](preliminary-methodological-quality-appraisal-v0.3.md) — adds quality flags for three Yemen e-learning studies, including 2023 paper inconsistencies.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.7](fourteen-domain-evidence-coverage-and-gap-matrix-v0.7.md) — updates higher-education digital-learning evidence and preserves gaps in school/TVET/adult learning and low-access groups.
