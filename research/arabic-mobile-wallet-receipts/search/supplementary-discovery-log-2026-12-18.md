@@ -54,7 +54,7 @@ The additional queries were used to identify candidate records and verify metada
 
 The ACM Arabic OCR survey DOI 10.1145/3768150 has a 2025 online-first date but is assigned to *ACM Computing Surveys*, volume 58, issue 4, in the 2026 bibliographic record. The manuscript now cites the issue year (2026) and pages 109:1–109:37. The source should still be checked against the publisher version of record before submission.
 
-The ReceiptSense/CORU work appears under related naming in the arXiv record and project repository. The project repository labels the dataset ReceiptSense and CORU, while the arXiv abstract page title may display CORU. Preserve the DOI/arXiv identifier and verify the exact versioned title against the PDF being cited; do not count the repository card and preprint as two independent studies.
+The arXiv version history confirms a title and author-list change for the same work: v1 (6 June 2024) is titled “CORU: Comprehensive Post-OCR Parsing and Receipt Understanding Dataset” and lists eight authors; v2 (10 September 2025) is titled “ReceiptSense: Beyond Traditional OCR — A Dataset for Receipt Understanding” and adds Mohamed Mounis as an author. The manuscript currently cites v2, so its ReceiptSense title, nine-author list, and v2 date are appropriate. Treat v1 and v2, the CORU repository, and the ReceiptSense dataset branding as one research work/resource family, not separate studies.
 
 ## Limitations of this discovery round
 
