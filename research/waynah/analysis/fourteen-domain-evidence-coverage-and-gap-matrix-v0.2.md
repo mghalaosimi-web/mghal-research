@@ -1,0 +1,101 @@
+# WAYNAH — Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.2
+
+**Research ID:** MGHAL-RESEARCH-002  
+**Assessment date:** 2026-12-18  
+**Basis:** Candidate source register v0.1; discovery/retrieval rounds 1–9; preliminary evidence extraction rounds 1–7; official Yemen legal and Central Bank regulatory texts retrieved through 2026-12-18.  
+**Purpose:** Direct the next evidence-gathering stage and prevent the research from over-relying on a few well-documented domains.
+
+## 1. Evidence-status definitions
+
+- **Stronger preliminary base:** More than one relevant source or a substantial Yemen-specific source exists, but final eligibility and quality appraisal remain pending.
+- **Moderate preliminary base:** At least one relevant Yemen-specific source or official data stream exists, but important dimensions remain unmeasured.
+- **Weak preliminary base:** Only indirect context, market leads, or limited institutional descriptions have been found.
+- **Critical gap:** No sufficiently direct, current, and independently appraised Yemen-specific evidence has yet been established.
+
+These labels describe the current candidate inventory, not the true state of all published knowledge.
+
+## 2. Domain-by-domain matrix
+
+| Domain | Current preliminary evidence | Current status | Main unanswered questions | Priority next evidence |
+|---|---|---|---|---|
+| A — Geography, places, addresses | CSO GIS Center; OCHA/CSO COD-AB lead; GADM historical boundary records; VGI/POI quality literature; Garber et al. 2025; Erokhin 2026 | Stronger preliminary base for methods; weak for national place-name/address ground truth | What authoritative administrative hierarchy and code system is current? What is the coverage/accuracy of villages, neighborhoods, streets and POIs? How do Arabic variants, transliteration and duplicate place identities behave? | Obtain COD-AB raw data and metadata; official admin codes/gazetteers; compare OSM/GeoNames/official layers; build a source-level data-quality audit |
+| B — Local commerce and markets | Al Harazi et al. 2023; Resonate! Yemen 2022; World Bank Economic Monitor 2026; Consumer Protection Law 46/2008; CBY mobile e-money rules permit licensed merchant payments | Moderate preliminary base | How do consumer discovery, price transparency, stock availability, merchant digitization and local market access vary by region and sector? | Yemen-specific merchant/consumer studies; CSO market/price bulletins; sectoral studies; primary surveys if feasible |
+| C — International trade and assisted purchasing | Al Harazi 2023; World Bank 2026 trade context; Logistics Cluster customs/import notes; foreign-trade law source lead | Weak to moderate | What are lawful import, brokerage, customs, tax, payment, returns and dispute pathways? How do procedures vary by port, authority and product class? | Full legal texts and current customs procedures; official trade statistics; UNCTAD/WTO/World Bank trade diagnostics; documented consumer/intermediary cases |
+| D — Payments and financial services | Alduais & Al-Smadi 2022; Law 40/2006; CBY mobile e-money instructions 2023 and amendments 2025; financial consumer protection instructions 2023; e-KYC instructions 2023; CBY notices 2024 and 2026; World Bank CPF 2026–2030 | Stronger primary legal/regulatory base; weak provider-specific availability, geographic coverage, adoption and performance evidence | Which providers currently hold each specific licence? Which services are available by governorate and population group? What are cash-in/out access, fees, merchant acceptance, transaction success, live interoperability, complaint outcomes and actual use? | Current official register of licensed payment/e-money issuers; current terms and agent lists; household/merchant surveys; transaction and complaint data; field verification of agent and merchant coverage |
+| E — Orders, delivery, shipping | Erokhin 2026 road-access modelling; Garber et al. 2025 access methods; World Bank 2026 transport context; Logistics Cluster 2026 minutes | Moderate for road/access constraints; critical gap for commercial last-mile performance | Which commercial carriers serve which areas? What are delivery times, costs, tracking reliability, failed-delivery and return patterns? | Commercial logistics studies, carrier terms/coverage maps, customs and freight data, city-level field measurement |
+| F — Education and academic resources | Isaac et al. 2019; Al-Selwi 2024; Abdullah 2025; MICS 2022–2023 and MICS-EAGLE 2024 | Stronger preliminary base, but evidence is dated or institution-specific | What are current access and quality differences across public/private, rural/urban, vocational and higher education? How do learners find and verify resources? | Current national education/ICT data; institutional studies; open educational resource mapping; updated learner/faculty surveys |
+| G — Travel, tourism, accommodation | World Bank Data360 Tourism snapshot 2024; CSO arrivals/departures page | Weak | What current domestic tourism destinations, accommodation providers, capacity, quality, prices and transport links are documented? | CSO annual bulletins; Ministry of Tourism data; hotel/accommodation registries; local tourism studies and sector reports |
+| H — Digital services and virtual products | MICS/Internet Society context; general e-commerce studies | Critical gap | What is the local availability and lawful access to subscriptions, software, digital content, prepaid services and virtual goods? What payment, licensing and refund constraints apply? | Platform terms and geographic restrictions; telecom/payment evidence; copyright and consumer-law analysis; user/provider studies |
+| I — Technology and electronics | General e-commerce and import context only | Critical gap | How are device authenticity, repair, warranties, spare parts, software support and after-sales services handled? | Import/customs data; standards and conformity records; market/repair-sector research; consumer complaint evidence |
+| J — Professional and local services | Erokhin mapped-service method; limited marketplace leads; Garber service-access method as analogue | Weak | How are providers identified, credentials checked, prices compared and service quality/disputes managed? | Professional association registers; licensing bodies; service-sector surveys; independent trust/reputation studies |
+| K — Employment and economic opportunities | World Bank CPF 2026–2030; World Bank Monitor 2026; older IGC lead | Moderate macro context; weak digital-work evidence | What is the role of digital channels in job discovery, remote work, skills matching and hiring? What barriers affect women, youth and rural populations? | ILO labour-force/employment data; World Bank/UNDP diagnostics; digital labour platform research; skills and employer surveys |
+| L — Trust, governance, consumer protection | Law 46/2008 and 2010 executive regulation; Law 40/2006; CBY mobile e-money and financial-consumer-protection instructions 2023; e-KYC rules; CBY licensing notices/decisions 2024–2026; Al Harazi 2023 | Stronger formal legal/regulatory base; weak implementation, enforcement, consumer awareness and remedy-outcome evidence | Are disclosures, complaint handling, compensation, licence conditions, e-KYC safeguards and dispute escalation implemented consistently? What do complaint volumes, resolution times, enforcement actions and court outcomes show? | Current regulator reports and decisions; provider complaint data; consumer-protection association records; court cases; interviews with regulators/providers/consumers; comparative legal review |
+| M — UX and digital inclusion | MICS 2022–2023; MICS-EAGLE 2024; Internet Society Pulse; three e-learning studies; geospatial access studies; CBY e-KYC and mobile e-money rules on ID, biometric checks, plain-language contracts, agent assistance and complaints | Stronger preliminary contextual base; weak direct cross-sector UX evidence | How do literacy, disability, language, low bandwidth, device sharing, electricity and cost shape actual task completion? | Accessibility studies, Arabic usability research, low-bandwidth field testing, disability-inclusive sampling and task-based evaluation |
+| N — Privacy, security and integration | Law 40/2006 electronic records/signatures; CBY mobile e-money rules on encryption, data protection, backups, breach reporting, retention and interoperability-readiness; e-KYC instructions; Access to Information Law 13/2012 | Stronger sector-specific financial security controls; weak evidence on comprehensive cross-sector privacy rules and implementation outcomes | What current privacy/cybersecurity rules, breach reporting, retention, cross-border transfers, consent and interoperability practices apply? | Primary laws and regulations; official cybersecurity policies; sector rules; institutional implementation and incident evidence |
+
+## 3. Cross-cutting analytical distinctions to preserve
+
+1. **Coverage is not quality:** a mapped place, service, road or provider does not establish that it is current, functioning, affordable or fit for purpose.
+2. **Ownership is not use:** household ownership of a mobile telephone does not establish individual smartphone ownership, internet access or digital literacy.
+3. **Intention is not behaviour:** stated willingness to use e-payments is not observed transactions or active adoption.
+4. **Geographic proximity is not effective access:** road travel time does not include affordability, opening hours, eligibility, safety, mobility constraints or service capacity.
+5. **Formal law is not enforcement:** a legal text listed as in force does not prove effective remedies, consistent jurisdiction or implementation.
+6. **Institutional plans are not outcomes:** a World Bank strategy, project announcement or government mandate is not evidence that intended outcomes have already occurred.
+7. **Humanitarian logistics are not commercial parcel delivery:** corridor and cargo constraints in humanitarian operations cannot be converted into courier performance statistics.
+8. **National averages can hide local burdens:** report disaggregation by governorate, urban/rural, wealth, age, gender and other available strata, while disclosing unavailable or inaccessible sampling areas.
+9. **Indicator years must remain visible:** do not merge MICS 2022–2023, MICS-EAGLE 2024, Internet Society indicators from 2022/2024/2025/2026, or older sector snapshots as if contemporaneous.
+10. **Do not infer missing denominators:** each rate must state its population, unit, reference period, geography and data source.
+
+## 4. Priority order for the next research cycle
+
+### Priority 1 — Finish source-level validation
+- Retrieve raw OCHA/CSO COD-AB boundaries and metadata.
+- Obtain the full World Bank Fall 2026 Yemen Economic Monitor and extract its tables and references.
+- Obtain the full World Bank Country Partnership Framework 2026–2030 and relevant project appraisal documents.
+- Retrieve CSO annual statistical books, foreign-trade bulletins, price bulletins and tourism/culture bulletins.
+- Retrieve the complete Arabic text of Consumer Protection Law 46/2008 and its 2010 executive regulation; check amendments and enforcement.
+
+### Priority 2 — Expand domains with critical gaps
+- H: digital services, virtual goods, subscriptions, platform terms and licensing.
+- I: electronics, device authenticity, warranty and repair.
+- J: professional-service registries, credentials, quality and complaints.
+- G: domestic tourism, accommodation inventory and current transport access.
+- C/E: cross-border trade, customs, freight, commercial delivery and returns.
+
+### Priority 3 — Complete design-specific quality appraisal
+- Cross-sectional surveys: assess sampling frame, recruitment, non-response, instrument validity/reliability, analysis and generalizability.
+- Qualitative studies: assess participant selection, reflexivity, data collection, coding, triangulation and ethics.
+- Grey MCDM studies: assess expert selection, elicitation, weighting, consistency, sensitivity and reproducibility.
+- Geospatial studies: assess input vintage, completeness, positional accuracy, network assumptions, validation, uncertainty and privacy.
+- Official statistics: assess sampling, weights, nonresponse, excluded areas, definitions and disaggregation.
+- Legal sources: assess primary-text authenticity, amendments, jurisdiction, implementing institutions and enforcement.
+
+### Priority 4 — Prepare the empirical study only after literature mapping
+The literature review should inform the empirical instruments, not predetermine their answers. Any survey/interview phase must define a defensible sampling frame, ethical approval/consent, geographic coverage, participant safeguards and analysis plan before collection.
+
+## 5. Readiness statement
+
+The evidence base is now materially broader than the initial discovery inventory and includes Yemen-specific studies on e-commerce, e-payments, online learning, road-network accessibility and geospatial service access, alongside national survey, institutional, legal and operational sources.
+
+It is **not yet ready for final results or a complete manuscript**. The main blockers are: uncompleted database exports and deduplication; incomplete full-text retrieval for the wider scholarly candidate set; uncompleted formal screening and design-specific quality appraisal; and substantial evidence gaps in domains C, G, H, I and J.
+
+**Integrity statement:** This matrix is a research-management synthesis of currently identified evidence. It is not a claim that the global literature search is exhaustive or that the listed gaps are proven absences in all published literature.
+
+
+## 6. Version 0.2 update note — legal and payments evidence (2026-12-18)
+
+This version updates the evidence picture after full-text retrieval of:
+- Yemen Consumer Protection Law No. 46/2008 and its 2010 executive regulation;
+- Yemen Law No. 40/2006 on electronic payment systems and electronic financial/banking operations;
+- Central Bank mobile e-money instructions (2023), amendments in Decision No. 4/2025, and related 2024/2026 supervisory notices;
+- Central Bank Financial Consumer Protection Instructions (2023) and electronic KYC instructions (2023);
+- World Bank Country Partnership Framework FY2026–FY2030 and LPI 2.0 methodology.
+
+### Changes to interpretation
+- **D:** The legal/regulatory foundation is stronger than the v0.1 assessment suggested. The central unresolved questions now concern specific provider licences, actual availability, adoption, merchant acceptance, cash-in/out coverage, fees, interoperability and transaction/complaint outcomes.
+- **L:** Formal consumer and financial-consumer rules are documented, including complaint and redress requirements. The key gap is implementation and evidence of outcomes, not a simple absence of rules.
+- **N:** Sector-specific financial security controls are documented (encryption, incident reporting, records, access controls and system security). This does not establish a comprehensive cross-sector personal-data protection framework or operational compliance.
+- **B:** Licensed merchant payments are contemplated in the mobile e-money rules; this is not evidence of active acceptance or market penetration.
+- **M:** Electronic KYC, identity documents, biometrics, plain-language contracts and assisted agent interactions are concrete field-research variables; no exclusion effect is presumed.
+
+**Version-control note:** v0.1 is retained as the earlier assessment. v0.2 does not supersede the research protocol or imply completion of database searches, screening, quality appraisal or empirical measurement.
