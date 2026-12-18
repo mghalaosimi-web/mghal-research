@@ -146,3 +146,14 @@ See [Evidence Extraction Round 7](../extraction/evidence-extraction-round-7-mobi
 - WEB7-014: ROWAD Annual Report 2020 retrieved. It confirms four hubs and entrepreneurship support programmes, but is not verified as the original source of the separate 68-startup survey cited by Al-Ahnomi (2022). That survey remains an unverified citation lead.
 
 See [Evidence Extraction Round 8](../extraction/evidence-extraction-round-8-women-economic-participation-cod-ab.md) and [Source Retrieval Round 10](../search/source-retrieval-round-10-2026-12-18.md).
+
+
+## Retrieval status update — Round 11 (2026-12-18)
+
+- WEB7-015: Yemen Law 13/2012 on the Right of Access to Information retrieved via WIPO Lex. Articles 44–57 include information-security and privacy-policy provisions. Article 2 scope is tied to public/publicly funded “concerned parties”; do not treat as a comprehensive private-sector data-protection statute without further legal analysis.
+- WEB7-016: Yemen Ministry of Justice and Human Rights notice dated 15 April 2026 inspected; joint committee discussed amendments to a draft cybercrime/information-technology offences law.
+- WEB7-017: Ministry notice dated 29 April 2026 inspected; joint committee review completed and issuance was urged after comments. No enactment proof.
+- WEB7-018: Saferworld 24 August 2026 article retrieved; reports a draft cybercrime framework under Ministry review, a small non-representative 60-person digital-abuse survey (45 women, 15 men) and an Aden Cyber Extortion Division operational from March 2024.
+- WEB7-019: Sana’a Center 2025 e-commerce policy brief full PDF retrieved. Distinguish regulation of digital commerce from Central Bank regulation of payment services; trace its 17.7% internet-use statistic before reuse.
+
+See [Evidence Extraction Round 9](../extraction/evidence-extraction-round-9-privacy-cybercrime-ecommerce-law.md) and [Source Retrieval Round 11](../search/source-retrieval-round-11-2026-12-18.md).
