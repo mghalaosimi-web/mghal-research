@@ -13,7 +13,7 @@ The research is not a product brochure, implementation report, or attempt to val
 
 ## Current governing plan
 
-**The active research baseline is [Comprehensive Research Plan v2.0](protocol/comprehensive-research-plan-v2.0.md).**
+**The governing research baseline is [Comprehensive Research Plan v2.1](protocol/comprehensive-research-plan-v2.1.md), read together with the preserved v2.0 plan.**
 
 It contains the fourteen formal research-plan elements, the expanded research problem and questions, provisional hypotheses, objectives, methodology, instruments, population and sampling approach, literature-review strategy, operational definitions, study structure, references policy, and the full domain map.
 
@@ -69,9 +69,11 @@ The prevalence and severity of each problem must be investigated rather than pre
 - `output/` — generated DOCX/PDF and submission artefacts.
 - `archive/` — immutable original materials and superseded versions.
 
-## Prior protocol
+## Governing plan and prior protocol
 
-[`research-protocol-v1.0.md`](protocol/research-protocol-v1.0.md) is preserved as the earlier, narrower geospatial-discovery protocol. It is retained for research history and traceability; it does not limit the expanded scope defined by v2.0.
+- [Comprehensive Research Plan v2.1](protocol/comprehensive-research-plan-v2.1.md) is the governing reference. It incorporates the v2.0 plan and adds binding rules for research independence, evidence handling, operational methods, eligibility, extraction, fieldwork, evaluation, and ethics.
+- [Comprehensive Research Plan v2.0](protocol/comprehensive-research-plan-v2.0.md) is preserved as the preceding full plan.
+- [Research Protocol v1.0](protocol/research-protocol-v1.0.md) is preserved as an earlier, narrower geospatial-discovery protocol. Its product-context assumptions and narrower focus do not limit the current independent research.
 
 ## Research workflow
 
@@ -89,3 +91,12 @@ The prevalence and severity of each problem must be investigated rather than pre
 ## Versioning
 
 Substantive changes require a descriptive commit and an entry in the research change log. Preserve raw source material and prior protocol versions. Any change to the research question, scope, sampling, instruments, or analysis plan must include its rationale and impact.
+
+
+## Research–product separation
+
+The research investigates the problem domain independently and derives its framework from evidence. The separate WAYNAH software product may later use research findings, but its implementation state must never be used to classify research domains, prove needs, or establish research results. Do not label research domains by product delivery status. The first repository study on Arabic mobile-wallet receipt forensics remains separate; its records, samples, and results must not be merged into this study.
+
+## Audit record
+
+See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for a document-structure audit and its explicit limits. Existing discovery files are preliminary and domain-limited; they are not a completed systematic or scoping review.
