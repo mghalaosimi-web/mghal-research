@@ -37,3 +37,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 
 - [Database-Specific Query Adaptation Guide v1.0](database-query-adaptation-guide-v1.0.md) — adapts the fourteen-domain bilingual search strategy to Scopus, Web of Science, IEEE Xplore, ACM DL, publisher databases and open metadata sources. Templates only; not evidence of execution.
 - [Academic Database Search Execution Status Log v0.1](database-execution-status-log-v0.1.md) — explicitly records which databases have no verifiable formal search/export and separates them from public-web discovery rounds.
+
+- [Source Retrieval Round 18 — 2026-12-18](source-retrieval-round-18-2026-12-18.md) — completes full-text retrieval and method appraisal for Al-Hattami et al. (2023).
