@@ -136,3 +136,13 @@ See [Evidence Extraction Round 6](../extraction/evidence-extraction-round-6-paym
 - WEB7-010: Central Bank official Banking Supervision page and current licensed-bank/2026 exchange-remittance directories inspected. These are not a complete public register of specific e-money/payment-service authorisations; the 2026 exchange list OCR remains unreliable.
 
 See [Evidence Extraction Round 7](../extraction/evidence-extraction-round-7-mobile-e-money-financial-consumer-protection.md) and [Source Retrieval Round 9](../search/source-retrieval-round-9-2026-12-18.md).
+
+
+## Retrieval status update — Round 10 (2026-12-18)
+
+- WEB7-011: Sana’a Center 2024, *Every Day Brings a New Livelihood*, full 57-page PDF retrieved; methodology inspected. Household survey count has an unresolved internal inconsistency (60 surveys versus 45 women + 20 men = 65; later text refers to 65 respondents). Do not use national prevalence claims.
+- WEB7-012: Yemen COD-AB (OCHA, source CSO), correct HDX page identified as https://data.humdata.org/dataset/cod-ab-yem. Metadata confirms ADM0–ADM2, 22 governorates and 335 districts; raw archive download failed, so geometry validation remains not performed.
+- WEB7-013: World Bank Joint Food Security Monitor P-code catalogue inspected; it lists 335 Yemen ADM2 areas with COD-AB P-codes, corroborating reuse of administrative identifiers but not replacing original boundary data.
+- WEB7-014: ROWAD Annual Report 2020 retrieved. It confirms four hubs and entrepreneurship support programmes, but is not verified as the original source of the separate 68-startup survey cited by Al-Ahnomi (2022). That survey remains an unverified citation lead.
+
+See [Evidence Extraction Round 8](../extraction/evidence-extraction-round-8-women-economic-participation-cod-ab.md) and [Source Retrieval Round 10](../search/source-retrieval-round-10-2026-12-18.md).
