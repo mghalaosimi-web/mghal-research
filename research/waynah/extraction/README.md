@@ -37,3 +37,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 15 — Internet-Use Indicator Provenance](evidence-extraction-round-15-internet-use-indicator-provenance.md) — traces ITU/UNdata 2022 value and DataReportal carry-forward caveats; corrects annual-vintage interpretation.
 
 - [Evidence Extraction Round 16 — Al-Hattami Full-Text Supplement](evidence-extraction-round-16-al-hattami-fulltext-supplement.md) — supersedes the earlier full-text retrieval limitation and records detailed sample/field-period/methods.
+
+- [Evidence Extraction Round 17 — SME ICT and Social-Commerce Studies](evidence-extraction-round-17-sme-ict-and-social-commerce-studies.md) — distinguishes manufacturing MSE, two-city SME, one-university youth and low-transparency e-commerce sources.
