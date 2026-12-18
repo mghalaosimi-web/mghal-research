@@ -229,3 +229,10 @@ See [Evidence Extraction Round 14](../extraction/evidence-extraction-round-14-to
 - WEB7-055: Sana’a Center 2025 e-commerce brief footnote 33 attributes its 17.7% claim to TS2, a secondary source. The figure aligns with the ITU 2022 observation and is not shown to be a new January 2024 survey estimate.
 
 See [Evidence Extraction Round 15](../extraction/evidence-extraction-round-15-internet-use-indicator-provenance.md), [Source Retrieval Round 17](../search/source-retrieval-round-17-2026-12-18.md), and [Source-Claim Verification Log v0.1](../analysis/source-claim-verification-log-v0.1.md).
+
+
+## Retrieval status update — Round 18 (2026-12-18)
+
+- WEB7-020: Al-Hattami et al. (2023) full 21-page text retrieved through ResearchGate/Publisher indexing. 277 responses received, 273 retained; university lecturers/students only; 83.2% Master's/PhD; 61.5% male. Stratified sampling is claimed, but frame/strata/allocation/response rate are not fully reported. Earlier “full PDF not retrieved” note is superseded.
+
+See [Full-Text Supplement — Al-Hattami et al. (2023)](../extraction/evidence-extraction-round-16-al-hattami-fulltext-supplement.md) and [Source Retrieval Round 18](../search/source-retrieval-round-18-2026-12-18.md).
