@@ -247,3 +247,15 @@ See [Full-Text Supplement — Al-Hattami et al. (2023)](../extraction/evidence-e
 - WEB7-060: Al-Zomany et al. (2026), full PDF inspected; 150 students from one Sana’a university; several subscale alpha values below .70; not a national youth sample.
 
 See [Evidence Extraction Round 17](../extraction/evidence-extraction-round-17-sme-ict-and-social-commerce-studies.md), [Source Retrieval Round 19](../search/source-retrieval-round-19-2026-12-18.md), and [Preliminary Methodological Quality Appraisal v0.5](../analysis/preliminary-methodological-quality-appraisal-v0.5.md).
+
+
+## Retrieval status update — Round 22 (2026-12-19)
+
+- R22-001: Al-Hattami et al. (2023), *Determinants of interaction intention to purchase online...* — methods and metadata confirmed; 273 retained from 277; university lecturers/students; online survey; frame/strata/allocation limitations remain. See [Source Retrieval Round 22](../search/source-retrieval-round-22-2026-12-19.md) and [Quality Appraisal v0.6](../analysis/preliminary-methodological-quality-appraisal-v0.6.md).
+- R22-002: Al-Azazi & Al-Rafeeq (2024), women's mobile financial technology — n=646 and abstract results confirmed; Al Amanah/Sana'a case context; only abstract-level PDF text inspected, complete article pending.
+- R22-003: Murshed (2023), demographic factors and online shopping — full public author-uploaded article inspected; n=395 online social-media users, 80.3% male, concentrated in Taiz/Sana'a; high external-validity limitation. A related Murshed & Ugurlu paper appears to use the same sample/field period; treat as one potential dataset family pending confirmation.
+- R22-004: Al-Harazi et al. (2023), Yemen e-commerce ecosystem — publisher full text inspected; Grey AHP/TOPSIS expert prioritization; panel count/composition not transparent in inspected text.
+- COD-AB: official OCHA/CSO catalogue metadata and exact archive resource URLs retrieved; direct archive download failed in this environment. Raw geometry is not in hand and has not been validated.
+- Open Admin Data Yemen: secondary comparison lead only; provenance and codes not yet reconciled with official COD-AB.
+
+See [Evidence Extraction Round 20](../extraction/evidence-extraction-round-20-consumer-behavior-mobile-money-and-ecommerce.md), [Source-Claim Verification Log v0.3](../analysis/source-claim-verification-log-v0.3.md), and [Preliminary Methodological Quality Appraisal v0.6](../analysis/preliminary-methodological-quality-appraisal-v0.6.md).
