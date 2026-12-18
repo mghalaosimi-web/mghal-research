@@ -36,7 +36,7 @@ raw=re.sub(r"(?m)^### Funding\s*\n.*?(?=^### Conflicts of interest)", "### Fundi
 raw=re.sub(r"(?m)^### Conflicts of interest\s*\n.*?(?=^### Author contributions)", "### Conflicts of interest\nAuthor confirmation required before submission; no conflict-of-interest declaration is asserted in this internal draft.\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Author contributions\s*\n.*?(?=^### Acknowledgements)", "### Author contributions\n"+contrib+"\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Acknowledgements\s*\n.*?(?=^### Use of AI-assisted tools)", "### Acknowledgements\n"+ack+"\n\n", raw, count=1, flags=re.S)
-raw=re.sub(r"(?m)^### Ethics approval\s*\n.*?(?=^### Consent to participate)", "### Ethics approval\nAuthor and institutional confirmation required before submission; this internal draft does not assert an ethics determination.\n\n", raw, count=1, flags=re.S)
+# Preserve the manuscript's explicit ethics statement; do not silently rewrite declarations in production.
 # Remove any remaining Arabic-script lines or paragraphs; report the result in QA.
 raw="\n".join(line for line in raw.splitlines() if not re.search(r"[\u0600-\u06FF]", line))
 BLUE="00629B"; PALE="EAF2F7"; DARK="243746"
