@@ -9,3 +9,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.2](fourteen-domain-evidence-coverage-and-gap-matrix-v0.2.md) — updated after retrieval rounds 7–9, strengthening the legal/regulatory evidence assessment for payments, consumer protection and sector-specific security while preserving gaps in actual access, implementation and outcomes. v0.1 remains as historical baseline.
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.3](fourteen-domain-evidence-coverage-and-gap-matrix-v0.3.md) — updates ADM1/ADM2 evidence and women's economic participation context; explicitly preserves gaps in raw GIS validation, lower-level geography and representative digital UX evidence.
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.4](fourteen-domain-evidence-coverage-and-gap-matrix-v0.4.md) — clarifies the scope of Law 13/2012 privacy provisions, cybercrime draft status and separation of e-commerce regulation from payment supervision.
