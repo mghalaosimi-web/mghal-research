@@ -18,3 +18,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Targeted Source Retrieval Round 8 — 2026-12-18](source-retrieval-round-8-2026-12-18.md) — Yemen electronic payment law, Central Bank notices/decisions from 2024–2026, Resonate! Yemen e-commerce report, World Bank CPF FY2026–2030 and LPI 2.0 methodology.
 
 - [Targeted Source Retrieval Round 9 — 2026-12-18](source-retrieval-round-9-2026-12-18.md) — Central Bank mobile e-money instructions, financial consumer protection rules, electronic KYC instructions and official supervised-entity directories.
+
+- [Source Retrieval Round 10 — 2026-12-18](source-retrieval-round-10-2026-12-18.md) — Sana’a Center 2024 women's economic participation report, Yemen COD-AB metadata and ROWAD survey citation trace.
