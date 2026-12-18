@@ -39,3 +39,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.4](fourteen-domain-evidence-coverage-and-gap-matrix-v1.4.md) — updates official professional-service portal leads, historical CSO hotel-capacity evidence, ITU device variables and COD-AB metadata while preserving critical gaps and validation requirements.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.5](fourteen-domain-evidence-coverage-and-gap-matrix-v1.5.md) — updates domain G after inspecting the full CSO 2016–2021 tourism report and documenting incomplete geographic coverage and the 2020 bed-count discrepancy.
+- [Preliminary Methodological Quality Appraisal v0.6](preliminary-methodological-quality-appraisal-v0.6.md) — adds design-specific appraisal for consumer and mobile-money studies, including sample overlap and coverage bias.
+- [Source-Claim Verification Log v0.3](source-claim-verification-log-v0.3.md) — records sample scope, potential duplicate dataset, abstract-only status and COD-AB retrieval failure.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.6](fourteen-domain-evidence-coverage-and-gap-matrix-v1.6.md) — updates commerce, payments, UX, geography and methodological gaps using Round 22.
