@@ -421,7 +421,7 @@ The evidence roles above are intentionally qualitative. They do not represent co
 
 The discussion interprets the verified evidence map rather than a completed systematic selection corpus. It therefore distinguishes direct screenshot evidence from adjacent receipt/document evidence and component resources, and avoids estimating the prevalence of methods across the entire literature. Arabic OCR accuracy is distinguished from accurate extraction and interpretation of transaction fields, while image-integrity analysis is distinguished from transaction verification.
 
-The discussion should examine whether studies use realistic screenshot acquisition and forwarding conditions, whether manipulation examples reflect plausible threats, whether datasets are representative, and whether evaluation designs prevent leakage. It should also consider how legitimate variation in wallet interfaces, languages, currencies, and application versions affects false-positive risk.
+The mapped studies differ in the realism of screenshot acquisition and sharing conditions, the plausibility of their manipulation scenarios, the representativeness of their datasets, and the safeguards used to prevent data leakage. These differences limit direct comparison and make false-positive risk under legitimate variation in wallet interfaces, languages, currencies, and application versions a central consideration for future evaluation.
 
 ### 6.1 Cross-domain evidence synthesis and transferability
 
@@ -605,7 +605,7 @@ Not applicable to a review of published literature. Reassess if primary human-pa
 Not applicable at protocol-drafting stage. Confirm permissions for any third-party figures or materials.
 
 ### Data availability
-Search exports, screening decisions, and charting data will be described here after the review is conducted, subject to database licensing and applicable restrictions.
+The repository currently provides the supplementary discovery log, preliminary title-and-abstract screening record, PRISMA-ScR readiness matrix, manuscript source, and production files. Complete exports from the planned bibliographic databases, final independent screening decisions, and a closed study-level charting dataset are not yet available because the systematic search and selection process remains in progress. These records will be deposited or described when generated, subject to database licensing, participant privacy, and applicable institutional restrictions.
 
 ### Funding
 Author confirmation required before submission; no funding statement is asserted in this internal draft.
@@ -620,7 +620,7 @@ Using the CRediT taxonomy, the contributions are stated as follows: Mohammed Gha
 The authors sincerely thank Prof. Dr. Abdul Razzaq Al Ahdal for his academic supervision and guidance throughout this research project.
 
 ### Use of AI-assisted tools
-Disclosure statement to be completed by the authors in accordance with the target journal's current policy. The authors remain responsible for verifying all sources, interpretations, analyses, and final content.
+The authors will disclose any AI-assisted tools used in preparing this manuscript, including their purpose and scope, in accordance with the target journal's current policy. The final disclosure must be completed and approved by all authors before submission. The authors remain responsible for verifying all sources, interpretations, analyses, and final content.
 
 
 ## References
