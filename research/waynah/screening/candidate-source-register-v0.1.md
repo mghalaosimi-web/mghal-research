@@ -59,7 +59,7 @@ Statuses:
 | WEB6-006 | Yemen Consumer Protection Association, electronics and electrical consumer guide | Consumer-association guidance | I, L | Candidate — official/context; page inspected | Seek complaint data, enforcement records and independent market research |
 | WEB6-007 | ITU-T Recommendation Q.5054 (2025), consumer-centric framework for counterfeit/stolen ICT devices | Technical recommendation | I, L, N | Candidate — technical documentation | Retrieve full recommendation; use as comparative framework only |
 | WEB6-008 | Sana'a Center (2025), *Fostering Opportunities for E-Commerce Growth in Yemen* | Policy research | B, C, D, E, L, M, N | Candidate — official/context | Retrieve full report and trace legal claims to primary statutory sources |
-| WEB6-009 | Resonate! Yemen (2022), *E-Commerce Challenges Facing Yemeni Entrepreneurs* | Policy/sector report | B, C, D, E, L, M | Candidate — official/context | Retrieve PDF and assess participant/evidence basis |
+| WEB6-009 | Al-Ahnomi (2022), *E-Commerce Challenges Facing Yemeni Entrepreneurs*, Resonate! Yemen | Policy/sector report | B, C, D, E, K, L, M, N | Full 18-page PDF retrieved; methods inspected (9 interviews, field visits and desk review) | Appraise interview selection/geography; trace separate ROWAD 68-startup survey cited by the report; distinguish dedicated e-commerce regime from existing consumer/payment statutes |
 
 ## 3. Provisional domain coverage
 
@@ -113,3 +113,16 @@ This is a source-discovery map, not an assessment of how important a domain is o
 - WEB6-003: Full Sana'a Center 2024 women's economic empowerment report retrieved and methods extracted. The reported household survey total is internally inconsistent (60 surveys vs 45 women + 20 men = 65 respondents); preserve this discrepancy in all later synthesis.
 
 See [Evidence Extraction Round 5](../extraction/evidence-extraction-round-5-law-trade-geodata-women.md) and [Source Retrieval Round 7](../search/source-retrieval-round-7-2026-12-18.md).
+
+
+## Retrieval status update — Round 8 (2026-12-18)
+
+- WEB6-009: Full Resonate! Yemen 2022 e-commerce policy paper retrieved. It reports nine interviews (seven men, two women), field visits and desk review. Its cited ROWAD survey of 68 startups is a separate source and must not be represented as the report's own sample.
+- WEB7-001: Yemen Law No. 40/2006 on electronic payment systems and electronic financial/banking operations retrieved from a Central Bank-hosted PDF; current consolidated status and implementing instruments remain under review.
+- WEB7-002: Central Bank Banking Supervision notice CBY/L/282/2024 retrieved; licensing warning concerning named/unlicensed e-payment and transfer services. Dated list is not a current full provider registry.
+- WEB7-003: Central Bank Decision No. 4/2025 retrieved; amends mobile e-money instructions for non-bank financial institutions and updates currency/transaction/balance rules.
+- WEB7-004: Central Bank circular CBY/L/347/2026 dated 26 November 2026 retrieved; its scope is exchange companies/establishments and remittance agents, not automatically all banks or all digital payment providers.
+- WEB7-005: Full World Bank Group Yemen CPF FY2026–FY2030 retrieved; strategy and planned outcomes only, not achieved results.
+- WEB7-006: World Bank LPI 2.0 methodology inspected; 2023–2024 shipment-level indicators and no single composite ranking. No Yemen-specific indicator values extracted yet.
+
+See [Evidence Extraction Round 6](../extraction/evidence-extraction-round-6-payments-ecommerce-cpf-lpi.md) and [Source Retrieval Round 8](../search/source-retrieval-round-8-2026-12-18.md).
