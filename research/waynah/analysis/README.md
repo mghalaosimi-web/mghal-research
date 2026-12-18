@@ -38,3 +38,4 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.3](fourteen-domain-evidence-coverage-and-gap-matrix-v1.3.md) — reconciles all fourteen domain rows with retrieval rounds 1–19, including e-learning, SME, hotel/tourism and postal-service evidence.
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.4](fourteen-domain-evidence-coverage-and-gap-matrix-v1.4.md) — updates official professional-service portal leads, historical CSO hotel-capacity evidence, ITU device variables and COD-AB metadata while preserving critical gaps and validation requirements.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.5](fourteen-domain-evidence-coverage-and-gap-matrix-v1.5.md) — updates domain G after inspecting the full CSO 2016–2021 tourism report and documenting incomplete geographic coverage and the 2020 bed-count discrepancy.
