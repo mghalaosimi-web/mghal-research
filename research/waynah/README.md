@@ -11,7 +11,7 @@
 
 This directory establishes an independent workspace for research related to WAYNAH. It is a project container, not a completed study or a registered protocol.
 
-The precise research problem, research questions, study design, geographic scope, target population or data sources, and intended scholarly contribution must be agreed and documented before evidence collection begins.
+The initial research problem, research questions, design, scope, candidate measures, and safeguards are now documented in `protocol/research-protocol-v1.0.md`. They remain provisional pending literature verification and artifact/data audit.
 
 ## Project description
 
@@ -21,16 +21,15 @@ WAYNAH (وَيْنَه؟) is a digital geographic guide concept intended to help
 
 | Item | State |
 |---|---|
-| Working research title | To be defined |
-| Primary research question | To be defined |
-| Secondary questions | To be defined |
-| Research objectives | To be defined |
-| Research design | To be selected |
-| Study scope and geography | To be defined |
-| Data sources / participants | To be defined |
-| Methods and instruments | To be designed |
-| Ethics and permissions | To be assessed before data collection |
-| Target publication | To be selected after scope is established |
+| Working research title | Trust-aware geospatial information system for Arabic local-place discovery; provisional |
+| Primary research question | How can a trust-aware geospatial information system support reliable Arabic local-place discovery in Yemen? |
+| Research design | Design Science Research (DSR), with structured literature review and technical evaluation |
+| Initial geographic context | Yemen; initial project context is Hajjah, subject to authoritative data availability |
+| Main technical themes | Arabic toponym retrieval, spatial validation, data quality, provenance, verification states, query/map performance |
+| Data sources / participants | Academic sources, authorized geographic reference data, versioned WAYNAH artifacts; participants only if separately approved |
+| Methods and instruments | Literature search, source appraisal, gold-standard query set, spatial test fixtures, data-quality audit, reproducible benchmarks |
+| Ethics and permissions | Required before using private data or recruiting participants |
+| Target publication | To be selected after literature review and study design are finalized |
 
 ## Research integrity and safeguards
 
@@ -69,3 +68,8 @@ The initial research question, objectives, Design Science Research approach, can
 ## Versioning
 
 All substantive changes should be committed with descriptive messages. Preserve original source files and record material revisions in a change log.
+
+
+## Status clarification — 18 December 2026
+
+The earlier “Research definition — pending” table has been superseded by protocol v1.0. The protocol is a working research plan, not a registered protocol, completed literature review, completed experiment, or evidence of measured results.
