@@ -36,3 +36,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.2](fourteen-domain-evidence-coverage-and-gap-matrix-v1.2.md) — incorporates SME ICT evidence and downgrades unsupported market statistics.
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.3](fourteen-domain-evidence-coverage-and-gap-matrix-v1.3.md) — reconciles all fourteen domain rows with retrieval rounds 1–19, including e-learning, SME, hotel/tourism and postal-service evidence.
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.4](fourteen-domain-evidence-coverage-and-gap-matrix-v1.4.md) — updates official professional-service portal leads, historical CSO hotel-capacity evidence, ITU device variables and COD-AB metadata while preserving critical gaps and validation requirements.
