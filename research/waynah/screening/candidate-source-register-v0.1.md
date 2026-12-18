@@ -236,3 +236,14 @@ See [Evidence Extraction Round 15](../extraction/evidence-extraction-round-15-in
 - WEB7-020: Al-Hattami et al. (2023) full 21-page text retrieved through ResearchGate/Publisher indexing. 277 responses received, 273 retained; university lecturers/students only; 83.2% Master's/PhD; 61.5% male. Stratified sampling is claimed, but frame/strata/allocation/response rate are not fully reported. Earlier “full PDF not retrieved” note is superseded.
 
 See [Full-Text Supplement — Al-Hattami et al. (2023)](../extraction/evidence-extraction-round-16-al-hattami-fulltext-supplement.md) and [Source Retrieval Round 18](../search/source-retrieval-round-18-2026-12-18.md).
+
+
+## Retrieval status update — Round 19 (2026-12-18)
+
+- WEB7-056: Bin-Obaidellah et al. (2023), International Journal of Procurement Management, full text inspected; 362 valid manufacturing MSE respondents from 384 distributed; stratified random sampling claimed; 94.27% response; PLS-SEM.
+- WEB7-057: Saleh et al. (2021), The Social Science Dialogue, full text inspected; 330 SME managers in Sana’a/Aden; non-probability sample; sector and city composition reported.
+- WEB7-058: Al-Halili & Hongxin (2019), full narrative text inspected; no primary sample; 2017-vintage data and legal/statistical claims require primary verification; background only.
+- WEB7-059: Munassar & Mohammed (2024), four-page full PDF inspected; 300 consumers/50 companies claimed but no transparent sample frame/response/data tables; multiple unsupported numeric claims; high concern and numeric exclusion.
+- WEB7-060: Al-Zomany et al. (2026), full PDF inspected; 150 students from one Sana’a university; several subscale alpha values below .70; not a national youth sample.
+
+See [Evidence Extraction Round 17](../extraction/evidence-extraction-round-17-sme-ict-and-social-commerce-studies.md), [Source Retrieval Round 19](../search/source-retrieval-round-19-2026-12-18.md), and [Preliminary Methodological Quality Appraisal v0.5](../analysis/preliminary-methodological-quality-appraisal-v0.5.md).
