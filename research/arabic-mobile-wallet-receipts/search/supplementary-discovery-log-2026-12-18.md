@@ -1,0 +1,76 @@
+# Supplementary Discovery Search Log — 2026-12-18
+
+**Project:** Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots  
+**Purpose:** Record supplementary public-web discovery performed during continuation of the preliminary evidence map.  
+**Status:** Discovery only. This log does NOT represent completed searches in Scopus, Web of Science, IEEE Xplore, ACM Digital Library, ScienceDirect, or SpringerLink. It is not a deduplicated database export and must not be used to calculate PRISMA flow counts.
+
+## Execution record
+
+Date: 2026-12-18  
+Search channel: public-web indexed search (Firecrawl instant lane and web search)  
+Language: English queries; retrieved records predominantly English  
+Filters: no publication-year or document-type filter; relevance-ranked results  
+Export: search-result URLs and metadata recorded below; no bulk database export was available from this search channel  
+Deduplication: not performed; duplicate URLs and alternate records may occur  
+Screening: no record is classified as included. All candidates require independent title/abstract assessment and full-text retrieval where relevant.
+
+### Exact Firecrawl search queries
+
+Each query returned up to 8 ranked web results. These are search-engine result slots, not database record counts and not unique scholarly records.
+
+1. `site:crossref.org OR site:api.crossref.org Arabic OCR receipts forgery payment screenshot`
+2. `site:semanticscholar.org Arabic OCR receipt image manipulation forensic screenshot`
+3. `site:ieeexplore.ieee.org receipt screenshot forgery image manipulation WhatsApp recompression`
+4. `Arabic payment screenshot fraud receipt manipulation forensic image dataset`
+5. `Arabic OCR receipt datasets CORU ReceiptSense KITAB-Bench`
+
+### Additional exact public-web queries
+
+6. `WhatsApp image recompression JPEG compression digital image forensics study messaging applications`
+7. `social media image recompression effect image forgery detection localization post recompression study`
+8. `image splicing detection JPEG recompression forensic traces double compression survey research paper`
+9. `mobile payment screenshot fraud detection payment receipt screenshot authenticity research`
+10. `"10.1145/3768150" ACM Computing Surveys publication year volume issue`
+11. `"A survey on JPEG image forensics" 10.1016/j.cose.2026.104864 authors`
+
+The additional queries were used to identify candidate records and verify metadata. Search-engine result counts were not treated as bibliographic database totals.
+
+## Candidate records identified or re-confirmed
+
+| Candidate | Source type | Relevance to this review | Current status |
+|---|---|---|---|
+| CORU / ReceiptSense, arXiv:2406.04493 | Research preprint + dataset | Arabic-English receipt OCR, parsing, key-information extraction; retail receipts, not wallet receipts | Existing reference [10]; full text reviewed; retain as adjacent evidence |
+| KITAB-Bench, ACL 2025, DOI 10.18653/v1/2025.findings-acl.1135 | Peer-reviewed conference paper + benchmark | Arabic OCR and document understanding across multiple domains | Existing reference [3]; full text reviewed; retain as component evidence |
+| Arabic Documents OCR Dataset, Humans in the Loop | Open dataset, CC0 1.0 | Includes Arabic receipts and invoices; dataset provenance and annotation documentation require assessment | Existing reference [18]; dataset resource, not an independent empirical paper |
+| FIDD-6000, DOI 10.3390/jsan15030040 | Peer-reviewed journal benchmark | Image forgery localization under social-media compression, resizing, and filtering | Existing reference [13]; full text available; retain as transformation/forensics evidence |
+| Payment Screenshot Verification for Fraud Prevention (2024) | Technical disclosure / grey literature | Directly addresses manipulated payment screenshots and cross-checking extracted details against platform records | Existing reference [20]; grey literature, not peer-reviewed empirical validation |
+| A Survey on JPEG Image Forensics, DOI 10.1016/j.cose.2026.104864 | Peer-reviewed journal survey | JPEG compression detection, quantization estimation, and JPEG forensic features | Added as reference [47]; component evidence only |
+| CAT-Net, WACV 2021 | Peer-reviewed conference paper | Compression-artifact tracing for image-splicing localization | Candidate for reference-list reconciliation; check for an existing equivalent citation before adding |
+| Dual JPEG Compatibility, arXiv:2408.17106 | Preprint | JPEG pipeline compatibility and detection/localization after recompression under stated assumptions | Candidate for reference-list reconciliation; not yet full-text screened for eligibility |
+| Detection of operation chain: JPEG-Resampling-JPEG, DOI 10.1016/j.image.2017.04.008 | Peer-reviewed journal article | Sequential JPEG compression and resampling | Existing reference [9]; metadata re-confirmed |
+| Revealing the traces of nonaligned double JPEG compression, DOI 10.1016/j.ijleo.2020.164196 | Peer-reviewed journal short note | Nonaligned double-JPEG traces relevant to recompression forensics | Candidate for reference-list reconciliation; not yet screened |
+
+## Metadata correction and caution
+
+The ACM Arabic OCR survey DOI 10.1145/3768150 has a 2025 online-first date but is assigned to *ACM Computing Surveys*, volume 58, issue 4, in the 2026 bibliographic record. The manuscript now cites the issue year (2026) and pages 109:1–109:37. The source should still be checked against the publisher version of record before submission.
+
+The ReceiptSense/CORU work appears under related naming in the arXiv record and project repository. The project repository labels the dataset ReceiptSense and CORU, while the arXiv abstract page title may display CORU. Preserve the DOI/arXiv identifier and verify the exact versioned title against the PDF being cited; do not count the repository card and preprint as two independent studies.
+
+## Limitations of this discovery round
+
+- No authenticated institutional access to Scopus or Web of Science was used.
+- IEEE Xplore and ACM Digital Library were not searched through their advanced-search interfaces.
+- Crossref and Semantic Scholar results were discovered through indexed public-web pages, not complete API exports.
+- The searches were not exhaustive, deduplicated, or independently screened.
+- No title/abstract or full-text exclusion decisions were finalized in this log.
+- No PRISMA counts can be calculated from these result slots.
+- Candidate records must be reconciled against the existing 46-reference bibliography and the planned database searches before inclusion.
+
+## Required next actions
+
+1. Run the database-specific queries in the search strategy pack in each accessible database.
+2. Save raw RIS/BibTeX/CSV exports and record the exact search timestamp, interface, filters, and displayed/exported counts.
+3. Import all records into one deduplication workflow; preserve original IDs and deduplication decisions.
+4. Pilot independent title/abstract screening by at least two reviewers and record conflicts/resolutions.
+5. Retrieve full texts for potentially eligible records and log full-text exclusion reasons.
+6. Only after these steps, produce reconciled PRISMA-ScR flow counts and update the manuscript's Results section.
