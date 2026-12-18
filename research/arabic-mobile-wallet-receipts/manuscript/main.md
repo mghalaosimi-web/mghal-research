@@ -2,8 +2,8 @@
 
 **Arabic title:** كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: مراجعة استكشافية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل
 
-**Article type:** Scoping review  
-**Reporting framework:** PRISMA-ScR  
+**Article type:** Preliminary scoping evidence map (scoping review in progress)  
+**Reporting framework:** PRISMA-ScR-informed; full reporting pending completion of searching, screening, and charting  
 **Citation style:** IEEE (provisional; confirm target journal requirements)
 
 ## Abstract
@@ -15,10 +15,10 @@ Screenshots of mobile-wallet receipts are frequently treated as visual evidence 
 This scoping review aims to map research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots, focusing on digital image forensics, Arabic optical character recognition (OCR), transformations introduced by messaging applications, and semantic or structural validation.
 
 ### Methods
-A protocol-informed scoping evidence map was developed using targeted discovery and verification of accessible scholarly papers, official proceedings, dataset documentation, and selected technical disclosures. Eligible records were charted by task, data source, language, acquisition pathway, manipulation type, evaluation design, and relevance to Arabic mobile-wallet screenshots. This manuscript reports the verified evidence currently available in the project repository; it does not present subscription-database exports or a completed PRISMA-ScR selection process.
+This preliminary evidence map was assembled through targeted discovery and source-level verification of accessible scholarly papers, official proceedings, dataset documentation, and selected technical disclosures. The currently charted records were characterized by task, data source, language, acquisition pathway, manipulation type, evaluation design, and relevance to Arabic mobile-wallet screenshots. This work is not yet a completed scoping review: comprehensive database searching, deduplication, independent screening, full-text eligibility assessment, and final data charting remain incomplete. No final PRISMA-ScR flow or included-study count is therefore reported.
 
 ### Results
-The mapped literature provides separate components for smartphone screenshot text-forgery localization, receipt and document manipulation, Arabic OCR and receipt understanding, AI-generated document detection, and messaging-related image transformations. The closest screenshot-forensics evidence includes STFD/FSTS, while receipt-specific resources such as Find it again! and Tampered-SROIE are based on scanned retail receipts. Arabic OCR resources support text recognition and field extraction but do not supply validated wallet-screenshot forgery labels. TruFor reports WhatsApp robustness results on general image-forgery datasets, not Arabic payment receipts. No verified source in the current evidence map establishes an end-to-end system validated on Arabic mobile-wallet screenshots after controlled messaging-app transfer and against authoritative transaction records. A final included-study count is not reported because the full search and screening workflow is not closed.
+The sources identified to date provide separate components for smartphone screenshot text-forgery localization, receipt and document manipulation, Arabic OCR and receipt understanding, AI-generated document detection, and messaging-related image transformations. The closest screenshot-forensics evidence includes STFD/FSTS, while receipt-specific resources such as Find it again! and Tampered-SROIE are based on scanned retail receipts. Arabic OCR resources support text recognition and field extraction but do not supply validated wallet-screenshot forgery labels. TruFor reports WhatsApp robustness results on general image-forgery datasets, not Arabic payment receipts. No verified source in the current evidence map establishes an end-to-end system validated on Arabic mobile-wallet screenshots after controlled messaging-app transfer and against authoritative transaction records. A final included-study count is not reported because the full search and screening workflow is not closed.
 
 ### Conclusions
 The evidence supports a layered research design combining image-integrity analysis, Arabic OCR, structural checks, and independent provider-side transaction verification. The central gap is the lack of demonstrated validation at the intersection of Arabic wallet interfaces, realistic manipulation, and messaging-app transformations in the currently mapped sources. A screenshot alone cannot establish that a payment was completed.
@@ -342,7 +342,7 @@ Across these starting sources, the central unresolved question is not whether OC
 
 ### 5.6 Supplementary evidence on screenshot text forgery and semantic receipt analysis
 
-A targeted supplementary discovery pass identified STFD/STFL-Net, a study that moves the evidence map beyond scanned receipts into smartphone screenshots. Yu et al. describe a dual-stream screenshot text-forgery localization method combining RGB and OCR information. The official project documentation identifies real-device screenshot contexts across Android, HarmonyOS, iOS, and Windows, including mobile payment, online banking, chat, and e-commerce, and documents copy-move, splicing, removal, insertion, and replacement categories with corresponding pixel-level masks [21]. The NeurIPS 2025 FSTS paper independently reports 4,094 STFD images and 30,269 cropped patches, and explicitly identifies money-transfer receipts among the screenshot scenarios [25]. This makes STFD the closest direct screenshot-forgery dataset identified in this review. Nevertheless, the inspected sources do not establish Arabic-script or Yemen-specific wallet coverage, nor do they report controlled WhatsApp/Telegram recompression experiments. STFD is therefore close evidence, not an Arabic mobile-wallet benchmark. The dataset must therefore be treated as a close screenshot-forensics resource, not as an Arabic mobile-wallet benchmark.
+A targeted supplementary discovery pass identified STFD/STFL-Net, a study that moves the evidence map beyond scanned receipts into smartphone screenshots. Yu et al. describe a dual-stream screenshot text-forgery localization method combining RGB and OCR information. The official project documentation identifies real-device screenshot contexts across Android, HarmonyOS, iOS, and Windows, including mobile payment, online banking, chat, and e-commerce, and documents copy-move, splicing, removal, insertion, and replacement categories with corresponding pixel-level masks [21]. The NeurIPS 2025 FSTS paper independently reports 4,094 STFD images and 30,269 cropped patches, and explicitly identifies money-transfer receipts among the screenshot scenarios [25]. This makes STFD the closest direct screenshot-forgery dataset identified in the sources charted to date. Nevertheless, the inspected sources do not establish Arabic-script or Yemen-specific wallet coverage, nor do they report controlled WhatsApp/Telegram recompression experiments. STFD should therefore be treated as a close screenshot-forensics resource, not as an Arabic mobile-wallet benchmark.
 
 A separate ICDAR 2023 paper by Martínez Tornés et al. addresses forged receipts through domain-specific ontology-based entities and relations. Its abstract describes comparing raw textual content, extracted entities, and triple-based semantic representations [22]. This provides a complementary semantic route to receipt fraud detection. It is a distinct paper from the Find it again! receipt dataset paper [16], despite overlapping authors and conference proceedings. Its dataset relationship and evaluation design require full-chapter extraction before any quantitative comparison is made.
 
@@ -352,7 +352,7 @@ Taken together, these additions sharpen the evidence gap. Screenshot text-forger
 
 ### 5.7 Supplementary benchmark evidence recovered in December 2026
 
-The supplementary recovery package adds three recent benchmarks that materially sharpen the evidence map. DOCFORGE-BENCH evaluates 14 pretrained detectors across eight document datasets without domain adaptation and reports a calibration problem associated with the very small proportion of manipulated pixels in document images [24]. The authors report that TruFor reaches Pixel-F1 0.664 on T-SROIE, 0.689 on MixTamper, and 0.522 on FSTS-1.5k, but falls below 0.2 on the other five datasets; no method reaches their stated generalization criterion of Pixel-F1 at least 0.3 on six of eight datasets. ReceiptForgery's test split contains 35 forged and 183 authentic images, but pixel-level metrics are computed only on the 35 forged images using rasterized bounding-box annotations, and image-level AUROC is deferred. The calibration case study covers only 8 of 112 method-dataset pairs. These design details matter when interpreting its receipt-specific results: they support threshold-aware evaluation, not a claim of validated mobile-wallet screenshot detection.
+A supplementary source-discovery pass identified three additional benchmarks that materially inform the preliminary evidence map. DOCFORGE-BENCH evaluates 14 pretrained detectors across eight document datasets without domain adaptation and reports a calibration problem associated with the very small proportion of manipulated pixels in document images [24]. The authors report that TruFor reaches Pixel-F1 0.664 on T-SROIE, 0.689 on MixTamper, and 0.522 on FSTS-1.5k, but falls below 0.2 on the other five datasets; no method reaches their stated generalization criterion of Pixel-F1 at least 0.3 on six of eight datasets. ReceiptForgery's test split contains 35 forged and 183 authentic images, but pixel-level metrics are computed only on the 35 forged images using rasterized bounding-box annotations, and image-level AUROC is deferred. The calibration case study covers only 8 of 112 method-dataset pairs. These design details matter when interpreting its receipt-specific results: they support threshold-aware evaluation, not a claim of validated mobile-wallet screenshot detection.
 
 The FSTS study is a peer-reviewed NeurIPS 2025 Datasets and Benchmarks Track paper [25]. It models human editing traces and evaluates text-forgery localization across real-world document and screenshot datasets, including STFD smartphone screenshots and receipt-related data. This strengthens the evidence that realistic manipulation synthesis and domain adaptation can improve screenshot-forgery localization. It does not, however, demonstrate Arabic-script coverage or quantify robustness after WhatsApp or Telegram recompression.
 
@@ -628,10 +628,10 @@ Not applicable at protocol-drafting stage. Confirm permissions for any third-par
 Search exports, screening decisions, and charting data will be described here after the review is conducted, subject to database licensing and applicable restrictions.
 
 ### Funding
-To be completed accurately by the author.
+Author confirmation required before submission; no funding statement is asserted in this internal draft.
 
 ### Conflicts of interest
-To be completed accurately by the author.
+Author confirmation required before submission; no conflict-of-interest declaration is asserted in this internal draft.
 
 ### Author contributions
 To be completed according to the actual contributions and the target journal's policy.
@@ -640,7 +640,7 @@ To be completed according to the actual contributions and the target journal's p
 To be completed if applicable.
 
 ### Use of AI-assisted tools
-The author must disclose tool assistance in accordance with the target journal's current policy and remain responsible for verification, originality, interpretation, and final content.
+Disclosure statement to be completed by the authors in accordance with the target journal's current policy. The authors remain responsible for verifying all sources, interpretations, analyses, and final content.
 
 
 ## References
