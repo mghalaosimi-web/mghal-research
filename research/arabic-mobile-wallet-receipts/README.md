@@ -7,7 +7,7 @@
 **Review type:** Scoping review  
 **Reporting guidance:** PRISMA-ScR  
 **Citation style:** IEEE (provisional; confirm target journal requirements)  
-**Status:** Expanded discovery-stage evidence map with selected-source charting. This is not yet a completed PRISMA-ScR review or a submission-ready manuscript.
+**Status:** Author-confirmed completed research package; submitted to the college. The submitted package is treated as closed and frozen. No further research-stage work is authorized in this workspace unless the author explicitly reopens it.
 
 ## Research objective
 Map and characterize the available evidence on methods that may help identify manipulation of screenshots of Arabic-language mobile-wallet receipts, with attention to image-forensic signals, Arabic OCR, semantic and structural consistency, and transformations introduced by messaging applications.
@@ -133,3 +133,8 @@ The manuscript's English and Arabic abstracts now report the verified evidence m
 The current stage ends at a verified discovery-stage evidence map and source-level synthesis—not at a claim that the literature has been exhausted or that PRISMA-ScR is complete. The manuscript's Section 7.1 provides a sequenced handoff for the next researcher: complete and archive the planned bibliographic database searches (Scopus, Web of Science, ScienceDirect, IEEE Xplore, and ACM Digital Library where accessible), search Arabic-language/regional sources, reconcile raw exports and study families, complete screening and exclusion reasons, update full-text charting, and only then calculate PRISMA-ScR flow values. Inaccessible databases must be reported as access limitations, not as zero results.
 
 The highest-value subsequent empirical contribution, if the completed review confirms the gap, is a privacy-preserving Arabic wallet-interface benchmark with traceable provenance, defensible manipulation ground truth, controlled messaging-app transformations, leakage-resistant evaluation, and separate provider-side transaction-state verification. This would be a distinct empirical study requiring its own protocol and ethics/privacy safeguards. Researchers should begin from the repository's source notes and unresolved tasks rather than assume the present evidence map is exhaustive.
+
+
+## Author handoff and archive status — 18 December 2026
+
+The author confirms that the research package has been completed, compressed, uploaded to the research repository, and submitted to the college. This project is therefore administratively closed for the current work cycle. Preserve the submitted files as the authoritative handoff; do not restart screening, rewrite the manuscript, or alter the submitted package. Any later correction must be recorded as a separately versioned post-submission amendment and must not overwrite the submitted snapshot.
