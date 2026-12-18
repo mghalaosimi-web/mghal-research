@@ -26,3 +26,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 12 — 2026-12-18](source-retrieval-round-12-2026-12-18.md) — Yemen-specific e-commerce consumer, risk, Arabic-scale validation and SME adoption studies (2023–2026).
 
 - [Source Retrieval Round 13 — 2026-12-18](source-retrieval-round-13-2026-12-18.md) — Sana’a mobile-money/e-wallet surveys, MSE cashless-continuity study and UNDP FMIIP programme baselines.
+
+- [Source Retrieval Round 14 — 2026-12-18](source-retrieval-round-14-2026-12-18.md) — higher-education online learning studies from 2019, 2023 and 2025.
