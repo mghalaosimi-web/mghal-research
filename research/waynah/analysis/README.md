@@ -11,3 +11,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.3](fourteen-domain-evidence-coverage-and-gap-matrix-v0.3.md) — updates ADM1/ADM2 evidence and women's economic participation context; explicitly preserves gaps in raw GIS validation, lower-level geography and representative digital UX evidence.
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.4](fourteen-domain-evidence-coverage-and-gap-matrix-v0.4.md) — clarifies the scope of Law 13/2012 privacy provisions, cybercrime draft status and separation of e-commerce regulation from payment supervision.
+
+- [Preliminary Methodological Quality Appraisal v0.1](preliminary-methodological-quality-appraisal-v0.1.md) — narrative risk-of-bias and reporting appraisal for six Yemen-specific empirical studies; not a final checklist score.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.5](fourteen-domain-evidence-coverage-and-gap-matrix-v0.5.md) — incorporates Yemen-specific consumer and SME empirical studies and their sample/duplication/quality caveats.
