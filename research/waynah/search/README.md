@@ -32,3 +32,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Market-Scan Round 15 — 2026-12-18](source-retrieval-round-15-2026-12-18.md) — public Yemeni directories/service platforms, freelancing payment commentary, consumer-goods investigations and ITU device-protection guidance.
 
 - [Source Retrieval Round 16 — 2026-12-18](source-retrieval-round-16-2026-12-18.md) — hotel-resilience studies, CSO tourism-statistics page, Yemen Post service specifications and Done Express logistics claims.
+
+- [Source Retrieval Round 17 — 2026-12-18](source-retrieval-round-17-2026-12-18.md) — provenance and vintage audit of the repeated 17.7% internet-use indicator.
