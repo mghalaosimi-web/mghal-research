@@ -1,51 +1,61 @@
 # M.GH.AL Academic Research Repository
 
-A structured workspace for planning, conducting, documenting, writing, validating, and preparing academic research projects.
+A central, versioned repository for independent academic research projects. Each study has its own directory, documentation, protocol, source records, manuscript, supplementary materials, and outputs.
 
 **Maintainer:** M.GH.AL — Mohammed Ghaleb Alaosimi
 
 ## Research integrity
-- Never fabricate sources, DOIs, screening counts, datasets, experiments, or findings.
+- Never fabricate sources, DOIs, screening counts, datasets, experiments, approvals, or findings.
 - Distinguish planned methods from methods actually executed.
 - Preserve search strategies, dates, screening decisions, extraction records, and protocol changes.
 - Verify bibliographic metadata against authoritative records before submission.
 - Follow each target journal's current author, ethics, disclosure, formatting, and data policies.
 - A successful document build is not evidence of scientific validity or submission readiness.
+- Keep credentials, confidential correspondence, identifiable participant data, and private financial records out of Git.
 
-## Structure
+## Research projects
+
+| No. | Project | Status | Workspace |
+|---:|---|---|---|
+| 01 | Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots | Manuscript/archive uploaded; independent archive inspection and publication checks pending | [arabic-mobile-wallet-receipt-forensics](research/arabic-mobile-wallet-receipt-forensics/README.md) |
+| 02 | WAYNAH (وَيْنَه؟) — Research Project | Workspace created; research question and protocol to be defined | [waynah](research/waynah/README.md) |
+
+## Standard project structure
+
+Each project should keep its materials independent:
+
 ```text
 research/<project-slug>/
   README.md
-  manuscript/
   protocol/
   search/
   screening/
   extraction/
   analysis/
+  manuscript/
   references/
   figures/
   tables/
+  supplementary/
   output/
-templates/
-tools/
-docs/
+  archive/
 ```
 
-Keep credentials, confidential correspondence, identifiable participant data, and private financial records out of Git. Use approved secure storage for restricted materials.
+Only create files when there is real content or a useful template. Do not represent empty folders as completed research stages.
 
-## Workflow
-1. Define the question, scope, and intended contribution.
-2. Develop and freeze a protocol when appropriate.
-3. Design and record database-specific search strategies.
-4. Run searches and preserve exports and dates.
-5. Deduplicate records and document screening decisions.
-6. Extract evidence using a predefined schema.
-7. Synthesize findings with limitations and provenance.
-8. Draft and independently verify citations and claims.
-9. Validate the manuscript and build output formats.
-10. Check the target journal's current instructions before submission.
+## Research workflow
+1. Define the research problem, question, scope, and contribution.
+2. Select and document an appropriate research design.
+3. Develop and version the protocol where appropriate.
+4. Design and record database-specific search strategies.
+5. Run searches and preserve exports, dates, and exact queries.
+6. Deduplicate records and document screening decisions.
+7. Extract evidence using a predefined schema.
+8. Analyze and synthesize findings with limitations and provenance.
+9. Draft and independently verify citations and claims.
+10. Validate outputs and check the target journal's current instructions before submission.
 
-## Build
+## Build tools
 Install dependencies with `python -m pip install -r requirements.txt`.
 
 Build DOCX and HTML:
@@ -59,5 +69,5 @@ Validate BibTeX syntax:
 
 PDF export is optional and requires Pandoc and a LaTeX engine.
 
-## Initial project
-The first planned project concerns forensic detection of manipulated Arabic mobile-wallet receipt screenshots. Protocol, search log, screening, evidence extraction, and manuscript are kept separate. PRISMA-ScR flow counts must not be reported until searches and screening have actually been performed.
+## Project numbering
+The numbers in the project table are repository catalogue numbers, not claims about publication order, research quality, or completion. New research projects receive the next available number and a separate directory.
