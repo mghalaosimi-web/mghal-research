@@ -25,3 +25,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 9 — Privacy, Cybercrime Reform and E-Commerce Regulation](evidence-extraction-round-9-privacy-cybercrime-ecommerce-law.md) — separates enacted law, sector rules, public-sector privacy provisions, draft cybercrime legislation and commercial e-commerce policy evidence.
 
 - [Evidence Extraction Round 10 — Yemen E-Commerce Consumer and SME Empirical Studies](evidence-extraction-round-10-ecommerce-consumer-sme-studies.md) — extracts methods, sample boundaries, findings, duplication risks and reporting inconsistencies across studies from 2023–2026.
+
+- [Evidence Extraction Round 11 — Mobile Money, E-Wallet and FMIIP](evidence-extraction-round-11-mobile-money-ewallet-sme-fmiip.md) — separates women's self-reported use, e-wallet intention, MSE continuity intention and official project baselines/targets.
