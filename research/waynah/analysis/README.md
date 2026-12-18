@@ -20,3 +20,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Preliminary Methodological Quality Appraisal v0.3](preliminary-methodological-quality-appraisal-v0.3.md) — adds quality flags for three Yemen e-learning studies, including 2023 paper inconsistencies.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.7](fourteen-domain-evidence-coverage-and-gap-matrix-v0.7.md) — updates higher-education digital-learning evidence and preserves gaps in school/TVET/adult learning and low-access groups.
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v0.8](fourteen-domain-evidence-coverage-and-gap-matrix-v0.8.md) — adds market-scan leads for local services, devices, digital work and marketplaces while keeping operational claims unverified.
