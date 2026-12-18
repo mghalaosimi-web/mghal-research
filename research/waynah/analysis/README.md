@@ -42,3 +42,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Preliminary Methodological Quality Appraisal v0.6](preliminary-methodological-quality-appraisal-v0.6.md) — adds design-specific appraisal for consumer and mobile-money studies, including sample overlap and coverage bias.
 - [Source-Claim Verification Log v0.3](source-claim-verification-log-v0.3.md) — records sample scope, potential duplicate dataset, abstract-only status and COD-AB retrieval failure.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.6](fourteen-domain-evidence-coverage-and-gap-matrix-v1.6.md) — updates commerce, payments, UX, geography and methodological gaps using Round 22.
+
+- [Research Completion Gate v0.1](research-completion-gate-v0.1.md) — objective acceptance criteria and hard blockers for declaring evidence collection, screening, analysis and manuscript complete.
