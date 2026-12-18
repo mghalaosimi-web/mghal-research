@@ -3,73 +3,89 @@
 **Project ID:** MGHAL-RESEARCH-002  
 **Repository:** [mghal-research](https://github.com/mghalaosimi-web/mghal-research)  
 **Project slug:** `waynah`  
-**Project type:** Research project concerning the WAYNAH digital geographic guide initiative.
+**Research scope:** Integrated digital access to markets, services, and resources in Yemen.
 
-## Current status
+## Research direction
 
-**Status:** Research protocol v1.0 drafted; literature discovery and artifact audit are the next active stages. No empirical results are claimed.
+This workspace contains an independent scientific study of challenges affecting access to places, markets, products, services, education, travel, digital resources, and economic opportunities in Yemen. The study aims to analyze the problems, identify stakeholder needs and evidence-based gaps, and design and evaluate a proposed integrated digital-platform framework.
 
-This directory establishes an independent workspace for research related to WAYNAH. It is a project container, not a completed study or a registered protocol.
+The research is not a product brochure, implementation report, or attempt to validate predetermined product claims. Research questions, methods, findings, and recommendations must be determined by evidence. No empirical result, population estimate, market size, or measured impact is claimed unless supported by documented data.
 
-The initial research problem, research questions, design, scope, candidate measures, and safeguards are now documented in `protocol/research-protocol-v1.0.md`. They remain provisional pending literature verification and artifact/data audit.
+## Current governing plan
 
-## Project description
+**The active research baseline is [Comprehensive Research Plan v2.0](protocol/comprehensive-research-plan-v2.0.md).**
 
-WAYNAH (وَيْنَه؟) is a digital geographic guide concept intended to help people discover and understand places in Yemen. The research project may examine a clearly defined technical, geographic-information, usability, data-quality, accessibility, or information-systems question related to the initiative. No particular outcome or research claim is assumed at this stage.
+It contains the fourteen formal research-plan elements, the expanded research problem and questions, provisional hypotheses, objectives, methodology, instruments, population and sampling approach, literature-review strategy, operational definitions, study structure, references policy, and the full domain map.
 
-## Research definition — pending
+### Research title
 
-| Item | State |
-|---|---|
-| Working research title | Trust-aware geospatial information system for Arabic local-place discovery; provisional |
-| Primary research question | How can a trust-aware geospatial information system support reliable Arabic local-place discovery in Yemen? |
-| Research design | Design Science Research (DSR), with structured literature review and technical evaluation |
-| Initial geographic context | Yemen; initial project context is Hajjah, subject to authoritative data availability |
-| Main technical themes | Arabic toponym retrieval, spatial validation, data quality, provenance, verification states, query/map performance |
-| Data sources / participants | Academic sources, authorized geographic reference data, versioned WAYNAH artifacts; participants only if separately approved |
-| Methods and instruments | Literature search, source appraisal, gold-standard query set, spatial test fixtures, data-quality audit, reproducible benchmarks |
-| Ethics and permissions | Required before using private data or recruiting participants |
-| Target publication | To be selected after literature review and study design are finalized |
+**Arabic:** تحديات الوصول إلى الأسواق والخدمات والموارد الرقمية في اليمن: دراسة تحليلية وتصميم إطار مقترح لمنصة رقمية متكاملة.
 
-## Research integrity and safeguards
+**English:** *Digital Access Challenges to Markets, Services, and Resources in Yemen: An Analytical Study and Design of a Proposed Integrated Digital Platform.*
 
-- Do not treat product specifications, roadmap items, or project claims as independently verified research findings.
-- Do not invent field observations, user studies, participant counts, geographic coverage measurements, or performance results.
-- Distinguish implemented features from planned features and prototypes.
-- Obtain appropriate permission before using private, personal, or sensitive data.
-- Document data provenance, collection dates, limitations, and reproducibility constraints.
-- Do not publish identifiable participant information or confidential operational data.
-- Select the research method based on the question, not the desire to validate the project.
+## Research domains
+
+The scope is intentionally broad and includes:
+
+1. Geographic discovery, places, and local addressing.
+2. Local commerce, stores, products, and marketplaces.
+3. International markets and assisted purchasing.
+4. Local and digital payments and financial access.
+5. Orders, delivery, shipping, and logistics.
+6. Education, universities, courses, and learning resources.
+7. Travel, tourism, accommodation, and reservations.
+8. Digital services, subscriptions, cards, and balances.
+9. Technology, mobile phones, computers, and electronics.
+10. Professional, local, and mobile services.
+11. Employment, training, and economic opportunities.
+12. Trust, verification, consumer protection, and dispute resolution.
+13. User experience, accessibility, inclusion, and low-connectivity use.
+14. Privacy, cybersecurity, governance, and interoperability.
+
+The prevalence and severity of each problem must be investigated rather than presumed. Legal, financial, cross-border, and provider-specific claims require current authoritative evidence.
+
+## Research integrity
+
+- Do not invent findings, participant counts, statistics, market estimates, citations, or performance values.
+- Distinguish hypotheses, observations, analysis, and recommendations.
+- Do not presume all users or regions experience the same barriers.
+- Verify platform terms, payment availability, shipping eligibility, and legal requirements from authoritative sources.
+- Obtain ethics approval and informed consent where required before field research.
+- Protect personal, financial, business-sensitive, and precise location data.
+- Preserve search strategies, exports, screening decisions, extraction records, analysis steps, and source provenance.
+- Do not turn the study into promotional material or select methods merely to support a preferred solution.
 
 ## Directory map
 
-- `protocol/` — research questions, objectives, design, eligibility, and protocol versions.
-- `search/` — database strategies, dates, result counts, and search exports.
-- `screening/` — inclusion/exclusion decisions and reasons, where applicable.
-- `extraction/` — structured evidence or study data.
-- `analysis/` — analysis scripts, calculations, and documented outputs.
+- `protocol/` — governing plan, protocol versions, questions, methods, and decisions.
+- `search/` — academic database strategies, dates, result counts, and exports.
+- `screening/` — inclusion/exclusion decisions and reasons.
+- `extraction/` — structured evidence and study data.
+- `analysis/` — quantitative/qualitative analysis and reproducible outputs.
 - `manuscript/` — article drafts and final manuscript.
 - `references/` — verified bibliography and citation metadata.
 - `figures/` and `tables/` — source files and publication-ready assets.
-- `supplementary/` — appendices, instruments, and supplementary methods.
-- `output/` — generated DOCX/PDF and release artefacts.
-- `archive/` — original submitted packages and immutable source snapshots.
+- `supplementary/` — questionnaires, interview guides, appendices, and methods.
+- `output/` — generated DOCX/PDF and submission artefacts.
+- `archive/` — immutable original materials and superseded versions.
 
-## Research protocol
+## Prior protocol
 
-The initial research question, objectives, Design Science Research approach, candidate evaluation measures, safeguards, and stage gates are documented in [`protocol/research-protocol-v1.0.md`](protocol/research-protocol-v1.0.md). This is a protocol draft, not evidence that the proposed experiments or literature review have been executed.
+[`research-protocol-v1.0.md`](protocol/research-protocol-v1.0.md) is preserved as the earlier, narrower geospatial-discovery protocol. It is retained for research history and traceability; it does not limit the expanded scope defined by v2.0.
 
-## Initial next steps
+## Research workflow
 
-1. Audit the current WAYNAH codebase and identify the exact implemented artifact and version relevant to the study.
-2. Execute and document the literature searches; preserve exact queries, dates, exports, and screening decisions.
-3. Refine the research gap and freeze the evaluation protocol before collecting outcome measurements.
+1. Refine and freeze the governing protocol and terminology.
+2. Complete literature search strategies across the relevant domains.
+3. Deduplicate, screen, and assess source quality.
+4. Extract and synthesize evidence by domain and stakeholder group.
+5. Review Yemen-specific context, official statistics, laws, and provider terms.
+6. Design and validate field instruments and obtain required approvals.
+7. Collect and analyze field data where feasible and approved.
+8. Derive the integrated framework, requirements, and evaluation criteria.
+9. Evaluate the proposed framework and document limitations.
+10. Prepare, quality-check, and submit the scientific manuscript.
 
 ## Versioning
 
-All substantive changes should be committed with descriptive messages. Preserve original source files and record material revisions in a change log.
-
-
-## Status clarification — 18 December 2026
-
-The earlier “Research definition — pending” table has been superseded by protocol v1.0. The protocol is a working research plan, not a registered protocol, completed literature review, completed experiment, or evidence of measured results.
+Substantive changes require a descriptive commit and an entry in the research change log. Preserve raw source material and prior protocol versions. Any change to the research question, scope, sampling, instruments, or analysis plan must include its rationale and impact.
