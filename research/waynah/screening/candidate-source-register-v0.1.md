@@ -1,0 +1,95 @@
+# WAYNAH — Candidate Source Register v0.1
+
+**Research ID:** MGHAL-RESEARCH-002  
+**Created:** 2026-12-18  
+**Purpose:** Consolidated register of candidate sources surfaced in exploratory discovery rounds 1–4.  
+**Status:** Pre-screening inventory only. No source in this register is automatically included in the final review.
+
+## 1. How to interpret this register
+
+This file consolidates source candidates so that they can be tracked across domains without repeatedly rediscovering them. It is **not** a formal title/abstract screening dataset, full-text screening result, quality appraisal, or final bibliography.
+
+Statuses:
+- **Candidate — scholarly:** bibliographic record surfaced; full-text eligibility and quality appraisal remain pending unless separately stated.
+- **Candidate — official/context:** official or institutional source useful for contextual evidence; not a peer-reviewed study.
+- **Candidate — legal:** primary legal text or legal-source lead; current scope, amendments, application and enforcement require legal verification.
+- **Candidate — technical documentation:** documentation used to define technical concepts or procedures; not a research study.
+- **Market-scan lead only:** platform/provider description; cannot establish adoption, quality, trust, market share or coverage.
+- **Retrieval issue:** source identity or file access is unresolved; do not extract data until corrected.
+
+## 2. Candidate register
+
+| ID | Candidate source | Type | Main domains | Current triage status | Required next check |
+|---|---|---|---|---|---|
+| V-001 | Goodchild & Li (2012), *Assuring the quality of volunteered geographic information*, DOI 10.1016/j.spasta.2012.03.002 | Scholarly article | A, L, N | Candidate — scholarly | Retrieve full text; extract quality-assurance framework and limitations |
+| V-002 | Degrossi et al. (2018), *A taxonomy of quality assessment methods for volunteered and crowdsourced geographic information*, DOI 10.1111/tgis.12329 | Scholarly article | A, L, N | Candidate — scholarly | Retrieve full text; verify methods and taxonomy applicability |
+| V-003 | *Data trustworthiness and user reputation as indicators of VGI quality* (2018), DOI 10.1080/10095020.2018.1496556 | Scholarly article | A, L | Candidate — scholarly; metadata incomplete | Verify authors, journal metadata, full text and model validation |
+| V-004 | *Assessing Crowdsourced POI Quality: Combining Methods Based on Reference Data, History, and Spatial Relations* (2017), DOI 10.3390/ijgi6030080 | Scholarly article | A, L, N | Candidate — scholarly | Retrieve full text; extract datasets, quality dimensions and limits |
+| V-005 | Yeow et al. (2021), *Point-of-Interest (POI) Data Validation Methods: An Urban Case Study*, DOI 10.3390/ijgi10110735 | Scholarly article | A, N | Candidate — scholarly | Retrieve full text; assess transferability beyond Singapore |
+| V-006 | Aqeel et al. (2006), *On the development of name search techniques for Arabic*, DOI 10.1002/asi.20323 | Scholarly article | A, M | Candidate — scholarly | Retrieve full text; distinguish Arabic name-search methods from geographic benchmark data |
+| V-007 | *Learning to combine multiple string similarity metrics for effective toponym matching* (2017), DOI 10.1080/17538947.2017.1371253 | Scholarly article | A, M | Candidate — scholarly; metadata incomplete | Verify full authorship, journal details, dataset and full text |
+| V-008 | Zunino et al. (2020), *Evaluating the Performance of Three Popular Web Mapping Libraries*, DOI 10.3390/ijgi9100563 | Scholarly article | A, M, N | Candidate — scholarly | Retrieve full text; extract experimental conditions and performance measures |
+| V-009 | Netek et al. (2020), *Performance Testing on Vector vs. Raster Map Tiles*, DOI 10.3390/ijgi9020101 | Scholarly article | A, M | Candidate — scholarly | Retrieve full text; assess network/device assumptions |
+| V-010 | *A review of volunteered geographic information quality assessment methods* (2016), DOI 10.1080/13658816.2016.1189556 | Scholarly review | A, L, N | Candidate — scholarly; metadata incomplete | Verify authors, pages, full text and overlap with V-002 |
+| WEB2-001 | Junga (2025), *Fostering Opportunities for E-Commerce Growth in Yemen*, Sana'a Center | Policy research | B, C, D, E, L, M, N | Candidate — official/context | Retrieve full report and trace factual claims to primary evidence |
+| WEB2-002 | Al Harazi et al. (2023), *Unlocking the Potential of E-Commerce in Yemen*, Sustainability 15(18), 13712, DOI 10.3390/su151813712 | Scholarly article | B, C, D, E, L, M | Candidate — scholarly | Full-text appraisal of Grey AHP/TOPSIS, expert/sample design and limitations |
+| WEB2-003 | Alduais & Al-Smadi (2022), *Intention to Use E-Payments... Evidence from Yemen*, Economies 10(10), 259, DOI 10.3390/economies10100259 | Scholarly article | D, B, C, L, M, N | Candidate — scholarly | Full-text appraisal of online survey, sample, geography, model and coverage bias |
+| WEB2-004 | UNDP, *Yemen Financial Market Infrastructure and Inclusion Project (FMIIP)* | Official project description | D, B, L, M, N | Candidate — official/context | Verify latest project documents, scope, geographic coverage and implementation evidence |
+| WEB2-005 | Central Statistical Organization, *Geographic Information Systems Center* | Official institutional page | A, N | Candidate — official/context | Obtain actual datasets, standards, metadata, access conditions and version dates |
+| WEB2-006 | UN OCHA/CSO, *Yemen Subnational Administrative Boundaries (COD-AB)* | Geospatial dataset lead | A, N | Candidate — official/context; dataset pending | Retrieve source files; inspect PCodes, geometry, license, version and admin levels |
+| WEB2-007a | ACAPS, telecommunications disruptions report (2022) | Institutional report | M, N, A | Candidate — official/context | Retrieve full report; capture date, geographic coverage and underlying sources |
+| WEB2-007b | International Growth Centre Yemen report (2023) | Research/institutional report | M, N, K | Candidate — scholarly/context | Verify title, authors, methods, geography and full text |
+| WEB3-001 | Isaac et al. (2019), *Online learning usage within Yemeni higher education*, DOI 10.1016/j.compedu.2019.02.012 | Scholarly article | F, M, N | Candidate — scholarly | Retrieve full text; verify sample across nine public universities and model details |
+| WEB3-002 | Al-Selwi (2024), *Challenges to E-Learning at Queen Arwa University During COVID19* | Scholarly article | F, M, N | Candidate — scholarly | Appraise qualitative design, sampling, analysis and journal practices |
+| WEB3-003 | Abdullah (2025), *The Potential Difficulties in Applying E-Learning to English Instruction at Yemeni Universities* | Scholarly article | F, M, N | Candidate — scholarly | Retrieve full text; appraise questionnaire, sample and institution-specific scope |
+| WEB3-004 | UNESCO GEM/PEER Yemen Technology profile (archived page) | Official/context | F, M, H | Candidate — official/context; historical | Verify every cited programme/date against newer primary sources |
+| WEB3-005 | Yemen MICS 2022–2023 ICT equipment report PDF URL surfaced in search | Survey report | M, F, H | Retrieval issue | Do not extract from the misdirected PDF route; use verified official landing page and factsheet instead |
+| WEB3-MS-001 | BeeHive tradespeople marketplace public app listing | Platform description | J, L, M | Market-scan lead only | Verify operator, active availability, geography and independent evidence; do not infer quality or adoption |
+| WEB3-MS-002 | Mashroo3k home-maintenance app feasibility-study page | Commercial feasibility-study listing | J, K | Market-scan lead only | Obtain underlying study and methods if accessible; marketing page is not independent evidence |
+| WEB4-001 | UNICEF, *Yemen MICS-EAGLE Factsheet 2024* | Official statistical analysis | F, M, H | Candidate — official/context; PDF inspected | Extract denominators, age groups, weighting and exact figures from tables/figures |
+| WEB4-002 | CSO/UNICEF, *Yemen MICS 2022–2023 Survey Findings Report* official landing page | National survey source | M, F, all domains as context | Candidate — official/context; PDF route issue | Retrieve correct full report and datasets; do not use redirected Nepal PDF |
+| WEB4-003 | World Bank, *Yemen Economic Monitor: At a Crossroads — Renewed Conflict and Uncertainty* (Fall 2026); announcement dated 2026-12-16 | Official economic report | B, C, D, E, K, L | Candidate — official/context | Retrieve complete report; extract definitions, sources, geographic scope and data vintage |
+| WEB4-004 | World Bank, *Prosperity Data360 Tourism Country Snapshot: Yemen* (generated 2024-10-31) | Official statistical snapshot | G, E, B, K | Candidate — official/context; PDF inspected | Check indicator definitions and find updated tourism series; arrivals/receipts shown are old |
+| WEB4-005 | Yemen Law No. 13 of 2012 on the Right of Access to Information, WIPO Lex record | Legal text | L, N, A | Candidate — legal | Verify Arabic primary text, amendments, scope, jurisdictional application and enforcement |
+
+## 3. Provisional domain coverage
+
+This is a source-discovery map, not an assessment of how important a domain is or whether the evidence is sufficient.
+
+| Domain | Candidate sources now surfaced | Remaining evidence need |
+|---|---|---|
+| A — Geography, places, addresses | V-001–V-007, V-010, WEB2-005/006, PCGN Yemen lead | Authoritative Yemen gazetteers, administrative-level datasets below district, Arabic place-name benchmarks |
+| B — Local commerce and markets | WEB2-001/002, WEB4-003 | Merchant/user studies, market structure, local price/product information, urban/rural coverage |
+| C — International trade and assisted purchasing | WEB2-001/002, WEB4-003 | Customs/consumer process evidence, cross-border access, intermediary models, returns and platform terms |
+| D — Payments and financial services | WEB2-003/004, WEB4-003 | Current regulations, provider terms, geographic access, consumer outcomes and payment interoperability |
+| E — Orders, delivery, shipping | WEB2-001, WEB4-003/004 | Last-mile delivery, parcel tracking, address quality, courier coverage and delivery performance |
+| F — Education and academic resources | WEB3-001/002/003/004, WEB4-001/002 | Open resources, vocational training, course discovery, institutional data and digital access by group |
+| G — Travel, tourism, accommodation | WEB4-004, older sector-report lead | Current tourism supply, accommodation data, domestic travel information and booking access |
+| H — Digital services and virtual products | WEB3-004, WEB4-001 | Subscriptions, prepaid services, virtual products, terms, payment and access constraints |
+| I — Technology and electronics | Indirect e-commerce context only | Device market, repair, warranty, authenticity, import and after-sales evidence |
+| J — Professional and local services | WEB3-MS-001/002 | Independent studies, provider verification, reputation, service quality and geographic coverage |
+| K — Employment and economic opportunities | WEB2-007b, WEB4-003 | Labour-market studies, digital work, online job platforms, skills matching and access disparities |
+| L — Trust, governance, consumer protection | V-001/002/003/004/010, WEB2-001/002/004, WEB4-005 | Consumer law, complaint processes, fraud, platform accountability and current legal interpretation |
+| M — UX and digital inclusion | V-006/007/008/009, WEB3-001/002/003, WEB4-001 | Accessibility, low-bandwidth usability, Arabic UX, disability inclusion, digital literacy and field evaluation |
+| N — Privacy, security and integration | V-001/002/003/004, WEB2-004/005, WEB4-005 | Current cybersecurity policy, sector regulations, interoperability standards, enforcement and private-sector application |
+
+## 4. Rules before formal screening
+
+1. A source candidate is not an included study.
+2. Formal title/abstract screening begins only after a reproducible search export is available and deduplicated.
+3. Full-text eligibility is decided against the protocol criteria, with one explicit reason for each exclusion.
+4. Technical documentation, legal texts, policy reports and peer-reviewed studies remain separate evidence classes.
+5. Market-scan leads do not enter the scholarly evidence synthesis unless independently evaluated research is found.
+6. A source's Yemen focus does not by itself make it representative of all governorates, communities or political/economic contexts.
+7. Conflicting or outdated estimates are retained with source vintage and not averaged without methodological justification.
+
+## 5. Next controlled stage
+
+- Retrieve and verify full texts for the scholarly candidates.
+- Confirm metadata for all records with incomplete author/title/venue details.
+- Retrieve official geospatial data and full MICS files through valid routes.
+- Execute platform-specific database searches and preserve raw exports.
+- Deduplicate exported records and then create the formal title/abstract screening sheet.
+- Select quality-appraisal tools according to study design only after the actual eligible study set is known.
+
+**Integrity statement:** This register organizes candidates surfaced in public-web discovery rounds. It does not report formal screening counts, final included studies, a completed review, or PRISMA totals.
