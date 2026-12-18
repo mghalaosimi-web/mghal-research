@@ -100,3 +100,28 @@ The research investigates the problem domain independently and derives its frame
 ## Audit record
 
 See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for a document-structure audit and its explicit limits. Existing discovery files are preliminary and domain-limited; they are not a completed systematic or scoping review.
+
+
+## Current research status — 18 December 2026
+
+**Status:** Evidence-gathering and preliminary methodological appraisal in progress. The work is not yet a completed systematic/scoping review and is not ready for final Results or journal submission.
+
+### Latest verified working documents
+- [Fourteen-Domain Evidence Coverage and Gap Matrix v1.3](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v1.3.md) — consolidated all fourteen domains through retrieval Round 19.
+- [Preliminary Methodological Quality Appraisal v0.5](analysis/preliminary-methodological-quality-appraisal-v0.5.md) — narrative quality/risk-of-bias flags for the accessible empirical studies.
+- [Source-Claim Verification Log v0.2](analysis/source-claim-verification-log-v0.2.md) — denominator, source-vintage, overlap, self-report and unsupported-claim audit.
+- [Research Readiness and Next-Steps Report v0.1](analysis/research-readiness-and-next-steps-v0.1.md) — completed work, evidence maturity, blockers and conditions before final Results.
+- [Database-Specific Query Adaptation Guide v1.0](search/database-query-adaptation-guide-v1.0.md) — bilingual domain query templates adapted for major databases.
+- [Academic Database Search Execution Status Log v0.1](search/database-execution-status-log-v0.1.md) — records that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not yet documented.
+
+### Recorded work volume
+- 19 source discovery/retrieval/market-scan rounds.
+- 17 structured evidence-extraction rounds, plus a full-text supplement.
+- 99 unique WEB identifiers in the candidate register; these are mixed source leads, not 99 included studies or 99 full texts.
+- The raw COD-AB archive has not been retrieved or geometrically validated.
+- No formal Scopus/WoS/IEEE/ACM export, deduplication count or PRISMA flow is claimed.
+
+### Binding next gate
+Execute formal database searches and export original records; retrieve and validate COD-AB raw data; verify current licensed payment providers and legal instruments; then deduplicate, screen and complete design-specific quality appraisal before final Results writing.
+
+The independent research remains separate from the WAYNAH software product. Product implementation status must not be used as research evidence or as a domain classification.
