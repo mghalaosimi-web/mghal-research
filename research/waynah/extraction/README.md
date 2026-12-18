@@ -31,3 +31,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 12 — Digital Learning and Higher Education](evidence-extraction-round-12-digital-learning-higher-education.md) — student online-learning use, adoption intention and EFL faculty challenges, with sampling and reporting caveats.
 
 - [Evidence Extraction Round 13 — Yemen Digital Marketplaces and Consumer-Goods Leads](evidence-extraction-round-13-yemen-digital-marketplace-and-consumer-goods-leads.md) — distinguishes platform self-descriptions and website snapshots from investigative journalism and international technical standards.
+
+- [Evidence Extraction Round 14 — Tourism, Hotel Resilience and Commercial Delivery](evidence-extraction-round-14-tourism-hotel-delivery-services.md) — qualitative hotel studies, CSO data availability, postal service specifications and commercial provider claims.
