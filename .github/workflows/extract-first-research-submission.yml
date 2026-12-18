@@ -1,0 +1,62 @@
+name: Extract first research submission archive
+
+on:
+  push:
+    paths:
+      - "research/arabic-mobile-wallet-receipt-forensics/archive/EXTRACT_NOW"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract-submission:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate and extract archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          ARCHIVE="research/arabic-mobile-wallet-receipt-forensics/archive/AlManar_Arabic_Wallet_Receipts_Submission_Package.zip"
+          DEST="research/arabic-mobile-wallet-receipt-forensics/submission-package"
+          test -s "$ARCHIVE"
+          mkdir -p "$DEST"
+          python3 - <<'PY'
+          import pathlib, zipfile
+          archive = pathlib.Path("research/arabic-mobile-wallet-receipt-forensics/archive/AlManar_Arabic_Wallet_Receipts_Submission_Package.zip")
+          dest = pathlib.Path("research/arabic-mobile-wallet-receipt-forensics/submission-package")
+          with zipfile.ZipFile(archive) as z:
+              bad = []
+              for info in z.infolist():
+                  p = pathlib.PurePosixPath(info.filename)
+                  if p.is_absolute() or ".." in p.parts:
+                      bad.append(info.filename)
+              if bad:
+                  raise SystemExit("Unsafe archive paths: " + repr(bad))
+              z.extractall(dest)
+          files = [p for p in dest.rglob("*") if p.is_file()]
+          if not files:
+              raise SystemExit("Archive extraction produced no files")
+          print(f"Extracted {len(files)} files into {dest}")
+          for p in files:
+              print(p)
+          PY
+
+      - name: Commit extracted submission package
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/arabic-mobile-wallet-receipt-forensics/submission-package
+          if git diff --cached --quiet; then
+            echo "No extracted-file changes to commit."
+            exit 0
+          fi
+          git commit -m "research-001: extract college submission package"
+          git push
