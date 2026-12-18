@@ -12,3 +12,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Discovery Round 5 — 2026-12-18](source-discovery-round-5-2026-12-18.md) — targeted discovery for spatial accessibility, road resilience, digital inclusion, logistics, tourism and governance. Exploratory only; no database-export or PRISMA counts.
 
 - [Source Discovery Round 6 — 2026-12-18](source-discovery-round-6-2026-12-18.md) — targeted discovery on youth digital work, women's livelihoods, tourism/accommodation and electronics/consumer protection. Evidence classes remain separated.
+
+- [Targeted Source Retrieval Round 7 — 2026-12-18](source-retrieval-round-7-2026-12-18.md) — full-text retrieval of Yemen Consumer Protection Law 46/2008 and its 2010 executive regulation, Sana'a Center women's economic empowerment report, full World Bank Fall 2026 Yemen Economic Monitor, and official COD-AB metadata. Raw COD-AB geometries remain unvalidated.
