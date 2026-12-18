@@ -169,3 +169,14 @@ See [Evidence Extraction Round 9](../extraction/evidence-extraction-round-9-priv
 - WEB7-025: Al Harazi et al. (2023), DOI 10.3390/su151813712. Full article retrieved; Grey AHP/TOPSIS expert prioritization; panel size/composition not clearly disclosed in inspected methods.
 
 See [Evidence Extraction Round 10](../extraction/evidence-extraction-round-10-ecommerce-consumer-sme-studies.md), [Source Retrieval Round 12](../search/source-retrieval-round-12-2026-12-18.md), and [Preliminary Quality Appraisal v0.1](../analysis/preliminary-methodological-quality-appraisal-v0.1.md).
+
+
+## Retrieval status update — Round 13 (2026-12-18)
+
+- WEB7-026: Al-Azazi & Al-Rafeeq (2024), Sana’a University Journal of Human Sciences, full 43-page PDF retrieved; 646 women in Amanat Al-Asimah, 403 online/243 paper; sample-specific mobile-money use 65%; smartphone ownership 98%, internet access 99.5%; no national probability frame established.
+- WEB7-027: Mana'a et al. (2024), Queen Arwa University Journal, full 15-page PDF retrieved; 159 completed of 200 distributed in Sana’a; 81.1% male, 47.2% students; separate one-predictor regressions flagged.
+- WEB7-028: Alshebami (2026), FinTech, full article retrieved; 259 MSEs in Sana’a via convenience/snowball sampling; PLS-SEM; ethics approval and consent reported; continuity intention, not observed survival.
+- WEB7-029: UNDP/World Bank FMIIP official project page retrieved; 2025 baselines: 10,761 electronic-payment beneficiaries, 170 merchants accepting e-payments, 375,252 active e-wallet accounts; 2030 targets recorded separately.
+- WEB7-030: OECD Yemen financial-sector chapter retrieved; 12% current-account and 11% savings-account ownership reported; no clear financial-consumer framework as of end-2021 only, predating CBY 2023 instructions.
+
+See [Evidence Extraction Round 11](../extraction/evidence-extraction-round-11-mobile-money-ewallet-sme-fmiip.md), [Source Retrieval Round 13](../search/source-retrieval-round-13-2026-12-18.md), and [Preliminary Methodological Quality Appraisal v0.2](../analysis/preliminary-methodological-quality-appraisal-v0.2.md).
