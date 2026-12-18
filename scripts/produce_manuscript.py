@@ -19,7 +19,7 @@ for p in (SRC, LOGO):
 if not LOGO.read_bytes().startswith(b"\xff\xd8"): raise RuntimeError("Official logo must remain the supplied JPEG.")
 OUT.mkdir(exist_ok=True)
 raw=SRC.read_text(encoding="utf-8")
-title="Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Scoping Review of Image Forensics, Arabic OCR, and Messaging-App Recompression"
+title=next((line[2:].strip() for line in raw.splitlines() if line.startswith("# ")), "Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map")
 authors=[
 ("Mohammed Ghaleb Alaosimi*¹","m.gh.alaosimi@gmail.com","https://orcid.org/0009-0000-6007-3170"),
 ("Arfat Abdullah Alkamly¹","alkamlyrfat@gmail.com","https://orcid.org/0009-0008-1348-5146"),
