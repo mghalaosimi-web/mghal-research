@@ -17,8 +17,8 @@ A central, versioned repository for independent academic research projects. Each
 
 | No. | Project | Status | Workspace |
 |---:|---|---|---|
-| 01 | Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots | Manuscript/archive uploaded; independent archive inspection and publication checks pending | [arabic-mobile-wallet-receipt-forensics](research/arabic-mobile-wallet-receipt-forensics/README.md) |
-| 02 | WAYNAH (وَيْنَه؟) — Research Project | Workspace created; research question and protocol to be defined | [waynah](research/waynah/README.md) |
+| 01 | Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots | Author-confirmed completed package; uploaded and submitted to the college; frozen archive | [arabic-mobile-wallet-receipts](research/arabic-mobile-wallet-receipts/README.md) |
+| 02 | WAYNAH (وَيْنَه؟) — Research Project | Protocol v1.0 drafted; preliminary literature discovery logged; formal searches and artifact evaluation pending | [waynah](research/waynah/README.md) |
 
 ## Standard project structure
 
