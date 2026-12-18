@@ -7,7 +7,7 @@
 
 ## Current status
 
-<badge>Workspace initialized — research not yet conducted</badge>
+**Status:** Workspace initialized; research has not yet been conducted.
 
 This directory establishes an independent workspace for research related to WAYNAH. It is a project container, not a completed study or a registered protocol.
 
