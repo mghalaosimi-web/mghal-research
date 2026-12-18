@@ -27,3 +27,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 10 — Yemen E-Commerce Consumer and SME Empirical Studies](evidence-extraction-round-10-ecommerce-consumer-sme-studies.md) — extracts methods, sample boundaries, findings, duplication risks and reporting inconsistencies across studies from 2023–2026.
 
 - [Evidence Extraction Round 11 — Mobile Money, E-Wallet and FMIIP](evidence-extraction-round-11-mobile-money-ewallet-sme-fmiip.md) — separates women's self-reported use, e-wallet intention, MSE continuity intention and official project baselines/targets.
+
+- [Evidence Extraction Round 12 — Digital Learning and Higher Education](evidence-extraction-round-12-digital-learning-higher-education.md) — student online-learning use, adoption intention and EFL faculty challenges, with sampling and reporting caveats.
