@@ -180,3 +180,12 @@ See [Evidence Extraction Round 10](../extraction/evidence-extraction-round-10-ec
 - WEB7-030: OECD Yemen financial-sector chapter retrieved; 12% current-account and 11% savings-account ownership reported; no clear financial-consumer framework as of end-2021 only, predating CBY 2023 instructions.
 
 See [Evidence Extraction Round 11](../extraction/evidence-extraction-round-11-mobile-money-ewallet-sme-fmiip.md), [Source Retrieval Round 13](../search/source-retrieval-round-13-2026-12-18.md), and [Preliminary Methodological Quality Appraisal v0.2](../analysis/preliminary-methodological-quality-appraisal-v0.2.md).
+
+
+## Retrieval status update — Round 14 (2026-12-18)
+
+- WEB7-031: Isaac et al. (2019), Computers & Education, full PDF retrieved; 448 valid from 800 distributed, nine public universities, 58% response rate; existing online-learning users recruited at university libraries.
+- WEB7-032: Al-Azam et al. (2023), Proceedings of Computer Science, full PDF retrieved; 273 valid from about 280 replies; online prior users at seven institutions. Material numerical/reporting inconsistencies flagged (including mean 5.088 on a five-point scale).
+- WEB7-033: Alrefaee et al. (2025), TESOL and Technology Studies, full PDF retrieved; 50 purposively sampled EFL lecturers from three Yemeni universities; instrument alpha .752–.839; faculty perceptions and challenges only.
+
+See [Evidence Extraction Round 12](../extraction/evidence-extraction-round-12-digital-learning-higher-education.md), [Source Retrieval Round 14](../search/source-retrieval-round-14-2026-12-18.md), and [Preliminary Methodological Quality Appraisal v0.3](../analysis/preliminary-methodological-quality-appraisal-v0.3.md).
