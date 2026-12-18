@@ -13,3 +13,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 3 — Spatial Access, Digital Inclusion, Logistics and Governance](evidence-extraction-round-3-spatial-digital-inclusion-logistics.md) — structured extraction from two Yemen-specific geospatial studies and selected official/institutional sources. It preserves source classes, indicator vintages and limits.
 
 - [Evidence Extraction Round 4 — Youth Work, Tourism and Consumer Goods](evidence-extraction-round-4-youth-work-tourism-consumer-goods.md) — preliminary extraction from one full scholarly article and selected institutional, policy, media and consumer-association sources.
+
+- [Evidence Extraction Round 5 — Law, Trade Context, Administrative Boundaries and Women's Economic Participation](evidence-extraction-round-5-law-trade-geodata-women.md) — preliminary structured extraction from full Arabic legal texts, Sana'a Center's 2024 full report, World Bank Fall 2026 Economic Monitor and official OCHA/CSO COD-AB metadata. Includes legal-scope correction and source-specific limitations.
