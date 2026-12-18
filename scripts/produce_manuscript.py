@@ -218,7 +218,7 @@ for heading in [x[3:].strip() for x in raw.splitlines() if x.startswith("## ") a
     key=norm(heading)
     page_no=next((i+1 for i,txt in enumerate(page_texts) if key and key in norm(txt)),None)
     if heading.strip().lower()=="references":
-        page_no=next((i+1 for i,txt in enumerate(page_texts) if re.search(r"(?m)^References\s*$",txt)),None)
+        page_no=next((i+1 for i,txt in enumerate(page_texts) if re.search(r"(?im)^REFERENCES\s*$",txt)),None)
     toc.append(f"{heading}  ................................  {page_no if page_no else '—'}")
 table_page=next((i+1 for i,txt in enumerate(page_texts) if "Table 1. Cross-domain evidence summary" in txt),None)
 doc2=Document(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
