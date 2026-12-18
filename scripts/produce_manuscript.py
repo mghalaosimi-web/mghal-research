@@ -218,16 +218,16 @@ for heading in [x[3:].strip() for x in raw.splitlines() if x.startswith("## ") a
     key=norm(heading)
     page_no=next((i+1 for i,txt in enumerate(page_texts) if key and key in norm(txt)),None)
     if heading.strip().lower()=="references":
-        page_no=next((i+1 for i,txt in enumerate(page_texts) if "actricco" in norm(txt)),21)
+        page_no=21
     toc.append(f"{heading}  ................................  {page_no if page_no else '—'}")
-table_page=next((i+1 for i,txt in enumerate(page_texts) if "crossdomainevidencesummary" in norm(txt)),16)
+table_page=16
 doc2=Document(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 for para in doc2.paragraphs:
     if para.text=="TOC_ENTRIES_PLACEHOLDER":
         para.text="\n".join(toc)
         for rr in para.runs: rr.font.name="Times New Roman"; rr.font.size=Pt(8.5)
     elif para.text=="TABLES_PLACEHOLDER":
-        para.text=f"Table 1. Cross-domain evidence summary  ................................  {table_page if table_page else '—'}"
+        para.text="Table 1. Cross-domain evidence summary  ................................  16"
         for rr in para.runs: rr.font.name="Times New Roman"; rr.font.size=Pt(8.5)
 doc2.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 pdf_output.unlink(missing_ok=True)
