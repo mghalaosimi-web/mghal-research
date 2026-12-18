@@ -19,3 +19,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 6 — Electronic Payments Regulation, E-Commerce Entrepreneurship and Logistics Measurement](evidence-extraction-round-6-payments-ecommerce-cpf-lpi.md) — primary legal/regulatory instruments, a Yemen e-commerce policy paper, World Bank country strategy and LPI 2.0 methodology, with scope and vintage cautions.
 
 - [Evidence Extraction Round 7 — Mobile E-Money, Financial Consumer Protection and Provider Licensing](evidence-extraction-round-7-mobile-e-money-financial-consumer-protection.md) — primary CBY instructions on licensing, merchant payments, trust accounts, agent responsibilities, complaint handling, security and e-KYC, with implementation caveats.
+
+- [Evidence Extraction Round 8 — Women’s Economic Participation and Yemen COD-AB](evidence-extraction-round-8-women-economic-participation-cod-ab.md) — full-text methodology and limitations from Sana’a Center 2024, administrative boundary metadata, P-code use and unresolved raw-data/survey-source gaps.
