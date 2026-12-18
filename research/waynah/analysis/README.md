@@ -34,3 +34,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Preliminary Methodological Quality Appraisal v0.5](preliminary-methodological-quality-appraisal-v0.5.md) — adds appraisal for 2021/2023 SME studies, 2019 narrative source, 2024 low-transparency report and 2026 one-university youth study.
 - [Source-Claim Verification Log v0.2](source-claim-verification-log-v0.2.md) — adds unsupported 2024 e-commerce figures and bounded 2021/2023/2026 SME/youth estimates.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.2](fourteen-domain-evidence-coverage-and-gap-matrix-v1.2.md) — incorporates SME ICT evidence and downgrades unsupported market statistics.
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.3](fourteen-domain-evidence-coverage-and-gap-matrix-v1.3.md) — reconciles all fourteen domain rows with retrieval rounds 1–19, including e-learning, SME, hotel/tourism and postal-service evidence.
