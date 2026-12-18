@@ -20,3 +20,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Targeted Source Retrieval Round 9 — 2026-12-18](source-retrieval-round-9-2026-12-18.md) — Central Bank mobile e-money instructions, financial consumer protection rules, electronic KYC instructions and official supervised-entity directories.
 
 - [Source Retrieval Round 10 — 2026-12-18](source-retrieval-round-10-2026-12-18.md) — Sana’a Center 2024 women's economic participation report, Yemen COD-AB metadata and ROWAD survey citation trace.
+
+- [Source Retrieval Round 11 — 2026-12-18](source-retrieval-round-11-2026-12-18.md) — Law 13/2012 privacy scope, 2026 cybercrime draft status, Saferworld digital-abuse evidence and Sana’a Center 2025 e-commerce policy brief.
