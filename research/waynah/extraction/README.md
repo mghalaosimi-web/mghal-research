@@ -15,3 +15,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 4 — Youth Work, Tourism and Consumer Goods](evidence-extraction-round-4-youth-work-tourism-consumer-goods.md) — preliminary extraction from one full scholarly article and selected institutional, policy, media and consumer-association sources.
 
 - [Evidence Extraction Round 5 — Law, Trade Context, Administrative Boundaries and Women's Economic Participation](evidence-extraction-round-5-law-trade-geodata-women.md) — preliminary structured extraction from full Arabic legal texts, Sana'a Center's 2024 full report, World Bank Fall 2026 Economic Monitor and official OCHA/CSO COD-AB metadata. Includes legal-scope correction and source-specific limitations.
+
+- [Evidence Extraction Round 6 — Electronic Payments Regulation, E-Commerce Entrepreneurship and Logistics Measurement](evidence-extraction-round-6-payments-ecommerce-cpf-lpi.md) — primary legal/regulatory instruments, a Yemen e-commerce policy paper, World Bank country strategy and LPI 2.0 methodology, with scope and vintage cautions.
