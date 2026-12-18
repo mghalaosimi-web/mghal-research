@@ -1,6 +1,4 @@
-# Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Scoping Review of Image Forensics, Arabic OCR, and Messaging-App Recompression
-
-**Arabic title:** كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: مراجعة استكشافية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل
+# Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression
 
 **Article type:** Preliminary scoping evidence map (scoping review in progress)  
 **Reporting framework:** PRISMA-ScR-informed; full reporting pending completion of searching, screening, and charting  
@@ -12,7 +10,7 @@
 Screenshots of mobile-wallet receipts are frequently treated as visual evidence of digital payments, yet an image of a receipt is not itself an authoritative transaction record. Editing, recompression, resizing, cropping, and text-rendering effects may complicate visual inspection. Arabic-language interfaces introduce additional text-recognition and layout challenges. Existing Arabic OCR surveys describe script-specific recognition issues, while a recent multi-domain benchmark provides a newer evaluation resource for Arabic document understanding [2], [3].
 
 ### Objective
-This scoping review aims to map research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots, focusing on digital image forensics, Arabic optical character recognition (OCR), transformations introduced by messaging applications, and semantic or structural validation.
+This preliminary evidence map identifies and organizes research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots, focusing on digital image forensics, Arabic optical character recognition (OCR), transformations introduced by messaging applications, and semantic or structural validation.
 
 ### Methods
 This preliminary evidence map was assembled through targeted discovery and source-level verification of accessible scholarly papers, official proceedings, dataset documentation, and selected technical disclosures. The currently charted records were characterized by task, data source, language, acquisition pathway, manipulation type, evaluation design, and relevance to Arabic mobile-wallet screenshots. This work is not yet a completed scoping review: comprehensive database searching, deduplication, independent screening, full-text eligibility assessment, and final data charting remain incomplete. No final PRISMA-ScR flow or included-study count is therefore reported.
@@ -25,24 +23,6 @@ The evidence supports a layered research design combining image-integrity analys
 
 **Keywords:** mobile wallets; receipt screenshots; image forensics; image manipulation; Arabic OCR; document analysis; messaging applications; recompression; scoping review; PRISMA-ScR.
 
-## الملخص العربي
-
-### الخلفية
-قد تُستخدم لقطات شاشة إيصالات المحافظ الإلكترونية بوصفها دليلاً بصرياً على تنفيذ المدفوعات، إلا أن صورة الإيصال ليست سجلاً موثوقاً بذاتها لإثبات وقوع المعاملة. فقد تتعرض الصورة للتحرير أو القص أو تغيير الحجم أو إعادة الضغط، كما تفرض الواجهات العربية تحديات إضافية على استخراج النصوص وترتيبها وفهمها.
-
-### الهدف
-تهدف هذه المراجعة الاستكشافية إلى رسم خريطة للأبحاث المتعلقة بكشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية، مع التركيز على الأدلة الجنائية للصور، والتعرف الضوئي على الحروف العربية، والتحويلات التي تجريها تطبيقات التراسل، والتحقق الدلالي والبنيوي.
-
-### المنهجية
-أُعدّت خريطة استكشافية للأدلة بالاستناد إلى بروتوكول يراعي إرشادات PRISMA-ScR، مع اكتشاف موجّه للمصادر والتحقق من الأبحاث المتاحة مفتوحة الوصول، وأوراق المؤتمرات الرسمية، ووثائق مجموعات البيانات، وبعض الإفصاحات التقنية. جرى توصيف المصادر بحسب المهمة والبيانات واللغة وطريقة الحصول على الصورة ونوع التلاعب وتصميم التقييم ومدى صلتها بلقطات إيصالات المحافظ العربية. وتمثل هذه المخطوطة الأدلة التي جرى التحقق منها في المستودع حاليًا؛ ولا تدّعي امتلاك صادرات قواعد البيانات المدفوعة أو اكتمال إجراءات اختيار المصادر وفق PRISMA-ScR.
-
-### النتائج
-تقدم الأدبيات التي جرى رسم خريطتها مكونات بحثية منفصلة تشمل كشف التلاعب النصي في لقطات الهواتف، وتلاعب الإيصالات والمستندات، والتعرف الضوئي على الحروف العربية وفهم الإيصالات، وكشف المستندات المولدة بالذكاء الاصطناعي، والتحويلات المرتبطة بتطبيقات التراسل. وتُعد STFD/FSTS من أقرب الأدلة إلى صور لقطات الشاشة، بينما تعتمد موارد مثل Find it again! وTampered-SROIE على إيصالات تجزئة ممسوحة ضوئيًا. وتدعم موارد OCR العربية التعرف على النصوص واستخراج الحقول، لكنها لا توفر تسميات موثقة لكشف التلاعب في لقطات المحافظ. كما تعرض TruFor نتائج عن WhatsApp على مجموعات عامة لتزوير الصور، لا على إيصالات دفع عربية. ولا تثبت المصادر التي جرى التحقق منها حاليًا وجود نظام متكامل اختُبر على لقطات محافظ عربية بعد تمريرها عبر تطبيقات التراسل، وقورنت نتائجه بسجلات المعاملات الرسمية. ولم يُعلن عدد نهائي للدراسات المشمولة لأن البحث والفرز الشاملين لم يُغلقا بعد.
-
-### الخلاصة
-تدعم الأدلة تصميمًا بحثيًا متعدد الطبقات يجمع تحليل سلامة الصورة، والتعرف الضوئي على الحروف العربية، وفحص الاتساق البنيوي، والتحقق المستقل من سجلات مزود الخدمة. وتتمثل الفجوة الأساسية في غياب تحقق منشور يجمع بين واجهات المحافظ العربية والتلاعب الواقعي وتحويلات تطبيقات التراسل ضمن المصادر التي رُسمت خريطتها حاليًا. ولا تكفي لقطة الشاشة وحدها لإثبات اكتمال الدفع.
-
-**الكلمات المفتاحية:** المحافظ الإلكترونية؛ لقطات شاشة الإيصالات؛ الأدلة الجنائية للصور؛ كشف التلاعب؛ التعرف الضوئي على الحروف العربية؛ تحليل المستندات؛ تطبيقات التراسل؛ إعادة ضغط الصور؛ المراجعة الاستكشافية.
 
 ## 1. Introduction
 
