@@ -10,3 +10,5 @@
 Store database-specific search strategies, exact queries, search dates, filters, result counts, and exported records here. Do not record a search as completed unless it was actually executed.
 
 - [Source Discovery Round 5 — 2026-12-18](source-discovery-round-5-2026-12-18.md) — targeted discovery for spatial accessibility, road resilience, digital inclusion, logistics, tourism and governance. Exploratory only; no database-export or PRISMA counts.
+
+- [Source Discovery Round 6 — 2026-12-18](source-discovery-round-6-2026-12-18.md) — targeted discovery on youth digital work, women's livelihoods, tourism/accommodation and electronics/consumer protection. Evidence classes remain separated.
