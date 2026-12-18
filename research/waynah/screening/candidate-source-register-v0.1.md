@@ -189,3 +189,17 @@ See [Evidence Extraction Round 11](../extraction/evidence-extraction-round-11-mo
 - WEB7-033: Alrefaee et al. (2025), TESOL and Technology Studies, full PDF retrieved; 50 purposively sampled EFL lecturers from three Yemeni universities; instrument alpha .752–.839; faculty perceptions and challenges only.
 
 See [Evidence Extraction Round 12](../extraction/evidence-extraction-round-12-digital-learning-higher-education.md), [Source Retrieval Round 14](../search/source-retrieval-round-14-2026-12-18.md), and [Preliminary Methodological Quality Appraisal v0.3](../analysis/preliminary-methodological-quality-appraisal-v0.3.md).
+
+
+## Retrieval status update — Round 15 (2026-12-18)
+
+- WEB7-034: YemenYP public business directory snapshot inspected; 3,006 self-displayed listings and other metrics. Self-published, unverified; market-scan lead only.
+- WEB7-035: Bambaad classified platform snapshot inspected; page displayed zero listings at crawl time. One dynamic snapshot only; no inference about national market absence.
+- WEB7-036: Mawjood local services page inspected; service categories and certification claims are platform self-description; coverage and credentials unverified.
+- WEB7-037: Alawal construction directory page inspected; specialized directory/service discovery self-description; operational listings and transactions unverified.
+- WEB7-038: Rise for Yemen 2023 freelancing-payment commentary inspected; contextual lead, not prevalence evidence.
+- WEB7-039: South24 2025 counterfeit-products investigation in Aden inspected; qualitative journalism, not a national market survey.
+- WEB7-040: Belqees 2024 used/smuggled goods and mobile-phone investigation inspected; qualitative case evidence only.
+- WEB7-041: ITU-T Q.5054 (2025) consumer-centred anti-counterfeit ICT device framework inspected; international technical recommendation, not Yemen legislation.
+
+See [Evidence Extraction Round 13](../extraction/evidence-extraction-round-13-yemen-digital-marketplace-and-consumer-goods-leads.md) and [Market-Scan Round 15](../search/source-retrieval-round-15-2026-12-18.md).
