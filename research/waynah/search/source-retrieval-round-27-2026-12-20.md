@@ -44,3 +44,10 @@
 - Methods: public search, official provider/ministry pages and a publicly hosted carrier PDF.
 - No paid services or subscription databases used.
 - No formal academic database exports or PRISMA counts created.
+
+
+## R27 follow-up — COD-AB alternate catalogue mirror check (2026-12-20)
+- Inspected Glitchdata's COD-AB catalogue card and machine-readable API: https://glitchdata.com/datasets/ocha-field-information-services-section/yemen-subnational-administrative-boundaries and https://glitchdata.com/api/datasets/ocha-field-information-services-section/yemen-subnational-administrative-boundaries.
+- The catalogue card reports an update timestamp of 2026-12-19T22:45:37Z, licence CC BY 3.0 IGO, and lists GeoJSON ZIP, Shapefile ZIP and XLSX files. Its API response explicitly says Glitchdata catalogues the dataset but does not host or modify the files; each download URL points back to the OCHA FISS publisher copy.
+- Alternative download attempts for the GeoJSON and XLSX through the mirror's resolve URLs failed in this environment. No raw file, byte size, checksum or GIS validation was obtained.
+- This is a metadata freshness/access-path update only; it does not change G9 (spatial validation remains blocked).
