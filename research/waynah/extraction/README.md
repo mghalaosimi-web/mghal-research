@@ -53,3 +53,6 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 
 
 - [Evidence Extraction Round 24 — Complaints, Customs and Postal Service](evidence-extraction-round-24-complaints-customs-and-postal-service.md) — extracts government complaint-channel descriptions, the RSD launch scope, DHL's January 2019 broker-clearance guidance and Yemen Post's advertised delivery windows with vintage and performance limitations.
+
+
+- [Evidence Extraction Round 25 — Postal, Customs and Administrative Data](evidence-extraction-round-25-postal-customs-and-administrative-data.md) — extracts Yemen Post's advertised parcel terms, Customs Authority personal-import workflow, Customs Law Articles 53/55/55 bis/56/82 bis, and structural checks of a secondary open administrative dataset.
