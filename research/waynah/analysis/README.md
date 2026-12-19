@@ -44,3 +44,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.6](fourteen-domain-evidence-coverage-and-gap-matrix-v1.6.md) — updates commerce, payments, UX, geography and methodological gaps using Round 22.
 
 - [Research Completion Gate v0.1](research-completion-gate-v0.1.md) — objective acceptance criteria and hard blockers for declaring evidence collection, screening, analysis and manuscript complete.
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.7](fourteen-domain-evidence-coverage-and-gap-matrix-v1.7.md) — updates the official COD-AB metadata trail using the current HDX CKAN API resources while preserving the raw-file/GIS validation blocker.
+- [Research Completion Gate v0.2](research-completion-gate-v0.2.md) — supersedes v0.1 as the current objective closure checklist and records the updated HDX retrieval state.
