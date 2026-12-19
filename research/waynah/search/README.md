@@ -56,3 +56,6 @@ Store database-specific search strategies, exact queries, search dates, filters,
 
 
 - [Source Retrieval Round 26 — 2026-12-20](source-retrieval-round-26-2026-12-20.md) — YACPA accountant directory, Yemen Dental Association dentist network, Logistics Cluster partner import/logistics context, LogIE access mapping and COD-AB metadata recheck. Humanitarian and directory limitations preserved.
+
+
+- [Source Retrieval Round 27 — 2026-12-20](source-retrieval-round-27-2026-12-20.md) — official complaint portal leads, RSD launch announcement with bounded geography, historical DHL Yemen customs guidance and Yemen Post advertised business-shipping windows. Distinguishes announcements and provider claims from measured outcomes.
