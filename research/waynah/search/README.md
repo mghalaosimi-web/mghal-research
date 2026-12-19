@@ -53,3 +53,6 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 24 — 2026-12-20](source-retrieval-round-24-2026-12-20.md) — free public-source retrieval; full Al-Azazi & Al-Rafeeq PDF, Murshed dataset overlap, Al-Harazi panel audit, World Bank trade context and creative-sector digital access.
 
 - [Source Retrieval Round 25 — 2026-12-20](source-retrieval-round-25-2026-12-20.md) — Bazzarry case, Yemen Medical Council directory, electronics consumer-protection guidance and investigative market evidence.
+
+
+- [Source Retrieval Round 26 — 2026-12-20](source-retrieval-round-26-2026-12-20.md) — YACPA accountant directory, Yemen Dental Association dentist network, Logistics Cluster partner import/logistics context, LogIE access mapping and COD-AB metadata recheck. Humanitarian and directory limitations preserved.
