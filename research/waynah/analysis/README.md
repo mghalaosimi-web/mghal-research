@@ -47,3 +47,8 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.7](fourteen-domain-evidence-coverage-and-gap-matrix-v1.7.md) — updates the official COD-AB metadata trail using the current HDX CKAN API resources while preserving the raw-file/GIS validation blocker.
 - [Research Completion Gate v0.2](research-completion-gate-v0.2.md) — supersedes v0.1 as the current objective closure checklist and records the updated HDX retrieval state.
+
+- [Preliminary Methodological Quality Appraisal v0.7](preliminary-methodological-quality-appraisal-v0.7.md) — updates full-text appraisal for Al-Azazi & Al-Rafeeq, Murshed dataset overlap, Al-Harazi, the Cultural Atelier report and institutional/technical sources.
+- [Source-Claim Verification Log v0.4](source-claim-verification-log-v0.4.md) — records full-text denominators, recruitment limitations, likely duplicate dataset family and provider-availability evidence boundaries.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.8](fourteen-domain-evidence-coverage-and-gap-matrix-v1.8.md) — incorporates Round 24 while retaining major evidence gaps.
+- [Research Completion Gate v0.3](research-completion-gate-v0.3.md) — updates the closure decision after free-source retrieval.
