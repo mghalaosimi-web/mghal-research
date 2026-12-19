@@ -72,3 +72,13 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 
 - [COD-AB Alternative Open Data Structural Validation v0.1](codab-alternative-open-data-structural-validation-v0.1.md) — internal structural checks on a third-party CC BY 4.0 ADM1/ADM2 JSON dataset; no polygons or authoritative validation, and G9 remains blocked.
+
+
+
+## Round 28 updates and current controls
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.2](fourteen-domain-evidence-coverage-and-gap-matrix-v2.2.md) — updates A, C, D, E and N after Round 28; preserves the official COD-AB blocker and distinguishes secondary administrative data from authoritative boundaries.
+- [Preliminary Methodological Quality Appraisal v1.1](preliminary-methodological-quality-appraisal-v1.1.md) — appraises the new postal, customs-law, personal-import and third-party administrative-data sources.
+- [Source-Claim Verification Log v0.8](source-claim-verification-log-v0.8.md) — records legal text, provider claims and secondary dataset checks with their scope limits.
+- [Research Completion Gate v0.7](research-completion-gate-v0.7.md) — current research closure status after the three workstreams; formal database exports, complete screening, official GIS validation and fieldwork remain open.
+- [COD-AB Alternative Open Data Structural Validation v0.1](codab-alternative-open-data-structural-validation-v0.1.md) — structural validation of secondary JSON administrative data only; no polygon validation.
