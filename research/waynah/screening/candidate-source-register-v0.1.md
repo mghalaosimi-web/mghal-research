@@ -273,3 +273,14 @@ See [Evidence Extraction Round 20](../extraction/evidence-extraction-round-20-co
 - Free public search did not identify robust Yemen-wide empirical measures of counterfeit-device prevalence, repair/warranty outcomes, professional-service provider activity, consumer-parcel outcomes or commercial last-mile performance.
 
 See [Source Retrieval Round 24](../search/source-retrieval-round-24-2026-12-20.md), [Evidence Extraction Round 21](../extraction/evidence-extraction-round-21-fulltext-and-sector-context.md), [Quality Appraisal v0.7](../analysis/preliminary-methodological-quality-appraisal-v0.7.md), and [Claim Verification Log v0.4](../analysis/source-claim-verification-log-v0.4.md).
+
+
+## Retrieval status update — Round 25 (2026-12-20)
+
+- R25-001: Junga (2025), *Fostering Opportunities for E-Commerce Growth in Yemen*, full policy brief inspected; Bazzarry case describes own fleet in Aden/Sana'a, pickup, local warehousing, express transport, COD and local e-wallet/ATM options. Company scale metrics are interview/secondary-source claims, not independently audited.
+- R25-002: Yemen Medical Council official practitioner directory and search portal verified as a regulated medical-practitioner lookup/licensing service. Completeness, freshness and geographic coverage not independently audited; do not generalize to all professions.
+- R25-003: Yemen Consumer Protection Association electronics guidance identifies counterfeit/imitated devices and parts, missing invoices/warranties and consumer recourse concerns; advocacy guidance, not prevalence research.
+- R25-004: Association item reports complaints across multiple governorates about mobile phones and components; no count, sample or prevalence denominator. Its citation of Law 48/2008 is inconsistent with verified primary Law 46/2008 and must not be repeated.
+- R25-005: Belqees investigative report (2024-06-12) provides consumer/trader/official accounts of used and counterfeit goods; anecdotal, not a representative survey.
+
+See [Source Retrieval Round 25](../search/source-retrieval-round-25-2026-12-20.md), [Evidence Extraction Round 22](../extraction/evidence-extraction-round-22-bazzarry-services-and-device-protection.md), [Matrix v1.9](../analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v1.9.md), [Quality Appraisal v0.8](../analysis/preliminary-methodological-quality-appraisal-v0.8.md), and [Claim Verification Log v0.5](../analysis/source-claim-verification-log-v0.5.md).
