@@ -45,3 +45,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 20 — Consumer Behavior, Mobile Money and E-Commerce](evidence-extraction-round-20-consumer-behavior-mobile-money-and-ecommerce.md) — detailed sample, method, outcome and external-validity extraction for Yemen-specific studies.
 
 - [Evidence Extraction Round 21 — Full Text and Sector Context](evidence-extraction-round-21-fulltext-and-sector-context.md) — extracts Al-Azazi & Al-Rafeeq methods and use cases, Murshed dataset overlap, Al-Harazi expert method, World Bank trade context and creative-sector platform/payment findings.
+
+- [Evidence Extraction Round 22 — Bazzarry, Services and Device Protection](evidence-extraction-round-22-bazzarry-services-and-device-protection.md) — extracts the single-provider Bazzarry operating case, official medical directory functions and electronics consumer-protection evidence.
