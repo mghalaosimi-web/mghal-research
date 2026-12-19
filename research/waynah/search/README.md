@@ -59,3 +59,6 @@ Store database-specific search strategies, exact queries, search dates, filters,
 
 
 - [Source Retrieval Round 27 — 2026-12-20](source-retrieval-round-27-2026-12-20.md) — official complaint portal leads, RSD launch announcement with bounded geography, historical DHL Yemen customs guidance and Yemen Post advertised business-shipping windows. Distinguishes announcements and provider claims from measured outcomes.
+
+
+- [Source Retrieval Round 28 — 2026-12-20](source-retrieval-round-28-2026-12-20.md) — Yemen Post personal postal parcel service, Customs Authority personal-import procedure, Customs Law postal-parcel and electronic-process provisions, secondary Open Admin Data repository, and an unverified ACD portal claim.
