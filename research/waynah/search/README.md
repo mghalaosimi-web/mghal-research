@@ -47,3 +47,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 22 — 2026-12-19](source-retrieval-round-22-2026-12-19.md) — consumer-behavior and mobile-money study retrieval, overlapping-sample warning, and official COD-AB archive download failure log.
 
 - [Academic Database Search Execution Status Log v0.2](database-execution-status-log-v0.2.md) — refreshed 2026-12-19; confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports remain unverified, and records Round 22 public-web retrieval separately.
+
+- [Source Retrieval Round 23 — 2026-12-19](source-retrieval-round-23-2026-12-19.md) — revalidates current COD-AB package/resource IDs and workbook schema through HDX CKAN APIs; archive downloads and local GIS validation remain blocked.
