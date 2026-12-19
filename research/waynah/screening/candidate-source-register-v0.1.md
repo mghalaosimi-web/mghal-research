@@ -259,3 +259,17 @@ See [Evidence Extraction Round 17](../extraction/evidence-extraction-round-17-sm
 - Open Admin Data Yemen: secondary comparison lead only; provenance and codes not yet reconciled with official COD-AB.
 
 See [Evidence Extraction Round 20](../extraction/evidence-extraction-round-20-consumer-behavior-mobile-money-and-ecommerce.md), [Source-Claim Verification Log v0.3](../analysis/source-claim-verification-log-v0.3.md), and [Preliminary Methodological Quality Appraisal v0.6](../analysis/preliminary-methodological-quality-appraisal-v0.6.md).
+
+
+## Retrieval status update — Round 24 (2026-12-20)
+
+- R24-001: Al-Azazi & Al-Rafeeq (2024), full 43-page publisher PDF retrieved and inspected. n=646 (403 electronic, 243 paper); Al Amanah/Sana'a focus; full methods disclose unavailable complete national sampling frame; 423 (65%) reported mobile-money use. Previous abstract-only status superseded.
+- R24-002: Murshed (2023) demographic paper and Murshed & Ugurlu (2023) adoption paper both describe n=395 Yemen social-media users and overlapping 2022 survey periods. Treat as one highly likely shared dataset family; exact respondent-level identity not proven.
+- R24-003: Al-Harazi et al. (2023) publisher full text inspected; expert interviews/questionnaires and Grey AHP/TOPSIS confirmed; numeric panel size and recruitment frame not disclosed in inspected text.
+- R24-004: World Bank Yemen Economic Monitor Fall 2026 adds institutional trade/customs/cold-chain context; not parcel-level or commercial last-mile performance data.
+- R24-005: The Cultural Atelier in Yemen report adds mixed-method creative-sector evidence (139 retained survey records, 99 Yemen-based; 31 KIIs) on platform use and monetisation/payment barriers; purposive/online, sector-bounded, not nationally representative.
+- R24-006: Google/YouTube, Apple, Netflix and Mahatat sources establish provider-declared service availability only; payment success, renewal, affordability and actual adoption are unverified.
+- R24-007: ITU-T Q.5054 (2025) is a technical consumer-protection framework for counterfeit/stolen devices, not a Yemen prevalence study.
+- Free public search did not identify robust Yemen-wide empirical measures of counterfeit-device prevalence, repair/warranty outcomes, professional-service provider activity, consumer-parcel outcomes or commercial last-mile performance.
+
+See [Source Retrieval Round 24](../search/source-retrieval-round-24-2026-12-20.md), [Evidence Extraction Round 21](../extraction/evidence-extraction-round-21-fulltext-and-sector-context.md), [Quality Appraisal v0.7](../analysis/preliminary-methodological-quality-appraisal-v0.7.md), and [Claim Verification Log v0.4](../analysis/source-claim-verification-log-v0.4.md).
