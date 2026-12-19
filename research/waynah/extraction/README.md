@@ -50,3 +50,6 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 
 
 - [Evidence Extraction Round 23 — Professional Directories and Humanitarian Logistics](evidence-extraction-round-23-professional-directories-and-humanitarian-logistics.md) — structured extraction of YACPA membership/directory claims, Yemen Dental Association directory disclosures, Logistics Cluster partner survey summary and LogIE access-map description; not a national service-coverage or commercial delivery dataset.
+
+
+- [Evidence Extraction Round 24 — Complaints, Customs and Postal Service](evidence-extraction-round-24-complaints-customs-and-postal-service.md) — extracts government complaint-channel descriptions, the RSD launch scope, DHL's January 2019 broker-clearance guidance and Yemen Post's advertised delivery windows with vintage and performance limitations.
