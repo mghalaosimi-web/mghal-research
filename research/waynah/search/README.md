@@ -49,3 +49,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Academic Database Search Execution Status Log v0.2](database-execution-status-log-v0.2.md) — refreshed 2026-12-19; confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports remain unverified, and records Round 22 public-web retrieval separately.
 
 - [Source Retrieval Round 23 — 2026-12-19](source-retrieval-round-23-2026-12-19.md) — revalidates current COD-AB package/resource IDs and workbook schema through HDX CKAN APIs; archive downloads and local GIS validation remain blocked.
+
+- [Source Retrieval Round 24 — 2026-12-20](source-retrieval-round-24-2026-12-20.md) — free public-source retrieval; full Al-Azazi & Al-Rafeeq PDF, Murshed dataset overlap, Al-Harazi panel audit, World Bank trade context and creative-sector digital access.
