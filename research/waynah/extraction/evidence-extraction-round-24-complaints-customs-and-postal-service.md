@@ -36,3 +36,7 @@
 - The RSD announcement's explicit scope and the separate portal's unclear scope mean the channels must not be merged into one national service.
 - Postal service windows and carrier customs guides are provider documentation. They can define advertised processes/expectations but cannot establish realized outcomes.
 - Historical customs guidance is useful for identifying process questions, not for current fee calculation or legal advice.
+
+
+## COD-AB alternate retrieval attempt
+A Glitchdata catalogue/API mirror updated at 2026-12-19T22:45:37Z lists the official GeoJSON, Shapefile and XLSX resources and CC BY 3.0 IGO. The mirror explicitly states that it does not host or modify the files and points to the OCHA FISS publisher copy. Resolve/download attempts for GeoJSON and XLSX failed; no raw data or checksum was obtained. This does not clear the spatial-validation blocker.
