@@ -52,3 +52,8 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v0.4](source-claim-verification-log-v0.4.md) — records full-text denominators, recruitment limitations, likely duplicate dataset family and provider-availability evidence boundaries.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.8](fourteen-domain-evidence-coverage-and-gap-matrix-v1.8.md) — incorporates Round 24 while retaining major evidence gaps.
 - [Research Completion Gate v0.3](research-completion-gate-v0.3.md) — updates the closure decision after free-source retrieval.
+
+- [Preliminary Methodological Quality Appraisal v0.8](preliminary-methodological-quality-appraisal-v0.8.md) — evaluates the Bazzarry case, official medical practitioner directory and device/consumer-protection issue sources.
+- [Source-Claim Verification Log v0.5](source-claim-verification-log-v0.5.md) — adds source-scoped claims for Bazzarry, the Medical Council directory and device-market advocacy sources.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.9](fourteen-domain-evidence-coverage-and-gap-matrix-v1.9.md) — incorporates Round 25 and retains national evidence gaps.
+- [Research Completion Gate v0.4](research-completion-gate-v0.4.md) — current closure gate after Round 25.
