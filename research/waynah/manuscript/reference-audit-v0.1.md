@@ -1,0 +1,52 @@
+# WAYNAH — Reference and Claim Audit v0.1
+**Date:** 2026-12-20 | **Research ID:** MGHAL-RESEARCH-002
+**Purpose:** Provisional reference register for manuscript draft v0.1; not a final bibliography.
+
+## A. Scholarly sources previously inspected
+1. Garber et al. (2025). “Geospatial analysis and scale-up modelling of the impact of mobile programming on access to essential childhood vaccinations in Yemen.” *Communications Medicine*. DOI: https://doi.org/10.1038/s43856-025-00762-5. Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12008410/. Scope is vaccination access, not commercial delivery.
+2. Erokhin (2026). “Road-Closure Stress Testing of Essential-Service Accessibility in Yemen.” DOI: https://doi.org/10.1007/s12061-026-10012-3. Scenario modelling, not causal conflict impact or measured commercial travel time.
+3. Al-Hattami et al. (2023). “Determinants of interaction intention to purchase online in less developed countries: The moderating role of technology infrastructure.” *Cogent Social Sciences*, 9(1), 2213918. DOI: https://doi.org/10.1080/23311886.2023.2213918. University-linked online sample; intention is not completed purchasing.
+4. Al-Azazi, M. & Al-Rafeeq, M. (2024). “Yemeni Women's Use of Mobile Money Technology and Its Relation with Economic Empowerment to Achieve Sustainable Development (Case Study of Yemeni Women in Al Amanah Sana'a).” *Sana'a University Journal of Human Sciences*, 3(2), 30–72. DOI: https://doi.org/10.59628/jhs.v3i2.946. Localized study, not nationally representative.
+5. Murshed (2023). “How Demographic Variables Impact Online Consumer Behavior Towards Online Shopping: The Case of Yemen.” *Journal of Academic Social Sciences*, 11(147), 241–256. DOI: https://doi.org/10.29228/ASOS.73198. Online social-media sample; likely shared dataset family with Murshed & Ugurlu (2023).
+6. Al-Harazi et al. (2023). “Unlocking the Potential of E-Commerce in Yemen: Identifying Key Impacting Factors and Exploring Strategic Solutions.” *Sustainability*, 15(18), 13712. DOI: https://doi.org/10.3390/su151813712. Expert ranking/interviews, not consumer prevalence.
+7. Isaac et al. (2019). “Online learning usage within Yemeni higher education.” *Computers & Education*. DOI: https://doi.org/10.1016/j.compedu.2019.02.012. Historical university sample.
+8. Alhariry (2025). “E-commerce Orientation as a Freelancing Mechanism and Youth Unemployment Solution in the Digital Age.” DOI: https://doi.org/10.55074/hesj.vi49.1564. Small project sample, not a national market estimate.
+
+## B. Official, institutional and legal sources
+9. UNICEF. *Yemen MICS-EAGLE Factsheet* (October 2024). https://www.unicef.org/yemen/media/10491/file/Yemen_MICS_EAGLE_Factsheet_Oct_2024.pdf.pdf. Use household-level definitions and disaggregation, not individual-use rates.
+10. UNICEF/CSO. *Yemen MICS 2022–2023 Statistical Snapshot*. https://www.unicef.org/yemen/media/9116/file/Yemen%20MICS%202022-2023_Statistical%20Snapshot_ENGLISH.pdf. Preserve survey weights, denominators and inaccessible-cluster caveat.
+11. World Bank. *Yemen Economic Monitor, Fall 2026*. https://documents1.worldbank.org/curated/en/099845012092620806/pdf/IDU-bf846931-9252-4108-9bba-9aebed05941f.pdf. Institutional macro/trade/logistics context; distinguish consultation from measured performance.
+12. Central Statistical Organization (Yemen), Geographic Information Systems Center. https://cso-ye.org/en/geographic-information-systems-center/. Institutional role description; actual files/standards still need retrieval.
+13. UN OCHA/CSO, Yemen Subnational Administrative Boundaries (COD-AB). https://data.humdata.org/dataset/cod-ab-yem. Metadata describes ADM1=22 and ADM2=335; raw geometry not validated.
+14. Yemen Customs Authority. *Customs Law No. 14 of 1990 and amendments by Law No. 12 of 2010*. https://www.yemen-customs.net/wp-content/uploads/2023/07/Ar-YE-Customs-Law_2010-Amendments.doc.pdf. Article 53 addresses postal parcels; later amendments/current implementation require verification.
+15. Yemen Customs Authority. “Passengers — Dutiable Personal Imports.” https://www.yemen-customs.net/services-2/passengers/. Personal-import workflow only; not a universal parcel process.
+16. Yemen Post. “Personal Postal Parcel Service.” https://www.post.ye/web/index.php/postal-services/personal/postal-parcel-service. Indexed provider description; no delivery KPIs retrieved.
+17. Open Admin Data. *Yemen Administrative Divisions*. https://github.com/open-admin-data/yemen-administrative-divisions. CC BY 4.0 declared; third-party secondary dataset with structural checks but no polygon validation or complete record provenance.
+
+## C. Additional contextual sources
+18. Junga (2025). *Fostering Opportunities for E-Commerce Growth in Yemen*. Sana'a Center. https://sanaacenter.org/publications/policy-research/25516. Policy report; trace factual claims to primary sources.
+19. Yemen Consumer Protection Association. “Electronics and Electrical Appliances.” https://yemenconsumer.org/electronics/. Consumer guidance, not prevalence measurement.
+20. Internet Society Pulse. Yemen country report. https://pulse.internetsociety.org/en/reports/YE/. Indicator vintages and definitions vary.
+21. Yemen Customs Authority personal-import service page, cited above; no service fee does not mean zero customs duties/taxes.
+
+## D. Round 28 audit
+- Yemen Post page: direct open unavailable; indexed content only. Treat windows and terms as provider claims.
+- Customs Authority personal-import page: directly opened; scope limited to personal imports.
+- Customs Law PDF: directly opened and Article 53 located; online copy identifies 1990 law and 2010 amendment. Do not claim it is the latest consolidated legal position without checking later amendments.
+- Open Admin Data: README, license, schema and aggregate JSON retrieved; structural checks reproduced. Not official COD-AB.
+- ACD Yemen: portal claim only; no primary legal corroboration. Do not use as established legal obligation.
+
+## E. Claim guardrails
+| Claim | Source | Permitted wording | Do not infer |
+|---|---|---|---|
+| Urban/rural internet availability differs | MICS-EAGLE 2024 | Household-level availability indicators | Individual use or network quality |
+| Spatial access matters | Garber 2025; Erokhin 2026 | Health access model / road-closure scenarios | Commercial delivery performance |
+| Online purchase intention factors | Al-Hattami 2023 | Associations in university-linked online sample | Nationwide purchase behaviour |
+| Mobile money uses in surveyed women | Al-Azazi & Al-Rafeeq 2024 | Localized sample results | National female adoption or causal effect |
+| Postal tracking/insurance/windows | Yemen Post page | Provider-published service description | On-time rate or current coverage |
+| Postal parcels covered by Art. 53 | Customs Law text | Legal text refers to postal agreements and domestic law | Specific fee/time or consumer outcome |
+| Electronic customs procedures/payments | Arts. 55/55 bis/56/82 bis | Provisions permit specified methods subject to instructions | Live nationwide consumer e-customs service |
+| Secondary data structural coherence | Open Admin Data JSON | 22/335; internal ID/parent/count checks passed | Official boundary accuracy or polygon validity |
+
+## F. Remaining bibliographic audit
+Verify full author lists, pages, issue metadata and publisher records for every scholarly DOI before submission. Verify later legal amendments and implementing decisions. Retrieve full texts or document failed attempts for all candidates. Resolve the likely shared Murshed dataset family before counting independent studies. Do not cite search snippets as full-text findings.
