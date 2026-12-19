@@ -69,3 +69,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v0.7](source-claim-verification-log-v0.7.md) — records source-bounded complaint-channel, customs and postal claims.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.1](fourteen-domain-evidence-coverage-and-gap-matrix-v2.1.md) — cumulative domain update after Round 27; no measured complaint or courier outcome is inferred.
 - [Research Completion Gate v0.6](research-completion-gate-v0.6.md) — current closure decision after Round 27; formal database exports and raw spatial validation remain blockers.
+
+
+- [COD-AB Alternative Open Data Structural Validation v0.1](codab-alternative-open-data-structural-validation-v0.1.md) — internal structural checks on a third-party CC BY 4.0 ADM1/ADM2 JSON dataset; no polygons or authoritative validation, and G9 remains blocked.
