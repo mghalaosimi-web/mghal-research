@@ -47,3 +47,6 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 21 — Full Text and Sector Context](evidence-extraction-round-21-fulltext-and-sector-context.md) — extracts Al-Azazi & Al-Rafeeq methods and use cases, Murshed dataset overlap, Al-Harazi expert method, World Bank trade context and creative-sector platform/payment findings.
 
 - [Evidence Extraction Round 22 — Bazzarry, Services and Device Protection](evidence-extraction-round-22-bazzarry-services-and-device-protection.md) — extracts the single-provider Bazzarry operating case, official medical directory functions and electronics consumer-protection evidence.
+
+
+- [Evidence Extraction Round 23 — Professional Directories and Humanitarian Logistics](evidence-extraction-round-23-professional-directories-and-humanitarian-logistics.md) — structured extraction of YACPA membership/directory claims, Yemen Dental Association directory disclosures, Logistics Cluster partner survey summary and LogIE access-map description; not a national service-coverage or commercial delivery dataset.
