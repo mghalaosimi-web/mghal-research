@@ -63,3 +63,9 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v0.6](source-claim-verification-log-v0.6.md) — records source-bounded directory counts, freshness limitations and humanitarian logistics claims.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.0](fourteen-domain-evidence-coverage-and-gap-matrix-v2.0.md) — cumulative domain update after Round 26; distinguishes humanitarian freight from commercial parcel performance.
 - [Research Completion Gate v0.5](research-completion-gate-v0.5.md) — current closure decision after Round 26; formal database exports and spatial validation remain blocked.
+
+
+- [Preliminary Methodological Quality Appraisal v1.0](preliminary-methodological-quality-appraisal-v1.0.md) — appraises the ministry complaint portal, RSD launch announcement, historical DHL customs guide and Yemen Post service description.
+- [Source-Claim Verification Log v0.7](source-claim-verification-log-v0.7.md) — records source-bounded complaint-channel, customs and postal claims.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.1](fourteen-domain-evidence-coverage-and-gap-matrix-v2.1.md) — cumulative domain update after Round 27; no measured complaint or courier outcome is inferred.
+- [Research Completion Gate v0.6](research-completion-gate-v0.6.md) — current closure decision after Round 27; formal database exports and raw spatial validation remain blockers.
