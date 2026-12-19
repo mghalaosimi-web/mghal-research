@@ -2,7 +2,7 @@
 
 **Research ID:** MGHAL-RESEARCH-002  
 **Created:** 2026-12-18  
-**Purpose:** Consolidated register of candidate sources surfaced in exploratory discovery rounds 1–4.  
+**Purpose:** Cumulative pre-screening register of candidate sources surfaced through public discovery and retrieval rounds 1–27.  
 **Status:** Pre-screening inventory only. No source in this register is automatically included in the final review.
 
 ## 1. How to interpret this register
@@ -306,3 +306,9 @@ See [Source Retrieval Round 26](../search/source-retrieval-round-26-2026-12-20.m
 - R27-005: Complaint channels and logistics promises are not merged into national coverage or operational-effectiveness claims.
 
 See [Source Retrieval Round 27](../search/source-retrieval-round-27-2026-12-20.md), [Evidence Extraction Round 24](../extraction/evidence-extraction-round-24-complaints-customs-and-postal-service.md), [Matrix v2.1](../analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.1.md), [Quality Appraisal v1.0](../analysis/preliminary-methodological-quality-appraisal-v1.0.md), and [Claim Verification Log v0.7](../analysis/source-claim-verification-log-v0.7.md).
+
+
+## Retrieval status update — COD-AB alternate route (2026-12-20)
+- Glitchdata catalogue/API reports a metadata update at 2026-12-19T22:45:37Z, CC BY 3.0 IGO, and lists GeoJSON ZIP, Shapefile ZIP and XLSX. It explicitly states that it does not host/modify the files and points to the OCHA FISS publisher copy.
+- Alternative resolve/download attempts for GeoJSON and XLSX failed; no raw archive, checksum or GIS validation was obtained.
+- This is a metadata/access-path observation only; COD-AB remains a blocked raw-data validation item.
