@@ -9,3 +9,8 @@ Store eligibility criteria, screening decisions, reviewer information, and docum
 ## Full-text retrieval
 
 - [Full-Text Retrieval Log v0.1](full-text-retrieval-log-v0.1.md) — records access status and inspection scope for five scholarly candidates. It is not a formal screening count or PRISMA flow.
+
+
+## Pilot screening and deduplication
+
+- [Pilot Eligibility and Deduplication Log v0.1](pilot-eligibility-and-deduplication-log-v0.1.md) — source-level pilot decisions and a reproducible future deduplication protocol. It explicitly records that global deduplication and complete screening are not possible without original database exports; no PRISMA counts are reported.
