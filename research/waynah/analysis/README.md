@@ -57,3 +57,9 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v0.5](source-claim-verification-log-v0.5.md) — adds source-scoped claims for Bazzarry, the Medical Council directory and device-market advocacy sources.
 - [Fourteen-Domain Evidence Coverage and Research Gap Matrix v1.9](fourteen-domain-evidence-coverage-and-gap-matrix-v1.9.md) — incorporates Round 25 and retains national evidence gaps.
 - [Research Completion Gate v0.4](research-completion-gate-v0.4.md) — current closure gate after Round 25.
+
+
+- [Preliminary Methodological Quality Appraisal v0.9](preliminary-methodological-quality-appraisal-v0.9.md) — appraises the YACPA and Yemen Dental Association directory sources, Logistics Cluster partner survey summary and LogIE platform description.
+- [Source-Claim Verification Log v0.6](source-claim-verification-log-v0.6.md) — records source-bounded directory counts, freshness limitations and humanitarian logistics claims.
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.0](fourteen-domain-evidence-coverage-and-gap-matrix-v2.0.md) — cumulative domain update after Round 26; distinguishes humanitarian freight from commercial parcel performance.
+- [Research Completion Gate v0.5](research-completion-gate-v0.5.md) — current closure decision after Round 26; formal database exports and spatial validation remain blocked.
