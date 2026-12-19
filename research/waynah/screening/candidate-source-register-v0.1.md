@@ -312,3 +312,16 @@ See [Source Retrieval Round 27](../search/source-retrieval-round-27-2026-12-20.m
 - Glitchdata catalogue/API reports a metadata update at 2026-12-19T22:45:37Z, CC BY 3.0 IGO, and lists GeoJSON ZIP, Shapefile ZIP and XLSX. It explicitly states that it does not host/modify the files and points to the OCHA FISS publisher copy.
 - Alternative resolve/download attempts for GeoJSON and XLSX failed; no raw archive, checksum or GIS validation was obtained.
 - This is a metadata/access-path observation only; COD-AB remains a blocked raw-data validation item.
+
+
+## Retrieval status update — Round 28 (2026-12-20)
+
+| ID | Candidate source | Type | Main domains | Current triage status | Required next check |
+|---|---|---|---|---|---|
+| WEB28-001 | Yemen Post, Personal Postal Parcel Service | Official provider service description | C, E, L | Indexed page description; direct retrieval unavailable | Verify page and actual office/route coverage; seek shipment-level delivery and claims data |
+| WEB28-002 | Yemen Customs Authority, Dutiable Personal Imports | Official customs service description | C, E, L | Page directly inspected; process description extracted | Confirm jurisdictional application, parcel-class scope and current implementing instructions |
+| WEB28-003 | Yemen Customs Law No. 14/1990 as amended by Law No. 12/2010 | Primary legal text | C, D, E, N | Authority-hosted text inspected; Articles 53, 55/55 bis/56 and 82 bis located | Check later amendments, official gazette and implementing decisions |
+| WEB28-004 | Open Admin Data, Yemen Administrative Divisions | Third-party open administrative dataset, CC BY 4.0 | A, N | JSON structural checks passed; secondary candidate only | Establish full per-record source lineage and compare against official COD-AB after raw retrieval |
+| WEB28-005 | ACD Yemen portal | Portal/operator service claim | C | Unverified claim only | Identify operator and primary legal instrument; do not treat as confirmed requirement |
+
+See [Source Retrieval Round 28](../search/source-retrieval-round-28-2026-12-20.md), [Evidence Extraction Round 25](../extraction/evidence-extraction-round-25-postal-customs-and-administrative-data.md), [Pilot Eligibility and Deduplication Log v0.1](pilot-eligibility-and-deduplication-log-v0.1.md), and [Alternative Open Data Structural Validation v0.1](../analysis/codab-alternative-open-data-structural-validation-v0.1.md).
