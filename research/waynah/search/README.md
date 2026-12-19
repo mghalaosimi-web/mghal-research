@@ -51,3 +51,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 23 — 2026-12-19](source-retrieval-round-23-2026-12-19.md) — revalidates current COD-AB package/resource IDs and workbook schema through HDX CKAN APIs; archive downloads and local GIS validation remain blocked.
 
 - [Source Retrieval Round 24 — 2026-12-20](source-retrieval-round-24-2026-12-20.md) — free public-source retrieval; full Al-Azazi & Al-Rafeeq PDF, Murshed dataset overlap, Al-Harazi panel audit, World Bank trade context and creative-sector digital access.
+
+- [Source Retrieval Round 25 — 2026-12-20](source-retrieval-round-25-2026-12-20.md) — Bazzarry case, Yemen Medical Council directory, electronics consumer-protection guidance and investigative market evidence.
