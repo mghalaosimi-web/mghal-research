@@ -295,3 +295,14 @@ See [Source Retrieval Round 25](../search/source-retrieval-round-25-2026-12-20.m
 - R26-005: COD-AB catalogue metadata reconfirmed (22 ADM1 governorates, 335 ADM2 districts); raw archives still not downloaded or validated.
 
 See [Source Retrieval Round 26](../search/source-retrieval-round-26-2026-12-20.md), [Evidence Extraction Round 23](../extraction/evidence-extraction-round-23-professional-directories-and-humanitarian-logistics.md), [Matrix v2.0](../analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.0.md), [Quality Appraisal v0.9](../analysis/preliminary-methodological-quality-appraisal-v0.9.md), and [Claim Verification Log v0.6](../analysis/source-claim-verification-log-v0.6.md).
+
+
+## Retrieval status update — Round 27 (2026-12-20)
+
+- R27-001: Official Ministry complaints portal is indexed as offering electronic complaint/report submission and reference tracking; direct page retrieval and actual workflow testing were unavailable, and jurisdiction/outcomes remain unknown.
+- R27-002: Ministry announcement dated 15 January 2026 describes the RSD mobile consumer-complaint platform launched from Aden for the liberated governorates; launch/workflow is announced, but usage, response and resolution outcomes are absent.
+- R27-003: DHL Middle East Customs Guide (January 2019) describes broker-mediated Yemen customs clearance and documents; historical carrier guidance only, not current requirements or fees.
+- R27-004: Yemen Post business-shipping page advertises door-to-door domestic delivery windows of 12–48h within capital/governorate centres and 24–72h between governorates; provider promise, not measured performance.
+- R27-005: Complaint channels and logistics promises are not merged into national coverage or operational-effectiveness claims.
+
+See [Source Retrieval Round 27](../search/source-retrieval-round-27-2026-12-20.md), [Evidence Extraction Round 24](../extraction/evidence-extraction-round-24-complaints-customs-and-postal-service.md), [Matrix v2.1](../analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.1.md), [Quality Appraisal v1.0](../analysis/preliminary-methodological-quality-appraisal-v1.0.md), and [Claim Verification Log v0.7](../analysis/source-claim-verification-log-v0.7.md).
