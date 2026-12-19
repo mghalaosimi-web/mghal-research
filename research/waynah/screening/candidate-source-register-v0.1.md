@@ -284,3 +284,14 @@ See [Source Retrieval Round 24](../search/source-retrieval-round-24-2026-12-20.m
 - R25-005: Belqees investigative report (2024-06-12) provides consumer/trader/official accounts of used and counterfeit goods; anecdotal, not a representative survey.
 
 See [Source Retrieval Round 25](../search/source-retrieval-round-25-2026-12-20.md), [Evidence Extraction Round 22](../extraction/evidence-extraction-round-22-bazzarry-services-and-device-protection.md), [Matrix v1.9](../analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v1.9.md), [Quality Appraisal v0.8](../analysis/preliminary-methodological-quality-appraisal-v0.8.md), and [Claim Verification Log v0.5](../analysis/source-claim-verification-log-v0.5.md).
+
+
+## Retrieval status update — Round 26 (2026-12-20)
+
+- R26-001: Yemen Association of Certified Public Accountants (YACPA) homepage and member directory inspected. Homepage displays 83 practicing member companies, 344 practicing individuals and 1,319 non-practicing members; counts are self-reported and lack an explicit as-of date. Older member-page pagination is beta/stale and not a current count. IFAC Yemen profile provides professional-governance context.
+- R26-002: Yemen Dental Association Doctors' Network page describes dentist verification/location and says contact details are member-supplied and may become stale; actual records, count, coverage and last-update date were not verified.
+- R26-003: Yemen Logistics Cluster minutes (16 Dec 2024) report 39 GNA survey responses, 15 follow-up interviews and partner-reported Sea Import Survey shares/delay/cost figures. Humanitarian partner context only; denominator not stated in the relevant passage.
+- R26-004: LogIE is described as a partner-updated, officer-reviewed humanitarian access map for roads, crossings, airports and seaports; not a commercial courier or public address dataset.
+- R26-005: COD-AB catalogue metadata reconfirmed (22 ADM1 governorates, 335 ADM2 districts); raw archives still not downloaded or validated.
+
+See [Source Retrieval Round 26](../search/source-retrieval-round-26-2026-12-20.md), [Evidence Extraction Round 23](../extraction/evidence-extraction-round-23-professional-directories-and-humanitarian-logistics.md), [Matrix v2.0](../analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.0.md), [Quality Appraisal v0.9](../analysis/preliminary-methodological-quality-appraisal-v0.9.md), and [Claim Verification Log v0.6](../analysis/source-claim-verification-log-v0.6.md).
