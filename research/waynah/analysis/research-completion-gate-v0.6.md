@@ -47,3 +47,7 @@ No invented PRISMA counts, national estimates from convenience samples, humanita
 
 ## 7. Release decision
 A bounded narrative background and case-based discussion may be drafted. Final national findings, PRISMA flow, pooled estimates and exhaustive-review claims remain blocked.
+
+
+### G9 follow-up attempt
+A second public catalogue route (Glitchdata, API timestamp 2026-12-19T22:45:37Z) confirmed the resource inventory and CC BY 3.0 IGO metadata, but explicitly redirected to the OCHA publisher-hosted files. Alternative GeoJSON/XLSX downloads failed; no checksum or local geometry inspection was possible. G9 remains blocked.
