@@ -325,3 +325,15 @@ See [Source Retrieval Round 27](../search/source-retrieval-round-27-2026-12-20.m
 | WEB28-005 | ACD Yemen portal | Portal/operator service claim | C | Unverified claim only | Identify operator and primary legal instrument; do not treat as confirmed requirement |
 
 See [Source Retrieval Round 28](../search/source-retrieval-round-28-2026-12-20.md), [Evidence Extraction Round 25](../extraction/evidence-extraction-round-25-postal-customs-and-administrative-data.md), [Pilot Eligibility and Deduplication Log v0.1](pilot-eligibility-and-deduplication-log-v0.1.md), and [Alternative Open Data Structural Validation v0.1](../analysis/codab-alternative-open-data-structural-validation-v0.1.md).
+
+
+## Retrieval status update — Round 29 (2026-12-20)
+
+- R29-001: Central Bank of Yemen (Aden), First Half 2025 Payment Report, official PSD database graphic. Reports 2,341,752 cards, 914 ATMs, 791 POS terminals, 58,512 POS transactions, 9 e-wallets, 2,102,484 e-wallet subscribers and 5,202,019 bank accounts, with transaction values by currency. Active-vs-registered definitions, territorial coverage, unique-user method, transaction success/failure and geographic distribution remain unspecified; do not infer active adoption or full national coverage.
+- R29-002: Ministry-hosted Consumer Protection Executive Regulation, Articles 4 and 11–16/21–24 inspected. Adds primary legal detail on invoice disclosure, warranty, spare parts, maintenance, repair/replacement/refund and complaints. Legal obligations do not establish implementation or enforcement outcomes; some PDF OCR/header year/number artifacts require legal-text cross-check.
+- R29-003: Yemen Gulf of Aden Ports Corporation circular dated 2024-09-24 corroborates ACD from 2025-01-01 for containers destined to ports under that Corporation. Do not generalize to all Yemeni ports, air cargo or postal parcels.
+- R29-004: ACD portal lists USD 100/20-foot and USD 150/40-foot container fees and payment instructions; operator-published only, not independently verified as a universal statutory tariff.
+- R29-005: Yemen Consumer Protection Association electronics guidance documents consumer-risk themes around imitation goods, parts and warranty records; advocacy guidance, no prevalence denominator.
+- R29-006: Al-Haidary Trading Corp warranty/service page is a single-company market-scan lead, not representative or independently audited.
+
+See [Source Retrieval Round 29](../search/source-retrieval-round-29-2026-12-20.md). Round 29 does not resolve the missing national transaction-outcome, warranty-claim, repair-market, commercial last-mile KPI or COD-AB raw-geometry evidence.
