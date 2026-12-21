@@ -117,7 +117,7 @@ See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for
 - [Academic Database Search Execution Status Log v0.4](search/database-execution-status-log-v0.3.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
 - [Arabic Manuscript Draft v0.7](manuscript/waynah-research-manuscript-draft-v0.6.md) — working synthesis, not a final submission.
 - [Reference and Claim Audit v0.7](manuscript/reference-audit-v0.6.md) — provisional bibliography and source mapping.
-- [Manuscript Structure and Academic-Elements Audit v0.1](manuscript/manuscript-quality-audit-v0.1.md) — audits all fourteen academic elements and identifies remaining incomplete sections.
+- [Manuscript Structure and Academic-Elements Audit v0.2](manuscript/manuscript-quality-audit-v0.2.md) — audits all fourteen academic elements and identifies remaining incomplete sections.
 
 ### Work completed in the latest research passes
 - Source retrieval rounds 1–33, including public institutional, legal, statistical, academic and provider sources.
