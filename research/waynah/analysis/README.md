@@ -82,3 +82,12 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v0.8](source-claim-verification-log-v0.8.md) — records legal text, provider claims and secondary dataset checks with their scope limits.
 - [Research Completion Gate v0.7](research-completion-gate-v0.7.md) — current research closure status after the three workstreams; formal database exports, complete screening, official GIS validation and fieldwork remain open.
 - [COD-AB Alternative Open Data Structural Validation v0.1](codab-alternative-open-data-structural-validation-v0.1.md) — structural validation of secondary JSON administrative data only; no polygon validation.
+
+
+## Round 29–30 updates and current closure decision
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.3](fourteen-domain-evidence-coverage-and-gap-matrix-v2.3.md) — integrates the CBY first-half 2025 payment snapshot, consumer-warranty regulation and bounded Aden port ACD circular; does not infer active use or measured outcomes.
+- [Preliminary Methodological Quality Appraisal v1.2](preliminary-methodological-quality-appraisal-v1.2.md) — adds design/source-specific appraisal for Round 29 administrative, legal, port-circular, operator and advocacy sources.
+- [Source-Claim Verification Log v0.9](source-claim-verification-log-v0.9.md) — records exact Round 29 claim boundaries and prohibited inferences.
+- [Research Completion Gate v0.8](research-completion-gate-v0.8.md) — supersedes v0.7; records the 14-gate state through Round 30, including formal database, screening, GIS, ethics and manuscript blockers.
+- [COD-AB Official Retrieval Attempt Round 30](codab-retrieval-attempt-round-30-2026-12-20.md) — no raw official geometry was retrieved; G9 remains blocked.
