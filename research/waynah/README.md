@@ -104,24 +104,24 @@ See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for
 
 ## Current research status — 21 December 2026
 
-**Status:** Evidence retrieval and synthesis have advanced through Source Retrieval Round 33 and Evidence Extraction Round 28. The manuscript is a substantial Arabic working draft, but the research is **not complete and is not ready for journal submission**.
+**Status:** Evidence retrieval and synthesis have advanced through Source Retrieval Round 34 and Evidence Extraction Round 29. The manuscript is a substantial Arabic working draft, but the research is **not complete and is not ready for journal submission**.
 
 ### Current governing and closure documents
 - [Comprehensive Research Plan v2.1](protocol/comprehensive-research-plan-v2.1.md) — remains the binding protocol; the fourteen domains and fourteen academic elements are unchanged.
-- [Research Completion Gate v1.1](analysis/research-completion-gate-v1.1.md) — current decision across all fourteen closure gates.
-- [Fourteen-Domain Evidence Coverage and Gap Matrix v2.6](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.6.md) — latest evidence coverage and gaps.
-- [Preliminary Methodological Quality Appraisal v1.5](analysis/preliminary-methodological-quality-appraisal-v1.5.md) — source-specific appraisal through Round 33.
-- [Source-Claim Verification Log v1.2](analysis/source-claim-verification-log-v1.2.md) — scope, denominator, date and claim-boundary audit.
-- [Pilot Eligibility and Deduplication Log v0.5](screening/pilot-eligibility-and-deduplication-log-v0.5.md) — limited source-level decisions; not complete corpus screening.
+- [Research Completion Gate v1.2](analysis/research-completion-gate-v1.1.md) — current decision across all fourteen closure gates.
+- [Fourteen-Domain Evidence Coverage and Gap Matrix v2.7](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.6.md) — latest evidence coverage and gaps.
+- [Preliminary Methodological Quality Appraisal v1.6](analysis/preliminary-methodological-quality-appraisal-v1.5.md) — source-specific appraisal through Round 33.
+- [Source-Claim Verification Log v1.3](analysis/source-claim-verification-log-v1.2.md) — scope, denominator, date and claim-boundary audit.
+- [Pilot Eligibility and Deduplication Log v0.6](screening/pilot-eligibility-and-deduplication-log-v0.5.md) — limited source-level decisions; not complete corpus screening.
 - [Candidate Register Record-Level Duplicate Audit v0.1](screening/candidate-register-record-level-duplicate-audit-v0.1.md) — 39-row core table exact-title/DOI checks and one possible publication alias requiring manual confirmation.
 - [Academic Database Search Execution Status Log v0.3](search/database-execution-status-log-v0.3.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
-- [Arabic Manuscript Draft v0.6](manuscript/waynah-research-manuscript-draft-v0.6.md) — working synthesis, not a final submission.
-- [Reference and Claim Audit v0.6](manuscript/reference-audit-v0.6.md) — provisional bibliography and source mapping.
+- [Arabic Manuscript Draft v0.7](manuscript/waynah-research-manuscript-draft-v0.6.md) — working synthesis, not a final submission.
+- [Reference and Claim Audit v0.7](manuscript/reference-audit-v0.6.md) — provisional bibliography and source mapping.
 - [Manuscript Structure and Academic-Elements Audit v0.1](manuscript/manuscript-quality-audit-v0.1.md) — audits all fourteen academic elements and identifies remaining incomplete sections.
 
 ### Work completed in the latest research passes
 - Source retrieval rounds 1–33, including public institutional, legal, statistical, academic and provider sources.
-- Evidence extraction rounds 25–28 covering postal/customs, education, foreign-trade data lineage, professional licensing, port activity, e-government and digital-maturity evidence.
+- Evidence extraction rounds 25–29 covering postal/customs, education, foreign-trade data lineage, professional licensing, port activity, e-government and digital-maturity evidence.
 - Matrix, appraisal, claim log, completion gate, screening pilot and manuscript updated through the latest evidence.
 - ESCWA GEMS-2024 and UN DESA EGDI-2026 distinguished as separate indices; Yemen's GEMS 0.04 is based on four assessed government services across seven institutions, while the latest displayed UN EGDI score is 0.2473 for 2026.
 - A record-level check of the 39-row core candidate table found 39 unique exact normalized titles and 15 DOI-bearing source cells with 15 unique normalized DOI keys. One possible Junga/Sana'a Center report alias remains unresolved.
@@ -145,3 +145,7 @@ See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for
 **Financial constraint:** No paid database, subscription or paid research service was used. The remaining blockers are evidence-access, reproducibility and validation issues, not a request for payment.
 
 The research remains independent of the WAYNAH product. The next valid milestone is to resolve the database-search and corpus-screening design, retrieve official COD-AB geometry or formally bound spatial claims, then complete the manuscript and independent reference audit before submission.
+
+
+### Prior Yemen e-government review
+Aleryani (2020), *Yemen E-government Research Landscape*, is now included as a prior narrative review. Its 41 historical records have been preserved as backward-citation leads in `screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md`; they are not counted as current-study inclusions. The manuscript explicitly avoids claiming to be the first Yemen e-government review.
