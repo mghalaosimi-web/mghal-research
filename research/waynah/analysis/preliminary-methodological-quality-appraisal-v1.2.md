@@ -1,7 +1,7 @@
 # WAYNAH — Preliminary Methodological Quality Appraisal v1.2
 **Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
-**Basis:** v0.9 plus Source Retrieval Round 27.
+**Basis:** v1.1 plus Source Retrieval Round 29 and COD-AB retrieval attempt Round 30.
 
 ## QA-036 — Ministry of Industry, Trade and Investment complaints portal
 - **Source type:** Official government service-page description surfaced through public indexing.
