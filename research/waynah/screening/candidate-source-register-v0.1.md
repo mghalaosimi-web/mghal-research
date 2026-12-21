@@ -352,3 +352,18 @@ See [Source Retrieval Round 29](../search/source-retrieval-round-29-2026-12-20.m
 No Round 31 source is a newly identified peer-reviewed empirical study. These are contextual/official candidates, not scholarly inclusions or evidence of digital-learning adoption.
 
 See [Source Retrieval Round 31](../search/source-retrieval-round-31-2026-12-21.md) and [Evidence Extraction Round 26](../extraction/evidence-extraction-round-26-education-and-cso-data.md).
+
+
+## Retrieval status update — Round 32 (2026-12-21)
+
+| ID | Candidate source | Type | Main domains | Current triage status | Required next check |
+|---|---|---|---|---|---|
+| WEB32-001 | CSO Yemen, Foreign Trade methodology and data page | Official statistical methodology/data-availability page | C, K | Directly inspected; describes Customs-to-CSO data pipeline and fields; public bulletins shown through 2017–2021 | Obtain current bulletins/microdata and verify coverage by customs office and jurisdiction |
+| WEB32-002 | IMF e-GDDS/DQAF Yemen foreign-trade metadata | International institutional statistical metadata | C | Relevant metadata surfaced; notes oil coverage and origin/destination methodology differences | Recheck current metadata vintage and reconcile definitions before comparison |
+| WEB32-003 | MOIT, Individual Certified Public Accountant Licensing Service | Official government licensing-service description | J, D, L | Directly inspected; lists requirements and Mobile Money; fee/duration fields blank | Test only with authorized, non-sensitive access if approved; obtain aggregate licence counts and current directory |
+| WEB32-004 | UN Security Council Panel of Experts, S/2025/650 | Official expert-panel report | C, E, L | UN PDF page-20 extract inspected; Aden port vessel/cargo figures in paragraph 94 | Retain one-port and reporting-period scope; do not infer parcel or courier KPIs |
+| WEB32-005 | Yemen Mobile annual reports page | Provider publication index | N, H | Search lead only; PDFs not retrieved | Retrieve actual 2024/2025 reports and inspect reporting period/coverage before extraction |
+
+Round 32 adds no new peer-reviewed empirical study. It strengthens institutional context and data-lineage understanding but does not supply transaction-level customs data, current national trade totals, a complete professional register, or commercial delivery performance.
+
+See [Source Retrieval Round 32](../search/source-retrieval-round-32-2026-12-21.md) and [Evidence Extraction Round 27](../extraction/evidence-extraction-round-27-trade-professional-services-and-ports.md).
