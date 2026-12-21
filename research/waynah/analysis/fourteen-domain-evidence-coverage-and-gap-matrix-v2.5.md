@@ -1,7 +1,7 @@
-# WAYNAH — Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.4
+# WAYNAH — Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.5
 **Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
-**Basis:** Cumulative matrix v2.3, Source Retrieval Round 31, Evidence Extraction Round 26, and COD-AB retrieval attempt Round 31.
+**Basis:** Cumulative matrix v2.4, Source Retrieval Round 32, Evidence Extraction Round 27, and COD-AB retrieval attempt Round 32.
 
 ## 1. Version 2.1 changes
 - **L — Consumer redress:** Added two government-published complaint-channel leads: an indexed Ministry complaints portal with reference tracking and the RSD mobile platform announced in Aden on 15 January 2026 for the liberated governorates. No processing or resolution outcomes were retrieved.
