@@ -45,7 +45,7 @@ This gate records repository state through Source Retrieval Round 34, COD-AB ret
 - Secondary Open Admin Data structural validation v0.1 (22 governorates/335 districts in JSON only; no polygons and no authoritative COD-AB validation).
 
 ### Manuscript
-- Arabic manuscript draft v0.7, a bounded synthesis of current inspected evidence; manuscript structure audit v0.1 records remaining incomplete elements.
+- Arabic manuscript draft v0.7, a bounded synthesis of current inspected evidence; manuscript structure audit v0.2 records remaining incomplete elements.
 - Reference/claim audit v0.7, provisional.
 - All fourteen domains and fourteen academic elements are mapped, but some elements remain proposed or incomplete (e.g., final sampling frame, validated instruments, operational definitions and final reference list).
 
@@ -138,3 +138,5 @@ The research remains incomplete. G2, G4, G5, G9 and G12 remain blocked/not compl
 - The current manuscript must acknowledge Aleryani (2020) as a prior Yemen e-government research map and must not claim to be the first Yemen e-government review.
 
 The research remains incomplete. G2, G4, G5, G9 and G12 remain blocked/not complete; G3, G6–G8, G10–G11 and G14 remain partial. G13 remains not started unless fieldwork is formally decided and ethically approved.
+
+- [Manuscript Structure and Academic-Elements Audit v0.2](../manuscript/manuscript-quality-audit-v0.2.md) — current audit confirms prior review recognition and remaining incomplete elements.
