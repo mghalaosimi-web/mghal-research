@@ -1,5 +1,5 @@
 # WAYNAH — Reference and Claim Audit v0.3
-**Date:** 2026-12-20 | **Research ID:** MGHAL-RESEARCH-002
+**Date:** 2026-12-21 | **Research ID:** MGHAL-RESEARCH-002
 **Purpose:** Provisional reference register for manuscript draft v0.3; not a final bibliography. Updated through Round 29; metadata and current legal status remain subject to final reconciliation.
 
 ## A. Scholarly sources previously inspected
