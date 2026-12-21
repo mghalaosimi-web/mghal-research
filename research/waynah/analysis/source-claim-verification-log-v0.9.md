@@ -1,5 +1,5 @@
-# WAYNAH — Source-Claim Verification Log v0.8
-**Date:** 2026-12-20  
+# WAYNAH — Source-Claim Verification Log v0.9
+**Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
 **Supersedes:** v0.6 as the current cumulative claim log; prior versions retained.
 
