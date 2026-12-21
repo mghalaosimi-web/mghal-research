@@ -1,5 +1,5 @@
-# WAYNAH — Pilot Eligibility and Deduplication Log v0.2
-**Date:** 2026-12-20 | **Research ID:** MGHAL-RESEARCH-002
+# WAYNAH — Pilot Eligibility and Deduplication Log v0.3
+**Date:** 2026-12-21 | **Research ID:** MGHAL-RESEARCH-002
 **Governing protocol:** research/waynah/protocol/comprehensive-research-plan-v2.1.md
 **Supersedes:** v0.1 as the current pilot log; v0.1 retained.
 
