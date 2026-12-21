@@ -2,11 +2,11 @@
 **Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
 **Governing protocol:** comprehensive-research-plan-v2.1.md  
-**Supersedes:** v0.7 as the current closure decision; prior versions retained as historical snapshots.
+**Supersedes:** v0.8 as the current closure decision; prior versions retained as historical snapshots.
 
 ## 1. Current decision
 
-**The research is not complete and is not ready for journal submission.** Work has produced a substantial public-source evidence base, a preliminary fourteen-domain synthesis, a pilot screening log, a bounded Arabic manuscript draft v0.3 and updated evidence/claim appraisal records. However, the formal database corpus, complete screening, authoritative GIS validation, and independent manuscript/reference audit remain incomplete.
+**The research is not complete and is not ready for journal submission.** Work has produced a substantial public-source evidence base, a preliminary fourteen-domain synthesis, a pilot screening log, a bounded Arabic manuscript draft v0.4 and updated evidence/claim appraisal records. However, the formal database corpus, complete screening, authoritative GIS validation, and independent manuscript/reference audit remain incomplete.
 
 This gate records repository state through Source Retrieval Round 31, COD-AB retrieval attempt Round 31, and screening pilot v0.3. It does not treat task creation, draft writing or secondary-data consistency checks as proof that research gates have passed.
 
@@ -18,11 +18,11 @@ This gate records repository state through Source Retrieval Round 31, COD-AB ret
 | G2 — Formal database searches | Exact Scopus, WoS, IEEE Xplore and ACM DL queries, dates, filters and original exports | **Blocked** | No verifiable institutional exports in repository; open-web discovery is not a substitute |
 | G3 — Search completeness | Executed bilingual searches, citation chasing, source limits and search log | **Partial** | Public-source retrieval through Round 31; database coverage not complete |
 | G4 — Deduplication | Original records, DOI/title normalization, duplicate clusters and adjudication | **Not complete** | Core candidate table: 39 rows, 39 unique IDs/titles, 16 DOI-bearing rows with 16 unique normalized DOI keys; this is not corpus-level bibliographic deduplication |
-| G5 — Screening | Complete title/abstract and full-text decisions with reasons | **Partial pilot only** | Source-level pilot log v0.2; no complete exported corpus or PRISMA-ready flow |
+| G5 — Screening | Complete title/abstract and full-text decisions with reasons | **Partial pilot only** | Source-level pilot log v0.3; no complete exported corpus or PRISMA-ready flow |
 | G6 — Full-text retrieval | Eligible full texts or documented retrieval attempts | **Partial / improved** | Multiple priority full texts inspected; not every candidate retrieved |
 | G7 — Quality appraisal | Design-appropriate appraisal of all included sources | **Partial** | Preliminary appraisal v1.3; candidate-source appraisal is not a final included-study risk-of-bias assessment |
 | G8 — Claim verification | Every material claim linked to exact source, scope, unit, denominator and vintage | **Partial** | Claim log v1.0; remaining bibliographic/legal verification required |
-| G9 — Spatial data validation | Official COD-AB raw archive, checksum, CRS, geometry, topology and code checks | **Blocked** | Round 30 CKAN retrieval failed at the tool-access layer; no official raw bytes/checksum or GIS tests |
+| G9 — Spatial data validation | Official COD-AB raw archive, checksum, CRS, geometry, topology and code checks | **Blocked** | Round 30–31 CKAN/resource retrieval attempts failed at the tool-access layer; no official raw bytes/checksum or GIS tests |
 | G10 — Fourteen-domain closure | Evidence requirements assessed and adequately supported per domain | **Partial** | Matrix v2.4; significant gaps remain in every domain, with especially weak transaction/outcome and lower-level geographic evidence |
 | G11 — Synthesis | Reproducible evidence tables and bounded synthesis with heterogeneity | **Preliminary only** | Manuscript v0.4 and extraction records exist; no complete screened corpus or full synthesis |
 | G12 — PRISMA accounting | Counts from actual exports, deduplication and screening decisions | **Not started** | Do not estimate or invent counts |
@@ -33,9 +33,9 @@ This gate records repository state through Source Retrieval Round 31, COD-AB ret
 
 ### Evidence retrieval
 - Source Retrieval Rounds 1–31; targeted public retrieval, not formal academic database exports.
-- Evidence Extraction Round 25: postal/customs/admin data.
+- Evidence Extraction Round 25: postal/customs/admin data; Round 26: education and CSO statistical sources.
 - Round 29: Central Bank payment-system snapshot; consumer warranty regulation; bounded Aden port ACD circular; provider/advocacy leads.
-- Round 30: official COD-AB metadata/raw-file retry; no raw geometry acquired.
+- Rounds 30–31: official COD-AB metadata/raw-file retries; no raw geometry acquired.
 
 ### Analysis and screening
 - Fourteen-domain matrix v2.4.
