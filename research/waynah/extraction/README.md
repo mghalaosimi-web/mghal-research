@@ -62,3 +62,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 27 — Trade, Professional Services and Ports](evidence-extraction-round-27-trade-professional-services-and-ports.md) — extracts CSO/IMF trade-data provenance, MOIT CPA licensing workflow and bounded Aden port activity.
 
 - [Evidence Extraction Round 28 — E-Government and Digital Maturity](evidence-extraction-round-28-egovernment-and-digital-maturity.md) — extracts GEMS/EGDI indicators and bounded qualitative evidence from Yemeni studies.
+
+- [Evidence Extraction Round 29 — Prior Yemen E-Government Literature](evidence-extraction-round-29-egovernment-literature-landscape.md) — extracts the 2020 review's search method, reported 41 works, four-domain scheme and limitations.
