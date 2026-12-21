@@ -383,3 +383,13 @@ See [Source Retrieval Round 32](../search/source-retrieval-round-32-2026-12-21.m
 | WEB33-008 | Al-Hawri (2026), government digital transformation | Secondary comparative analysis | L, M, N | Full HTML inspected; no primary sample | Use primary ESCWA/UN index sources for numeric values |
 
 Round 33 adds full-text empirical qualitative studies and official index evidence, but no representative national citizen survey, transaction dataset or full-text access for Bazarah/Al-Aghbari. See [Source Retrieval Round 33](../search/source-retrieval-round-33-2026-12-21.md) and [Evidence Extraction Round 28](../extraction/evidence-extraction-round-28-egovernment-and-digital-maturity.md).
+
+
+## Retrieval status update — Round 34 (2026-12-21)
+
+| ID | Candidate source | Type | Main domains | Current triage status | Required next check |
+|---|---|---|---|---|---|
+| WEB34-001 | Aleryani (2020), *Yemen E-government Research Landscape* | Prior narrative thematic review | D, F, B, K, J, L, M, N | Full text inspected; reports 41 historical works (2007–2020) | Use as prior review and backward-citation source; not a systematic review or 41 independent peer-reviewed studies |
+| WEB34-002–042 | 41 works listed in Aleryani (2020), Tables 1–2 | Backward-citation lead inventory | D, F, B, K, J, L, M, N | Titles extracted into a separate crosswalk; not added to core 39-row table and not screened | Verify original publisher metadata, full text, sample dependence and relevance individually |
+
+Crosswalk: [Yemen E-Government 2020 Review — 41-Record Backward-Citation Crosswalk v0.1](yemen-egov-2020-review-41-records-crosswalk-v0.1.md). Do not count these leads as current-study inclusions or PRISMA records until they are independently retrieved and screened.
