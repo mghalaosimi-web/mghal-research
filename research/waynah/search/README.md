@@ -78,3 +78,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Official COD-AB Retrieval Attempt Round 33 — 2026-12-21](../analysis/codab-retrieval-attempt-round-33-2026-12-21.md) — records direct CKAN and GeoJSON requests failing before HTTP with DNS name-resolution errors.
 
 - [Source Retrieval Round 34 — 2026-12-21](source-retrieval-round-34-2026-12-21.md) — adds Aleryani's prior Yemen e-government narrative review and its 41-record historical inventory.
+
+- [Academic Database Search Execution Status Log v0.4](database-execution-status-log-v0.4.md) — records Round 34's 41 backward-citation leads as a separate historical inventory, not database exports or current inclusions.
