@@ -130,3 +130,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Preliminary Methodological Quality Appraisal v1.6](preliminary-methodological-quality-appraisal-v1.6.md) — appraises Aleryani (2020) as a narrative review with bounded search coverage.
 - [Source-Claim Verification Log v1.3](source-claim-verification-log-v1.3.md) — records the 41-work inventory as review-reported backward-citation leads, not current-study inclusions.
 - [Research Completion Gate v1.2](research-completion-gate-v1.2.md) — current closure decision through Round 34.
+
+- [Research Completion Gate v1.2](research-completion-gate-v1.2.md) — current closure decision through Round 34.
+- [Prior Yemen E-Government Review Crosswalk](../screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — 41 historical leads, not current-study inclusions.
