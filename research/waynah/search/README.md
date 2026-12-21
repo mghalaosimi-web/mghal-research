@@ -66,3 +66,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 29 — 2026-12-20](source-retrieval-round-29-2026-12-20.md) — Central Bank first-half 2025 payment-system counts/values, primary consumer-warranty regulation provisions, dated Aden Gulf ports ACD circular, and bounded electronics/warranty market leads. Registered versus active use and actual service outcomes remain unresolved.
 
 - [Official COD-AB Retrieval Attempt Round 30 — 2026-12-20](../analysis/codab-retrieval-attempt-round-30-2026-12-20.md) — documents the CKAN metadata/raw-file retry failure at the retrieval-interface layer; no official archive bytes, checksum or geometry validation were obtained.
+
+- [Source Retrieval Round 31 — 2026-12-21](source-retrieval-round-31-2026-12-21.md) — UNICEF education context/programme sources and CSO statistical-publication/data-availability leads; no new peer-reviewed empirical study or digital-learning outcome dataset.
