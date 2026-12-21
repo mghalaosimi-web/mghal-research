@@ -71,7 +71,7 @@ Verify full author lists, pages, issue metadata and publisher records for every 
 - The customs-law PDF is an authority-hosted copy identifying a 2010 amendment, not proof that no later amendments or implementing instructions exist.
 - The third-party administrative dataset's 22/335 counts and internal consistency are not independent confirmation of official boundary accuracy.
 
-### Claim-to-source map for manuscript v0.2
+### Claim-to-source map for manuscript v0.3
 | Manuscript claim | Preferred source | Citation class | Limitation to retain |
 |---|---|---|---|
 | Household-level urban/rural digital-access gap | UNICEF MICS-EAGLE (2024) | Institutional survey | Household availability, not individual use |
@@ -93,12 +93,12 @@ The bibliography is suitable for internal drafting only. No claim should be upgr
 
 ## D. Round 29 additions
 
-22. Central Bank of Yemen, General Department of Payment Systems. *First Half Payment Report 2025*. Official page: https://www.cby-ye.com/pages/11. PDF: https://www.cby-ye.com/files/693a7845e7f26.pdf. Administrative system counts and currency-specific values; definitions of active users, unique accounts, territorial coverage and failures are not provided in the inspected graphic.
-23. Ministry of Industry, Trade and Investment (Yemen). *Executive Regulation of the Consumer Protection Law* (Ministry-hosted Arabic PDF): https://www.moit.gov.ye/sites/default/files/2023-08/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D9%84%D9%83.pdf. Articles 4, 11–16 and 21–24 inspected; reconcile OCR/header date-number and current amendments before formal legal citation.
-24. Yemen Gulf of Aden Ports Corporation. *Advance Cargo Declaration Circular*, 24 September 2024: https://act-aden.com/wp-content/uploads/2024/09/YGAPC-Circular.pdf. Bounded to container traffic destined for ports under the issuing corporation; not all ports or postal/air parcels.
-25. ACD Yemen. “ACD Fees”: https://acdyemen.com/acd-fees/. Operator-published fee page; not independently established as a statutory tariff.
-26. Yemen Consumer Protection Association. “Electronics and Electrical Appliances”: https://yemenconsumer.org/electronics/. Advocacy guidance and issue signal only.
-27. Al-Haidary Trading Corp. “Service and Warranty”: https://www.atcoyemen.com/en/service-and-warranty. Single-company self-description; market-scan lead only.
+27. Central Bank of Yemen, General Department of Payment Systems. *First Half Payment Report 2025*. Official page: https://www.cby-ye.com/pages/11. PDF: https://www.cby-ye.com/files/693a7845e7f26.pdf. Administrative system counts and currency-specific values; definitions of active users, unique accounts, territorial coverage and failures are not provided in the inspected graphic.
+28. Ministry of Industry, Trade and Investment (Yemen). *Executive Regulation of the Consumer Protection Law* (Ministry-hosted Arabic PDF): https://www.moit.gov.ye/sites/default/files/2023-08/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D9%84%D9%83.pdf. Articles 4, 11–16 and 21–24 inspected; reconcile OCR/header date-number and current amendments before formal legal citation.
+29. Yemen Gulf of Aden Ports Corporation. *Advance Cargo Declaration Circular*, 24 September 2024: https://act-aden.com/wp-content/uploads/2024/09/YGAPC-Circular.pdf. Bounded to container traffic destined for ports under the issuing corporation; not all ports or postal/air parcels.
+30. ACD Yemen. “ACD Fees”: https://acdyemen.com/acd-fees/. Operator-published fee page; not independently established as a statutory tariff.
+31. Yemen Consumer Protection Association. “Electronics and Electrical Appliances”: https://yemenconsumer.org/electronics/. Advocacy guidance and issue signal only.
+32. Al-Haidary Trading Corp. “Service and Warranty”: https://www.atcoyemen.com/en/service-and-warranty. Single-company self-description; market-scan lead only.
 
 ## E. Claim-to-source updates
 - CBY payment-system counts: cite the first-half 2025 report with its stated period, units and geographic uncertainty; never translate subscribers into active monthly users.
