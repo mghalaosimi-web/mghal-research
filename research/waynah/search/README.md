@@ -76,3 +76,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Academic Database Search Execution Status Log v0.3](database-execution-status-log-v0.3.md) — current status through Round 33; confirms Scopus/WoS/IEEE/ACM exports remain unavailable and distinguishes open-web retrieval from formal database searching.
 
 - [Official COD-AB Retrieval Attempt Round 33 — 2026-12-21](../analysis/codab-retrieval-attempt-round-33-2026-12-21.md) — records direct CKAN and GeoJSON requests failing before HTTP with DNS name-resolution errors.
+
+- [Source Retrieval Round 34 — 2026-12-21](source-retrieval-round-34-2026-12-21.md) — adds Aleryani's prior Yemen e-government narrative review and its 41-record historical inventory.
