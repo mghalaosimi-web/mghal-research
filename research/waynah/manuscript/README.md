@@ -22,3 +22,5 @@ Current working manuscript:
 - GEMS and EGDI are different indices and must never be presented as equivalent.
 - Protocol, screening and GIS workstreams remain separate; all updates are limited to their own records.
 - Do not submit until completion gate v1.1 is satisfied and an independent reference/methodology audit is complete.
+
+- [Manuscript Structure and Academic-Elements Audit v0.1](manuscript-quality-audit-v0.1.md) — audits all fourteen required academic elements; identifies tools, corpus/sample, methods and references as incomplete before journal submission.
