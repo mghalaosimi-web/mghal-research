@@ -114,7 +114,7 @@ See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for
 - [Source-Claim Verification Log v1.3](analysis/source-claim-verification-log-v1.2.md) — scope, denominator, date and claim-boundary audit.
 - [Pilot Eligibility and Deduplication Log v0.6](screening/pilot-eligibility-and-deduplication-log-v0.5.md) — limited source-level decisions; not complete corpus screening.
 - [Candidate Register Record-Level Duplicate Audit v0.1](screening/candidate-register-record-level-duplicate-audit-v0.1.md) — 39-row core table exact-title/DOI checks and one possible publication alias requiring manual confirmation.
-- [Academic Database Search Execution Status Log v0.3](search/database-execution-status-log-v0.3.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
+- [Academic Database Search Execution Status Log v0.4](search/database-execution-status-log-v0.3.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
 - [Arabic Manuscript Draft v0.7](manuscript/waynah-research-manuscript-draft-v0.6.md) — working synthesis, not a final submission.
 - [Reference and Claim Audit v0.7](manuscript/reference-audit-v0.6.md) — provisional bibliography and source mapping.
 - [Manuscript Structure and Academic-Elements Audit v0.1](manuscript/manuscript-quality-audit-v0.1.md) — audits all fourteen academic elements and identifies remaining incomplete sections.
@@ -149,3 +149,5 @@ The research remains independent of the WAYNAH product. The next valid milestone
 
 ### Prior Yemen e-government review
 Aleryani (2020), *Yemen E-government Research Landscape*, is now included as a prior narrative review. Its 41 historical records have been preserved as backward-citation leads in `screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md`; they are not counted as current-study inclusions. The manuscript explicitly avoids claiming to be the first Yemen e-government review.
+
+- [Aleryani (2020) 41-Record Backward-Citation Crosswalk](screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — a historical citation-chasing set, not 41 included studies or PRISMA records.
