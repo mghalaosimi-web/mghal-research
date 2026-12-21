@@ -70,3 +70,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Source Retrieval Round 31 — 2026-12-21](source-retrieval-round-31-2026-12-21.md) — UNICEF education context/programme sources and CSO statistical-publication/data-availability leads; no new peer-reviewed empirical study or digital-learning outcome dataset.
 
 - [Source Retrieval Round 32 — 2026-12-21](source-retrieval-round-32-2026-12-21.md) — CSO foreign-trade data lineage, IMF comparability metadata, MOIT CPA licensing and UN S/2025/650 Aden port activity.
+
+- [Source Retrieval Round 33 — 2026-12-21](source-retrieval-round-33-2026-12-21.md) — adds ESCWA GEMS-2024, UN DESA EGDI 2026 and Yemen e-government/e-commerce studies with full-text and sample boundaries.
