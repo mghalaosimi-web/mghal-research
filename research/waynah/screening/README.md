@@ -21,3 +21,6 @@ Store eligibility criteria, screening decisions, reviewer information, and docum
 - [Candidate Register Record-Level Duplicate Audit v0.1](candidate-register-record-level-duplicate-audit-v0.1.md) — exact-ID/DOI/string checks and manual alias flag for the 39-row core table.
 
 - [Pilot Eligibility and Deduplication Log v0.5](pilot-eligibility-and-deduplication-log-v0.5.md) — records Round 33 full-text/abstract-only dispositions and distinguishes GEMS from EGDI.
+
+- [Pilot Eligibility and Deduplication Log v0.6](pilot-eligibility-and-deduplication-log-v0.6.md) — records Aleryani (2020) as a prior narrative review and its 41 works as backward-citation leads only.
+- [Yemen E-Government 2020 Review — 41-Record Crosswalk v0.1](yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — preserves all review-listed titles as un-screened retrieval leads.
