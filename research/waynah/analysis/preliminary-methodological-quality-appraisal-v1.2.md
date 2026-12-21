@@ -1,5 +1,5 @@
-# WAYNAH — Preliminary Methodological Quality Appraisal v1.1
-**Date:** 2026-12-20  
+# WAYNAH — Preliminary Methodological Quality Appraisal v1.2
+**Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
 **Basis:** v0.9 plus Source Retrieval Round 27.
 
