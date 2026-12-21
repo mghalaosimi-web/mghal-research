@@ -1,8 +1,11 @@
 # WAYNAH — Manuscript
 
-The research manuscript has a first provisional synthesis draft. It is not a final journal-ready manuscript and does not claim a completed systematic review.
+Current working manuscript:
+- [Arabic Research Manuscript Draft v0.3](waynah-research-manuscript-draft-v0.3.md) — integrates the bounded Round 29 evidence update across payments, warranty/consumer protection and the Aden port-container ACD process. It covers all fourteen research domains and maps the fourteen academic elements, but remains a working synthesis, not a final journal-ready manuscript or completed systematic review.
+- [Reference and Claim Audit v0.3](reference-audit-v0.3.md) — extends the provisional bibliography and claim-to-source mapping through Round 29. Full bibliographic, legal-vintage and citation reconciliation remains open.
+- [Workstream 3 Status Report v0.1](workstream-3-status-report-v0.1.md) — records the earlier parallel synthesis work and its limits.
 
-- [WAYNAH Research Manuscript Draft v0.1](waynah-research-manuscript-draft-v0.1.md) — Arabic manuscript draft covering the problem, questions, objectives, hypotheses, significance, preliminary literature, methods, provisional findings across fourteen domains, proposed framework, ethics, limitations and recommendations.
-- [Reference and Claim Audit v0.1](reference-audit-v0.1.md) — provisional references and claim-level guardrails; full bibliographic verification remains open.
-
-Future revisions must preserve the distinction between verified evidence, provider/official claims, analytical proposals and untested hypotheses. Do not invent database exports, PRISMA counts, fieldwork or platform evaluation.
+Release controls:
+- No invented PRISMA counts, database exports, fieldwork, national prevalence estimates or platform evaluation.
+- Distinguish verified source text, official administrative statistics, provider claims, advocacy signals, analytical proposals and untested hypotheses.
+- Do not submit until the completion gate v0.8 requirements are met and an independent reference/methodology audit is complete.
