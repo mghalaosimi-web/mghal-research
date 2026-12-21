@@ -117,3 +117,6 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Preliminary Methodological Quality Appraisal v1.5](preliminary-methodological-quality-appraisal-v1.5.md) — source-specific appraisal of the digital-government indices, full-text qualitative studies and abstract-only records.
 - [Source-Claim Verification Log v1.2](source-claim-verification-log-v1.2.md) — records GEMS/EGDI definitions and source-bounded qualitative claims.
 - [Research Completion Gate v1.1](research-completion-gate-v1.1.md) — current closure decision through Round 33; formal database exports, complete corpus screening, official COD-AB raw geometry and final independent audit remain incomplete.
+
+- [Research Completion Gate v1.1](research-completion-gate-v1.1.md) — current closure decision through Round 33.
+- [Manuscript Structure and Academic-Elements Audit v0.1](../manuscript/manuscript-quality-audit-v0.1.md) — maps the fourteen academic elements and records remaining submission blockers.
