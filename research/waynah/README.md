@@ -108,15 +108,15 @@ See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for
 
 ### Current governing and closure documents
 - [Comprehensive Research Plan v2.1](protocol/comprehensive-research-plan-v2.1.md) — remains the binding protocol; the fourteen domains and fourteen academic elements are unchanged.
-- [Research Completion Gate v1.2](analysis/research-completion-gate-v1.1.md) — current decision across all fourteen closure gates.
-- [Fourteen-Domain Evidence Coverage and Gap Matrix v2.7](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.6.md) — latest evidence coverage and gaps.
-- [Preliminary Methodological Quality Appraisal v1.6](analysis/preliminary-methodological-quality-appraisal-v1.5.md) — source-specific appraisal through Round 33.
-- [Source-Claim Verification Log v1.3](analysis/source-claim-verification-log-v1.2.md) — scope, denominator, date and claim-boundary audit.
-- [Pilot Eligibility and Deduplication Log v0.6](screening/pilot-eligibility-and-deduplication-log-v0.5.md) — limited source-level decisions; not complete corpus screening.
+- [Research Completion Gate v1.2](analysis/research-completion-gate-v1.2.md) — current decision across all fourteen closure gates.
+- [Fourteen-Domain Evidence Coverage and Gap Matrix v2.7](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.7.md) — latest evidence coverage and gaps.
+- [Preliminary Methodological Quality Appraisal v1.6](analysis/preliminary-methodological-quality-appraisal-v1.6.md) — source-specific appraisal through Round 33.
+- [Source-Claim Verification Log v1.3](analysis/source-claim-verification-log-v1.3.md) — scope, denominator, date and claim-boundary audit.
+- [Pilot Eligibility and Deduplication Log v0.6](screening/pilot-eligibility-and-deduplication-log-v0.6.md) — limited source-level decisions; not complete corpus screening.
 - [Candidate Register Record-Level Duplicate Audit v0.1](screening/candidate-register-record-level-duplicate-audit-v0.1.md) — 39-row core table exact-title/DOI checks and one possible publication alias requiring manual confirmation.
-- [Academic Database Search Execution Status Log v0.4](search/database-execution-status-log-v0.3.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
-- [Arabic Manuscript Draft v0.7](manuscript/waynah-research-manuscript-draft-v0.6.md) — working synthesis, not a final submission.
-- [Reference and Claim Audit v0.7](manuscript/reference-audit-v0.6.md) — provisional bibliography and source mapping.
+- [Academic Database Search Execution Status Log v0.4](search/database-execution-status-log-v0.4.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
+- [Arabic Manuscript Draft v0.7](manuscript/waynah-research-manuscript-draft-v0.7.md) — working synthesis, not a final submission.
+- [Reference and Claim Audit v0.7](manuscript/reference-audit-v0.7.md) — provisional bibliography and source mapping.
 - [Manuscript Structure and Academic-Elements Audit v0.2](manuscript/manuscript-quality-audit-v0.2.md) — audits all fourteen academic elements and identifies remaining incomplete sections.
 
 ### Work completed in the latest research passes
@@ -151,3 +151,8 @@ The research remains independent of the WAYNAH product. The next valid milestone
 Aleryani (2020), *Yemen E-government Research Landscape*, is now included as a prior narrative review. Its 41 historical records have been preserved as backward-citation leads in `screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md`; they are not counted as current-study inclusions. The manuscript explicitly avoids claiming to be the first Yemen e-government review.
 
 - [Aleryani (2020) 41-Record Backward-Citation Crosswalk](screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — a historical citation-chasing set, not 41 included studies or PRISMA records.
+
+
+### Master gap register — 21 December 2026
+
+- [Master Research Gap Register v1.0](analysis/master-research-gap-register-v1.0.md) — single operational register of unresolved tasks, priorities, dependencies, acceptance evidence, all fourteen domain gaps and all fourteen academic elements.
