@@ -135,3 +135,7 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Prior Yemen E-Government Review Crosswalk](../screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — 41 historical leads, not current-study inclusions.
 
 - [Manuscript Structure and Academic-Elements Audit v0.2](../manuscript/manuscript-quality-audit-v0.2.md) — current fourteen-element audit through Round 34.
+
+## Master gap register — 21 December 2026
+
+- [Master Research Gap Register v1.0](master-research-gap-register-v1.0.md) — operational register for all known research gaps, with stable IDs, priorities, dependencies, acceptance evidence, the fourteen domain gaps and the fourteen academic-element closure checklist. It does not replace the governing protocol or completion gate.
