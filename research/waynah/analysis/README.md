@@ -91,3 +91,12 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v0.9](source-claim-verification-log-v0.9.md) — records exact Round 29 claim boundaries and prohibited inferences.
 - [Research Completion Gate v0.8](research-completion-gate-v0.8.md) — supersedes v0.7; records the 14-gate state through Round 30, including formal database, screening, GIS, ethics and manuscript blockers.
 - [COD-AB Official Retrieval Attempt Round 30](codab-retrieval-attempt-round-30-2026-12-20.md) — no raw official geometry was retrieved; G9 remains blocked.
+
+
+## Round 31 updates and current controls
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.4](fourteen-domain-evidence-coverage-and-gap-matrix-v2.4.md) — strengthens domain F institutional context while keeping digital-learning access and outcomes unmeasured; records CSO tourism-data availability limits.
+- [Preliminary Methodological Quality Appraisal v1.3](preliminary-methodological-quality-appraisal-v1.3.md) — appraises UNICEF institutional reports and CSO publication/data-availability pages.
+- [Source-Claim Verification Log v1.0](source-claim-verification-log-v1.0.md) — records separate 3.7m and 3.2m out-of-school statements and prohibits unsupported trend inference.
+- [Research Completion Gate v0.9](research-completion-gate-v0.9.md) — current gate through Round 31; formal database exports, complete corpus screening, official COD-AB raw geometry and final manuscript audit remain incomplete.
+- [COD-AB Retrieval Attempt Round 31](codab-retrieval-attempt-round-31-2026-12-21.md) — records latest official metadata/resource access failure; no raw archive or GIS validation.
