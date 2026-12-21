@@ -1,0 +1,10 @@
+﻿Record_ID,Canonical_Parent_Ref,Relationship_Type,Action_Taken,Reason
+AIForge-Doc v1.0.2 card [30],[26],Companion dataset release card,Linked — not counted as separate study,Prevents double-counting dataset card alongside arXiv paper
+AIForge-Doc v2.0.2 card [30],[29],Companion dataset release card,Linked — not counted as separate study,Prevents double-counting dataset card alongside arXiv paper
+Tampered-SROIE repo URL [46],[46],Author GitHub repository,Linked to parent article [46],"Repository documentation, not separate empirical study"
+STFD project repo [21],[21],Companion project repository,Linked to parent ICASSP 2023 paper [21],Repository metadata only; paper full text still incomplete
+ReceiptSense arXiv v1 vs v2 [10],[10],Preprint version update,Retained v2 as canonical,Same underlying paper; v2 supersedes v1
+DOCFORGE-BENCH arXiv metadata vs v3 PDF [24],[24],Metadata/author-spelling variant,Retained v3 PDF exact author order,Resolves name-order mismatch
+Cross-batch payment-screenshot disclosure [20],[20],Duplicate retrieval across batches,Merged into single canonical entry [20],Same TDCommons entry (7477)
+MLLM-Edit mirror [34],[34],Cross-batch record,Merged into single canonical entry [34],OpenReview NeurIPS 2026 canonical version
+WhatsApp-screenshot JASTE review [35],[35],Cross-batch record,Merged into single canonical entry [35],Canonical JASTE PDF

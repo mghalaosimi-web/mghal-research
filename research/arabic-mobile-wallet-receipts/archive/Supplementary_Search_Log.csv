@@ -1,0 +1,28 @@
+﻿Database_or_Source,Execution_Status,Search_Date,Concept_IDs_Planned,Query_Template_Reference,Filters_Applied,Results_Shown,Records_Exported,Export_Format,Access_Limitations_Notes
+Scopus,NOT EXECUTED (Institutional access required),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Draft ready in search-strategies.md
+Web of Science Core Collection,NOT EXECUTED (Institutional access required),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Draft ready in search-strategies.md
+IEEE Xplore,NOT EXECUTED (Subscription export pending),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),"Targeted individual records verified openly only ([8],[19],[21],[27],[28],[39]-[42])"
+ACM Digital Library,NOT EXECUTED (Subscription export pending),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),"Targeted DOI metadata verified ([23],[32],[33])"
+ScienceDirect,NOT EXECUTED (Institutional access required),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),"Individual Elsevier metadata verified ([4],[9],[12],[47])"
+SpringerLink,NOT EXECUTED (Institutional access required),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),"Individual chapters/articles verified ([15],[16],[22])"
+Wiley Online Library,NOT EXECUTED (Institutional access required),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Not searched in current session
+PubMed,NOT EXECUTED (Low direct relevance; PRISMA guideline only),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Guideline [1] metadata confirmed via PubMed/prisma-statement.org
+Google Scholar,PARTIAL (Targeted discovery only; no full export),2026-12-18,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),No systematic RIS/BibTeX export saved
+Crossref,PARTIAL (DOI verification queries only),2026-12-18,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Used to check bibliographic metadata; not exhaustive keyword search
+OpenAlex,NOT EXECUTED (Full keyword export pending),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Candidate source for open programmatic export
+Semantic Scholar,NOT EXECUTED (Full keyword export pending),Not Executed,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),Candidate source for open programmatic export
+arXiv,PARTIAL (Targeted preprint retrieval only),2026-12-18,C1–C12,See companion Concepts_Queries sheet / search-strategies.md,EN/AR; no year cap planned,N/A,Not Available,None (exports pending),"Specific preprints retrieved ([10],[14],[24],[26],[29],[31],[43],[44],[45])"
+
+Concept_ID,Topic,Boolean_Query_Fragment,,,,,,,
+C1,Arabic OCR,"(""Arabic OCR"" OR ""Arabic optical character recognition"" OR ""Arabic text recognition"")",,,,,,,
+C2,Mobile wallet receipts,"(""mobile wallet"" OR ""e-wallet"" OR ""digital wallet"") AND (receipt OR invoice OR confirmation)",,,,,,,
+C3,Digital payment screenshots,"(""payment screenshot"" OR ""transfer screenshot"" OR ""receipt screenshot"" OR ""mobile payment"")",,,,,,,
+C4,Image manipulation detection,"(""image manipulation"" OR ""tampering detection"" OR ""forgery detection"" OR ""copy-move"" OR splicing)",,,,,,,
+C5,Digital image forensics,"(""digital image forensics"" OR ""image authentication"" OR ""passive forensics"")",,,,,,,
+C6,Screenshot forgery,"(""screenshot forgery"" OR ""screenshot tampering"" OR ""screen capture forensics"" OR STFD OR FSTS)",,,,,,,
+C7,WhatsApp image compression,"(WhatsApp OR ""messaging app"") AND (compression OR recompression OR resizing OR PNG OR JPEG)",,,,,,,
+C8,Messaging-app recompression,"(""social media"" OR Telegram OR WhatsApp OR Facebook) AND (recompression OR laundering OR degradation)",,,,,,,
+C9,JPEG forensic analysis,"(""JPEG forensics"" OR ""double JPEG"" OR ""quantization table"" OR ""recompression detection"")",,,,,,,
+C10,Transaction verification,"(""transaction verification"" OR ""payment verification"" OR ""receipt verification"" OR corroboration)",,,,,,,
+C11,Arabic document understanding,"(""Arabic document understanding"" OR ""key information extraction"" OR ""receipt understanding"" OR CORU)",,,,,,,
+C12,Financial document fraud detection,"(""financial document"" OR invoice OR receipt) AND (fraud OR forgery OR counterfeit OR synthetic)",,,,,,,
