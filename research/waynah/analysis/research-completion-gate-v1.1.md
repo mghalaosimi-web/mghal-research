@@ -45,7 +45,7 @@ This gate records repository state through Source Retrieval Round 33, COD-AB ret
 - Secondary Open Admin Data structural validation v0.1 (22 governorates/335 districts in JSON only; no polygons and no authoritative COD-AB validation).
 
 ### Manuscript
-- Arabic manuscript draft v0.6, a bounded synthesis of current inspected evidence.
+- Arabic manuscript draft v0.6, a bounded synthesis of current inspected evidence; manuscript structure audit v0.1 records remaining incomplete elements.
 - Reference/claim audit v0.6, provisional.
 - All fourteen domains and fourteen academic elements are mapped, but some elements remain proposed or incomplete (e.g., final sampling frame, validated instruments, operational definitions and final reference list).
 
@@ -125,3 +125,5 @@ The research remains incomplete. G2, G4, G5, G9 and G12 remain blocked/not compl
 - Screening v0.5 records source-level dispositions. No complete database corpus or PRISMA counts have been created.
 
 The research remains incomplete. G2, G4, G5, G9 and G12 remain blocked/not complete; G3, G6–G8, G10–G11 and G14 remain partial. G13 remains not started unless fieldwork is formally decided and ethically approved.
+
+- [Manuscript Structure and Academic-Elements Audit v0.1](../manuscript/manuscript-quality-audit-v0.1.md) — confirms the 14-element structure is mapped but tools, corpus/sample, method execution and references remain incomplete.
