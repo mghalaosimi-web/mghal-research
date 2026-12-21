@@ -2,7 +2,7 @@
 
 **Research ID:** MGHAL-RESEARCH-002  
 **Created:** 2026-12-18  
-**Purpose:** Cumulative pre-screening register of candidate sources surfaced through public discovery and retrieval rounds 1–27.  
+**Purpose:** Cumulative pre-screening register of candidate sources surfaced through public discovery and retrieval rounds 1–31.  
 **Status:** Pre-screening inventory only. No source in this register is automatically included in the final review.
 
 ## 1. How to interpret this register
@@ -337,3 +337,18 @@ See [Source Retrieval Round 28](../search/source-retrieval-round-28-2026-12-20.m
 - R29-006: Al-Haidary Trading Corp warranty/service page is a single-company market-scan lead, not representative or independently audited.
 
 See [Source Retrieval Round 29](../search/source-retrieval-round-29-2026-12-20.md). Round 29 does not resolve the missing national transaction-outcome, warranty-claim, repair-market, commercial last-mile KPI or COD-AB raw-geometry evidence.
+
+
+## Retrieval status update — Round 31 (2026-12-21)
+
+| ID | Candidate source | Type | Main domains | Current triage status | Required next check |
+|---|---|---|---|---|---|
+| WEB31-001 | UNICEF Yemen, *Building Futures* (Sep 2025) | Institutional flagship report | F, K | Full PDF inspected; contextual synthesis, not primary survey | Trace each statistic to cited MICS/HNRP/government source and retain vintage/denominator |
+| WEB31-002 | UNICEF Yemen, *Building Educators’ Communication Skills* (10 Feb 2026) | Institutional programme communication | F | Page inspected; 3.2m out-of-school figure attributed to 2025 HNRP; age denominator not stated in article | Retrieve underlying HNRP table/method; no direct trend comparison with 2024 5–17 estimate |
+| WEB31-003 | UNICEF Yemen, *Yemen Humanitarian Situation Report No. 2 — End of Year 2025* | Institutional programme monitoring | F | Search-indexed report text; programme/partner outputs only | Retrieve/inspect full PDF and confirm definitions/overlap |
+| WEB31-004 | CSO, *2023 Annual Statistical Book* (launch 3 Sep 2026) | Official statistical publication | A–N (potential) | Official release page/PDF link identified; PDF inaccessible; no figures extracted | Obtain PDF and inspect tables, coverage, vintages and metadata |
+| WEB31-005 | CSO, Arrivals and Departures page (revalidated) | Official statistical data-availability page | G | Page describes land/sea/air port collection; tables/metadata still marked Coming soon | Request actual bulletins/data and verify coverage |
+
+No Round 31 source is a newly identified peer-reviewed empirical study. These are contextual/official candidates, not scholarly inclusions or evidence of digital-learning adoption.
+
+See [Source Retrieval Round 31](../search/source-retrieval-round-31-2026-12-21.md) and [Evidence Extraction Round 26](../extraction/evidence-extraction-round-26-education-and-cso-data.md).
