@@ -2,11 +2,11 @@
 **Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
 **Governing protocol:** comprehensive-research-plan-v2.1.md  
-**Supersedes:** v0.8 as the current closure decision; prior versions retained as historical snapshots.
+**Supersedes:** v0.9 as the current closure decision; prior versions retained as historical snapshots.
 
 ## 1. Current decision
 
-**The research is not complete and is not ready for journal submission.** Work has produced a substantial public-source evidence base, a preliminary fourteen-domain synthesis, a pilot screening log, a bounded Arabic manuscript draft v0.4 and updated evidence/claim appraisal records. However, the formal database corpus, complete screening, authoritative GIS validation, and independent manuscript/reference audit remain incomplete.
+**The research is not complete and is not ready for journal submission.** Work has produced a substantial public-source evidence base, a preliminary fourteen-domain synthesis, a pilot screening log, a bounded Arabic manuscript draft v0.5 and updated evidence/claim appraisal records. However, the formal database corpus, complete screening, authoritative GIS validation, and independent manuscript/reference audit remain incomplete.
 
 This gate records repository state through Source Retrieval Round 32, COD-AB retrieval attempt Round 32, and screening pilot v0.4. It does not treat task creation, draft writing or secondary-data consistency checks as proof that research gates have passed.
 
@@ -35,7 +35,7 @@ This gate records repository state through Source Retrieval Round 32, COD-AB ret
 - Source Retrieval Rounds 1–32; targeted public retrieval, not formal academic database exports.
 - Evidence Extraction Rounds 25–27: postal/customs/admin data; education/CSO statistical sources; foreign-trade, professional licensing and port activity.
 - Round 29: Central Bank payment-system snapshot; consumer warranty regulation; bounded Aden port ACD circular; provider/advocacy leads.
-- Rounds 30–31: official COD-AB metadata/raw-file retries; no raw geometry acquired.
+- Rounds 30–32: official COD-AB metadata/raw-file retries; no raw geometry acquired.
 
 ### Analysis and screening
 - Fourteen-domain matrix v2.5.
