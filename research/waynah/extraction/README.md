@@ -56,3 +56,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 
 
 - [Evidence Extraction Round 25 — Postal, Customs and Administrative Data](evidence-extraction-round-25-postal-customs-and-administrative-data.md) — extracts Yemen Post's advertised parcel terms, Customs Authority personal-import workflow, Customs Law Articles 53/55/55 bis/56/82 bis, and structural checks of a secondary open administrative dataset.
+
+- [Evidence Extraction Round 26 — Education and CSO Data](evidence-extraction-round-26-education-and-cso-data.md) — extracts UNICEF 2025/2026 education context and programme outputs, plus CSO yearbook and arrivals/departures data-availability boundaries.
