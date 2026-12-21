@@ -367,3 +367,19 @@ See [Source Retrieval Round 31](../search/source-retrieval-round-31-2026-12-21.m
 Round 32 adds no new peer-reviewed empirical study. It strengthens institutional context and data-lineage understanding but does not supply transaction-level customs data, current national trade totals, a complete professional register, or commercial delivery performance.
 
 See [Source Retrieval Round 32](../search/source-retrieval-round-32-2026-12-21.md) and [Evidence Extraction Round 27](../extraction/evidence-extraction-round-27-trade-professional-services-and-ports.md).
+
+
+## Retrieval status update — Round 33 (2026-12-21)
+
+| ID | Candidate source | Type | Main domains | Current triage status | Required next check |
+|---|---|---|---|---|---|
+| WEB33-001 | ESCWA, GEMS-2024 Arabic report | Official intergovernmental assessment | L, M, N | Full primary PDF inspected; Yemen score 0.04 from 4 services/7 institutions | Retain bounded scope; do not conflate with EGDI or private services |
+| WEB33-002 | UN DESA, Yemen EGDI 2026 country data | Official composite index | L, M, N | Official page inspected; 2026 score 0.2473/rank 185/194 | Preserve survey year and distinguish from GEMS |
+| WEB33-003 | Bawazir & Ateş (2023), e-government barriers | Full-text qualitative journal article | L, M, N | Full PDF inspected; 12 public employees/four ministries; ethics approval reported | Retain narrow sample limitations and no national inference |
+| WEB33-004 | Al-Gori (2024), e-government implementation challenges | Full-text documentary review | L, M, N | Full PDF inspected; no original participant sample | Trace index claims to primary UN/ESCWA sources |
+| WEB33-005 | Al-Ahnomi (2022), e-commerce challenges | Qualitative policy paper | B, C, D, E | Full PDF inspected; nine targeted interviews and desk review | No representative market or transaction inference |
+| WEB33-006 | Bazarah (2020), GIS student data system | AMCIS proceedings | A, F, J, N | Abstract only; full PDF inaccessible | Obtain full paper before full-text inclusion |
+| WEB33-007 | Al-Aghbari et al. (2015), Yemen e-government readiness | Journal article | L, M, N | Abstract/metadata only; DOI verified | Obtain full text; historical data end 2014 |
+| WEB33-008 | Al-Hawri (2026), government digital transformation | Secondary comparative analysis | L, M, N | Full HTML inspected; no primary sample | Use primary ESCWA/UN index sources for numeric values |
+
+Round 33 adds full-text empirical qualitative studies and official index evidence, but no representative national citizen survey, transaction dataset or full-text access for Bazarah/Al-Aghbari. See [Source Retrieval Round 33](../search/source-retrieval-round-33-2026-12-21.md) and [Evidence Extraction Round 28](../extraction/evidence-extraction-round-28-egovernment-and-digital-maturity.md).
