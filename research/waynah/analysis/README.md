@@ -120,3 +120,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Research Completion Gate v1.1](research-completion-gate-v1.1.md) — current closure decision through Round 33.
 - [Manuscript Structure and Academic-Elements Audit v0.1](../manuscript/manuscript-quality-audit-v0.1.md) — maps the fourteen academic elements and records remaining submission blockers.
+
+- [COD-AB Retrieval Attempt Round 33](codab-retrieval-attempt-round-33-2026-12-21.md) — direct container requests failed DNS resolution before HTTP; no official archive bytes or GIS validation.
