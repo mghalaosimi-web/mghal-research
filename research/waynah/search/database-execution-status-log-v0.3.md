@@ -121,3 +121,6 @@ The source retrieval rounds preserve individual query clusters, URLs, publicatio
 
 ### 8.5 Current decision
 G2 remains **blocked/not passed**. The open-web evidence base has materially expanded, but it is not equivalent to a formal multi-database systematic search. To close G2, the research team must execute and preserve the database-specific searches and exports listed in section 2, or formally amend the review design to an explicitly bounded scoping/narrative review with transparent open-source search coverage and no claim of database exhaustiveness.
+
+## 8.6 Direct network test — 2026-12-21
+A standard Python URL client in the research container attempted the OpenAlex works API and both official HDX/CKAN COD-AB URLs. All requests failed before HTTP with `urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>`. No JSON, HTTP response, or raw file was received. This documents a network-egress/DNS limitation of the current container, not publisher-side unavailability. G2's OpenAlex export and G9's COD-AB archive remain blocked.
