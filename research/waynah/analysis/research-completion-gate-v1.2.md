@@ -2,11 +2,11 @@
 **Date:** 2026-12-21  
 **Research ID:** MGHAL-RESEARCH-002  
 **Governing protocol:** comprehensive-research-plan-v2.1.md  
-**Supersedes:** v1.0 as the current closure decision; prior versions retained as historical snapshots.
+**Supersedes:** v1.1 as the current closure decision; prior versions retained as historical snapshots.
 
 ## 1. Current decision
 
-**The research is not complete and is not ready for journal submission.** Work has produced a substantial public-source evidence base, a preliminary fourteen-domain synthesis, a pilot screening log, a bounded Arabic manuscript draft v0.6 and updated evidence/claim appraisal records. However, the formal database corpus, complete screening, authoritative GIS validation, and independent manuscript/reference audit remain incomplete.
+**The research is not complete and is not ready for journal submission.** Work has produced a substantial public-source evidence base, a preliminary fourteen-domain synthesis, a pilot screening log, a bounded Arabic manuscript draft v0.7 and updated evidence/claim appraisal records. However, the formal database corpus, complete screening, authoritative GIS validation, and independent manuscript/reference audit remain incomplete.
 
 This gate records repository state through Source Retrieval Round 34, COD-AB retrieval attempt Round 33, and screening pilot v0.6. It does not treat task creation, draft writing or secondary-data consistency checks as proof that research gates have passed.
 
@@ -33,19 +33,19 @@ This gate records repository state through Source Retrieval Round 34, COD-AB ret
 
 ### Evidence retrieval
 - Source Retrieval Rounds 1–34; targeted public retrieval, not formal academic database exports.
-- Evidence Extraction Rounds 25–28: postal/customs/admin data; education/CSO statistical sources; foreign-trade, professional licensing, port activity and e-government/digital maturity.
+- Evidence Extraction Rounds 25–29: postal/customs/admin data; education/CSO statistical sources; foreign-trade, professional licensing, port activity, e-government/digital maturity and prior literature mapping.
 - Round 29: Central Bank payment-system snapshot; consumer warranty regulation; bounded Aden port ACD circular; provider/advocacy leads.
-- Rounds 30–32: official COD-AB metadata/raw-file retries; no raw geometry acquired.
+- Rounds 30–33: official COD-AB metadata/raw-file retries; no raw geometry acquired. Round 34: prior e-government review and 41 backward-citation leads.
 
 ### Analysis and screening
 - Fourteen-domain matrix v2.7.
 - Preliminary methodological appraisal v1.6.
 - Source-claim verification log v1.3.
-- Pilot eligibility/deduplication log v0.5 and record-level duplicate audit v0.1; core register exact-title/DOI check plus one unresolved possible publication alias.
+- Pilot eligibility/deduplication log v0.6 and record-level duplicate audit v0.1; core register exact-title/DOI check plus one unresolved possible publication alias; 41 review-derived leads remain unscreened.
 - Secondary Open Admin Data structural validation v0.1 (22 governorates/335 districts in JSON only; no polygons and no authoritative COD-AB validation).
 
 ### Manuscript
-- Arabic manuscript draft v0.6, a bounded synthesis of current inspected evidence; manuscript structure audit v0.1 records remaining incomplete elements.
+- Arabic manuscript draft v0.7, a bounded synthesis of current inspected evidence; manuscript structure audit v0.1 records remaining incomplete elements.
 - Reference/claim audit v0.7, provisional.
 - All fourteen domains and fourteen academic elements are mapped, but some elements remain proposed or incomplete (e.g., final sampling frame, validated instruments, operational definitions and final reference list).
 
