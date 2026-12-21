@@ -1,7 +1,7 @@
 # WAYNAH — Pilot Eligibility and Deduplication Log v0.4
 **Date:** 2026-12-21 | **Research ID:** MGHAL-RESEARCH-002
 **Governing protocol:** research/waynah/protocol/comprehensive-research-plan-v2.1.md
-**Supersedes:** v0.1 as the current pilot log; v0.1 retained.
+**Supersedes:** v0.3 as the current pilot log; earlier versions retained.
 
 ## 1. Scope and explicit non-claims
 This is a bounded source-level pilot update, not a completed systematic review, database search, corpus-wide title/abstract screening, or PRISMA flow. The 14-domain protocol remains frozen. Only records whose source descriptions or primary text were actually inspected are dispositioned below.
