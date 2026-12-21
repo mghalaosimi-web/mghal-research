@@ -23,3 +23,5 @@ Current working manuscript:
 - Do not submit until completion gate v1.2 is satisfied and independent reference/methodology/language audits are complete.
 
 - [Prior Yemen E-Government Review Crosswalk](../screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — supports the prior-literature discussion and preserves the 41 works as un-screened leads.
+
+- [Manuscript Structure and Academic-Elements Audit v0.2](manuscript-quality-audit-v0.2.md) — updated through Round 34; acknowledges Aleryani (2020) and records remaining method, corpus and reference blockers.
