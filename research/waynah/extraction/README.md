@@ -60,3 +60,5 @@ Store the approved data-charting form, extraction dataset, field definitions, an
 - [Evidence Extraction Round 26 — Education and CSO Data](evidence-extraction-round-26-education-and-cso-data.md) — extracts UNICEF 2025/2026 education context and programme outputs, plus CSO yearbook and arrivals/departures data-availability boundaries.
 
 - [Evidence Extraction Round 27 — Trade, Professional Services and Ports](evidence-extraction-round-27-trade-professional-services-and-ports.md) — extracts CSO/IMF trade-data provenance, MOIT CPA licensing workflow and bounded Aden port activity.
+
+- [Evidence Extraction Round 28 — E-Government and Digital Maturity](evidence-extraction-round-28-egovernment-and-digital-maturity.md) — extracts GEMS/EGDI indicators and bounded qualitative evidence from Yemeni studies.
