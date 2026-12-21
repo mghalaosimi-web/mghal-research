@@ -68,3 +68,5 @@ Store database-specific search strategies, exact queries, search dates, filters,
 - [Official COD-AB Retrieval Attempt Round 30 — 2026-12-20](../analysis/codab-retrieval-attempt-round-30-2026-12-20.md) — documents the CKAN metadata/raw-file retry failure at the retrieval-interface layer; no official archive bytes, checksum or geometry validation were obtained.
 
 - [Source Retrieval Round 31 — 2026-12-21](source-retrieval-round-31-2026-12-21.md) — UNICEF education context/programme sources and CSO statistical-publication/data-availability leads; no new peer-reviewed empirical study or digital-learning outcome dataset.
+
+- [Source Retrieval Round 32 — 2026-12-21](source-retrieval-round-32-2026-12-21.md) — CSO foreign-trade data lineage, IMF comparability metadata, MOIT CPA licensing and UN S/2025/650 Aden port activity.
