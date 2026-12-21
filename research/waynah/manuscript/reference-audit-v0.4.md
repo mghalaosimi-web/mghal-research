@@ -91,7 +91,7 @@ Verify full author lists, pages, issue metadata and publisher records for every 
 The bibliography is suitable for internal drafting only. No claim should be upgraded to nationally representative, causal, operationally verified or legally current solely because it appears in this audit. Each in-text citation must be reconciled with a complete bibliographic entry before submission.
 
 
-## D. Round 29 additions
+## H. Round 29 additions
 
 27. Central Bank of Yemen, General Department of Payment Systems. *First Half Payment Report 2025*. Official page: https://www.cby-ye.com/pages/11. PDF: https://www.cby-ye.com/files/693a7845e7f26.pdf. Administrative system counts and currency-specific values; definitions of active users, unique accounts, territorial coverage and failures are not provided in the inspected graphic.
 28. Ministry of Industry, Trade and Investment (Yemen). *Executive Regulation of the Consumer Protection Law* (Ministry-hosted Arabic PDF): https://www.moit.gov.ye/sites/default/files/2023-08/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%87%D9%84%D9%83.pdf. Articles 4, 11–16 and 21–24 inspected; reconcile OCR/header date-number and current amendments before formal legal citation.
@@ -100,18 +100,18 @@ The bibliography is suitable for internal drafting only. No claim should be upgr
 31. Yemen Consumer Protection Association. “Electronics and Electrical Appliances”: https://yemenconsumer.org/electronics/. Advocacy guidance and issue signal only.
 32. Al-Haidary Trading Corp. “Service and Warranty”: https://www.atcoyemen.com/en/service-and-warranty. Single-company self-description; market-scan lead only.
 
-## E. Claim-to-source updates
+## I. Claim-to-source updates
 - CBY payment-system counts: cite the first-half 2025 report with its stated period, units and geographic uncertainty; never translate subscribers into active monthly users.
 - Warranty and after-sales obligations: cite the Ministry-hosted executive regulation as a legal text and disclose current-consolidation uncertainty.
 - ACD: cite the dated Gulf of Aden Ports Corporation circular for its stated port/container scope; do not rely on the portal alone for universal legal scope or tariff.
 - Device-market issues: use consumer-advocacy pages as issue signals, not defect prevalence.
 - Company warranty page: provider self-description only, not independent service-quality evidence.
 
-## F. Release status
+## J. Release status
 This audit remains provisional. Each manuscript citation must be checked for exact author/title/year/venue/pages/DOI and the source's inspected version. No unsupported current-law, national prevalence, active-use, enforcement or performance claim is approved.
 
 
-## J. Round 31 additions
+## K. Round 31 additions
 
 33. UNICEF Yemen. *Building Futures: Investing in Education for Yemen’s Children, Economy and Development*. September 2025. https://www.unicef.org/yemen/reports/building-futures. Full PDF: https://www.unicef.org/yemen/media/11536/file/UNI934917.pdf.pdf. Institutional synthesis; headline education figures trace to MICS-EAGLE, MICS, HNRP and cited government sources; preserve indicator-specific vintages and denominators.
 34. UNICEF Yemen. “Building Educators’ Communication Skills.” 10 February 2026. https://www.unicef.org/yemen/stories/building-educators-communication-skills. The 3.2m out-of-school statement is attributed by footnote to the 2025 HNRP; the article does not state a matching age denominator. Programme communication, not an independent survey.
@@ -119,12 +119,38 @@ This audit remains provisional. Each manuscript citation must be checked for exa
 36. Central Statistical Organization (Yemen). “Central Statistical Organization Launches the 2023 Annual Statistical Book.” 3 September 2026. https://cso-ye.org/en/central-statistical-organization-launches-the-2023-annual-statistical-book/. Official announcement and linked PDF identified; PDF inaccessible in this retrieval run, so no statistics extracted.
 37. Central Statistical Organization (Yemen). “Arrivals and Departures.” https://cso-ye.org/en/arrivals-and-departures/. Official page describes collection from land/sea/air ports and intended tourism indicators; statistical tables and metadata remain marked “Coming soon.”
 
-## K. Claim-to-source additions
+## L. Claim-to-source additions
 - Education-system disruption and 2024 out-of-school figures: cite UNICEF *Building Futures* with reported age range, reference year and underlying source lineage.
 - 3.2m out-of-school figure: cite the UNICEF 10 February 2026 article as a separate 2025-HNRP-attributed statement; do not calculate a trend against the 2024 3.7m figure.
 - Education programme outputs: cite the end-year 2025 humanitarian report as programme/partner outputs, not prevalence or unique beneficiaries.
 - CSO yearbook: do not cite any figure until the linked PDF and specific table have been retrieved and inspected.
 - Tourism data availability: cite the CSO arrivals/departures page only for its stated data-collection framework and missing published tables/metadata.
 
-## L. Release status after Round 31
+## M. Release status after Round 31
 Reference audit v0.4 remains provisional. New institutional sources strengthen domain F context but do not create a new peer-reviewed empirical inclusion or close digital-learning access gaps. The CSO yearbook remains a retrieval lead only.
+
+
+## N. Publisher-level metadata verification for manuscript v0.4
+
+The following records were checked against publicly accessible publisher or bibliographic records during this revision. Canonical DOI links are retained.
+
+1. **Garber et al. (2025).** Garber, K., Kanth, P., Hassen, K., Varkey, S., & Sumaili, K. “Geospatial analysis and scale-up modelling of the impact of mobile programming on access to essential childhood vaccinations in Yemen.” *Communications Medicine*, 5(1), Article 126. Published 18 April 2025. https://doi.org/10.1038/s43856-025-00762-5. PubMed record: https://pubmed.ncbi.nlm.nih.gov/40251338/. Nature's article record confirms title, author list, volume, article number and publication date. This is a vaccination-access study, not commercial logistics.
+2. **Erokhin (2026).** Erokhin, D. “Road-Closure Stress Testing of Essential-Service Accessibility in Yemen.” *Applied Spatial Analysis and Policy*, 19, Article 239 (2026). https://doi.org/10.1007/s12061-026-10012-3. Springer-hosted article PDF identifies the author, title, journal, volume/article identifier and year. The work is a model-based network stress test; it is not observed parcel-delivery performance.
+3. **Isaac et al. (2019).** Isaac, O., Aldholay, A., Abdullah, Z., & Ramayah, T. “Online learning usage within Yemeni higher education: The role of compatibility and task-technology fit as mediating variables in the IS success model.” *Computers & Education*, 136, 113–129 (2019). https://doi.org/10.1016/j.compedu.2019.02.012. The accessible article/bibliographic records corroborate DOI, title, authors, volume and pages. Scope is higher education.
+
+### Entries still provisional
+
+Al-Hattami et al. (2023), Al-Azazi & Al-Rafeeq (2024), Murshed (2023), Al-Harazi et al. (2023), and Alhariry (2025) remain provisional. The DOI strings were present in the earlier register, but complete author lists and all venue/issue/page/article-number fields have not been independently reconciled against authoritative publisher metadata in this revision. Do not silently fill missing data.
+
+## O. Citation-to-reference reconciliation rules
+
+- Every author–year citation in the manuscript must resolve to one scholarly bibliography record or be explicitly flagged provisional.
+- Government, institutional, legal, advocacy and provider sources are catalogued separately from peer-reviewed studies.
+- Where two papers may share a respondent dataset (notably Murshed 2023 and Murshed & Ugurlu 2023), do not count them as independent empirical samples until respondent-level or methods evidence resolves the relationship.
+- An indexed service page is not equivalent to a directly inspected operational service.
+- The manuscript's in-text use of Garber et al. is limited to vaccination/health access; Erokhin to scenario-based essential-service accessibility; Isaac et al. to Yemeni higher-education usage.
+- Metadata verification does not validate the methods or findings of a cited study; methodological appraisal remains in the separate appraisal record.
+
+## P. Bibliographic and editorial release status
+
+Internal working draft only. Three scholarly references have complete metadata confirmed for this revision; five remain provisional. Institutional/legal/provider entries require their own date, jurisdiction, version and scope checks. No full reference-list reconciliation, independent second-reviewer check, systematic-review completion, current consolidated legal opinion, or empirical platform evaluation is claimed.
