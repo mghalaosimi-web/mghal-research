@@ -109,3 +109,11 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v1.1](source-claim-verification-log-v1.1.md) — verifies source scope and prohibits unsupported trade, payment and logistics inferences.
 - [Research Completion Gate v1.0](research-completion-gate-v1.0.md) — current closure decision through Round 32; database exports, complete corpus screening, COD-AB raw geometry and final independent audit remain incomplete.
 - [COD-AB Retrieval Attempt Round 32](codab-retrieval-attempt-round-32-2026-12-21.md) — records latest name-resolution/access failure; no official raw archive or GIS validation.
+
+
+## Round 33 updates and current controls
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.6](fourteen-domain-evidence-coverage-and-gap-matrix-v2.6.md) — integrates the ESCWA GEMS-2024 and UN DESA EGDI-2026 distinction, plus bounded Yemeni qualitative studies.
+- [Preliminary Methodological Quality Appraisal v1.5](preliminary-methodological-quality-appraisal-v1.5.md) — source-specific appraisal of the digital-government indices, full-text qualitative studies and abstract-only records.
+- [Source-Claim Verification Log v1.2](source-claim-verification-log-v1.2.md) — records GEMS/EGDI definitions and source-bounded qualitative claims.
+- [Research Completion Gate v1.1](research-completion-gate-v1.1.md) — current closure decision through Round 33; formal database exports, complete corpus screening, official COD-AB raw geometry and final independent audit remain incomplete.
