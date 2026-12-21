@@ -7,7 +7,7 @@
 This is a bounded source-level pilot update, not a completed systematic review, database search, corpus-wide title/abstract screening, or PRISMA flow. The 14-domain protocol remains frozen. Only records whose source descriptions or primary text were actually inspected are dispositioned below.
 
 ## 2. Inventory audit of the candidate register
-On 2026-12-20, fetched candidate-source-register-v0.1.md from the repository default branch (blob SHA `7f36157cdf4a99d5fab5a287bdf30e5ea15d45d8`). A deterministic parse restricted to the section headed “2. Candidate register” and ending before section 3 found:
+On 2026-12-21, fetched candidate-source-register-v0.1.md from the repository default branch (blob SHA `7f36157cdf4a99d5fab5a287bdf30e5ea15d45d8`). A deterministic parse restricted to the section headed “2. Candidate register” and ending before section 3 found:
 - 39 Markdown candidate rows;
 - 39 non-empty candidate IDs;
 - 39 unique IDs;
