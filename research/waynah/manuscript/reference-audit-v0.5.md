@@ -1,6 +1,6 @@
 # WAYNAH — Reference and Claim Audit v0.5
 **Date:** 2026-12-21 | **Research ID:** MGHAL-RESEARCH-002
-**Purpose:** Provisional reference register for manuscript draft v0.5; not a final bibliography. Updated through Round 29; metadata and current legal status remain subject to final reconciliation.
+**Purpose:** Provisional reference register for manuscript draft v0.5; not a final bibliography. Updated through Round 32; metadata and current legal status remain subject to final reconciliation.
 
 ## A. Scholarly sources previously inspected
 1. Garber et al. (2025). “Geospatial analysis and scale-up modelling of the impact of mobile programming on access to essential childhood vaccinations in Yemen.” *Communications Medicine*. DOI: https://doi.org/10.1038/s43856-025-00762-5. Full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC12008410/. Scope is vaccination access, not commercial delivery.
