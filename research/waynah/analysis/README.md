@@ -122,3 +122,11 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Manuscript Structure and Academic-Elements Audit v0.1](../manuscript/manuscript-quality-audit-v0.1.md) — maps the fourteen academic elements and records remaining submission blockers.
 
 - [COD-AB Retrieval Attempt Round 33](codab-retrieval-attempt-round-33-2026-12-21.md) — direct container requests failed DNS resolution before HTTP; no official archive bytes or GIS validation.
+
+
+## Round 34 updates and current controls
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.7](fourteen-domain-evidence-coverage-and-gap-matrix-v2.7.md) — incorporates the prior Yemen e-government review as a historical literature map, without upgrading domain coverage based on unscreened leads.
+- [Preliminary Methodological Quality Appraisal v1.6](preliminary-methodological-quality-appraisal-v1.6.md) — appraises Aleryani (2020) as a narrative review with bounded search coverage.
+- [Source-Claim Verification Log v1.3](source-claim-verification-log-v1.3.md) — records the 41-work inventory as review-reported backward-citation leads, not current-study inclusions.
+- [Research Completion Gate v1.2](research-completion-gate-v1.2.md) — current closure decision through Round 34.
