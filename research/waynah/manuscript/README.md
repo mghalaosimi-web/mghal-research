@@ -21,3 +21,5 @@ Current working manuscript:
 - GEMS and EGDI are different indices; neither is a private-sector marketplace adoption score.
 - Aleryani (2020) is a prior Yemen e-government literature map; do not claim this is the first Yemen e-government review.
 - Do not submit until completion gate v1.2 is satisfied and independent reference/methodology/language audits are complete.
+
+- [Prior Yemen E-Government Review Crosswalk](../screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — supports the prior-literature discussion and preserves the 41 works as un-screened leads.
