@@ -133,3 +133,5 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 
 - [Research Completion Gate v1.2](research-completion-gate-v1.2.md) — current closure decision through Round 34.
 - [Prior Yemen E-Government Review Crosswalk](../screening/yemen-egov-2020-review-41-records-crosswalk-v0.1.md) — 41 historical leads, not current-study inclusions.
+
+- [Manuscript Structure and Academic-Elements Audit v0.2](../manuscript/manuscript-quality-audit-v0.2.md) — current fourteen-element audit through Round 34.
