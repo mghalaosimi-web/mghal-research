@@ -19,3 +19,5 @@ Store eligibility criteria, screening decisions, reviewer information, and docum
 
 - [Pilot Eligibility and Deduplication Log v0.4](pilot-eligibility-and-deduplication-log-v0.4.md) — corrects DOI count using the candidate-source cell only (15/15 unique), flags a possible Junga/Sana'a Center report alias and records Round 32 dispositions.
 - [Candidate Register Record-Level Duplicate Audit v0.1](candidate-register-record-level-duplicate-audit-v0.1.md) — exact-ID/DOI/string checks and manual alias flag for the 39-row core table.
+
+- [Pilot Eligibility and Deduplication Log v0.5](pilot-eligibility-and-deduplication-log-v0.5.md) — records Round 33 full-text/abstract-only dispositions and distinguishes GEMS from EGDI.
