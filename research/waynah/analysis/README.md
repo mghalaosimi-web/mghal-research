@@ -100,3 +100,12 @@ Store analysis plans, reproducible scripts, calculations, and outputs here. Reco
 - [Source-Claim Verification Log v1.0](source-claim-verification-log-v1.0.md) — records separate 3.7m and 3.2m out-of-school statements and prohibits unsupported trend inference.
 - [Research Completion Gate v0.9](research-completion-gate-v0.9.md) — current gate through Round 31; formal database exports, complete corpus screening, official COD-AB raw geometry and final manuscript audit remain incomplete.
 - [COD-AB Retrieval Attempt Round 31](codab-retrieval-attempt-round-31-2026-12-21.md) — records latest official metadata/resource access failure; no raw archive or GIS validation.
+
+
+## Round 32 updates and current controls
+
+- [Fourteen-Domain Evidence Coverage and Research Gap Matrix v2.5](fourteen-domain-evidence-coverage-and-gap-matrix-v2.5.md) — adds trade-data provenance/comparability, bounded Aden port activity, and the CPA licensing-service workflow; does not infer transaction or courier performance.
+- [Preliminary Methodological Quality Appraisal v1.4](preliminary-methodological-quality-appraisal-v1.4.md) — source-specific appraisal of CSO/IMF statistical metadata, MOIT service description and UN S/2025/650.
+- [Source-Claim Verification Log v1.1](source-claim-verification-log-v1.1.md) — verifies source scope and prohibits unsupported trade, payment and logistics inferences.
+- [Research Completion Gate v1.0](research-completion-gate-v1.0.md) — current closure decision through Round 32; database exports, complete corpus screening, COD-AB raw geometry and final independent audit remain incomplete.
+- [COD-AB Retrieval Attempt Round 32](codab-retrieval-attempt-round-32-2026-12-21.md) — records latest name-resolution/access failure; no official raw archive or GIS validation.
