@@ -1,0 +1,64 @@
+{
+  "project": "WAYNAH",
+  "version": "1.0",
+  "created": "2026-12-21",
+  "date_range": "2015-2026",
+  "domains": {
+    "A": {
+      "en": "(Yemen OR Hajjah OR Sana'a OR Aden) AND (GIS OR OpenStreetMap OR addressing OR geocoding OR spatial accessibility)",
+      "ar": "(اليمن OR حجة OR عدن OR صنعاء) AND (نظم المعلومات الجغرافية OR العنونة OR الخرائط الرقمية)"
+    },
+    "B": {
+      "en": "Yemen AND (e-commerce OR local markets OR social commerce OR SME digitalization OR MSME)",
+      "ar": "اليمن AND (التجارة الإلكترونية OR الأسواق المحلية OR المنشآت الصغيرة والمتوسطة)"
+    },
+    "C": {
+      "en": "Yemen AND (cross-border e-commerce OR trade facilitation OR customs OR ASYCUDA OR trade finance)",
+      "ar": "اليمن AND (التجارة الدولية OR الجمارك OR الوساطة التجارية OR تسهيل التجارة)"
+    },
+    "D": {
+      "en": "Yemen AND (mobile money OR e-wallet OR digital financial inclusion OR FinTech OR payment systems OR microfinance banks)",
+      "ar": "اليمن AND (المحافظ الإلكترونية OR الدفع الإلكتروني OR الشمول المالي OR التقنية المالية)"
+    },
+    "E": {
+      "en": "Yemen AND (last-mile delivery OR logistics OR Logistics Performance Index OR Yemen Post OR supply chain)",
+      "ar": "اليمن AND (التوصيل OR الميل الأخير OR الخدمات اللوجستية OR الشحن OR البريد اليمني)"
+    },
+    "F": {
+      "en": "Yemen AND (e-learning OR online learning OR OER OR AI-digital divide OR higher education)",
+      "ar": "اليمن AND (التعليم الإلكتروني OR التعلم عن بعد OR الموارد التعليمية المفتوحة OR الفجوة الرقمية)"
+    },
+    "G": {
+      "en": "Yemen AND (e-tourism OR digital tourism OR hospitality OR online booking OR Socotra OR accommodation)",
+      "ar": "اليمن AND (السياحة الإلكترونية OR الحجز الإلكتروني OR الفنادق OR سقطرى)"
+    },
+    "H": {
+      "en": "Yemen AND (digital services OR telemedicine OR digital health OR mHealth OR digital public infrastructure)",
+      "ar": "اليمن AND (الخدمات الرقمية OR الصحة الرقمية OR التطبيب عن بعد OR الخدمات السحابية)"
+    },
+    "I": {
+      "en": "Yemen AND (internet penetration OR broadband OR submarine cable OR Aden Net OR Starlink OR electricity OR solar PV)",
+      "ar": "اليمن AND (الإنترنت OR الاتصالات OR النطاق العريض OR الكابلات البحرية OR الكهرباء OR الطاقة الشمسية)"
+    },
+    "J": {
+      "en": "Yemen AND (local services OR service quality OR micro-enterprises OR innovation-driven enterprises)",
+      "ar": "اليمن AND (الخدمات المهنية OR الخدمات المحلية OR جودة الخدمة OR المشاريع الصغيرة)"
+    },
+    "K": {
+      "en": "Yemen AND (digital employment OR freelancing OR remote work OR gig economy OR digital economy OR human capital)",
+      "ar": "اليمن AND (العمل الرقمي OR العمل الحر OR العمل عن بعد OR الاقتصاد الرقمي)"
+    },
+    "L": {
+      "en": "Yemen AND (e-government OR digital governance OR consumer protection OR Law No. 40 OR e-readiness OR trust)",
+      "ar": "اليمن AND (الحكومة الإلكترونية OR الحوكمة الرقمية OR حماية المستهلك OR الجاهزية الإلكترونية)"
+    },
+    "M": {
+      "en": "Yemen AND (digital divide OR gender digital divide OR digital inclusion OR usability OR accessibility OR UTAUT OR TAM)",
+      "ar": "اليمن AND (الفجوة الرقمية OR الشمول الرقمي OR تجربة المستخدم OR قابلية الاستخدام)"
+    },
+    "N": {
+      "en": "Yemen AND (cybersecurity OR cybercrime OR electronic blackmail OR data privacy OR data protection OR interoperability)",
+      "ar": "اليمن AND (الأمن السيبراني OR الجريمة الإلكترونية OR الابتزاز الإلكتروني OR خصوصية البيانات OR التكامل البيني)"
+    }
+  }
+}
