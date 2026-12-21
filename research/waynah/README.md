@@ -102,26 +102,46 @@ The research investigates the problem domain independently and derives its frame
 See [Plan Completeness Audit v2.1](protocol/plan-completeness-audit-v2.1.md) for a document-structure audit and its explicit limits. Existing discovery files are preliminary and domain-limited; they are not a completed systematic or scoping review.
 
 
-## Current research status — 18 December 2026
+## Current research status — 21 December 2026
 
-**Status:** Evidence-gathering and preliminary methodological appraisal in progress. The work is not yet a completed systematic/scoping review and is not ready for final Results or journal submission.
+**Status:** Evidence retrieval and synthesis have advanced through Source Retrieval Round 33 and Evidence Extraction Round 28. The manuscript is a substantial Arabic working draft, but the research is **not complete and is not ready for journal submission**.
 
-### Latest verified working documents
-- [Fourteen-Domain Evidence Coverage and Gap Matrix v1.3](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v1.3.md) — consolidated all fourteen domains through retrieval Round 19.
-- [Preliminary Methodological Quality Appraisal v0.5](analysis/preliminary-methodological-quality-appraisal-v0.5.md) — narrative quality/risk-of-bias flags for the accessible empirical studies.
-- [Source-Claim Verification Log v0.2](analysis/source-claim-verification-log-v0.2.md) — denominator, source-vintage, overlap, self-report and unsupported-claim audit.
-- [Research Readiness and Next-Steps Report v0.1](analysis/research-readiness-and-next-steps-v0.1.md) — completed work, evidence maturity, blockers and conditions before final Results.
-- [Database-Specific Query Adaptation Guide v1.0](search/database-query-adaptation-guide-v1.0.md) — bilingual domain query templates adapted for major databases.
-- [Academic Database Search Execution Status Log v0.1](search/database-execution-status-log-v0.1.md) — records that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not yet documented.
+### Current governing and closure documents
+- [Comprehensive Research Plan v2.1](protocol/comprehensive-research-plan-v2.1.md) — remains the binding protocol; the fourteen domains and fourteen academic elements are unchanged.
+- [Research Completion Gate v1.1](analysis/research-completion-gate-v1.1.md) — current decision across all fourteen closure gates.
+- [Fourteen-Domain Evidence Coverage and Gap Matrix v2.6](analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.6.md) — latest evidence coverage and gaps.
+- [Preliminary Methodological Quality Appraisal v1.5](analysis/preliminary-methodological-quality-appraisal-v1.5.md) — source-specific appraisal through Round 33.
+- [Source-Claim Verification Log v1.2](analysis/source-claim-verification-log-v1.2.md) — scope, denominator, date and claim-boundary audit.
+- [Pilot Eligibility and Deduplication Log v0.5](screening/pilot-eligibility-and-deduplication-log-v0.5.md) — limited source-level decisions; not complete corpus screening.
+- [Candidate Register Record-Level Duplicate Audit v0.1](screening/candidate-register-record-level-duplicate-audit-v0.1.md) — 39-row core table exact-title/DOI checks and one possible publication alias requiring manual confirmation.
+- [Academic Database Search Execution Status Log v0.3](search/database-execution-status-log-v0.3.md) — confirms that formal Scopus, Web of Science, IEEE Xplore and ACM DL exports are not documented.
+- [Arabic Manuscript Draft v0.6](manuscript/waynah-research-manuscript-draft-v0.6.md) — working synthesis, not a final submission.
+- [Reference and Claim Audit v0.6](manuscript/reference-audit-v0.6.md) — provisional bibliography and source mapping.
+- [Manuscript Structure and Academic-Elements Audit v0.1](manuscript/manuscript-quality-audit-v0.1.md) — audits all fourteen academic elements and identifies remaining incomplete sections.
 
-### Recorded work volume
-- 19 source discovery/retrieval/market-scan rounds.
-- 17 structured evidence-extraction rounds, plus a full-text supplement.
-- 99 unique WEB identifiers in the candidate register; these are mixed source leads, not 99 included studies or 99 full texts.
-- The raw COD-AB archive has not been retrieved or geometrically validated.
-- No formal Scopus/WoS/IEEE/ACM export, deduplication count or PRISMA flow is claimed.
+### Work completed in the latest research passes
+- Source retrieval rounds 1–33, including public institutional, legal, statistical, academic and provider sources.
+- Evidence extraction rounds 25–28 covering postal/customs, education, foreign-trade data lineage, professional licensing, port activity, e-government and digital-maturity evidence.
+- Matrix, appraisal, claim log, completion gate, screening pilot and manuscript updated through the latest evidence.
+- ESCWA GEMS-2024 and UN DESA EGDI-2026 distinguished as separate indices; Yemen's GEMS 0.04 is based on four assessed government services across seven institutions, while the latest displayed UN EGDI score is 0.2473 for 2026.
+- A record-level check of the 39-row core candidate table found 39 unique exact normalized titles and 15 DOI-bearing source cells with 15 unique normalized DOI keys. One possible Junga/Sana'a Center report alias remains unresolved.
+- All updated search, extraction, screening, analysis and manuscript README links were checked against the repository tree.
 
-### Binding next gate
-Execute formal database searches and export original records; retrieve and validate COD-AB raw data; verify current licensed payment providers and legal instruments; then deduplicate, screen and complete design-specific quality appraisal before final Results writing.
+### Closure blockers
+1. **G2:** No verifiable formal Scopus/WoS/IEEE/ACM search histories or original exports.
+2. **G4–G5:** Global bibliographic deduplication and complete title/abstract/full-text screening remain incomplete.
+3. **G9:** Official COD-AB raw geometry remains unavailable in the current retrieval environment; direct requests failed DNS resolution. No checksum or GIS geometry validation exists.
+4. **G12:** PRISMA counts have not been generated because the underlying search/export corpus is incomplete.
+5. **G13:** No WAYNAH field interviews or surveys have been conducted; any future fieldwork requires appropriate ethics and consent procedures.
+6. **G14:** The manuscript maps the fourteen academic elements, but research tools, final corpus/sample accounting and complete references remain incomplete; independent academic-language and journal-format review is still required.
 
-The independent research remains separate from the WAYNAH software product. Product implementation status must not be used as research evidence or as a domain classification.
+### Important evidence boundaries
+- The work does not claim national prevalence where only local or non-probability samples exist.
+- Provider delivery windows are not measured delivery KPIs; humanitarian logistics and port traffic are not commercial parcel performance.
+- Legal provisions and announced service pages do not prove enforcement or successful transactions.
+- GEMS and EGDI are different indices; neither is a private-sector marketplace adoption score.
+- No WAYNAH product implementation, field evaluation or impact is inferred from this research.
+
+**Financial constraint:** No paid database, subscription or paid research service was used. The remaining blockers are evidence-access, reproducibility and validation issues, not a request for payment.
+
+The research remains independent of the WAYNAH product. The next valid milestone is to resolve the database-search and corpus-screening design, retrieve official COD-AB geometry or formally bound spatial claims, then complete the manuscript and independent reference audit before submission.
