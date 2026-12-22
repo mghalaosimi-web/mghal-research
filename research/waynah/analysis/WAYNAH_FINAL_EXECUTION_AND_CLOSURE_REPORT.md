@@ -197,8 +197,7 @@ Created:
 - `free-ecosystem/requirements-codab.txt`
 - `.github/workflows/codab-validation.yml`
 - `.github/workflows/codab-validation-r2.yml`
-- `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md`
-- `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` (corrected after first run)
+- `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` (created, then corrected after first run)
 - `decisions/MR-01_REVIEW_DESIGN_DECISION.md`
 - `decisions/MR-17_FIELDWORK_AND_ETHICS_DECISION.md`
 - `analysis/codab-spatial-validation-addendum-v1.0.md`
@@ -211,10 +210,15 @@ Created:
 - `analysis/WAYNAH_FINAL_REMAINING_TASKS_AND_EVIDENCE_REQUEST.md`
 - `analysis/REPOSITORY_FILE_INVENTORY_MAIN_2026-12-23.csv`
 - `analysis/REPOSITORY_INVENTORY_SUMMARY_MAIN_2026-12-23.md`
-- `analysis/REPOSITORY_CONTENT_REVIEW_LOG_MAIN_2026-12-23.md` (to be added)
-- `search/openalex-crossref-script-audit-v1.0.md` (to be added)
-- `analysis/source-quality-appraisal-addendum-v1.0.md` (to be added)
-- `free-ecosystem/supplemental-open-evidence-inventory-2026-12-23-delta-v1.0.csv` (to be added)
+- `analysis/REPOSITORY_CONTENT_REVIEW_LOG_MAIN_2026-12-23.md`
+- `analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.9.md`
+- `analysis/master-research-gap-register-v1.1.md`
+- `analysis/source-claim-verification-log-v1.5.md`
+- `free-ecosystem/unified-evidence-register-v1.2.csv`
+- `search/source-retrieval-round-35-2026-12-23.md`
+- `search/openalex-crossref-script-audit-v1.0.md`
+- `analysis/source-quality-appraisal-addendum-v1.0.md`
+- `free-ecosystem/supplemental-open-evidence-inventory-2026-12-23-delta-v1.0.csv`
 
 Updated:
 - `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` to reject the first false-positive PASS and state strict rerun status.
