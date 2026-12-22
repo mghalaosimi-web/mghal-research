@@ -3,6 +3,8 @@ on:
   push:
     branches:
       - feat/waynah-research-final-evidence-closure
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
