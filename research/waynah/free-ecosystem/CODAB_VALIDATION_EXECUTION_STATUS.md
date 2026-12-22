@@ -2,7 +2,7 @@
 
 **Research:** WAYNAH / MGHAL-RESEARCH-002  
 **Governing protocol:** comprehensive-research-plan-v2.1.md (unchanged)  
-**Gate:** G9 — Partial.
+**Gate:** G9 — Partial (strict run completed; residual record-identity and source-attribute limitations remain).
 
 ## 1. Source-file integrity — verified
 
@@ -44,4 +44,23 @@ Artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/5119908
 
 ## 4. Remaining G9 requirements
 
-A strict rerun of the corrected validator has not yet been verified in this session. The JSON artifact above belongs to the first, permissive validator and must not be represented as the final strict result. G9 stays Partial until the strict JSON is produced and reviewed, metric differences are adjudicated, and the two missing Arabic-name fields (one in admin0, one in adminpoints) are explained.
+## 4. Strict rerun — executed and artifact reviewed
+
+GitHub Actions run `51201521636` completed successfully against commit `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`. The job installed pinned dependencies, executed the strict validator and uploaded artifact `17607998026` (`codab-yem-validation-strict`). The artifact contains a real `codab_yem_validation_results.json` generated at runtime.
+
+Observed JSON result:
+- `overall_status`: `PASS`; zero errors and zero warnings.
+- Feature counts: admin0 1; admin1 22; admin2 335; adminlines 920; adminpoints 358 in GeoJSON, SHP, GDB and XLSX.
+- CRS: EPSG:4326 for all vector layers.
+- Attribute parity: zero mismatches for all compared attributes, using P-code for polygon/point layers.
+- Geometry parity: zero mismatches under the implemented 1 m Hausdorff / 100 m² symmetric-difference thresholds; maximum recorded distances were near numerical precision and maximum symmetric differences below 0.002 m².
+- P-code uniqueness and parent-child orphan checks passed; topology reported no significant overlaps or partition gaps.
+- Two invalid line geometries at row indices 168 and 171 were identified consistently in all three vector formats and match the documented known exceptions.
+- Runtime versions: Python 3.11.18, GeoPandas 1.0.1, Shapely 2.1.2, Pyogrio 0.12.1, PyProj 3.7.2, Pandas 2.2.3.
+
+Artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026
+Run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636
+
+## 5. Remaining limitations — G9 stays Partial
+
+The strict script still compares `yem_adminlines` by row order because no stable unique source identifier was established. Equal row counts and equal row-order values do not prove independent record identity if formats reorder records. An order-independent surrogate matching method (e.g. normalized geometry fingerprint with attribute-multiset reconciliation) or authoritative crosswalk is needed. In addition, `adm0_name1` is null for the sole admin0 feature and `yem_adminpoints.name1` is null for one point. These are source-data omissions, not values to invent. G9 therefore remains Partial despite the strict workflow's successful execution. The earlier permissive run 51199080586 and its PASS remain explicitly rejected.
