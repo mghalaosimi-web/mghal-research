@@ -79,3 +79,8 @@ After MR-01 approval:
 6. reconcile all new results against original IDs before screening.
 
 **Gate decision:** G2/G3 remain Blocked/Partial. No complete OpenAlex or Crossref API export was generated in this pass.
+
+
+## 8. Duplicate script copies
+
+The repository contains top-level and `free-ecosystem/scripts/` copies of the OpenAlex, Crossref and Aleryani auditor scripts. Each pair differs only by one trailing newline byte (top-level files are one byte larger); the executable logic is otherwise identical. Treat them as duplicate copies, not separate search implementations.
