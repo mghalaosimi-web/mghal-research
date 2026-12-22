@@ -6,41 +6,45 @@
 
 ## 1. Decision required
 
-The protocol currently specifies a **systematic or scoping literature review**, with the final type to be selected according to the breadth of the literature and the research question. It separately requires bilingual search strategies, documented databases and dates, duplicate reconciliation, title/abstract and full-text screening, exclusion reasons, structured extraction, design-appropriate quality appraisal and thematic/comparative synthesis.
+Protocol v2.1 requires a traceable literature review and evidence synthesis. It specifies:
+- a multi-axis, domain-specific search strategy (Section 7);
+- inclusion/exclusion criteria and title/abstract followed by full-text screening (Section 8);
+- unified extraction and design-appropriate quality appraisal (Section 9);
+- thematic or structured narrative synthesis of heterogeneous evidence, descriptive quantitative analysis and spatial analysis where data quality permits (Section 10).
 
-The protocol does not currently prescribe an Integrative Review as the named review design. It also does not make PRISMA-ScR automatically mandatory; PRISMA-ScR is appropriate only if the researcher selects a scoping review and the final conduct meets its reporting requirements.
+**The protocol does not name a formal review design** (it does not prescribe Scoping Review, Integrative Review, Systematic Review, or PRISMA-ScR). It also does not make PRISMA-ScR mandatory. The researcher must select and document the review design that best fits the research question and existing methodological commitments, without changing the fourteen domains or the fourteen academic elements.
 
 ## 2. Option comparison
 
 | Dimension | Scoping Review / PRISMA-ScR | Integrative Review |
 |---|---|---|
-| Review question | Maps concepts, evidence types, settings and gaps across a broad question | Integrates diverse empirical and theoretical evidence to answer a focused integrative question |
-| Search | Broad, transparent, reproducible, preferably comprehensive across justified sources | Systematic and transparent, but scope and search breadth depend on the integrative question |
-| Eligibility | Predefined population/concept/context or equivalent criteria; explicit source types | Explicit criteria across empirical and theoretical materials; rationale for heterogeneity |
-| Extraction | Charting evidence characteristics, concepts, methods, context and findings | Structured extraction of design, theory, methods, findings and conceptual relationships |
-| Critical appraisal | Optional in some scoping designs, but required here if the protocol's quality-appraisal objective is retained | Usually a central quality/credibility component, with tools adapted to designs |
-| Synthesis | Descriptive mapping, evidence tables and thematic synthesis; no unsupported pooled estimates | Integrated thematic or conceptual synthesis, with careful treatment of methodological differences |
-| Reporting | PRISMA-ScR checklist and flow diagram when reporting a scoping review | A declared integrative-review methodology and a suitable reporting framework; PRISMA-ScR is not interchangeable |
+| Review question | Maps concepts, evidence types, contexts, methods and gaps across a broad topic | Integrates empirical and theoretical evidence to answer an integrative question |
+| Search | Broad, transparent, reproducible; sources and limits justified | Systematic and transparent, with breadth appropriate to the integration question |
+| Eligibility | Predefined concept/context/source criteria; explicit screening reasons | Explicit criteria for diverse empirical/theoretical source types |
+| Extraction | Evidence charting: source type, design, context, concepts, methods, findings and gaps | Structured extraction of theory, design, methods, findings and relationships |
+| Quality appraisal | Optional in some scoping designs, but this protocol independently requires design-appropriate appraisal | Usually central to judging credibility and integrating heterogeneous evidence |
+| Synthesis | Descriptive evidence mapping, tables and thematic synthesis; avoid unsupported pooled estimates | Integrated thematic/conceptual synthesis across source types, with explicit quality handling |
+| Reporting | PRISMA-ScR checklist/flow diagram if a scoping review is selected and reported as such | A declared integrative-review methodology and appropriate reporting framework; PRISMA-ScR is not interchangeable |
 
-## 3. Fit with the current protocol and work already performed
+## 3. Fit with protocol v2.1 and work already performed
 
-The breadth of fourteen domains, mixed source types, Yemen-specific evidence mapping and explicit gap identification are more naturally aligned with a **scoping review** than a narrow integrative review. The protocol's wording explicitly permits a systematic or scoping review and says the type must be resolved based on breadth and question. Existing work includes broad bilingual discovery, source inventories, a 64-row evidence register, a separate 41-item backward-citation lead list, two adjudicated duplicate clusters, partial full-text retrieval and preliminary source appraisal.
+The fourteen-domain breadth, Yemen-specific evidence mapping, mixed evidence types and explicit identification of evidence gaps make a **scoping review** a strong fit. The protocol's requirements for reproducible searches, eligibility criteria, staged screening, extraction and quality appraisal are compatible with a scoping review. PRISMA-ScR would be an appropriate reporting framework if this option is approved.
 
-However, the existing record is not yet a complete review corpus: the 64-row register is not fully deduplicated; the 41 Aleryani references are backward-citation leads, not eligible studies; complete title/abstract and full-text screening is not evidenced; and original institutional database exports are absent. No PRISMA counts can be inferred from discovery inventories.
+An **integrative review** is also possible because the study combines empirical studies, institutional reports, official statistics, legal sources, operational datasets, policy research and theoretical material. However, the researcher would need to specify the integration logic, source-type handling and synthesis method more explicitly so that unlike evidence is not merged as if equivalent.
 
-An integrative review remains possible only if the researcher intentionally narrows/reframes the review question and specifies how empirical and theoretical evidence will be integrated. It should not be chosen merely to avoid PRISMA accounting or incomplete screening.
+Existing work includes bilingual query plans, source inventories, a 64-row unified register (44 primary + 20 supplemental), a separate 41-item backward-citation lead list, partial full-text retrieval, duplicate-family crosswalks and preliminary appraisal. It is not yet a final review corpus: 64 rows are not fully deduplicated; the 41 Aleryani items are citation leads, not 41 eligible studies; full screening is incomplete; and no final PRISMA counts are justified.
 
 ## 4. Recommendation for researcher consideration
 
-**Methodological recommendation:** retain the protocol's broad evidence-mapping purpose and select a scoping review with PRISMA-ScR reporting, provided the researcher confirms that mapping the extent, nature and gaps of evidence across fourteen domains is the intended review objective. The broader research remains multi-method: the scoping review is one component, not a replacement for descriptive secondary-data analysis or the Design Science Research framework component.
+**Recommendation:** select a Scoping Review with PRISMA-ScR reporting for the literature-evidence component, while retaining the broader study's secondary-data analysis, legal/document analysis, spatial analysis and framework-development components as separate evidence streams. This best matches the broad mapping objective without forcing an integrative synthesis across incomparable source types.
 
-This recommendation is not a decision on the researcher's behalf. If the researcher chooses this route, the search, screening, charting and flow accounting must be completed before PRISMA-ScR claims or counts are made. If the researcher chooses an integrative review, the protocol and question would require a formally approved amendment before implementation; the governing v2.1 file must not be edited in this task.
+This is a recommendation, not a decision on the researcher's behalf. If the researcher selects the integrative option, define the integration methodology and reporting standard before continuing formal screening and synthesis. No change to protocol v2.1, its fourteen domains or its fourteen academic elements is proposed.
 
 ## 5. Researcher decision — required
 
-- [ ] Approve Scoping Review with PRISMA-ScR reporting.
-- [ ] Approve Integrative Review, subject to a separately approved protocol amendment.
-- [ ] Request a further methodological consultation before deciding.
+- [ ] Approve Scoping Review with PRISMA-ScR reporting for the literature-evidence component.
+- [ ] Approve Integrative Review with a documented integration methodology.
+- [ ] Request further methodological consultation before deciding.
 
 **Researcher rationale:**  
 [To be completed by the researcher.]
@@ -50,6 +54,7 @@ This recommendation is not a decision on the researcher's behalf. If the researc
 
 ## 6. Gate consequences
 
-- G2 remains Blocked until the chosen review design and search strategy are operationally approved and qualifying searches/exports are evidenced.
-- G12 remains Blocked until the actual search, deduplication and screening workflow supports the relevant flow accounting.
-- This decision record does not create PRISMA counts or change protocol v2.1.
+- G2 remains Blocked until the review design and formal search strategy are approved and reproducible searches/exports are evidenced.
+- G12 remains Blocked until the actual search, deduplication and screening workflow supports accurate flow accounting.
+- PRISMA-ScR is not a protocol requirement unless the researcher selects a scoping review and chooses that reporting standard.
+- This record does not create PRISMA counts or change protocol v2.1.
