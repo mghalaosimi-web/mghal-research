@@ -1,13 +1,12 @@
 # COD-AB Yemen — Validation Execution Status
 
 **Research:** WAYNAH / MGHAL-RESEARCH-002  
-**Governing protocol:** comprehensive-research-plan-v2.1.md  
-**Scope:** Reproducible verification of the four preserved COD-AB resources.  
-**Status:** Raw-byte integrity verified; GIS execution pending CI result.
+**Governing protocol:** comprehensive-research-plan-v2.1.md (unchanged)  
+**Gate:** G9 — Partial.
 
-## 1. Preserved source resources
+## 1. Source-file integrity — verified
 
-All four original files were fetched from the repository branch `main`. Their exact byte lengths and SHA-256 values were independently recomputed from the base64-decoded file bytes and match the existing manifest:
+The four original files exist in `research/waynah/free-ecosystem/`. Their actual byte sizes and independently recomputed SHA-256 hashes match the original Manifest exactly:
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
@@ -16,22 +15,33 @@ All four original files were fetched from the repository branch `main`. Their ex
 | yem_admin_boundaries.gdb.zip | 1,975,190 | f7a4ead4ecc539f4df0e23e4983417161ddf79e06f496ddee946ec677adf0210 |
 | yem_admin_boundaries.xlsx | 76,497 | ba69127c146f46a771c0825715d842b5b3a66fc9b0fb7d87437037c1ca580d63 |
 
-These are SHA-256 values of the actual file bytes, not Git blob object IDs.
+These values are SHA-256 of raw file bytes, not Git Blob SHA.
 
-## 2. Existing validation report — limitations
+## 2. First actual execution — artifact exists, overall PASS rejected
 
-The legacy script `Validate Codab Yem.py` is useful for initial counts, CRS inspection, polygon overlap checks, area conservation and parent-code orphan checks. It does **not** establish cross-format parity: its parity fields compare row counts and invalid-geometry counts, not keyed attribute or geometry equality. It also does not explicitly fail on duplicate P-codes, does not compare XLSX attributes to vector attributes, and does not perform a full archive CRC/path-safety audit.
+GitHub Actions run `51199080586` installed the pinned environment, passed ZIP CRC checks and emitted a JSON artifact. The first run verified:
+- counts across GeoJSON/SHP/GDB/XLSX: admin0 1, admin1 22, admin2 335, adminlines 920, adminpoints 358;
+- EPSG:4326 for all vector layers;
+- no null/empty geometries; no invalid admin0/admin1/admin2/adminpoints geometries;
+- exactly two invalid `yem_adminlines` features (indices 168,171) in all three vector formats;
+- unique/non-null P-codes for admin0/admin1/admin2/adminpoints;
+- no parent-child orphan P-codes;
+- no admin1/admin2 overlaps above 1e-6 km² and zero admin0-union symmetric difference;
+- zero parent partition differences in the first topology run.
 
-The legacy command examples reference `validate_codab_yem.py` and `requirements-codab.txt`, whereas the uploaded files use names containing spaces and capital letters. Those commands therefore do not run unchanged against the uploaded filenames.
+However, the first JSON also showed geometry parity differences under a strict 1e-8-degree comparison: admin1 16 GeoJSON/SHP and 1 GeoJSON/GDB; admin2 306 GeoJSON/SHP and 5 GeoJSON/GDB; adminlines 2 GeoJSON/SHP. The old script still returned overall PASS because it did not use these mismatches as a failure condition. Its adminlines attribute join collapsed 920 rows to two composite keys, so line parity was not valid.
 
-## 3. Reproducibility remediation
+Therefore, the first artifact's overall PASS is explicitly rejected.
 
-A canonical script and pinned requirements file are added with a GitHub Actions workflow. The script emits a structured JSON report containing file integrity, SHA-256, archive integrity, layer inventory, feature counts, CRS, geometry validity, topology, P-code uniqueness, parent-child checks, attribute completeness, keyed cross-format attribute/geometry parity, known exceptions, warnings, errors and execution metadata.
+Artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586/artifacts/17606708355
 
-## 4. Known line-layer exceptions
+## 3. Corrective work added
 
-The two manifest exceptions in `yem_adminlines` (rows 168 and 171) must remain isolated as line-layer exceptions. They do not invalidate the separate polygon-layer assessment. The rerun must confirm whether these are the only invalid line features in each vector format.
+- `validate_codab_yem.py`: revised metric geometry comparison in EPSG:6933; records Hausdorff distance and symmetric-difference area; applies explicit 1 m / 100 m² tolerances; uses row-order comparison for adminlines only while disclosing lack of stable unique key; fails on parity mismatches or unusable joins.
+- `requirements-codab.txt`: pinned GeoPandas, Pyogrio, Shapely, PyProj, Pandas and OpenPyXL.
+- `.github/workflows/codab-validation-r2.yml`: strict workflow for the branch/PR.
+- `analysis/codab-spatial-validation-addendum-v1.0.md`: detailed results and limitations.
 
-## 5. Gate decision
+## 4. Remaining G9 requirements
 
-G9 is **not yet Pass**. Raw-file existence, byte sizes and SHA-256 are verified. Archive CRC, actual layer inventories, feature-level parity, topology and the upgraded script's execution must be confirmed by the workflow JSON artifact. A CI failure or missing artifact leaves G9 Partial/Blocked; no narrative claim substitutes for the JSON output.
+A strict rerun of the corrected validator has not yet been verified in this session. The JSON artifact above belongs to the first, permissive validator and must not be represented as the final strict result. G9 stays Partial until the strict JSON is produced and reviewed, metric differences are adjudicated, and the two missing Arabic-name fields (one in admin0, one in adminpoints) are explained.
