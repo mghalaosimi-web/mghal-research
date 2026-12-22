@@ -22,7 +22,7 @@ The manuscript's consumer-protection and electronic-payment legal foundations ha
 
 ## 3. What was actually inspected
 
-Targeted exact-path retrieval and content review covered:
+The recursive inventory covered 258 files (273 paths excluding the root directory), with extension counts: 225 Markdown, 14 CSV, 7 Python, 6 TXT, 3 ZIP, 1 XLSX, 1 JSON and 1 PDF. Targeted exact-path retrieval and content review covered:
 - protocol v2.1;
 - gate v1.3, fourteen-domain matrix v2.8, master gap register v1.0, closure reconciliation audit v1.0, claim verification log v1.4, duplicate reconciliation v1.1, preliminary appraisal v1.6 and supplemental addenda;
 - COD-AB Manifest, legacy requirements, legacy Python validator, all four binary COD-AB files and gender_yem.csv;
@@ -30,7 +30,7 @@ Targeted exact-path retrieval and content review covered:
 - manuscript v0.7, manuscript quality audit v0.2 and reference audit v0.7;
 - extraction round 5 and round 9, source retrieval round 29, and previous closure report variants.
 
-**Inventory limitation:** A complete recursive listing of all 273 paths was not available through the connected GitHub action surface in this run. The paths above were fetched by exact path and their contents reviewed; this is not a claim that every repository path or every binary file was enumerated. A complete tree manifest remains required before describing the repository-wide inventory as exhaustive.
+**Full recursive inventory:** The GitHub contents API was traversed recursively from `research/waynah/` on `main`. It returned 258 files and 15 nested directories (273 paths excluding the root directory; 16 directories including the root). A file-level inventory CSV with path, extension, byte size and Git blob SHA was added to the feature branch. The inventory is complete for path/metadata discovery; it is not a claim that all 258 file contents were read.
 
 ## 4. Work actually executed
 
@@ -75,9 +75,13 @@ The first validator reported exact geometry differences (admin1 16/1; admin2 306
 
 ## 6. Open search, deduplication and screening
 
-The repository contains prior formal-search strategy, search execution logs, OpenAlex/Crossref references, 64-row evidence register, duplicate-family crosswalk and Aleryani audit. The known duplicate clusters and Unicode-aware correction remain part of the evidence history.
+The full search execution log v1.0 contains 26 entries: 24 Google Search web-index runs (131 records retrieved and 86 full-text links marked found), one GitHub static browse and one IJSRP static browse. Delta v1.1 adds eight web-search runs (eight records retrieved, seven full-text links marked found). These are discovery-log counts, not formal database result counts; the CSV's visible-result-count field is blank, and 'full text found' does not prove every PDF was downloaded or read.
 
-This execution pass did **not** produce complete raw OpenAlex or Crossref API exports, complete formal database query logs, or final search counts. Exploratory web discovery is not a substitute for API exports. The 64 rows are not fully deduplicated; the 41 Aleryani references are backward-citation leads and not 41 eligible studies. No final PRISMA counts are claimed. G2/G3/G4/G5/G12 remain blocked or partial as shown in gate v1.4.
+The unified evidence register has 64 rows (44 primary + 20 supplemental). Its duplicate flags show 59 with no exact/family match recorded, three marked same-publication-family and two marked confirmed-same-record. This is not a complete adjudicated deduplication of the 64 records. The duplicate-family crosswalk contains four relationship rows and preserves original IDs.
+
+The Aleryani audit has 41 backward-citation leads. Legal full-text status counts: 13 Verified, 8 Candidate, 17 Unverified, 2 Unavailable and 1 Candidate author-hosted copy. Canonical metadata is marked not independently verified for all 41, and sample independence is not assessed for all 41. These are not eligible-study counts.
+
+The existing OpenAlex/Crossref scripts were read. OpenAlex currently searches English queries only (ignores the Arabic query field), uses cursor pagination with a bounded page count, and writes CSV only; it does not preserve raw JSON, query-level totals or an execution log. Crossref searches English queries only, retrieves a fixed 50 records per domain without pagination or raw JSON, and requires CROSSREF_MAILTO. The Aleryani auditor extracts DOI strings only and conflates closed access with unverified/error outcomes. No complete raw API exports were generated in this pass. The 64 rows are not fully deduplicated; the 41 Aleryani references are backward-citation leads, not 41 eligible studies. No final PRISMA counts are claimed. G2/G3/G4/G5/G12 remain blocked or partial as shown in gate v1.4.
 
 ## 7. Legal verification
 
@@ -200,6 +204,12 @@ Created:
 - `analysis/research-completion-gate-v1.4.md`
 - `analysis/waynah-execution-progress-2026-12-23.md`
 - `analysis/WAYNAH_FINAL_REMAINING_TASKS_AND_EVIDENCE_REQUEST.md`
+- `analysis/REPOSITORY_FILE_INVENTORY_MAIN_2026-12-23.csv`
+- `analysis/REPOSITORY_INVENTORY_SUMMARY_MAIN_2026-12-23.md`
+- `analysis/REPOSITORY_CONTENT_REVIEW_LOG_MAIN_2026-12-23.md` (to be added)
+- `search/openalex-crossref-script-audit-v1.0.md` (to be added)
+- `analysis/source-quality-appraisal-addendum-v1.0.md` (to be added)
+- `free-ecosystem/supplemental-open-evidence-inventory-2026-12-23-delta-v1.0.csv` (to be added)
 
 Updated:
 - `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` to reject the first false-positive PASS and state strict rerun status.
