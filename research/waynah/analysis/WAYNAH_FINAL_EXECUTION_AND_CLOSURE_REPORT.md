@@ -1,0 +1,221 @@
+# WAYNAH_FINAL_EXECUTION_AND_CLOSURE_REPORT
+
+**Project:** WAYNAH — Yemen digital access and service ecosystem research  
+**Repository:** `mghalaosimi-web/mghal-research`  
+**Reference branch:** `main`  
+**Work branch:** `feat/waynah-research-final-evidence-closure`  
+**Protocol:** `research/waynah/protocol/comprehensive-research-plan-v2.1.md` (unchanged)  
+**Assessment date:** 2026-12-23  
+**Status:** Partial execution; not ready for journal submission.
+
+## 1. Task identity and scope
+
+This execution pass focused on the current repository evidence, COD-AB validation, gender indicators, legal claim verification, source retrieval status and gate reassessment. No protocol amendment, destructive change, main-branch commit, paid source access, fieldwork or participant contact was performed.
+
+## 2. Executive summary
+
+The four COD-AB raw assets are present and their byte sizes and SHA-256 hashes match the existing Manifest. A real GitHub Actions run successfully extracted the archives and checked CRS, counts, polygon validity, topology, P-codes and parent-child integrity. The first validator's overall PASS was rejected because its cross-format geometry test was inadequate and it returned PASS despite feature-level differences. A stricter validator and workflow have been added to the feature branch, but the strict rerun has not yet been verified. G9 remains Partial.
+
+The gender CSV has 3,657 records and 208 unique indicators, but no direct Yemen sex-disaggregated digital-use indicators. ITU's 2025 report gives Yemen internet use of 18% in 2022 and marks Yemen's female/male internet-use values N/A; MICS reports household ICT ownership, not individual sex-disaggregated use. Global Findex raw microdata is identified online but is not present in the repository and has not been weighted/recalculated.
+
+The manuscript's consumer-protection and electronic-payment legal foundations have been verified to exact statutory passages. Customs-law currentness has a material unresolved conflict. MR-01 and MR-17 decision records are prepared but await the researcher's decision. No complete OpenAlex/Crossref API export, full deduplication/screening, final corpus appraisal, full A-N closure or final manuscript audit is claimed.
+
+## 3. What was actually inspected
+
+Targeted exact-path retrieval and content review covered:
+- protocol v2.1;
+- gate v1.3, fourteen-domain matrix v2.8, master gap register v1.0, closure reconciliation audit v1.0, claim verification log v1.4, duplicate reconciliation v1.1, preliminary appraisal v1.6 and supplemental addenda;
+- COD-AB Manifest, legacy requirements, legacy Python validator, all four binary COD-AB files and gender_yem.csv;
+- free research index, source/full-text/evidence/search inventories, 64-record register, duplicate-family crosswalk, Aleryani 41 audit/crosswalk/access files and the Yemen e-government 41-record crosswalk;
+- manuscript v0.7, manuscript quality audit v0.2 and reference audit v0.7;
+- extraction round 5 and round 9, source retrieval round 29, and previous closure report variants.
+
+**Inventory limitation:** A complete recursive listing of all 273 paths was not available through the connected GitHub action surface in this run. The paths above were fetched by exact path and their contents reviewed; this is not a claim that every repository path or every binary file was enumerated. A complete tree manifest remains required before describing the repository-wide inventory as exhaustive.
+
+## 4. Work actually executed
+
+1. Recomputed SHA-256 from actual decoded bytes for the four COD-AB originals.
+2. Executed a pinned Python GIS validation job through GitHub Actions and downloaded/reviewed its JSON artifact.
+3. Rejected the first run's overall PASS after discovering geometry-parity false acceptance and invalid adminlines join coverage.
+4. Added a stricter validator, pinned requirements, CI workflow, COD-AB execution status and spatial addendum on the feature branch.
+5. Parsed the complete gender CSV and summarized indicator codes, years, rows and missing core values.
+6. Retrieved and reviewed ITU and MICS country-level digital-access evidence.
+7. Reviewed the manuscript's legal claims and mapped statutory passages from Consumer Protection Law 46/2008 and Electronic Payments Law 40/2006.
+8. Prepared MR-01 and MR-17 researcher decision records.
+9. Added Global Findex and HOTOSM retrieval-status reports, a legal claim-to-passage matrix, G1-G14 gate v1.4 and a remaining-task register.
+10. Opened a draft PR for review; it has not been merged.
+
+## 5. COD-AB and G9 results
+
+### 5.1 Integrity and archive checks
+
+All four original assets exist; sizes and SHA-256 match Manifest:
+- GeoJSON ZIP: 3,476,500 bytes.
+- SHP ZIP: 4,117,920 bytes.
+- GDB ZIP: 1,975,190 bytes.
+- XLSX: 76,497 bytes.
+
+The first CI run passed ZIP CRC checks and discovered the actual GDB layers. Feature counts matched the manifest: admin0 1, admin1 22, admin2 335, adminlines 920 and adminpoints 358.
+
+### 5.2 Spatial checks from the first execution
+
+- All vector layers: EPSG:4326.
+- Polygons and points: no null/empty/invalid geometries.
+- Lines: exactly two invalid features at indices 168 and 171 across GeoJSON/SHP/GDB, consistent with documented international-boundary exceptions.
+- P-code uniqueness: passed for admin0/admin1/admin2/adminpoints.
+- Parent-child orphan checks: none.
+- Admin1/admin2 overlaps above 1e-6 km²: none.
+- Admin1/admin2 union symmetric difference from admin0: 0.0 km².
+- Admin2 partition check against admin1: no differences in the first execution.
+- Arabic names: one missing `adm0_name1` in admin0 and one missing `name1` in adminpoints.
+
+### 5.3 Why G9 is not Pass
+
+The first validator reported exact geometry differences (admin1 16/1; admin2 306/5; adminlines 2) but still returned PASS. Its line-attribute join collapsed 920 features to two keys. The strict validator now compares in a metric CRS with explicit tolerances and fails on mismatches/unverifiable joins. A strict rerun result has not been verified. G9 remains Partial.
+
+## 6. Open search, deduplication and screening
+
+The repository contains prior formal-search strategy, search execution logs, OpenAlex/Crossref references, 64-row evidence register, duplicate-family crosswalk and Aleryani audit. The known duplicate clusters and Unicode-aware correction remain part of the evidence history.
+
+This execution pass did **not** produce complete raw OpenAlex or Crossref API exports, complete formal database query logs, or final search counts. Exploratory web discovery is not a substitute for API exports. The 64 rows are not fully deduplicated; the 41 Aleryani references are backward-citation leads and not 41 eligible studies. No final PRISMA counts are claimed. G2/G3/G4/G5/G12 remain blocked or partial as shown in gate v1.4.
+
+## 7. Legal verification
+
+### Verified passages
+- Consumer Protection Law 46/2008, Art. 4(a): expressly includes electronic commerce in scope.
+- Art. 5: consumer rights include accurate information, fair treatment and compensation.
+- Art. 6(b),(d), Art. 7 and Art. 9: service information/prices, misleading information, electronic supplier-identification documents and invoice fields including delivery date.
+- Ministry legislation register lists Law 46/2008 as in force and was updated 2026-12-17.
+- Electronic Payments Law 40/2006, Arts. 4, 10, 26 and 27: scope of electronic transactions/payments, legal effects of qualifying electronic records/signatures, acceptance of electronic money transfer and security/confidentiality duties.
+
+### Unresolved
+Customs Law 14/1990 Art. 53 exists in the original published text, and the Yemen Customs Authority page lists it as amended by Law 12/2010. A 2019 legal-affairs letter hosted outside a government domain states that Law 33/2006 repealed Law 14/1990; another secondary legal listing references a 2020 amendment. The complete official consolidated text/repeal chain was not verified. The manuscript must not assert current enforceability of Art. 53 until this is resolved.
+
+The Consumer Protection Executive Regulation's Ministry page lists it as in force (2010-05-12), but OCR of the PDF heading contains apparent number/year ambiguity; visually inspect the original page/gazette before relying on the exact issuing decision number.
+
+## 8. Findex, gender and HOTOSM
+
+### Global Findex
+The World Bank Microdata Library catalog identifies Yemen Global Findex 2021 `micro_yem.dta` (1,000 cases, 113 variables). Relevant catalog variables include `female`, `wgt`, `mobileowner`, `internetaccess`, `anydigpayment` and `merchantpay_dig`. The raw DTA file was not found in the repository and no weighted female/male estimates were calculated.
+
+### Gender
+`gender_yem.csv`: 3,657 rows, six columns, 208 distinct indicators, years 1960–2025. It contains literacy, education, labour and firm-ownership indicators, not direct sex-disaggregated digital-use measures. ITU 2025 gives Yemen internet use 18% (2022); Yemen female/male internet-use values are N/A. Regional 2024 rates (64% women, 75% men) are not Yemen estimates. MICS 2022–2023 reports household mobile-phone ownership 88.4% and computer ownership 5.2%; these are household-level indicators, not personal or sex-disaggregated internet-use estimates.
+
+### HOTOSM
+Official HDX pages for Yemen roads and buildings are identified. No raw roads/buildings archive was located in the targeted repository search or downloaded to the runtime; no local CRS, count, topology or coverage result is claimed. OSM/HOT coverage is volunteer-mapped and should not be treated as exhaustive or as a measured travel-time/cost dataset.
+
+## 9. Quality appraisal
+
+Preliminary appraisal v1.6 and supplemental appraisal files exist. The final eligible corpus has not been determined because screening and full-text retrieval are incomplete. Therefore no final corpus-wide G7 appraisal is claimed. Appraisal must remain design-specific and distinguish source quality from relevance.
+
+## 10. Domains A-N
+
+| Domain | Current evidence / new result | Remaining boundary |
+|---|---|---|
+| A Geography/places | COD-AB raw files and first GIS checks; admin1/admin2 topology and P-codes supported | Strict cross-format geometry review; HOTOSM/low-level place coverage |
+| B Local commerce | Existing provider and market evidence | Current availability, actual prices/transactions not inferred from listings |
+| C International trade/assisted purchasing | Legal and source inventories; customs Art. 53 text located | Current customs-law status conflict; no actual proxy-purchase transaction sample |
+| D Payments/financial services | Law 40/2006 primary text; Findex catalog identified | Weighted Findex analysis and actual service-use outcomes |
+| E Orders/delivery/shipping | Prior provider and logistics reports | No representative actual delivery cost/time records; HOTOSM not locally validated |
+| F Education/resources | Existing institutional and academic evidence | Direct access/use outcome evidence remains limited |
+| G Travel/tourism | Existing source inventory | Booking confirmation/payment/refund outcome evidence incomplete |
+| H Digital services | Existing provider/service discovery | Service completion and user-level operational outcomes not measured |
+| I Technology/devices | MICS household ICT ownership, gender dataset | Personal ownership/use by sex and current device affordability |
+| J Professional services | Existing service-provider discovery | National completeness, licence currency and transaction verification |
+| K Work/economic opportunities | Existing policy and institutional reports; women economic empowerment evidence | National representativeness and current individual digital-work outcomes |
+| L Trust/governance/consumer protection | Law 46/2008 verified; executive regulation listed in force | Enforcement, complaint outcomes, current legal conflict resolution |
+| M UX/digital inclusion | ITU total internet use; MICS household assets; no Yemen ITU sex split | Direct skills, accessibility and user-task outcome evidence |
+| N Privacy/security/integration | Law 40/2006 electronic records/payment context; access-to-information sources | Current data-protection and local implementation audit incomplete |
+
+## 11. Framework traceability
+
+A complete final requirement-to-evidence matrix has not been generated. Current evidence supports statutory and contextual requirements only where each claim is mapped to a source passage. Product implementation is excluded as evidence that any proposed framework feature exists or works in the Yemeni market. A full matrix must be produced after the corpus and domains are closed.
+
+## 12. G1-G14 status
+
+See `research/waynah/analysis/research-completion-gate-v1.4.md`. Snapshot:
+- G1 Pass.
+- G2 Blocked; G3 Partial; G4 Partial; G5 Partial; G6 Partial; G7 Partial; G8 Partial; G9 Partial.
+- G10 Partial; G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+
+## 13. MR-01, MR-11, MR-12, MR-17 and MR-20
+
+- MR-01: decision record created; recommend Scoping Review for broad fourteen-domain evidence mapping; researcher approval required.
+- MR-11/MR-12: legal claim mapping started; customs-law currentness and regulation scan remain unresolved.
+- MR-17: fieldwork/ethics decision record created; recommend secondary-only for current manuscript if claims remain bounded; researcher/institution decision required.
+- MR-20: framework traceability is not yet complete; no claim that proposed requirements are implemented.
+
+## 14. Manuscript and references
+
+Manuscript v0.7, quality audit v0.2 and reference audit v0.7 exist. This pass identified legal claim corrections and new evidence limits, but did not produce a final clean manuscript, complete 1:1 citation-reference reconciliation, DOI verification or journal-specific submission copy. G14 remains Partial.
+
+## 15. Reproducibility package
+
+Added canonical COD-AB validator, pinned requirements and workflow. First run JSON exists as a GitHub Actions artifact but is rejected for final acceptance. No final strict JSON, Findex analysis output, HOTOSM GIS output, final source exports or complete reproduction package is yet present.
+
+## 16. Decisions waiting for the researcher
+
+- Approve the review design (MR-01).
+- Decide secondary-only versus a separate fieldwork protocol (MR-17).
+- Confirm whether any manuscript claim requires primary user-level operational evidence.
+No participant contact, interviews, survey, testing or ethics approval was performed.
+
+## 17. New files/data still required
+
+No COD-AB or gender CSV re-upload is required. Potential external data inputs are:
+- Global Findex `micro_yem.dta` and its codebook/questionnaire from the official catalog, for weighted analysis.
+- HOTOSM roads/buildings current resources if the manuscript will make GIS coverage claims.
+- Official consolidated customs law/amendments to resolve currentness.
+- Official original image/gazette copy of the consumer-protection regulation only if its exact issuing decision metadata is cited.
+
+## 18. Personal decisions and approvals
+
+MR-01 and MR-17 are not decisions for the assistant to make. Institutional confirmation of whether secondary-only work needs ethics review remains outside this technical evidence audit.
+
+## 19. Tasks not executed and reasons
+
+- Full recursive 273-path inventory: no tree-list action available through this GitHub connection in this run.
+- Strict COD-AB rerun: the first run is tied to the older permissive script; strict output not verified.
+- Formal OpenAlex/Crossref raw API exports and full screening: not executed to completion.
+- Findex weighted microdata calculations: raw DTA absent from repository/runtime.
+- HOTOSM download and GIS validation: direct download attempt failed.
+- Full legal currentness audit, final quality appraisal, A-N closure, framework matrix and final manuscript audit: dependencies remain incomplete.
+
+## 20. Files created or modified on the feature branch
+
+Created:
+- `free-ecosystem/validate_codab_yem.py`
+- `free-ecosystem/requirements-codab.txt`
+- `.github/workflows/codab-validation.yml`
+- `.github/workflows/codab-validation-r2.yml`
+- `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md`
+- `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` (corrected after first run)
+- `decisions/MR-01_REVIEW_DESIGN_DECISION.md`
+- `decisions/MR-17_FIELDWORK_AND_ETHICS_DECISION.md`
+- `analysis/codab-spatial-validation-addendum-v1.0.md`
+- `analysis/gender-digital-indicator-audit-v1.0.md`
+- `analysis/global-findex-data-retrieval-and-analysis-status-v1.0.md`
+- `analysis/hotosm-yemen-data-retrieval-status-v1.0.md`
+- `analysis/legal-claim-to-passage-matrix-v1.0.md`
+- `analysis/research-completion-gate-v1.4.md`
+- `analysis/waynah-execution-progress-2026-12-23.md`
+- `analysis/WAYNAH_FINAL_REMAINING_TASKS_AND_EVIDENCE_REQUEST.md`
+
+Updated:
+- `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` to reject the first false-positive PASS and state strict rerun status.
+
+No original evidence, protocol or manuscript file was overwritten. No main-branch commit or merge was made.
+
+## 21. GitHub branch, PR and commits
+
+- Branch: https://github.com/mghalaosimi-web/mghal-research/tree/feat/waynah-research-final-evidence-closure
+- Draft PR: https://github.com/mghalaosimi-web/mghal-research/pull/1
+- First validation workflow: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586
+- First validation artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586/artifacts/17606708355
+- The PR is draft and unmerged. The strict rerun is not verified.
+
+## 22. Final readiness decision
+
+**Not ready for journal submission.** This is not because the entire evidence base is absent. A meaningful amount of evidence is already present, and COD-AB integrity plus several legal and digital-inclusion findings have been verified. Submission remains blocked by the unapproved review design, incomplete formal search/deduplication/screening/full-text appraisal, unverified strict G9 parity result, Findex weighted analysis, unresolved customs-law status, incomplete domain/framework synthesis and final manuscript/reference audit.
+
+The next executable order is: obtain researcher MR-01 decision; complete strict COD-AB rerun; complete formal open search exports and screening; finish legal reconciliation; retrieve/compute Findex and HOTOSM if retained in scope; finalize quality appraisal and A-N synthesis; then perform G14 and submission checks.
