@@ -26,3 +26,18 @@
 - Never use shadow libraries or paywall-bypass tools.
 - Never scrape Google Scholar automatically.
 - Keep `UTF-8-SIG` encoding when editing CSV files in Excel.
+
+
+## Additive audit and evidence updates (2026-12-22)
+
+The v1.0 package is retained as the original snapshot. Subsequent verification work is recorded in separate versioned files; do not infer that the original v1.0 package was fully verified.
+
+- [Aleryani (2020) primary-source verification v1.1](aleryani-review-source-verification-v1.1.md): verifies the review article itself; its 41 underlying leads remain individually unverified.
+- [Free full-text source inventory v1.1](free-fulltext-source-inventory-v1.1.csv): retains the 40 prior records and adds four sources WYN-FT-041–044. These include official statistics and policy reports, not four peer-reviewed journal studies.
+- [Free evidence coverage update v1.1](coverage-evidence-update-v1.1.md): explains new evidence, domain implications and limits; domain G remains open.
+- [Search execution log delta v1.1](free-search-execution-log-delta-v1.1.csv): records additional searches from 2026-12-22 separately from the historic v1.0 log.
+- [Consolidated parallel work report v1.0](../analysis/parallel-work-consolidated-report-v1.0.md): records completed work and remaining verification.
+
+**Current evidence status:** inventory v1.1 has 44 records; the historic v1.0 execution log has 26 entries, with eight new search records in the separate delta. The 41 Aleryani entries remain backward-citation leads, not verified included studies. No domain is declared closed by this update.
+
+**Automation and script caution:** do not run the v1.0 scripts until their overwrite behavior, date filters, bilingual query handling, and legal-full-text validation limitations are addressed. API keys or personal email values must not be committed to the repository.
