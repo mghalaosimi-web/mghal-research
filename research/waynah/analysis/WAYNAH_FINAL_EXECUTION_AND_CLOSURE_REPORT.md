@@ -22,7 +22,7 @@ The manuscript's consumer-protection and electronic-payment legal foundations ha
 
 ## 3. What was actually inspected
 
-The recursive inventory covered 258 files (273 paths excluding the root directory), with extension counts: 225 Markdown, 14 CSV, 7 Python, 6 TXT, 3 ZIP, 1 XLSX, 1 JSON and 1 PDF. Targeted exact-path retrieval and content review covered:
+The recursive inventory covered 258 files (273 paths excluding the root directory), with extension counts: 225 Markdown, 14 CSV, 7 Python, 6 TXT, 3 ZIP, 1 XLSX, 1 JSON and 1 PDF. The content-review log records 49 priority paths reviewed (including three duplicate script copies). Eight repository CSVs and one JSON query file were parsed; all seven Python paths were reviewed (four distinct script functions); five binary assets were checked at least at the byte/hash or full-text level (four COD-AB originals and one e-wallet PDF). The e-wallet PDF is 757,190 bytes with SHA-256 `8200529fa9c081178ddd14cc77d807ca05e43af9d0126fa53cda7b7b453f089f`; its corresponding 15-page publisher full text was read. Targeted exact-path retrieval and content review covered:
 - protocol v2.1;
 - gate v1.3, fourteen-domain matrix v2.8, master gap register v1.0, closure reconciliation audit v1.0, claim verification log v1.4, duplicate reconciliation v1.1, preliminary appraisal v1.6 and supplemental addenda;
 - COD-AB Manifest, legacy requirements, legacy Python validator, all four binary COD-AB files and gender_yem.csv;
