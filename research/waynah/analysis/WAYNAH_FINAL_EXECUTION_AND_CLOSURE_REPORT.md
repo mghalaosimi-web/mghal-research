@@ -160,7 +160,7 @@ Manuscript v0.7, quality audit v0.2 and reference audit v0.7 exist. This pass id
 
 ## 15. Reproducibility package
 
-Added canonical COD-AB validator, pinned requirements and workflow. First run JSON exists as a GitHub Actions artifact but is rejected for final acceptance. No final strict JSON, Findex analysis output, HOTOSM GIS output, final source exports or complete reproduction package is yet present.
+Added canonical COD-AB validator, pinned requirements and workflow. First run JSON exists as a GitHub Actions artifact but is rejected for final acceptance. The strict JSON exists as GitHub Actions artifact 17607998026 (run 51201521636); it is not yet committed as a repository file. Findex analysis output, HOTOSM GIS output, final source exports and a complete reproduction package are still absent.
 
 ## 16. Decisions waiting for the researcher
 
@@ -183,8 +183,8 @@ MR-01 and MR-17 are not decisions for the assistant to make. Institutional confi
 
 ## 19. Tasks not executed and reasons
 
-- Full recursive 273-path inventory: no tree-list action available through this GitHub connection in this run.
-- Strict COD-AB rerun: the first run is tied to the older permissive script; strict output not verified.
+- Full recursive 273-path inventory: completed against main and recorded in `analysis/REPOSITORY_FILE_INVENTORY_MAIN_2026-12-23.csv`; content review remains targeted (49 priority paths/items), not all 258 file bodies.
+- Strict COD-AB rerun: completed successfully in run 51201521636; artifact reviewed. G9 remains Partial because adminlines uses row-order matching and two Arabic-name fields are null.
 - Formal OpenAlex/Crossref raw API exports and full screening: not executed to completion.
 - Findex weighted microdata calculations: raw DTA absent from repository/runtime.
 - HOTOSM download and GIS validation: direct download attempt failed.
@@ -230,8 +230,10 @@ No original evidence, protocol or manuscript file was overwritten. No main-branc
 - Branch: https://github.com/mghalaosimi-web/mghal-research/tree/feat/waynah-research-final-evidence-closure
 - Draft PR: https://github.com/mghalaosimi-web/mghal-research/pull/1
 - First validation workflow: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586
-- First validation artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586/artifacts/17606708355
-- The PR is draft and unmerged. The strict rerun is not verified.
+- First validation artifact (rejected false-positive PASS): https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586/artifacts/17606708355
+- Strict validation run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636
+- Strict validation artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026
+- The PR is draft and unmerged. The strict rerun is verified at run 51201521636; artifact 17607998026. The result passed implemented checks, but G9 remains Partial due documented line-record identity and source attribute limitations.
 
 ## 22. Final readiness decision
 
