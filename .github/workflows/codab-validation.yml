@@ -1,4 +1,5 @@
 name: COD-AB Yemen reproducible validation
+# Revision 2: rerun after strict feature-level parity checks.
 on:
   push:
     branches:
