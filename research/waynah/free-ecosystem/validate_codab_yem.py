@@ -64,7 +64,7 @@ def inspect_geometries(gdf):
  return {"rows":int(len(gdf)),"crs":str(gdf.crs),"epsg":gdf.crs.to_epsg() if gdf.crs else None,
          "geometry_types":{str(k):int(v) for k,v in gdf.geom_type.value_counts(dropna=False).items()},
          "null_geometries":nulls,"empty_geometries":empties,"invalid_geometries":len(invalid),
-         "invalid_details":invalid[:100],"bounds":list(map(float,gdf.total_bounds)) if len(gdf) else []}
+         "invalid_details":invalid[:100],"bounds":list(map(float,gdf.total_bounds)) if len(gdf) else [],"columns":list(gdf.columns)}
 
 def keyed_rows(df, layer):
  cols=KEYS[layer]
@@ -79,27 +79,58 @@ def keyed_rows(df, layer):
  return out, {"missing_key_columns":[],"duplicate_keys":dup[:100],"duplicate_key_count":len(dup),"null_keys":len(keys)-len(valid)}
 
 def attrs_parity(a,b,layer):
- ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
  common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
  mismatches=[]
- if not qa["missing_key_columns"] and not qb["missing_key_columns"]:
-  for k in sorted(set(ka)&set(kb)):
-   diff=[c for c in common if norm(ka[k][c])!=norm(kb[k][c])]
-   if diff: mismatches.append({"key":k,"fields":diff[:30]})
- return {"left_records":len(ka),"right_records":len(kb),"key_sets_equal":set(ka)==set(kb),
+ if layer=="yem_adminlines":
+  if len(a)!=len(b):
+   return {"match_basis":"row_order_no_stable_unique_key","left_records":len(a),"right_records":len(b),"row_counts_equal":False,"mismatch_count":1,"mismatches":[{"reason":"row_count_mismatch"}]}
+  for i in range(len(a)):
+   diff=[col for col in common if norm(a.iloc[i][col])!=norm(b.iloc[i][col])]
+   if diff: mismatches.append({"row_index":i,"fields":diff[:30]})
+  return {"match_basis":"row_order_no_stable_unique_key","left_records":len(a),"right_records":len(b),"row_counts_equal":True,
+          "common_fields":common,"mismatch_count":len(mismatches),"mismatches":mismatches[:100]}
+ ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
+ if qa.get("duplicate_key_count",0) or qb.get("duplicate_key_count",0) or qa.get("null_keys",0) or qb.get("null_keys",0):
+  return {"match_basis":"stable_pcode","left_records":len(ka),"right_records":len(kb),"key_sets_equal":False,
+          "common_fields":common,"mismatch_count":1,"mismatches":[{"reason":"non_unique_or_null_join_keys"}],
+          "left_key_quality":qa,"right_key_quality":qb}
+ for k in sorted(set(ka)&set(kb)):
+  diff=[col for col in common if norm(ka[k][col])!=norm(kb[k][col])]
+  if diff: mismatches.append({"key":k,"fields":diff[:30]})
+ return {"match_basis":"stable_pcode","left_records":len(ka),"right_records":len(kb),"key_sets_equal":set(ka)==set(kb),
          "common_fields":common,"mismatch_count":len(mismatches),"mismatches":mismatches[:100],
          "left_key_quality":qa,"right_key_quality":qb}
 
 def geom_parity(a,b,layer):
- ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
- mismatches=[]
- if not qa["missing_key_columns"] and not qb["missing_key_columns"]:
-  for k in sorted(set(ka)&set(kb)):
-   ga,gb=ka[k].geometry,kb[k].geometry
-   if ga is None or gb is None or ga.is_empty or gb.is_empty or not shapely.equals_exact(shapely.normalize(ga),shapely.normalize(gb),tolerance=1e-8):
-    mismatches.append(k)
- return {"key_sets_equal":set(ka)==set(kb),"geometry_mismatch_count":len(mismatches),"mismatch_keys":mismatches[:100],
-         "left_key_quality":qa,"right_key_quality":qb}
+ # Compare geometry in a metric equal-area CRS. The 1 m / 100 m² tolerance avoids
+ # treating ordinary SHP coordinate precision as a substantive boundary change.
+ mismatches=[]; max_hd=0.0; max_area=0.0
+ if layer=="yem_adminlines":
+  if len(a)!=len(b):
+   return {"match_basis":"row_order_no_stable_unique_key","row_counts_equal":False,"geometry_mismatch_count":1,"mismatch_keys":[]}
+  pairs=[(str(i),a.geometry.iloc[i],b.geometry.iloc[i]) for i in range(len(a))]
+  basis="row_order_no_stable_unique_key"
+ else:
+  ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
+  if qa.get("duplicate_key_count",0) or qb.get("duplicate_key_count",0) or qa.get("null_keys",0) or qb.get("null_keys",0):
+   return {"match_basis":"stable_pcode","key_sets_equal":False,"geometry_mismatch_count":1,"mismatch_keys":[],
+           "left_key_quality":qa,"right_key_quality":qb}
+  if set(ka)!=set(kb):
+   return {"match_basis":"stable_pcode","key_sets_equal":False,"geometry_mismatch_count":1,
+           "missing_right_keys":sorted(set(ka)-set(kb))[:100],"missing_left_keys":sorted(set(kb)-set(ka))[:100]}
+  pairs=[(k,ka[k].geometry,kb[k].geometry) for k in sorted(ka)]
+  basis="stable_pcode"
+ for k,ga,gb in pairs:
+  if ga is None or gb is None or ga.is_empty or gb.is_empty:
+   mismatches.append(k); continue
+  ga_m=gpd.GeoSeries([ga],crs=a.crs).to_crs("EPSG:6933").iloc[0]
+  gb_m=gpd.GeoSeries([gb],crs=b.crs).to_crs("EPSG:6933").iloc[0]
+  hd=float(ga_m.hausdorff_distance(gb_m)); area=float(ga_m.symmetric_difference(gb_m).area)
+  max_hd=max(max_hd,hd); max_area=max(max_area,area)
+  if hd>1.0 or area>100.0: mismatches.append({"key":k,"hausdorff_m":hd,"symmetric_difference_m2":area})
+ return {"match_basis":basis,"geometry_mismatch_count":len(mismatches),"mismatch_keys":mismatches[:100],
+         "max_hausdorff_m":max_hd,"max_symmetric_difference_m2":max_area,
+         "tolerance":{"hausdorff_m":1.0,"symmetric_difference_m2":100.0}}
 
 def main():
  p=argparse.ArgumentParser()
@@ -126,7 +157,8 @@ def main():
    try:
     with zipfile.ZipFile(f) as z:
      bad=z.testzip()
-     safe_extract(z, tempfile.mkdtemp(prefix="codab_probe_"))
+     with tempfile.TemporaryDirectory(prefix="codab_probe_") as probe:
+      safe_extract(z, probe)
      result["archive_integrity"][name]={"is_zip":True,"crc_test":"PASS" if bad is None else "FAIL","bad_member":bad,"members":[{"name":i.filename,"size":i.file_size} for i in z.infolist()]}
      if bad: errors.append("ZIP CRC failure: "+name)
    except Exception as e:
@@ -190,6 +222,15 @@ def main():
     if layer in d:
      result["cross_format_attribute_parity"].setdefault(layer,{})["geojson_vs_"+fmt]=attrs_parity(gj[layer].drop(columns="geometry"),d[layer].drop(columns="geometry"),layer)
      result["cross_format_geometry_parity"].setdefault(layer,{})["geojson_vs_"+fmt]=geom_parity(gj[layer],d[layer],layer)
+  # Reject parity mismatches and unusable join keys rather than returning a false PASS.
+  for layer, comparisons in result["cross_format_attribute_parity"].items():
+   for fmt, check in comparisons.items():
+    if check.get("mismatch_count",0)>0 or check.get("key_sets_equal") is False or check.get("row_counts_equal") is False:
+     errors.append("Cross-format attribute mismatch/unverifiable join: "+layer+"/"+fmt)
+  for layer, comparisons in result["cross_format_geometry_parity"].items():
+   for fmt, check in comparisons.items():
+    if check.get("geometry_mismatch_count",0)>0 or check.get("key_sets_equal") is False or check.get("row_counts_equal") is False:
+     errors.append("Cross-format geometry mismatch/unverifiable join: "+layer+"/"+fmt)
   # P-code and parent-child checks use actual records, not counts alone.
   for layer,col in (("yem_admin0","adm0_pcode"),("yem_admin1","adm1_pcode"),("yem_admin2","adm2_pcode"),("yem_adminpoints","pcode")):
    if layer not in gj or col not in gj[layer]: continue
