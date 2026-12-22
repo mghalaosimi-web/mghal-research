@@ -30,7 +30,7 @@ A full recursive inventory is complete: 258 files and 15 nested directories (273
 
 | ID | Priority | Work | Existing evidence | Acceptance criterion |
 |---|---|---|---|---|
-| ANALYSIS-01 | P0 | Rerun strict COD-AB validator and adjudicate metric geometry differences | Four original files, Manifest, first JSON artifact, updated validator | Actual strict JSON; no unexplained mismatch; all exceptions and line-join limits explicit; G9 only Pass if all required tests accepted |
+| ANALYSIS-01 | P0 | Resolve COD-AB adminlines record identity and source-name omissions | Four original files, Manifest, strict run 51201521636 and artifact 17607998026 | Replace row-order-only line pairing with an order-independent record fingerprint/multiset comparison or authoritative crosswalk; adjudicate null Arabic names; rerun. Current strict run passes implemented tests but G9 remains Partial |
 | ANALYSIS-02 | P0 | Complete formal OpenAlex/Crossref queries and raw exports after MR-01 | Existing query plans, search logs, 64-row register | Query/date/database/raw-export log with reproducible counts; no fabricated PRISMA numbers |
 | ANALYSIS-03 | P0 | Complete 64-row duplicate reconciliation and 20 supplemental + 41 Aleryani screening | Existing Unicode-aware crosswalk, 64-row register, Aleryani audit and 41-record crosswalk | Every original ID retained; DOI/title/author/year adjudication; screening decision/reason/full-text state for each lead |
 | ANALYSIS-04 | P0 | Finish legal Claim-to-Passage matrix and currentness audit | Manuscript v0.7, Law 46/2008, Law 40/2006, customs sources, regulation record | Every material legal claim mapped to exact article/passage; unresolved claims narrowed or removed |
@@ -45,7 +45,7 @@ A full recursive inventory is complete: 258 files and 15 nested directories (273
 | ID | Priority | What could not be completed | Reason | Alternative |
 |---|---|---|---|---|
 
-| BLOCK-02 | P0 | Strict COD-AB rerun after validator correction | First workflow artifact corresponds to the older permissive script; a new strict result was not retrievable in this run | Run the branch workflow from GitHub Actions / rerun the PR check and review its JSON artifact |
+| BLOCK-02 | P0 | Adminlines row-order limitation and two null Arabic-name fields | Strict run 51201521636 passed implemented checks, but line features have no stable unique ID and `adm0_name1` / `yem_adminpoints.name1` each contain one null | Implement order-independent matching using normalized geometry fingerprints plus attribute multiset comparison; retain and explain nulls rather than fabricating values; rerun before G9 Pass |
 | BLOCK-03 | P1 | HOTOSM download and local GIS validation | Direct download attempt from the analysis container failed; no raw asset was staged locally | Download official HDX GeoPackage/GeoParquet on a connected GIS workstation or GitHub runner |
 | BLOCK-04 | P1 | Findex weighted recalculation | Raw `micro_yem.dta` was not present in the repository/runtime | Retrieve from World Bank Microdata Library catalog; do not substitute unweighted values |
 
