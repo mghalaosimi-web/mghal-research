@@ -70,8 +70,12 @@ The two similarly named closure reports have identical Git blob SHA and identica
 
 ## 6. PDF review
 
-The repository contains `free-ecosystem/Drivers of E-Wallet Acceptance Among Yemeni Citizen.pdf`. The corresponding publisher full text for DOI 10.58963/qausrj.v28i28.304 was read across all 15 pages via the journal's official download page. The publisher copy's byte-level identity with the repository PDF was not hashed in this runtime; the title/DOI/content match. Its methods, sample, tables, results, limitations and references were reviewed and appraised in `analysis/source-quality-appraisal-addendum-v1.0.md`.
+The repository contains `free-ecosystem/Drivers+of+E-Wallet+Acceptance+Among+Yemeni+Citizen.pdf`. The corresponding publisher full text for DOI 10.58963/qausrj.v28i28.304 was read across all 15 pages via the journal's official download page. The repository PDF itself was fetched as binary/base64: 757,190 bytes; SHA-256 `8200529fa9c081178ddd14cc77d807ca05e43af9d0126fa53cda7b7b453f089f`. The publisher copy's byte-level identity with the repository PDF was not compared; the title/DOI/content match. Its methods, sample, tables, results, limitations and references were reviewed and appraised in `analysis/source-quality-appraisal-addendum-v1.0.md`.
 
-## 7. Limits
+## 7. Additional script-copy comparison
 
-The log above is a content-review record for priority files and key source assets, not a claim that every one of the 258 file contents was read. The inventory CSV records all paths and metadata. Older version files were inspected selectively where needed for version comparison; not every historical version was re-read in full.
+The seven Python paths in the tree comprise four distinct script functions: the COD-AB validator, OpenAlex search, Crossref search and Aleryani DOI auditor. The three files under `free-ecosystem/scripts/` mirror their top-level counterparts and differ only by a trailing newline; they are not independent implementations.
+
+## 8. Limits
+
+The log above records 49 priority paths/content items reviewed (including the three script copies) and key source assets, not a claim that every one of the 258 file contents was read. The inventory CSV records all paths and metadata. Older version files were inspected selectively where needed for version comparison; not every historical version was re-read in full.
