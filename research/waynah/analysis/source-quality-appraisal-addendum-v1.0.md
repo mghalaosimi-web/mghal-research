@@ -2,7 +2,8 @@
 
 **Record ID:** WYN-ADD-013 (supplemental delta; not yet merged into the 64-row unified register)  
 **Source:** Mana'a, S., Algawani, R. S., & Alsabry, A. (2024). *Drivers of E-Wallet Acceptance Among Yemeni Citizen: An Investigation of Key Factors*. Queen Arwa University Journal, 28(28), 15 pp. DOI: 10.58963/qausrj.v28i28.304. CC BY 4.0.  
-**Full text:** https://journal.qau.edu.ye/index.php/srj/ar/article/download/304/312/440
+**Repository PDF:** `free-ecosystem/Drivers+of+E-Wallet+Acceptance+Among+Yemeni+Citizen.pdf` (757,190 bytes; SHA-256 `8200529fa9c081178ddd14cc77d807ca05e43af9d0126fa53cda7b7b453f089f`).
+**Publisher full text:** https://journal.qau.edu.ye/index.php/srj/ar/article/download/304/312/440
 
 ## 1. Evidence classification
 
