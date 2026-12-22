@@ -14,7 +14,7 @@ This execution pass focused on the current repository evidence, COD-AB validatio
 
 ## 2. Executive summary
 
-The four COD-AB raw assets are present and their byte sizes and SHA-256 hashes match the existing Manifest. A real GitHub Actions run successfully extracted the archives and checked CRS, counts, polygon validity, topology, P-codes and parent-child integrity. The first validator's overall PASS was rejected because its cross-format geometry test was inadequate and it returned PASS despite feature-level differences. A stricter validator and workflow have been added to the feature branch, but the strict rerun has not yet been verified. G9 remains Partial.
+A complete recursive path inventory of main is now confirmed: 258 files and 15 nested directories, totaling 273 paths excluding the root. The two similarly named closure reports are identical copies, not independent reports. A previously unindexed full-text Yemen e-wallet study was found in the repository and added as WYN-ADD-013. The four COD-AB raw assets are present and their byte sizes and SHA-256 hashes match the existing Manifest. A real GitHub Actions run successfully extracted the archives and checked CRS, counts, polygon validity, topology, P-codes and parent-child integrity. The first validator's overall PASS was rejected because its cross-format geometry test was inadequate and it returned PASS despite feature-level differences. A stricter validator and workflow have been added to the feature branch, but the strict rerun has not yet been verified. G9 remains Partial.
 
 The gender CSV has 3,657 records and 208 unique indicators, but no direct Yemen sex-disaggregated digital-use indicators. ITU's 2025 report gives Yemen internet use of 18% in 2022 and marks Yemen's female/male internet-use values N/A; MICS reports household ICT ownership, not individual sex-disaggregated use. Global Findex raw microdata is identified online but is not present in the repository and has not been weighted/recalculated.
 
@@ -75,6 +75,8 @@ The first validator reported exact geometry differences (admin1 16/1; admin2 306
 
 ## 6. Open search, deduplication and screening
 
+The OpenAlex/Crossref script audit was completed and saved. The OpenAlex script ignores Arabic queries and does not preserve raw JSON/query totals; Crossref is fixed at 50 rows/domain without pagination/raw JSON and requires a mailto value. The DOI-only Aleryani auditor drops non-DOI records and conflates access failures with unverified status. These scripts need revision before formal execution.
+
 The full search execution log v1.0 contains 26 entries: 24 Google Search web-index runs (131 records retrieved and 86 full-text links marked found), one GitHub static browse and one IJSRP static browse. Delta v1.1 adds eight web-search runs (eight records retrieved, seven full-text links marked found). These are discovery-log counts, not formal database result counts; the CSV's visible-result-count field is blank, and 'full text found' does not prove every PDF was downloaded or read.
 
 The unified evidence register has 64 rows (44 primary + 20 supplemental). Its duplicate flags show 59 with no exact/family match recorded, three marked same-publication-family and two marked confirmed-same-record. This is not a complete adjudicated deduplication of the 64 records. The duplicate-family crosswalk contains four relationship rows and preserves original IDs.
@@ -105,12 +107,15 @@ The World Bank Microdata Library catalog identifies Yemen Global Findex 2021 `mi
 ### Gender
 `gender_yem.csv`: 3,657 rows, six columns, 208 distinct indicators, years 1960–2025. It contains literacy, education, labour and firm-ownership indicators, not direct sex-disaggregated digital-use measures. ITU 2025 gives Yemen internet use 18% (2022); Yemen female/male internet-use values are N/A. Regional 2024 rates (64% women, 75% men) are not Yemen estimates. MICS 2022–2023 reports household mobile-phone ownership 88.4% and computer ownership 5.2%; these are household-level indicators, not personal or sex-disaggregated internet-use estimates.
 
+### Additional e-wallet empirical evidence
+A full-text Yemen e-wallet acceptance study already in the repository was not present in the 64-row unified register or the 20-row supplemental inventory through 2026-12-22. It is now tracked as WYN-ADD-013. It reports a Sana'a-only cross-sectional sample of 159/200, 81.1% male and 18.9% female, and behavioral intention to adopt rather than actual wallet use. The paper is useful for contextual D/M synthesis but cannot support national prevalence or gender-gap estimates. Its quality appraisal records sampling, regression and construct-reporting concerns.
+
 ### HOTOSM
 Official HDX pages for Yemen roads and buildings are identified. No raw roads/buildings archive was located in the targeted repository search or downloaded to the runtime; no local CRS, count, topology or coverage result is claimed. OSM/HOT coverage is volunteer-mapped and should not be treated as exhaustive or as a measured travel-time/cost dataset.
 
 ## 9. Quality appraisal
 
-Preliminary appraisal v1.6 and supplemental appraisal files exist. The final eligible corpus has not been determined because screening and full-text retrieval are incomplete. Therefore no final corpus-wide G7 appraisal is claimed. Appraisal must remain design-specific and distinguish source quality from relevance.
+Preliminary appraisal v1.6 and supplemental appraisal files exist. One newly integrated empirical paper (WYN-ADD-013) has a design-specific JBI cross-sectional appraisal; its evidence is contextual and limited by Sana'a-only sampling, self-reported intention, unclear sampling frame and a regression-reporting inconsistency. The final eligible corpus has not been determined because screening and full-text retrieval are incomplete. Therefore no final corpus-wide G7 appraisal is claimed. Appraisal must remain design-specific and distinguish source quality from relevance.
 
 ## 10. Domains A-N
 
@@ -144,7 +149,7 @@ See `research/waynah/analysis/research-completion-gate-v1.4.md`. Snapshot:
 
 ## 13. MR-01, MR-11, MR-12, MR-17 and MR-20
 
-- MR-01: decision record created; recommend Scoping Review for broad fourteen-domain evidence mapping; researcher approval required.
+- MR-01: corrected decision record created. Protocol v2.1 requires traceable literature review, reproducible domain searches, screening, extraction and quality appraisal but does not prescribe a named review design or PRISMA-ScR. Recommend Scoping Review with PRISMA-ScR reporting for the broad fourteen-domain mapping component; researcher approval required.
 - MR-11/MR-12: legal claim mapping started; customs-law currentness and regulation scan remain unresolved.
 - MR-17: fieldwork/ethics decision record created; recommend secondary-only for current manuscript if claims remain bounded; researcher/institution decision required.
 - MR-20: framework traceability is not yet complete; no claim that proposed requirements are implemented.
