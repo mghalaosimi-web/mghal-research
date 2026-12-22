@@ -24,7 +24,9 @@
 
 No request is made to re-upload COD-AB archives, Manifest, requirements, validator or `gender_yem.csv`; those files are already in the repository.
 
-## C. Analytical work still to execute internally
+## C. Analytical work still to execute
+
+A full recursive inventory is complete: 258 files and 15 nested directories (273 paths excluding the root); see `analysis/REPOSITORY_FILE_INVENTORY_MAIN_2026-12-23.csv`. Content review remains targeted and is recorded separately. internally
 
 | ID | Priority | Work | Existing evidence | Acceptance criterion |
 |---|---|---|---|---|
@@ -42,7 +44,7 @@ No request is made to re-upload COD-AB archives, Manifest, requirements, validat
 
 | ID | Priority | What could not be completed | Reason | Alternative |
 |---|---|---|---|---|
-| BLOCK-01 | — | Full recursive tree inventory | Completed on main: 258 files and 15 nested directories (273 paths excluding root); file-level CSV inventory saved on feature branch | No further tree listing required; content review remains targeted and separately logged |
+
 | BLOCK-02 | P0 | Strict COD-AB rerun after validator correction | First workflow artifact corresponds to the older permissive script; a new strict result was not retrievable in this run | Run the branch workflow from GitHub Actions / rerun the PR check and review its JSON artifact |
 | BLOCK-03 | P1 | HOTOSM download and local GIS validation | Direct download attempt from the analysis container failed; no raw asset was staged locally | Download official HDX GeoPackage/GeoParquet on a connected GIS workstation or GitHub runner |
 | BLOCK-04 | P1 | Findex weighted recalculation | Raw `micro_yem.dta` was not present in the repository/runtime | Retrieve from World Bank Microdata Library catalog; do not substitute unweighted values |
