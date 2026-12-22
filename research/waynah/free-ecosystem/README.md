@@ -41,3 +41,14 @@ The v1.0 package is retained as the original snapshot. Subsequent verification w
 **Current evidence status:** inventory v1.1 has 44 records; the historic v1.0 execution log has 26 entries, with eight new search records in the separate delta. The 41 Aleryani entries remain backward-citation leads, not verified included studies. No domain is declared closed by this update.
 
 **Automation and script caution:** do not run the v1.0 scripts until their overwrite behavior, date filters, bilingual query handling, and legal-full-text validation limitations are addressed. API keys or personal email values must not be committed to the repository.
+
+## Supplemental discovery batch — 2026-12-22
+
+- [20 supplemental candidate records](supplemental-open-evidence-inventory-2026-12-22.csv) — separate from the 44-record main inventory until deduplicated.
+- [Supplemental coverage matrix v1.1](free-evidence-coverage-matrix-v1.1.md).
+- [Supplemental search log](free-search-execution-log-supplement-2026-12-22.md).
+- [Domain G corrected evidence note v1.2](coverage-evidence-update-v1.2.md): five Yemen-specific tourism/hospitality candidates surfaced; digital booking/platform integration remains under-evidenced.
+- [Supplemental evidence validation addendum](../analysis/supplemental-evidence-validation-addendum-v1.0.md).
+- [Master index v1.3](free-research-master-index-v1.3.md).
+
+Do not add the 20 supplemental candidates to the main 44-record count until duplicates and source identity have been checked.
