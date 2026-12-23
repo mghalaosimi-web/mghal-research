@@ -153,3 +153,12 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - Updated `analysis/source-claim-verification-log-v1.5.md` with Addendum v1.6, preserving source, unit, period, permitted inference and prohibited inference for Round 36/39 claims.
 - Updated `analysis/master-research-gap-register-v1.1.md` with Addendum v1.2. MR-05/07/09/10/11/12/16/23/27 now show partial progress; none closed. MR-01/17/20 recommendations prepared, decisions pending.
 - Gate G10 remains Partial; no PRISMA counts or completion claims.
+
+
+## Provisional quality appraisal checkpoint — Round 40 (2026-12-23 UTC)
+
+- Saved `extraction/provisional-quality-appraisal-round-40-2026-12-23.md` (commit `9c45ade10d69307c3250df38f3cf07aa2d21140b`).
+- Completed a first design-specific critical appraisal for R36-003, R36-005, R36-010, R39-001, R39-003, R39-004 and existing WYN-ADD-001; four legal/doctrinal sources R36-006–009 were appraised separately.
+- Preliminary judgments: R39-004 moderate–high for bounded 2018 healthcare-access modelling; R39-003 moderate for Taiz distance-measure relationships; R39-001 moderate for 2024 Sana'a market-point distribution; surveys and small panel are low–moderate or low for their bounded claims. These are not final standardized scores.
+- R36-001, R36-002, R36-004, R36-013 and R39-002 remain not appraisable from full text.
+- G7 remains Partial; final corpus and formal appraisal tool selection remain open.
