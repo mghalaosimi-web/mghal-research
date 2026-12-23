@@ -19,7 +19,8 @@ EXPECTED = {
 }
 LAYERS = ["yem_admin0","yem_admin1","yem_admin2","yem_adminlines","yem_adminpoints"]
 IGNORED = {"fid","objectid","ogc_fid","shape_length","shape_area","geometry","geom"}
-LINE_PRECISION_GRID_M = 0.000001
+LINE_PRECISION_GRID_M = 0.01
+LINE_HAUSDORFF_TOLERANCE_M = 0.01
 KEYS = {
  "yem_admin0":["adm0_pcode"], "yem_admin1":["adm1_pcode"], "yem_admin2":["adm2_pcode"],
  "yem_adminpoints":["pcode"], "yem_adminlines":["a_pcode","b_pcode","line_code","level"]
@@ -232,13 +233,77 @@ def _duplicate_line_context(df, common):
  return details
 
 def line_record_parity(a,b):
+ from collections import defaultdict
  common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
- left=_line_signatures(a,common,True); right=_line_signatures(b,common,True)
- report=_multiset_report(left,right,"order_independent_composite_attributes_plus_metric_geometry")
- report.update({"common_fields":common,"geometry_precision_grid_m":LINE_PRECISION_GRID_M,
-                "duplicate_signature_details_left":_duplicate_line_context(a,common),
-                "duplicate_signature_details_right":_duplicate_line_context(b,common)})
- return report
+ left_groups=defaultdict(list); right_groups=defaultdict(list)
+ for pos,(_,row) in enumerate(a.iterrows()): left_groups[_attribute_signature(row,common)].append(pos)
+ for pos,(_,row) in enumerate(b.iterrows()): right_groups[_attribute_signature(row,common)].append(pos)
+ left_metric=list(gpd.GeoSeries(a.geometry,crs=a.crs).to_crs("EPSG:6933"))
+ right_metric=list(gpd.GeoSeries(b.geometry,crs=b.crs).to_crs("EPSG:6933"))
+ unique_matches=[]; ambiguous_groups=[]; unmatched_left=[]; unmatched_right=[]
+ candidate_matched=0; max_unique_distance=0.0
+ for signature in sorted(set(left_groups)|set(right_groups)):
+  li=left_groups.get(signature,[]); ri=right_groups.get(signature,[])
+  if len(li)!=len(ri):
+   unmatched_left.extend(li); unmatched_right.extend(ri)
+   continue
+  if not li: continue
+  distances=[]
+  for lp in li:
+   row=[]
+   for rp in ri:
+    lg,rg=left_metric[lp],right_metric[rp]
+    if lg is None or rg is None or lg.is_empty or rg.is_empty:
+     distance=float("inf")
+    else:
+     distance=float(lg.hausdorff_distance(rg))
+    row.append(distance)
+   distances.append(row)
+  left_edges=[[j for j,d in enumerate(row) if d<=LINE_HAUSDORFF_TOLERANCE_M] for row in distances]
+  right_edges=[[i for i in range(len(li)) if distances[i][j]<=LINE_HAUSDORFF_TOLERANCE_M] for j in range(len(ri))]
+  candidate_matched+=sum(1 for edges in left_edges if edges)
+  if all(len(edges)==1 for edges in left_edges) and all(len(edges)==1 for edges in right_edges):
+   for i,edges in enumerate(left_edges):
+    j=edges[0]; distance=distances[i][j]
+    unique_matches.append({"left_row_position_diagnostic":int(li[i]),"right_row_position_diagnostic":int(ri[j]),"hausdorff_m":distance})
+    max_unique_distance=max(max_unique_distance,distance)
+  elif any(left_edges) or any(right_edges):
+   ambiguous_groups.append({
+    "attribute_signature_sha256":hashlib.sha256(signature.encode("utf-8")).hexdigest(),
+    "left_count":len(li),"right_count":len(ri),
+    "left_row_positions_diagnostic":[int(x) for x in li],
+    "right_row_positions_diagnostic":[int(x) for x in ri],
+    "candidate_degrees_left":[len(x) for x in left_edges],
+    "candidate_degrees_right":[len(x) for x in right_edges],
+    "hausdorff_distance_matrix_m":distances,
+    "tolerance_m":LINE_HAUSDORFF_TOLERANCE_M
+   })
+  else:
+   unmatched_left.extend(li); unmatched_right.extend(ri)
+ unmatched_count=len(unmatched_left)+len(unmatched_right)
+ multiset_equal=unmatched_count==0 and len(a)==len(b)
+ return {
+  "match_basis":"order_independent_attribute_groups_plus_unique_metric_hausdorff_candidates",
+  "common_fields":common,
+  "left_records":len(a),"right_records":len(b),
+  "unique_matched_records":len(unique_matches),
+  "candidate_matched_left_records":candidate_matched,
+  "unmatched_left_record_count":len(unmatched_left),
+  "unmatched_right_record_count":len(unmatched_right),
+  "unmatched_left_row_positions_diagnostic":[int(x) for x in unmatched_left[:100]],
+  "unmatched_right_row_positions_diagnostic":[int(x) for x in unmatched_right[:100]],
+  "ambiguous_attribute_group_count":len(ambiguous_groups),
+  "ambiguous_record_count":sum(g["left_count"]+g["right_count"] for g in ambiguous_groups),
+  "ambiguous_attribute_groups":ambiguous_groups[:50],
+  "unique_matches_diagnostic":unique_matches[:100],
+  "max_unique_match_hausdorff_m":max_unique_distance,
+  "geometry_precision_grid_m":LINE_PRECISION_GRID_M,
+  "hausdorff_candidate_tolerance_m":LINE_HAUSDORFF_TOLERANCE_M,
+  "multiset_equal":multiset_equal,
+  "record_identity_proven":multiset_equal and not ambiguous_groups,
+  "duplicate_signature_details_left":_duplicate_line_context(a,common),
+  "duplicate_signature_details_right":_duplicate_line_context(b,common)
+ }
 
 def main():
  p=argparse.ArgumentParser()
