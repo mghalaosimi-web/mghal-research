@@ -37,7 +37,7 @@ Artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/5119908
 
 ## 3. Corrective work added
 
-- `validate_codab_yem.py`: revised metric geometry comparison in EPSG:6933; records Hausdorff distance and symmetric-difference area; applies explicit 1 m / 100 m² tolerances; uses row-order comparison for adminlines only while disclosing lack of stable unique key; fails on parity mismatches or unusable joins.
+- `validate_codab_yem.py`: metric geometry comparison in EPSG:6933; order-independent adminlines matching through shared source attributes plus spatially indexed, unique one-to-one Hausdorff candidates at 0.5 mm; no row-order identity or invented IDs; strict failure on unmatched or ambiguous record groups.
 - `requirements-codab.txt`: pinned GeoPandas, Pyogrio, Shapely, PyProj, Pandas and OpenPyXL.
 - `.github/workflows/codab-validation-r2.yml`: strict workflow for the branch/PR.
 - `analysis/codab-spatial-validation-addendum-v1.0.md`: detailed results and limitations.
@@ -63,7 +63,7 @@ Run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636
 
 ## 5. Remaining limitations — G9 stays Partial
 
-The strict script still compares `yem_adminlines` by row order because no stable unique source identifier was established. Equal row counts and equal row-order values do not prove independent record identity if formats reorder records. An order-independent surrogate matching method (e.g. normalized geometry fingerprint with attribute-multiset reconciliation) or authoritative crosswalk is needed. In addition, `adm0_name1` is null for the sole admin0 feature and `yem_adminpoints.name1` is null for one point. These are source-data omissions, not values to invent. G9 therefore remains Partial despite the strict workflow's successful execution. The earlier permissive run 51199080586 and its PASS remain explicitly rejected.
+Adminlines no longer depends on row order. The final candidate-graph run uniquely matched 920/920 records for GeoJSON↔SHP and GeoJSON↔GDB, with zero unmatched and zero ambiguous groups. The 0.5 mm Hausdorff tolerance is supported by measured separation from the nearest competing candidate. Two country-level source attributes (`yem_admin0.adm0_name1`, `yem_adminpoints.name1`) remain null; the official crosswalk provides formal and short names without altering source data. These raw omissions remain explicit, so G9 is Partial pending downstream schema disposition. The earlier permissive PASS and the 1 µm failed run remain rejected.
 
 ## Order-independent adminlines rerun — 2026-12-23
 
@@ -81,3 +81,8 @@ Run [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs
 Adminlines has 920/920 unique one-to-one order-independent composite correspondences in both GeoJSON↔SHP and GeoJSON↔GDB comparisons using a data-derived 0.0005 m Hausdorff tolerance; 0 unmatched and 0 ambiguous. Maximum accepted same-record Hausdorff distance was 7.8059056e-9 m. All four raw-file sizes and SHA-256 hashes match the manifest; ZIP CRC, counts, CRS, P-code uniqueness, parent-child integrity and polygon topology passed. Two invalid line records (168, 171) remain known source exceptions. Two Arabic source attributes remain null; official formal and short names are documented in the derived crosswalk without modifying source files.
 
 **G9 remains Partial** pending the downstream short/formal Arabic-name schema choice and formal handling of the raw-null source fields. The validator's PASS_WITH_WARNINGS is not proof that the raw fields were populated.
+
+
+## Final PR-head rerun — 2026-12-23 UTC
+
+Run [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616) tested the documentation-updated PR #2 head \`98ee927f79fbf626c85f47418f3dff7bae330467\`; artifact [17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298) was downloaded and inspected. Workflow succeeded; 9 unit tests passed; JSON \`PASS_WITH_WARNINGS\`, 0 errors, 2 documented source-null warnings. Both adminlines comparisons again produced 920/920 unique one-to-one matches at 0.5 mm. This is the latest PR-head artifact; it reproduces the results of run 51211626924.

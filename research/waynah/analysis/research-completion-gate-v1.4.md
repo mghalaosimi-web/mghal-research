@@ -24,10 +24,13 @@
 ## Gate decisions
 
 - G2, G12 and G13 remain Blocked pending personal decisions.
-- G9 remains Partial. The first run's overall PASS is rejected. A strict run subsequently passed its implemented checks (run 51201521636; artifact 17607998026), but line-layer identity is still based on row order and two Arabic-name fields are missing; therefore this is not yet a complete G9 closure.
+- G9 remains Partial. The first permissive PASS and the 1 µm failed run are rejected. Latest PR-head run 51212457616 / artifact 17612802298 succeeded with 9/9 tests and JSON PASS_WITH_WARNINGS (0 errors/2 source-null warnings); adminlines has 920/920 unique order-independent composite matches in both comparisons. The two raw Arabic-name fields remain null and require downstream schema disposition; the official short/formal crosswalk is preserved separately.
 - No gate is promoted solely because a document was created.
 - Product implementation/testing is excluded as academic evidence.
 
 
 ## MR-20 — framework validation scope
 Decision record: \`research/waynah/decisions/MR-20_FRAMEWORK_VALIDATION_SCOPE_DECISION.md\`. Status: **Pending researcher approval**. Recommended staged scope: documentary requirements-to-evidence traceability first; desk-based model review only after the requirement catalogue stabilizes; expert, user and operational validation require separate approved protocols and are not authorized by this record.
+
+
+Latest PR-head run: [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616) · [Artifact 17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298). G9 remains Partial for the two source-null Arabic-name fields only; all implemented spatial checks and unique adminlines correspondence pass.

@@ -69,3 +69,8 @@ Adminlines cross-format comparison is now order-independent and unique: 920/920 
 All four raw assets match manifest size/SHA; ZIP CRC passes; feature counts, EPSG:4326, P-code uniqueness, parent-child integrity and polygon topology pass. Two invalid line features at rows 168/171 remain known source exceptions across all vector formats. Two Arabic name fields remain null in the source; the official Yemen Parliament derived crosswalk records both formal and short country-name variants without altering originals.
 
 G9 remains Partial pending the downstream short/formal name schema decision and representation of the raw-null exceptions. PR #2 is open for final review; PR #3 is the separate customs-law source update. MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact occurred. Next: review PR #2 diff and latest Actions evidence, merge only if safe, then rerun strict validation on main.
+
+
+## Latest PR-head check — 2026-12-23 UTC
+
+The current PR #2 head \`98ee927f79fbf626c85f47418f3dff7bae330467\` was tested by run [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616), artifact [17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298). Workflow succeeded; 9 tests passed; JSON PASS_WITH_WARNINGS, 0 errors, 2 warnings. Adminlines is 920/920 uniquely matched in both format comparisons at 0.5 mm; no row-order matching, unmatched or ambiguous groups. G9 remains Partial only for the two null Arabic source fields and their downstream schema representation. Raw assets and protocol are unchanged. PR #2 is still open; main SHA remains \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`.

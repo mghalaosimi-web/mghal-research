@@ -179,3 +179,12 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - G9 remains Partial pending downstream schema choice for Arabic name variants and disposition of the two raw-null exceptions.
 - MR-01, MR-17 and MR-20 remain Pending researcher decisions. No fieldwork or participant contact was performed.
 - Next: verify the current PR #2 head/checks after this documentation checkpoint, review the complete diff and artifacts, then decide on safe squash merge. After merge, re-run COD-AB on main and update this log with the main SHA. PR #3 remains a separate legal-source review.
+
+
+## PR-head verification after continuity update — 2026-12-23 UTC
+
+- Latest PR #2 head: \`98ee927f79fbf626c85f47418f3dff7bae330467\`.
+- Latest run: [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616); artifact [17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298).
+- Workflow success; 9 tests passed; JSON PASS_WITH_WARNINGS, 0 errors/2 warnings. Both adminlines comparisons are 920/920 unique one-to-one; 0 unmatched/ambiguous.
+- G9 remains Partial for the two source-null Arabic-name fields; derived official short/formal crosswalk exists and raw source remains unchanged.
+- Main SHA is still \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`; PR #2 has not been merged. Next: final PR diff review and squash merge if safe, then post-merge run on main.

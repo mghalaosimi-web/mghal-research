@@ -147,3 +147,13 @@ COD-AB's latest strict run is [51211626924](https://github.com/mghalaosimi-web/m
 All four source-file integrity checks, ZIP CRC, feature counts, CRS, P-code uniqueness, parent-child integrity and polygon topology passed. Two invalid line features at rows 168 and 171 remain known exceptions across all vector formats. Two source Arabic-name attributes remain null; the derived sidecar records formal and short country-name variants from the Yemen Parliament source without changing originals. G9 remains Partial until the downstream schema choice/representation of these raw-null fields is confirmed.
 
 PR #2 remains open pending final review and merge. PR #3 remains open for customs-law source update. No merge into main has occurred in this checkpoint. MR-01, MR-17 and MR-20 remain pending researcher approval. No fieldwork was performed. The manuscript is not declared publication-ready.
+
+
+## 12. Latest PR #2 validation checkpoint — 2026-12-23 UTC
+
+- Main SHA remains \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`; PR #2 is open on branch \`fix/codab-order-independent-line-parity\`; PR #3 is a separate customs-law source update.
+- Latest PR-head run [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616), artifact [17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298), completed successfully. Nine unit tests passed. JSON: PASS_WITH_WARNINGS, 0 errors, 2 source-null warnings.
+- Adminlines: 920/920 unique composite one-to-one matches in GeoJSON↔SHP and GeoJSON↔GDB, 0 unmatched, 0 ambiguous; 0.5 mm data-derived Hausdorff threshold. All four source assets match the manifest; CRC, counts, CRS, P-codes, parent-child and polygon topology passed.
+- Two invalid line records (168,171) remain documented source exceptions. Two Arabic source fields remain null; official formal/short variants are preserved in a derived sidecar. Raw files are unchanged.
+- G9 remains Partial pending downstream schema disposition of the two raw-null fields. MR-01, MR-17 and MR-20 remain Pending.
+- PR #2 is ready for final content review and possible squash merge; after merge, rerun COD-AB on main. No PR #2 merge has yet occurred at this checkpoint.
