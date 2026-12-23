@@ -87,3 +87,12 @@ Latest post-merge main validation: [run 51213558188](https://github.com/mghalaos
 | G14 | Partial | Manuscript/reference audit not final. |
 
 **No gate is promoted.** Full-text retrieval is not equivalent to eligibility or quality approval.
+
+
+## Dated gate evidence update — Round 38 journal identity/indexing checks (2026-12-23 UTC)
+
+- Added ISSN Portal provenance for JHS (2958-8677) and JAST (2958-9568); JHS's ISSN record lists Crossref/OpenAlex at journal level. This does not satisfy item-level database export requirements.
+- Corrected R36-005 full bibliographic metadata and DOI 10.59628/jast.v4i7.2763.
+- DOAJ status for both journals remains unverified because official journal-record pages were inaccessible; third-party OpenJR assertions are not used as final indexing determinations. Semantic Scholar and article-level Crossref/OpenAlex checks remain outstanding.
+- Gate status unchanged: G1 Pass; G2 Blocked; G3 Partial; G4–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No inclusion decisions, quality approvals or PRISMA totals are inferred from indexing metadata.
