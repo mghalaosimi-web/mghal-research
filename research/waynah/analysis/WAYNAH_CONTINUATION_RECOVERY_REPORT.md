@@ -1,0 +1,44 @@
+# WAYNAH — Continuation Recovery Report
+
+**Recovery date:** 2026-12-23  
+**Repository:** `mghalaosimi-web/mghal-research`  
+**Default branch:** `main`  
+**Working branch:** `feat/waynah-research-final-evidence-closure`  
+**PR:** [#1](https://github.com/mghalaosimi-web/mghal-research/pull/1)  
+**Governing protocol:** `research/waynah/protocol/comprehensive-research-plan-v2.1.md` (not modified)
+
+This report is based on live GitHub repository, branch, PR, workflow, artifact and file reads on 2026-12-23, not solely on earlier reports.
+
+| Item | Current state | Evidence | Required action |
+|---|---|---|---|
+| main | Exists; default branch; latest checked base SHA `2246c78e980066c014687f5a0c12b721d5be0876` | GitHub branch API | Re-fetch before merge; no direct writes to main |
+| Working branch | Exists; PR head at recovery start `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`; subsequent documentation commits added during recovery | GitHub branch and PR API | Keep working on this branch; record latest SHA in continuity log |
+| PR #1 | Open, Draft, unmerged, mergeable=true at recovery start; 41 commits and 27 changed files at that snapshot | GitHub PR API: https://github.com/mghalaosimi-web/mghal-research/pull/1 | Correct remaining stale statements, review complete diff and checks; do not merge while unresolved issues could mislead |
+| COD-AB | Strict workflow executed successfully; JSON artifact inspected | Run 51201521636; artifact 17607998026 | Preserve run/artifact reference; resolve line record identity and source-name omissions |
+| G1–G14 | G1 Pass; G2 Blocked; G3 Partial; G4 Partial; G5 Partial; G6 Partial; G7 Partial; G8 Partial; G9 Partial; G10 Partial; G11 Partial; G12 Blocked; G13 Blocked; G14 Partial | `analysis/research-completion-gate-v1.4.md` updated with strict-run evidence | Continue gates without promoting status absent evidence/owner approval |
+| Open research | Existing query strategy and logs; 64-record register plus 20 supplemental leads and 41 Aleryani leads; formal API exports and complete screening absent | `search/openalex-crossref-script-audit-v1.0.md`; unified register v1.2 | Improve search scripts, run bilingual searches, save raw exports and reconcile every original ID |
+| Legal evidence | Consumer Protection Law 46/2008 and Electronic Payments Law 40/2006 passages verified; customs-law currentness unresolved | `analysis/legal-claim-to-passage-matrix-v1.0.md` | Map all manuscript legal claims and resolve customs chain from official consolidated texts |
+| Findex | Catalog and variable names identified; raw `micro_yem.dta` not in repository; no weighted estimates computed | `analysis/global-findex-data-retrieval-and-analysis-status-v1.0.md` | Obtain data/codebook from official catalog and calculate weighted estimates if retained in scope |
+| Digital gender | `gender_yem.csv` parsed; no Yemen-specific direct sex-disaggregated internet-use series identified in that file; ITU/MICS distinctions documented | `analysis/gender-digital-indicator-audit-v1.0.md` | Preserve distinction between individual digital use and household/education/economic proxies |
+| HOTOSM | Official HDX datasets identified; raw road/building assets absent locally; no local GIS validation | `analysis/hotosm-yemen-data-retrieval-status-v1.0.md` | Download/validate only if road/building coverage claims remain in scope |
+| Manuscript | Draft v0.7, quality audit v0.2 and reference audit v0.7 exist; final 1:1 citation audit and clean submission copy not complete | `manuscript/` and closure report | Complete only after corpus, legal and domain decisions; do not submit yet |
+| Reproducibility | COD-AB validator, pinned requirements and workflows exist; strict JSON is retained as Actions artifact, not yet committed as repository output | Run 51201521636 / artifact 17607998026 | Add validated artifact or a reproducible artifact retrieval note; finish Findex/HOTOSM/search reproduction assets as applicable |
+
+## COD-AB strict run review
+
+Run 51201521636 completed successfully at commit `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`. Its artifact contains an actual generated JSON: `overall_status=PASS`, zero errors and warnings. Five layers were inspected across GeoJSON, SHP, GDB and XLSX; feature counts matched (1, 22, 335, 920, 358), vector CRS was EPSG:4326, attribute parity reported zero mismatches, metric geometry parity stayed within the script's 1 m / 100 m² tolerances, P-code and parent-child checks passed, and two known invalid line features at rows 168/171 were consistently identified.
+
+This does **not** close G9. The line layer is compared by row order rather than stable feature identity, and two source name fields are null: `yem_admin0.adm0_name1` and `yem_adminpoints.name1`. The successful run is evidence for the checks actually executed, not proof beyond those limits.
+
+## PR and merge safety
+
+At the initial live check PR #1 was open, Draft, unmerged and mergeable. The base branch SHA was `2246c78e980066c014687f5a0c12b721d5be0876`. The feature branch had 41 commits and 27 changed files at that snapshot. No merge was performed in this recovery checkpoint. Re-fetch PR, branch, diff and checks after all recovery commits before deciding whether a squash merge is safe.
+
+## Immediate continuation order
+
+1. Inspect latest branch head and PR file/check state after recovery documentation commits.
+2. Fix any remaining stale/contradictory text and verify the protocol blob is identical to main.
+3. Resolve COD-AB adminlines record identity and document the two null source fields; rerun if code changes.
+4. Keep G9 Partial until that review is defensible.
+5. Continue independent research tasks (bilingual OpenAlex/Crossref exports, deduplication, legal mapping, corpus appraisal, domain and manuscript work) without waiting for MR-01/MR-17.
+6. Merge only the reviewed, non-misleading portion; otherwise keep the PR open and create a precise follow-up boundary.
