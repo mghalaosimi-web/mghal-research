@@ -200,7 +200,7 @@ def main():
  "pcode_uniqueness":{},"parent_child_integrity":{},"attribute_completeness":{},
  "cross_format_attribute_parity":{},"cross_format_geometry_parity":{},"cross_format_line_record_parity":{},"known_exceptions":[],
  "warnings":warnings,"errors":errors,"execution_metadata":{"started_utc":datetime.now(timezone.utc).isoformat(),
- "python":platform.python_version(),"platform":platform.platform(),"geopandas":gpd.__version__,
+ "python":platform.python_version(),"platform":platform.platform(),"github_sha":os.getenv("GITHUB_SHA"),"geopandas":gpd.__version__,
  "shapely":shapely.__version__,"pyogrio":pyogrio.__version__,"pyproj":pyproj.__version__,"pandas":pd.__version__},
  "overall_status":"NOT_RUN"}
  for name,(size,expected_hash) in EXPECTED.items():
@@ -349,6 +349,9 @@ def main():
  for layer,fields in {"yem_admin0":["adm0_name","adm0_name1"],"yem_admin1":["adm1_name","adm1_name1"],"yem_admin2":["adm2_name","adm2_name1"],"yem_adminpoints":["name","name1"]}.items():
   if layer in gj:
    result["attribute_completeness"][layer]={f:{"nulls":int(gj[layer][f].isna().sum()),"rows":len(gj[layer])} for f in fields if f in gj[layer]}
+   for field,stats in result["attribute_completeness"][layer].items():
+    if stats["nulls"]:
+     warnings.append(f"Missing source attributes: {layer}.{field} has {stats['nulls']} null value(s); no values were imputed.")
  # Summarize test verdicts.
  result["execution_metadata"]["finished_utc"]=datetime.now(timezone.utc).isoformat()
  result["overall_status"]="FAIL" if errors else ("PASS_WITH_WARNINGS" if warnings else "PASS")
