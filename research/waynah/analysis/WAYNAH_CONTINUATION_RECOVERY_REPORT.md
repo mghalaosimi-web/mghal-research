@@ -42,3 +42,8 @@ At the initial live check PR #1 was open, Draft, unmerged and mergeable. The bas
 4. Keep G9 Partial until that review is defensible.
 5. Continue independent research tasks (bilingual OpenAlex/Crossref exports, deduplication, legal mapping, corpus appraisal, domain and manuscript work) without waiting for MR-01/MR-17.
 6. Merge only the reviewed, non-misleading portion; otherwise keep the PR open and create a precise follow-up boundary.
+
+
+## Post-merge status correction — 2026-12-23
+
+At the initial recovery snapshot PR #1 was open/Draft. It has since been squash-merged into `main` at `1c5315e3fe4d5544953419ce388f5b2633fdb626`. Post-merge strict COD-AB run 51204620201 is running on the merge commit; its artifact review remains pending. The protocol v2.1 hash is unchanged. G9 remains Partial because adminlines identity is row-order based and two Arabic-name attributes are null.
