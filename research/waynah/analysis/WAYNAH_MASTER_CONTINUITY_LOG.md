@@ -122,6 +122,7 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - PR state: closed, merged=true; 31 changed files; 62 source commits consolidated.
 - Protocol v2.1 blob SHA remains `6055ba1a7100125c8aea3fa7d9eb8cb177a09a4e`, matching the pre-merge main/feature comparison.
 - Continuity log, resume file and handover report are present on main.
-- Post-merge strict COD-AB run 51204620201 is executing against the merge commit. Do not mark post-merge validation complete until its result JSON is downloaded and reviewed.
+- Post-merge strict COD-AB run 51204620201 is still reported in progress against the merge commit (last checked 2026-12-23). Do not mark post-merge validation complete until its result JSON is downloaded and reviewed.
 - The latest completed strict artifact before merge is run 51203924224 / artifact 17608776713; it reported PASS for implemented checks, but G9 remains Partial for the same line-record identity and missing-name limitations.
-- Next: inspect run 51204620201 and artifact; then update this section with exact result and commit. Keep G9 Partial unless a separate order-independent record comparison and source-name adjudication are completed.
+- Post-merge documentation corrections were committed to main: execution report `150ffc9720d50acfb6a724661291d6735ca5b9e1`; recovery report `b96ab4a89153e7aed20f537702de440ff4fc0649`; handover `83c31dc749d0453619ab024018c09b6f65a5d6e5`; resume file `e31dbfc0e9304190a5b7bac5b2ee368f90c8184f`; remaining tasks `87aaf8781f32c93d2367aa6fd3282752f2e26194`.
+- Latest main SHA checked before this continuity update: `87aaf8781f32c93d2367aa6fd3282752f2e26194`. The main-branch test run 51204620201 is still in progress. Next: inspect its JSON artifact when available and record final result. Keep G9 Partial unless an order-independent line-record comparison and source-name adjudication are completed.
