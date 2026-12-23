@@ -206,11 +206,30 @@ def geom_parity(a,b,layer):
          "max_hausdorff_m":max_hd,"max_symmetric_difference_m2":max_area,
          "tolerance":{"hausdorff_m":1.0,"symmetric_difference_m2":100.0}}
 
+def _duplicate_line_context(df, common):
+ from collections import Counter
+ signatures=_line_signatures(df,common,True)
+ counts=Counter(signatures)
+ details=[]
+ for signature,count in counts.items():
+  if count<=1: continue
+  rows=[]
+  for pos,value in enumerate(signatures):
+   if value==signature:
+    row=df.iloc[pos]
+    rows.append({"source_row_position_for_diagnostics_only":int(pos),
+                 "attributes":{c:norm(row[c]) for c in common},
+                 "geometry_type":row.geometry.geom_type if row.geometry is not None else None})
+  details.append({"signature":signature,"count":count,"rows":rows})
+ return details
+
 def line_record_parity(a,b):
  common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
  left=_line_signatures(a,common,True); right=_line_signatures(b,common,True)
  report=_multiset_report(left,right,"order_independent_composite_attributes_plus_metric_geometry")
- report.update({"common_fields":common,"geometry_precision_grid_m":0.01})
+ report.update({"common_fields":common,"geometry_precision_grid_m":0.01,
+                "duplicate_signature_details_left":_duplicate_line_context(a,common),
+                "duplicate_signature_details_right":_duplicate_line_context(b,common)})
  return report
 
 def main():
@@ -374,7 +393,7 @@ def main():
    for field in fields:
     if field not in gj[layer]: continue
     null_mask=gj[layer][field].isna()
-    identifier_fields=[c for c in ("adm0_pcode","adm1_pcode","adm2_pcode","pcode","srcid","name","name2","name3","type","level") if c in gj[layer].columns and c!=field]
+    identifier_fields=[c for c in gj[layer].columns if c!=field and (c in ("adm0_pcode","adm1_pcode","adm2_pcode","pcode","srcid","type","level") or "name" in c.lower())]
     null_records=gj[layer].loc[null_mask,identifier_fields].to_dict(orient="records")
     result["attribute_completeness"][layer][field]={"nulls":int(null_mask.sum()),"rows":len(gj[layer]),"null_record_context":null_records[:20]}
     if null_mask.any():
