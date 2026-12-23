@@ -234,6 +234,7 @@ def _duplicate_line_context(df, common):
 
 def line_record_parity(a,b):
  from collections import defaultdict
+ from shapely.strtree import STRtree
  common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
  left_groups=defaultdict(list); right_groups=defaultdict(list)
  for pos,(_,row) in enumerate(a.iterrows()): left_groups[_attribute_signature(row,common)].append(pos)
@@ -246,25 +247,36 @@ def line_record_parity(a,b):
   li=left_groups.get(signature,[]); ri=right_groups.get(signature,[])
   if len(li)!=len(ri):
    unmatched_left.extend(li); unmatched_right.extend(ri)
+   unmatched_groups.append({
+    "attribute_signature_sha256":hashlib.sha256(signature.encode("utf-8")).hexdigest(),
+    "left_count":len(li),"right_count":len(ri),
+    "reason":"attribute_group_cardinality_mismatch"
+   })
    continue
   if not li: continue
-  distances=[]
-  for lp in li:
-   row=[]
-   for rp in ri:
-    lg,rg=left_metric[lp],right_metric[rp]
-    if lg is None or rg is None or lg.is_empty or rg.is_empty:
-     distance=float("inf")
-    else:
-     distance=float(lg.hausdorff_distance(rg))
-    row.append(distance)
-   distances.append(row)
-  left_edges=[[j for j,d in enumerate(row) if d<=LINE_HAUSDORFF_TOLERANCE_M] for row in distances]
-  right_edges=[[i for i in range(len(li)) if distances[i][j]<=LINE_HAUSDORFF_TOLERANCE_M] for j in range(len(ri))]
+  right_geometries=[right_metric[rp] for rp in ri]
+  if any(g is None or g.is_empty for g in right_geometries):
+   tree=None
+  else:
+   tree=STRtree(right_geometries)
+  left_edges=[[] for _ in li]
+  edge_distances={}
+  for i,lp in enumerate(li):
+   lg=left_metric[lp]
+   if lg is None or lg.is_empty or tree is None: continue
+   # STRtree dwithin is a conservative candidate filter; the decision uses
+   # exact Hausdorff distance, not minimum distance or row order.
+   candidate_local=tree.query(lg,predicate="dwithin",distance=LINE_HAUSDORFF_TOLERANCE_M)
+   for local_j in candidate_local:
+    j=int(local_j); rg=right_geometries[j]
+    distance=float(lg.hausdorff_distance(rg))
+    if distance<=LINE_HAUSDORFF_TOLERANCE_M:
+     left_edges[i].append(j); edge_distances[(i,j)]=distance
+  right_edges=[[i for i,edges in enumerate(left_edges) if j in edges] for j in range(len(ri))]
   candidate_matched+=sum(1 for edges in left_edges if edges)
   if all(len(edges)==1 for edges in left_edges) and all(len(edges)==1 for edges in right_edges):
    for i,edges in enumerate(left_edges):
-    j=edges[0]; distance=distances[i][j]
+    j=edges[0]; distance=edge_distances[(i,j)]
     unique_matches.append({"left_row_position_diagnostic":int(li[i]),"right_row_position_diagnostic":int(ri[j]),"hausdorff_m":distance})
     max_unique_distance=max(max_unique_distance,distance)
   elif any(left_edges) or any(right_edges):
@@ -277,7 +289,8 @@ def line_record_parity(a,b):
     "right_row_positions_diagnostic":[int(x) for x in ri],
     "candidate_degrees_left":[len(x) for x in left_edges],
     "candidate_degrees_right":[len(x) for x in right_edges],
-    "hausdorff_distance_matrix_m":distances,
+    "candidate_edges":[{"left":int(li[i]),"right":int(ri[j]),"hausdorff_m":d}
+                       for (i,j),d in sorted(edge_distances.items())],
     "tolerance_m":LINE_HAUSDORFF_TOLERANCE_M
    })
   else:
@@ -286,13 +299,14 @@ def line_record_parity(a,b):
     "attribute_signature_sha256":hashlib.sha256(signature.encode("utf-8")).hexdigest(),
     "left_row_positions_diagnostic":[int(x) for x in li],
     "right_row_positions_diagnostic":[int(x) for x in ri],
-    "hausdorff_distance_matrix_m":distances,
-    "nearest_candidate_distance_m":min((d for row in distances for d in row),default=None)
+    "candidate_edge_count":0,
+    "candidate_filter":"STRtree dwithin; no geometry pair within tolerance",
+    "tolerance_m":LINE_HAUSDORFF_TOLERANCE_M
    })
  unmatched_count=len(unmatched_left)+len(unmatched_right)
  multiset_equal=unmatched_count==0 and len(a)==len(b)
  return {
-  "match_basis":"order_independent_attribute_groups_plus_unique_metric_hausdorff_candidates",
+  "match_basis":"order_independent_attribute_groups_plus_strtree_filtered_unique_metric_hausdorff_candidates",
   "common_fields":common,
   "left_records":len(a),"right_records":len(b),
   "unique_matched_records":len(unique_matches),
@@ -314,7 +328,6 @@ def line_record_parity(a,b):
   "duplicate_signature_details_left":_duplicate_line_context(a,common),
   "duplicate_signature_details_right":_duplicate_line_context(b,common)
  }
-
 def main():
  p=argparse.ArgumentParser()
  p.add_argument("--input-dir",required=True); p.add_argument("--output-json",required=True)
