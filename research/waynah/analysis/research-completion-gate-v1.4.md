@@ -120,3 +120,13 @@ Latest post-merge main validation: [run 51213558188](https://github.com/mghalaos
 | G14 | Partial | Manuscript/reference audit not final. |
 
 **No gate is promoted.** The 2026 market study measures point distribution, the 2010/2020 studies measure healthcare access, and the 2019 tourism study measures agency-worker perceptions. They are not interchangeable evidence constructs.
+
+
+## Dated gate evidence update — MR-01/MR-17/MR-20 recommendations (2026-12-23 UTC)
+
+- Reviewed all three pending decision records and saved reasoned recommendations in `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
+- MR-01 recommendation: Scoping Review with PRISMA-ScR for literature mapping, distinct evidence streams; remains Pending researcher approval.
+- MR-17 recommendation: secondary-only current manuscript; no participant activity; remains Pending researcher/institution record.
+- MR-20 recommendation: Scope A documentary traceability, optional Scope B desk-based consistency only; empirical validation remains unmeasured; remains Pending researcher approval.
+- Gate status unchanged: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No decision was approved or signed; protocol v2.1 remains unchanged.
