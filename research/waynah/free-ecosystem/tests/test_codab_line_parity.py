@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 import geopandas as gpd
-from shapely.geometry import LineString, MultiLineString
+from shapely.geometry import LineString, MultiLineString, Polygon
 
 SCRIPT = Path(__file__).resolve().parents[1] / "validate_codab_yem.py"
 SPEC = importlib.util.spec_from_file_location("validate_codab_yem", SCRIPT)
@@ -92,6 +92,16 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         self.assertFalse(result["multiset_equal"])
         self.assertEqual(result["unique_matched_records"], 2)
         self.assertEqual(result["unmatched_right_record_count"], 1)
+
+    def test_invalid_geometry_is_detected_and_reported(self):
+        invalid = gpd.GeoDataFrame(
+            {"geometry": [Polygon([(0, 0), (1, 1), (1, 0), (0, 1), (0, 0)])]},
+            geometry="geometry",
+            crs="EPSG:4326",
+        )
+        result = VALIDATOR.inspect_geometries(invalid)
+        self.assertEqual(result["invalid_geometries"], 1)
+        self.assertIn("Self-intersection", result["invalid_details"][0]["reason"])
 
 
 if __name__ == "__main__":
