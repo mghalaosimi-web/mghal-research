@@ -100,7 +100,7 @@ No original evidence was deleted. Protocol v2.1 was not edited.
 - Strict artifact 17607998026: inspected.
 - PR #1 was open/Draft/unmerged at recovery start; subsequent commits must be rechecked.
 - Duplicate workflow removed and strict workflow scoped to relevant COD-AB paths; post-cleanup Actions runs must complete successfully.
-- No merge is claimed in this report. If PR review identifies any misleading claims or incomplete test requirements, repair or split the change set before merging.
+- PR #1 was subsequently squash-merged into `main` at `1c5315e3fe4d5544953419ce388f5b2633fdb626`. Post-merge strict COD-AB run 51204620201 is executing on the merge commit; see section 11 for the current checkpoint.
 - Post-merge tests have not been run because merge has not occurred.
 
 ## 9. Remaining tasks and researcher decisions
