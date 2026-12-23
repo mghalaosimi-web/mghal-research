@@ -276,3 +276,12 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - Important interpretation controls: Al-Maleh's positive panel coefficient is an association, not causality/current adoption; MCIT results are exploratory and underpowered; Alammar measures employee survey constructs rather than actual customs clearance times/transactions; legal authors' conclusions are not primary law. The 2020 article's bill-status statement is historical only.
 - G6 remains Partial (six candidates unresolved/metadata only); G7 remains Partial (preliminary notes, not full standardized appraisal). All other gate states remain as previously recorded.
 - No final eligibility decisions or PRISMA counts. No interviews, surveys, participant contact or human-data collection performed by this research task.
+
+
+## Journal identity/indexing checkpoint — Round 38 (2026-12-23 UTC)
+
+- Confirmed JHS ISSN 2958-8677 and JAST ISSN 2958-9568 via ISSN Portal.
+- JHS ISSN record lists Crossref/OpenAlex at journal level; do not represent this as complete item-level API retrieval.
+- Normalized R36-005 author names, DOI 10.59628/jast.v4i7.2763, issue/pages/date and CC BY 4.0 from its PDF.
+- DOAJ status remains unverified for both journals. Direct DOAJ pages were inaccessible; third-party claims were not promoted to authoritative evidence. Semantic Scholar and article-level Crossref/OpenAlex checks remain open.
+- No gate advanced; G2 remains Blocked and G3/G6/G7 remain Partial.
