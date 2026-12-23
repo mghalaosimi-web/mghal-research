@@ -116,3 +116,12 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - Remaining candidates: R36-001, R36-002, R36-004 and R36-013 abstract/metadata only; R36-011/012 institutional pages only.
 - No formal inclusion/exclusion, PRISMA counts or gate pass claimed. G6/G7 remain Partial.
 - Next: retrieve the remaining candidate full texts where open; verify Crossref/DOAJ/Semantic Scholar metadata; continue primary-law verification and corpus-wide duplicate reconciliation.
+
+
+## Journal metadata verification checkpoint — Round 38 (2026-12-23 UTC)
+
+- Verified ISSN identity for Sana'a University Journal of Human Sciences (2958-8677) and JAST (2958-9568) through the ISSN Portal.
+- The ISSN record for JHS lists Crossref and OpenAlex as journal-level indexing/discovery services; this does not equal an article-level API export.
+- Normalized R36-005 authors and DOI from the publisher PDF: Riam Abdulbaset Al-Hakimi and Nagi Ali Al-Shaibany; DOI 10.59628/jast.v4i7.2763; JAST 4(7), pp.2306–2317; 2026-07-28; CC BY 4.0.
+- DOAJ status for both journals remains unverified: direct official DOAJ records were not accessible; third-party OpenJR data was not treated as authoritative. Semantic Scholar and item-level Crossref/OpenAlex exports remain open.
+- Detailed metadata provenance is appended to `extraction/evidence-extraction-round-37-2026-12-23.md` and `search/source-retrieval-round-36-2026-12-23.md`.
