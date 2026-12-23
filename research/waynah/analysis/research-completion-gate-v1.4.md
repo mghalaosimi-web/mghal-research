@@ -96,3 +96,27 @@ Latest post-merge main validation: [run 51213558188](https://github.com/mghalaos
 - DOAJ status for both journals remains unverified because official journal-record pages were inaccessible; third-party OpenJR assertions are not used as final indexing determinations. Semantic Scholar and article-level Crossref/OpenAlex checks remain outstanding.
 - Gate status unchanged: G1 Pass; G2 Blocked; G3 Partial; G4–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
 - No inclusion decisions, quality approvals or PRISMA totals are inferred from indexing metadata.
+
+
+## Dated gate evidence update — Round 39 spatial accessibility and tourism (2026-12-23 UTC)
+
+**Evidence:** `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`; four new candidates, three full texts retrieved; existing WYN-ADD-001 tourism record updated in place.
+
+| Gate | Status | Round 39 evidence / limitation |
+|---|---|---|
+| G1 | Pass | Protocol v2.1 unchanged. |
+| G2 | Blocked | Formal approved database exports still incomplete; MR-01 pending. |
+| G3 | Partial | Four new records, with three full texts; no exhaustive source-level search coverage. |
+| G4 | Partial | R39-001/R39-002 possible same-author/data family flagged; full corpus duplicate adjudication incomplete. |
+| G5 | Partial | No final eligibility decisions. |
+| G6 | Partial | Full texts for R39-001, R39-003, R39-004; R39-002 remains abstract only. Existing Aden tourism PDF retrieved and catalogued in place. |
+| G7 | Partial | Preliminary design-aware appraisals only; no standardized corpus-wide assessment. |
+| G8 | Partial | No new legal source in this round. |
+| G9 | Partial | No COD-AB changes or reruns. |
+| G10 | Partial | A and G coverage strengthened; healthcare analogues are not counted as commercial market outcomes; all A–N remain open. |
+| G11 | Partial | Bounded cross-source synthesis recorded, not final synthesis. |
+| G12 | Blocked | No reproducible PRISMA counts. |
+| G13 | Blocked | MR-17 pending; no participant activity. |
+| G14 | Partial | Manuscript/reference audit not final. |
+
+**No gate is promoted.** The 2026 market study measures point distribution, the 2010/2020 studies measure healthcare access, and the 2019 tourism study measures agency-worker perceptions. They are not interchangeable evidence constructs.
