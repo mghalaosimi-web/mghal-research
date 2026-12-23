@@ -62,3 +62,13 @@ The strict COD-AB run has been reviewed and the reports corrected. Next step is 
 - Added path filters to `.github/workflows/codab-validation-r2.yml` for relevant COD-AB data, validator, requirements and workflow changes, for both push and pull_request events.
 - This avoids rerunning a GIS validation workflow for unrelated documentation commits. New workflow runs triggered by the workflow cleanup were still in progress at the last check; their final status must be read before merge.
 - The strict workflow's earlier verified artifact remains run 51201521636 / artifact 17607998026. No G9 promotion.
+
+## Merge and post-merge test — 2026-12-23
+
+- PR #1 squash-merged successfully into `main`.
+- Merge commit: `1c5315e3fe4d5544953419ce388f5b2633fdb626`.
+- PR is closed and merged; 31 changed files, 62 source commits consolidated.
+- Verified main branch points to the merge commit and protocol v2.1 blob SHA is unchanged.
+- Post-merge GitHub Actions run 51204620201 started on `main` at the merge SHA. At this log update it was still in progress; its artifact and JSON verdict are not yet reviewed.
+- Previous strict run 51203924224 passed and its artifact 17608776713 was inspected. The validator code/data did not change after that run; post-merge run remains required.
+- G9 remains Partial. No G9 Pass claim is made.
