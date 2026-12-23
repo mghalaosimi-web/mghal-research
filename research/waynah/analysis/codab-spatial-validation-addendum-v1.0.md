@@ -107,3 +107,16 @@ Both are country-level records. No Arabic replacement was inserted. The source a
 G9 remains **Partial**. The previous row-order dependency is removed and the four-format adminlines multisets match, but two composite duplicate records remain individually indistinguishable and the two Arabic-name source values remain null. The current evidence is stronger and order-independent, but does not satisfy unique record identity and attribute completeness without further source adjudication.
 
 The first permissive PASS remains rejected. The post-merge run 51204620201 validates the prior version on the merge commit; this new strict validation is on the COD-AB fix branch and must be merged only after PR review.
+
+
+## Precision-grid reassessment — 2026-12-23 (supersedes the provisional 1 cm duplicate interpretation)
+
+The first order-independent implementation used a 0.01 m grid. Its diagnostic output found two composite duplicate groups:
+- Yemen–Saudi Arabia international-boundary records at source row positions 168 and 169.
+- Yemen–Oman international-boundary records at source row positions 170 and 171.
+
+These paired records share the same non-geometry attributes and their geometries fell into the same 1 cm quantization cells. However, the original geometry-validity audit identifies rows 168 and 171 as invalid while rows 169 and 170 are not listed as invalid. This is a warning that the 1 cm grid may have collapsed distinct near-coincident geometries, rather than proving exact source duplicates. Therefore the prior two-group interpretation is **not accepted as a final duplicate finding**.
+
+The validator precision grid has been tightened to 0.000001 m (1 micrometre), which is substantially larger than the near-numerical metric discrepancies measured in the earlier row-wise parity checks, but much finer than 1 cm. The duplicate diagnostic now additionally records source WKB SHA-256, canonical metric WKB SHA-256, metric length, geometry validity and validity reason. A new unit test verifies that a 5 mm geometry change is not collapsed by the new grid.
+
+Latest strict PR validation run [51207982717](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207982717) is pending at this addendum revision. Its JSON must be inspected before deciding whether composite duplicate ambiguity remains. G9 stays **Partial** until that result is reviewed and the two null Arabic source fields are adjudicated or formally retained as documented source omissions.
