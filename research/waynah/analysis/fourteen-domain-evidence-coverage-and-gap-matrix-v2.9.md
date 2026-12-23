@@ -240,3 +240,9 @@ This addendum preserves all prior rows and judgments in v2.8. It records only ev
 | N — Privacy, security and integration | Law 40/2006 electronic records/payment provisions verified | Statutory electronic-payment/security context can be cited | Comprehensive current data-protection legal position and implementation not verified | C |
 
 Domains B, F, G, H, J and K retain their prior v2.8 evidence and limitations; this pass did not establish a new complete closure for those domains. No domain is promoted to A solely because a source was found.
+
+## G9 evidence status correction — 2026-12-23
+
+This dated correction supersedes earlier statements in this matrix that the strict COD-AB rerun was pending or G9 was blocked solely because no rerun existed. Strict run [51201521636](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636) completed successfully; its runtime-generated JSON is in artifact [17607998026](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026). The implemented checks report matching feature counts across GeoJSON/SHP/GDB/XLSX, EPSG:4326, zero attribute/metric geometry mismatches under documented tolerances, and successful P-code, parent-child and topology checks.
+
+**Current gate decision remains G9 Partial.** Adminlines record pairing still relies on row order rather than an order-independent feature key, and two Arabic-name fields are null in the source data. These limits prevent a full gate pass. All earlier pre-run descriptions in this matrix should be read as historical snapshots, not the current execution state.
