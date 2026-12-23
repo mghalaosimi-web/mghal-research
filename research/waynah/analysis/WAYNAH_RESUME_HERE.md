@@ -136,3 +136,12 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - R39-001 and R39-002 share authors and geography; possible data overlap requires adjudication. Garber 2020 is distinct from already catalogued Garber 2025 and Erokhin 2026; compare data lineage.
 - Gate snapshot unchanged: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial. No PRISMA counts or final eligibility decisions.
 - Next: retrieve R39-002 PDF if accessible, compare the two 2026 Sana'a market papers, and map market point evidence against existing COD-AB/claims without rerunning COD-AB.
+
+
+## Pending decision recommendation checkpoint — 2026-12-23 UTC
+
+- Prepared `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md` (commit `c2984fc7b990b2bd344c0f2c7babac274eec2594`).
+- MR-01 recommendation: Scoping Review + PRISMA-ScR for literature mapping, with separate legal/statistical/spatial/operational evidence streams; no approval recorded.
+- MR-17 recommendation: secondary-evidence-only for current manuscript; no interviews, surveys, participant contact or user testing. Institutional determination remains for researcher/supervisor.
+- MR-20 recommendation: documentary evidence-to-requirement traceability (Scope A), optional desk-based consistency review (Scope B); no expert/user/operational validation.
+- All three decisions remain Pending. Protocol v2.1 unchanged. No gate is promoted by recommendations.
