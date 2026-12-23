@@ -69,3 +69,41 @@ G9 remains **Partial**. The following are supported by the first actual run: raw
 This section supersedes the pre-run statements above that the strict rerun had not yet been verified. Strict GitHub Actions run [51201521636](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636) completed successfully and produced artifact [17607998026](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026). The artifact JSON reports `overall_status=PASS`, zero errors and warnings, all five layers across GeoJSON/SHP/GDB/XLSX, matching counts, EPSG:4326, no attribute mismatches and no metric geometry mismatches within the implemented tolerances.
 
 G9 nevertheless remains **Partial**, not Pass: `yem_adminlines` is compared by row order rather than an order-independent feature identity, and `yem_admin0.adm0_name1` plus one `yem_adminpoints.name1` value are null. The strict run is a successful execution of implemented checks, not proof beyond those limitations. The old permissive run's PASS remains rejected.
+
+## Order-independent adminlines validation — 2026-12-23
+
+### Corrected matching method
+
+The validator no longer uses row position as an identity for \`yem_adminlines\`. It now creates a composite fingerprint from:
+1. All shared, non-ignored source attributes.
+2. Metric geometry reprojected to EPSG:6933.
+3. Canonicalized line coordinate components, with direction normalized, multipart components sorted, and coordinates quantized to a documented 0.01 m grid.
+
+The comparison uses multiset counts, so input row order is irrelevant and repeated records retain their multiplicity. No source ID was invented. A synthetic unit test also verifies that a \`LineString\` and an equivalent single-part \`MultiLineString\` match when reversed and shuffled.
+
+### Actual CI result
+
+- Push run: [51207006160](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160), commit \`d1c94fc9c5b7d5ff0dcc27acd563c6ef4365b5a1\`.
+- Artifact: [17609498670](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160/artifacts/17609498670).
+- Workflow and all steps: Success.
+- Unit tests: 5 passed, 0 failed.
+- JSON: \`overall_status=PASS_WITH_WARNINGS\`, errors 0, warnings 4.
+- All 920 adminlines records are present in both sides of the GeoJSON/SHP and GeoJSON/GDB composite comparisons; 920/920 multiset records match in each comparison; no records are left unmatched.
+- Two duplicate-signature groups remain, containing two excess indistinguishable records in total on each side. Consequently \`record_identity_proven=false\`: the multiset is equivalent, but individual identity cannot be uniquely assigned to the duplicate records. This is explicitly not treated as a clean unique-record match.
+- Attribute-only adminlines matching contains 37 duplicate-signature groups; adding canonical geometry reduces the ambiguity to two composite groups.
+- Geometry-only parity: 920/920 multiset matches for SHP and GDB at 0.01 m precision.
+- The same result was independently repeated by PR run [51207009776](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776), artifact [17610815425](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776/artifacts/17610815425).
+
+### Null Arabic-name investigation
+
+The JSON now exposes context for both missing values:
+- \`yem_admin0.adm0_name1\`: feature \`adm0_pcode=YEM\`, \`level=0\`.
+- \`yem_adminpoints.name1\`: \`pcode=YEM\`, \`srcid=282\`, English \`name=Yemen\`, \`level=0\`.
+
+Both are country-level records. No Arabic replacement was inserted. The source attribute remains null and is explicitly warned in JSON. A separate authoritative crosswalk would be needed before any derived Arabic label could be attached.
+
+### G9 decision
+
+G9 remains **Partial**. The previous row-order dependency is removed and the four-format adminlines multisets match, but two composite duplicate records remain individually indistinguishable and the two Arabic-name source values remain null. The current evidence is stronger and order-independent, but does not satisfy unique record identity and attribute completeness without further source adjudication.
+
+The first permissive PASS remains rejected. The post-merge run 51204620201 validates the prior version on the merge commit; this new strict validation is on the COD-AB fix branch and must be merged only after PR review.
