@@ -285,3 +285,14 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - Normalized R36-005 author names, DOI 10.59628/jast.v4i7.2763, issue/pages/date and CC BY 4.0 from its PDF.
 - DOAJ status remains unverified for both journals. Direct DOAJ pages were inaccessible; third-party claims were not promoted to authoritative evidence. Semantic Scholar and article-level Crossref/OpenAlex checks remain open.
 - No gate advanced; G2 remains Blocked and G3/G6/G7 remain Partial.
+
+
+## Spatial accessibility and tourism evidence checkpoint — Round 39 (2026-12-23 UTC)
+
+- Added R39-001 Al-Nowaira & Ghazwan (2026) market distribution in Sana'a, full text: 209 markets across 10 districts, fieldwork 2024, ArcGIS 10.4/SPSS 22, nearest-neighbour ratio 0.552341, z=12.469427, p<0.001. It measures point distribution, not travel-time access, open/stocked status or digital transactions.
+- Added R39-002 companion market-site suitability article by the same authors, DOI 10.66026/e4zbxy38; abstract only. Its AHP/weighted-overlay report states CR=4.8; confirm whether percentage/ratio before accepting as a valid consistency ratio. Potential overlap with R39-001 must be checked.
+- Added R39-003 Al-Taiar et al. (2010) Taiz health-service accessibility study, full text: n=1,044 from case-control groups; GPS, odometer road distances and stopwatch travel times; 209/1,044 vaccination cards located. It is a methodological/health-service analogue, not national commercial access.
+- Added R39-004 Garber et al. (2020) Lancet Global Health national geospatial health-access model (OpenAlex W3092671884), full text. Uses 2018 HeRAMS, OSM/satellite/Logistics Cluster roads, population surface and conflict adjustments; modelled 30.6% >30 min from primary care and 42.4% >1 h from hospital. Keep year, sector and model assumptions explicit; not commercial access.
+- Existing tourism WYN-ADD-001/WYN-UN-045 full-text status updated in place: 47 frame, 42 returned, 3 excluded, n=39, seven dimensions/33 items; online payment mean 2.59 and virtual-service elements weak. No duplicate record.
+- Detailed evidence: `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`.
+- G10 now has stronger A/G evidence but remains Partial; no other gate promoted. No formal screening/PRISMA totals.
