@@ -72,3 +72,12 @@ The validator was revised to remove row-order matching. Composite fingerprints u
 Verified push run [51207006160](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160) at commit \`d1c94fc9c5b7d5ff0dcc27acd563c6ef4365b5a1\` completed successfully. Unit tests: 5/5 passed. JSON artifact [17609498670](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160/artifacts/17609498670) reports \`PASS_WITH_WARNINGS\`, 0 errors, 4 warnings. Adminlines: 920/920 multiset matches for SHP and GDB; 2 duplicate-signature groups with 2 excess indistinguishable records per comparison, so \`record_identity_proven=false\`. Null Arabic-name context: admin0 P-code YEM, level 0; adminpoints P-code YEM, source ID 282, English name Yemen, level 0. No missing values were imputed.
 
 Repeat PR run [51207009776](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776), artifact [17610815425](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776/artifacts/17610815425), produced the same result. G9 remains Partial pending adjudication of duplicate composite records and missing Arabic source attributes.
+
+
+## Latest strict run — 2026-12-23 UTC
+
+Run [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924), artifact [17612263092](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924/artifacts/17612263092), tested code/test commit \`1531eb4b30e735a1bc8d3444bc00b35324fadc72\`. Workflow succeeded; **9 unit tests passed**; JSON \`PASS_WITH_WARNINGS\`, 0 errors, 2 warnings.
+
+Adminlines has 920/920 unique one-to-one order-independent composite correspondences in both GeoJSON↔SHP and GeoJSON↔GDB comparisons using a data-derived 0.0005 m Hausdorff tolerance; 0 unmatched and 0 ambiguous. Maximum accepted same-record Hausdorff distance was 7.8059056e-9 m. All four raw-file sizes and SHA-256 hashes match the manifest; ZIP CRC, counts, CRS, P-code uniqueness, parent-child integrity and polygon topology passed. Two invalid line records (168, 171) remain known source exceptions. Two Arabic source attributes remain null; official formal and short names are documented in the derived crosswalk without modifying source files.
+
+**G9 remains Partial** pending the downstream short/formal Arabic-name schema choice and formal handling of the raw-null source fields. The validator's PASS_WITH_WARNINGS is not proof that the raw fields were populated.

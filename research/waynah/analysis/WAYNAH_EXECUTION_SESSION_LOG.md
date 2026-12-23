@@ -127,3 +127,15 @@ The strict COD-AB run has been reviewed and the reports corrected. Next step is 
 - G9 Partial; G8 Partial; MR-01/MR-17/MR-20 Pending.
 - No changes to protocol v2.1, no original evidence deletion, no fieldwork, no paid services.
 - Next exact action: inspect run 51207695973 and artifact; then review PR #2 and merge only if safe. Review PR #3 separately. Refresh main SHA and update continuity after integration.
+
+
+## Execution session — 2026-12-23 UTC: unique adminlines correspondence and regression coverage
+
+- Reviewed the rejected 1 µm run and the 1 cm candidate run. The 1 cm run exposed two 3×3 near-coincident attribute groups; nearest competing cross-pair distances were 0.994649 mm and 1.153626 mm. A 1 mm threshold still introduced a competing edge in one group.
+- Set a data-derived 0.5 mm threshold: observed same-record discrepancies were at most 7.8059056e-9 m, while the nearest competing edge was 0.994649 mm. Both groups became unique one-to-one matches.
+- Added spatial-index candidate filtering, full distance diagnostics for small ambiguous groups, threshold sensitivity output, and tests for shuffled rows, reversed direction, attribute/geometry mutation, duplicates, empty layers, null geometry and invalid geometry detection.
+- Latest verified run 51211626924: 9 tests passed; validator executed successfully; artifact 17612263092 JSON PASS_WITH_WARNINGS, 0 errors/2 source-null warnings. Both adminlines comparisons 920/920 unique, zero unmatched/ambiguous.
+- Raw files unchanged. The two invalid line geometries at rows 168/171 remain known source exceptions. Official formal and short Arabic country names are documented in the derived crosswalk; raw nulls are not filled.
+- G9 remains Partial pending downstream label-schema disposition. MR-01/MR-17/MR-20 remain Pending. No participant activity.
+- Files updated: validator, adminlines tests, crosswalk, COD-AB addendum/status, gate matrix, recovery/continuity/resume/session/handover reports. See this branch's Git history for the documentation commit SHA.
+- Next: final PR #2 review, merge if safe, then rerun on main. PR #3 customs-law source update remains separate.

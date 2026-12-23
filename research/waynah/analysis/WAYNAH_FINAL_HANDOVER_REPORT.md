@@ -138,3 +138,12 @@ The post-merge run 51204620201 completed successfully on the PR #1 merge commit.
 The latest deduplicated PR workflow run 51207695973 must be reviewed, including its artifact, before PR #2 can be merged. PR #3 adds the Yemen Customs Authority's consolidated Customs Law 14/1990 Article 53 source; later amendment chain and the 2019 Law 33/2006 letter conflict remain unresolved, so G8 remains Partial.
 
 Other research status is unchanged: formal bilingual OpenAlex/Crossref raw exports, full deduplication/screening, corpus-wide appraisal, Findex microdata analysis, HOTOSM validation, complete A–N traceability and G14 manuscript/reference audit remain incomplete. MR-01, MR-17 and MR-20 remain owner decisions. Protocol v2.1 is unchanged; no fieldwork was conducted.
+
+
+## Final checkpoint update — 2026-12-23 UTC
+
+COD-AB's latest strict run is [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924), artifact [17612263092](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924/artifacts/17612263092). It ran on the PR #2 candidate branch; 9 unit tests passed; JSON status is PASS_WITH_WARNINGS with 0 errors and 2 documented source-null warnings. The new order-independent matcher establishes 920/920 unique composite correspondences for GeoJSON↔SHP and GeoJSON↔GDB, with zero unmatched or ambiguous records. The 0.5 mm Hausdorff tolerance is supported by measured separation from the nearest competing geometry.
+
+All four source-file integrity checks, ZIP CRC, feature counts, CRS, P-code uniqueness, parent-child integrity and polygon topology passed. Two invalid line features at rows 168 and 171 remain known exceptions across all vector formats. Two source Arabic-name attributes remain null; the derived sidecar records formal and short country-name variants from the Yemen Parliament source without changing originals. G9 remains Partial until the downstream schema choice/representation of these raw-null fields is confirmed.
+
+PR #2 remains open pending final review and merge. PR #3 remains open for customs-law source update. No merge into main has occurred in this checkpoint. MR-01, MR-17 and MR-20 remain pending researcher approval. No fieldwork was performed. The manuscript is not declared publication-ready.

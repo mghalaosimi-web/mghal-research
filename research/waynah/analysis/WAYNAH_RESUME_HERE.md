@@ -18,7 +18,7 @@
 - Existing repository and branch state recovered from live GitHub.
 - Main tree inventory recorded: 258 files and 15 nested directories (273 paths excluding root); content review is targeted, not a full read of all file bodies.
 - Research gate and closure reports reconciled with the actual strict COD-AB run.
-- Post-merge run 51204620201 passed on PR #1 merge commit. New order-independent COD-AB run 51207006160 and repeat PR run 51207009776 passed all workflow steps and 5/5 unit tests; JSON is `PASS_WITH_WARNINGS` (0 errors, 4 warnings), with 920/920 adminlines multiset matches but two duplicate composite groups / two excess indistinguishable records. G9 remains Partial.
+- Post-merge run 51204620201 passed on PR #1 merge commit. Latest order-independent COD-AB run 51211626924 and artifact 17612263092 passed all workflow steps and 9/9 unit tests; JSON is `PASS_WITH_WARNINGS` (0 errors, 2 documented source-name warnings). Adminlines has 920/920 unique composite matches, with zero ambiguous or unmatched records. G9 remains Partial pending disposition of the two raw-null Arabic labels.
 - Legal passages for Consumer Protection Law 46/2008 and Electronic Payments Law 40/2006 verified. New YCA customs-law Article 53 sources and amendment-chain audit are in PR #3; G8 remains Partial.
 - Existing 64 evidence records, 20 supplemental records and 41 Aleryani leads audited; complete deduplication/screening is not finished.
 - Gender CSV reviewed; no direct Yemen sex-disaggregated digital-use result claimed from it.
@@ -29,7 +29,7 @@
 
 ## What remains incomplete
 
-1. COD-AB adminlines order-independent multiset matching is now implemented; adjudicate two duplicate composite groups containing two excess indistinguishable records without inventing IDs.
+1. COD-AB adminlines now has 920/920 unique one-to-one composite correspondences in both GeoJSON↔SHP and GeoJSON↔GDB comparisons at a data-derived 0.5 mm Hausdorff tolerance; no ambiguous or unmatched records remain.
 2. Trace two country-level null Arabic name fields through authoritative source data or retain them as documented source omissions.
 3. Execute complete bilingual OpenAlex/Crossref searches and save raw responses.
 4. Complete duplicate reconciliation and screening for all leads.
@@ -69,3 +69,14 @@
 ## Non-negotiable safeguards
 
 Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values or screening decisions; do not claim G9 or G14 Pass without evidence; do not use paid services; do not merge until the PR diff and checks have been reviewed.
+
+
+## Resume state — 2026-12-23 UTC
+
+- Latest verified code/test commit: \`1531eb4b30e735a1bc8d3444bc00b35324fadc72\`.
+- Latest strict run: [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924); artifact [17612263092](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924/artifacts/17612263092).
+- 9 tests passed; JSON PASS_WITH_WARNINGS, 0 errors/2 documented source-name warnings. Adminlines has 920/920 unique order-independent composite matches across SHP and GDB at a data-derived 0.5 mm tolerance.
+- G9 remains Partial for disposition of the two raw-null Arabic labels; formal and short official country-name variants are in the derived crosswalk. Rows 168/171 remain known invalid line exceptions.
+- PR #2: \`fix/codab-order-independent-line-parity\`; PR #3: customs-law source update. Fetch live heads before action.
+- MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact.
+- First action: inspect latest PR #2 head/checks and final diff; if safe, squash-merge PR #2, then run strict COD-AB on main and update the main SHA.

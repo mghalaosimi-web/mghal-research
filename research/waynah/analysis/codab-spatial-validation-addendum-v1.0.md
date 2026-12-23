@@ -147,3 +147,18 @@ The validator now uses an order-independent, attribute-grouped bipartite candida
 The geometry-only multiset remains a separate 1 cm canonical diagnostic; the composite candidate graph is the decision-bearing comparison. The test suite now includes a 5 cm mutation test and duplicate ambiguity checks. Six unit tests are expected in the next run.
 
 Latest candidate-graph code and tests are on PR #2. The next Actions artifact must be reviewed before any claim of adminlines parity. G9 remains **Partial**.
+
+
+## Final order-independent adminlines validation — 2026-12-23 UTC
+
+- GitHub Actions run [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924), artifact [17612263092](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924/artifacts/17612263092), branch code/test commit \`1531eb4b30e735a1bc8d3444bc00b35324fadc72\`.
+- Workflow conclusion: Success. Unit tests: **9 passed**. Actual validator JSON: \`PASS_WITH_WARNINGS\`, **0 errors / 2 warnings**.
+- Raw-file size and SHA-256 checks passed for all four original assets; ZIP CRC and safe extraction passed.
+- Feature counts match in GeoJSON/SHP/GDB/XLSX: admin0 1, admin1 22, admin2 335, adminlines 920, adminpoints 358. All vector layers are EPSG:4326.
+- P-code uniqueness, parent-child integrity and polygon topology passed. Two invalid adminlines features (rows 168 and 171) occur in all three vector formats with the same reason, “Too few points in geometry component [52 19]”; they remain explicit source exceptions and were not repaired.
+- **Adminlines has unique, order-independent composite correspondence:** 920/920 GeoJSON↔SHP and 920/920 GeoJSON↔GDB; 0 unmatched; 0 ambiguous groups; 0 unmatched records. Matching uses shared non-ignored source attributes plus EPSG:6933 Hausdorff candidates and one-to-one degree checks. It does not use row order or invent source IDs.
+- Final candidate tolerance: **0.0005 m (0.5 mm)**. The preceding sensitivity run [51210696740](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51210696740) measured competing cross-pair distances of 0.000994649 m and 0.001153626 m, while same-record differences were at most 7.8059056e-9 m. A 1 mm threshold introduced a competing edge in one group; 0.5 mm remains below the nearest competing geometry while above observed same-record serialization noise. At 0.5 mm all 920 matches are unique in both comparisons.
+- Two source Arabic-name fields remain null: \`yem_admin0.adm0_name1\` and \`yem_adminpoints.name1\`. The provenance sidecar records formal «الجمهورية اليمنية» and short «اليمن» names from the Yemen Parliament page. The sidecar is derived reference only; no original value was inserted or overwritten.
+- **G9 remains Partial** pending confirmation of the downstream short/formal Arabic-name schema choice and explicit representation of the two raw-null exceptions.
+
+The 1 micrometre run 51208156938 remains rejected. The 1 cm candidate run exposed ambiguous near-coincident pairs; the final 0.5 mm threshold resolves those pairs using the measured separation gap and a unique one-to-one test.

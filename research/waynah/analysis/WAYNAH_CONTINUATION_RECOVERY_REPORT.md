@@ -58,3 +58,14 @@ The post-merge run 51204620201 completed successfully on the PR #1 merge commit.
 The latest deduplicated PR workflow run 51207695973 must be reviewed, including its artifact, before PR #2 can be merged. PR #3 adds the Yemen Customs Authority's consolidated Customs Law 14/1990 Article 53 source; later amendment chain and the 2019 Law 33/2006 letter conflict remain unresolved, so G8 remains Partial.
 
 Other research status is unchanged: formal bilingual OpenAlex/Crossref raw exports, full deduplication/screening, corpus-wide appraisal, Findex microdata analysis, HOTOSM validation, complete A–N traceability and G14 manuscript/reference audit remain incomplete. MR-01, MR-17 and MR-20 remain owner decisions. Protocol v2.1 is unchanged; no fieldwork was conducted.
+
+
+## COD-AB final candidate-graph validation — 2026-12-23 UTC
+
+Latest run [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924), artifact [17612263092](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924/artifacts/17612263092), tested code/test commit \`1531eb4b30e735a1bc8d3444bc00b35324fadc72\`. Workflow succeeded; 9 tests passed; actual JSON is PASS_WITH_WARNINGS, 0 errors, 2 warnings.
+
+Adminlines cross-format comparison is now order-independent and unique: 920/920 GeoJSON↔SHP and 920/920 GeoJSON↔GDB; zero unmatched records and zero ambiguous groups. Candidate matching uses shared source attributes and a one-to-one EPSG:6933 Hausdorff graph at 0.0005 m. The threshold is supported by measured separation: same-record distances at most 7.8059056e-9 m; nearest competing pair 0.000994649 m. No row-order matching or invented source IDs are used.
+
+All four raw assets match manifest size/SHA; ZIP CRC passes; feature counts, EPSG:4326, P-code uniqueness, parent-child integrity and polygon topology pass. Two invalid line features at rows 168/171 remain known source exceptions across all vector formats. Two Arabic name fields remain null in the source; the official Yemen Parliament derived crosswalk records both formal and short country-name variants without altering originals.
+
+G9 remains Partial pending the downstream short/formal name schema decision and representation of the raw-null exceptions. PR #2 is open for final review; PR #3 is the separate customs-law source update. MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact occurred. Next: review PR #2 diff and latest Actions evidence, merge only if safe, then rerun strict validation on main.

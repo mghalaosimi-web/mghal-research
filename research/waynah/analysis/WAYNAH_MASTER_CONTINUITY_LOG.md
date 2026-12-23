@@ -167,3 +167,15 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 2. Review PR #2 diff and merge only if the latest checks pass and the resulting JSON matches the reviewed evidence; keep G9 Partial.
 3. Review PR #3 separately and merge only after checking its documentation diff and unchanged protocol.
 4. Refresh main SHA, then update the continuity files on main after merge.
+
+
+## Continuation checkpoint — final COD-AB candidate validation (2026-12-23 UTC)
+
+- Main base SHA: \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`; PR #2: [fix/codab-order-independent-line-parity](https://github.com/mghalaosimi-web/mghal-research/pull/2); PR #3: [customs-law source update](https://github.com/mghalaosimi-web/mghal-research/pull/3).
+- Latest verified code/test commit: \`1531eb4b30e735a1bc8d3444bc00b35324fadc72\`.
+- Latest Actions run [51211626924](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924) succeeded; artifact [17612263092](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51211626924/artifacts/17612263092) was downloaded and inspected. 9 unit tests passed. JSON PASS_WITH_WARNINGS, 0 errors/2 warnings.
+- Adminlines: unique composite correspondence 920/920 for GeoJSON↔SHP and GeoJSON↔GDB, 0 unmatched, 0 ambiguous, 0.5 mm data-derived Hausdorff threshold; maximum accepted same-record distance 7.8059056e-9 m. No row-order identity.
+- Two known invalid line records remain at rows 168 and 171 across all vector formats. Two source Arabic-name values remain null; official formal and short variants are recorded in the derived crosswalk. Raw sources are unchanged.
+- G9 remains Partial pending downstream schema choice for Arabic name variants and disposition of the two raw-null exceptions.
+- MR-01, MR-17 and MR-20 remain Pending researcher decisions. No fieldwork or participant contact was performed.
+- Next: verify the current PR #2 head/checks after this documentation checkpoint, review the complete diff and artifacts, then decide on safe squash merge. After merge, re-run COD-AB on main and update this log with the main SHA. PR #3 remains a separate legal-source review.
