@@ -13,7 +13,7 @@
 - Protocol: `research/waynah/protocol/comprehensive-research-plan-v2.1.md` — immutable for this work.
 - Product/research separation: research repository only; do not treat WAYNAH product implementation as research evidence.
 - Last verified main SHA at recovery: `2246c78e980066c014687f5a0c12b721d5be0876`.
-- Branch SHA at recovery start: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`. Latest branch SHA checked before this continuity-log update: `a5084f8fc2ea0c4e393f95f44965518fbcf5f596`; re-check live head after this update.
+- Branch SHA at recovery start: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`. Latest feature branch SHA checked before this final log update: `6c7d53990688d4ecf77fd2f1f60e9903ead274b3`. At that snapshot PR #1 contained 55 commits and 31 changed paths; it was open/Draft/unmerged and mergeable=true. This log update creates the next branch head; fetch it live when resuming.
 - Last updated: 2026-12-23.
 
 ## B. Last completed work and evidence
@@ -27,7 +27,7 @@
 | Remaining tasks correction | Replaced stale COD-AB pending task with line identity/null-name remediation | `WAYNAH_FINAL_REMAINING_TASKS_AND_EVIDENCE_REQUEST.md` | Next step reflects actual strict run | See branch history |
 | COD-AB status correction | Added strict execution results and exact residual limitations | `free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md` | Artifact details and run linked | See branch history |
 
-- Workflow cleanup: removed duplicate `.github/workflows/codab-validation.yml`; constrained `.github/workflows/codab-validation-r2.yml` push and PR triggers to COD-AB inputs/script/requirements/workflow changes. Latest workflow executions are being checked.
+- Workflow cleanup: removed duplicate `.github/workflows/codab-validation.yml`; constrained `.github/workflows/codab-validation-r2.yml` push and PR triggers to COD-AB inputs/script/requirements/workflow changes. Several runs queued before the path-scope change remain in progress; the latest head's PR check must finish before merge.
 
 ## C. Current task
 
