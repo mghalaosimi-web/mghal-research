@@ -114,3 +114,14 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - Do not merge solely because a strict workflow says success: inspect the full diff and ensure no stale or false completion claims remain.
 - Merge only the valid reviewed portion; keep unresolved work in branch/PR follow-up if it cannot be safely represented.
 - After merge, re-check main SHA, files, protocol blob and Actions from main, then update this log with the merge commit and post-merge test.
+
+## J. Merge and post-merge verification — 2026-12-23
+
+- PR #1 was squash-merged successfully.
+- Merge commit and current main head at merge verification: `1c5315e3fe4d5544953419ce388f5b2633fdb626`.
+- PR state: closed, merged=true; 31 changed files; 62 source commits consolidated.
+- Protocol v2.1 blob SHA remains `6055ba1a7100125c8aea3fa7d9eb8cb177a09a4e`, matching the pre-merge main/feature comparison.
+- Continuity log, resume file and handover report are present on main.
+- Post-merge strict COD-AB run 51204620201 is executing against the merge commit. Do not mark post-merge validation complete until its result JSON is downloaded and reviewed.
+- The latest completed strict artifact before merge is run 51203924224 / artifact 17608776713; it reported PASS for implemented checks, but G9 remains Partial for the same line-record identity and missing-name limitations.
+- Next: inspect run 51204620201 and artifact; then update this section with exact result and commit. Keep G9 Partial unless a separate order-independent record comparison and source-name adjudication are completed.
