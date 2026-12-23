@@ -231,3 +231,11 @@ Continue actual source retrieval: obtain and inspect accessible full texts for R
 - Added claim-verification Addendum v1.6 with bounded claims and inference restrictions for the new studies.
 - Added progress reconciliation Addendum v1.2 to master research gap register; updated task progress without marking items closed.
 - G10 remains Partial; no PRISMA accounting.
+
+
+## Session 2026-12-23 — Round 40 preliminary critical appraisal
+
+- Applied design-specific appraisal criteria to full texts retrieved in Rounds 37/39 and the existing WYN-ADD-001 tourism study.
+- Saved item-level strengths, bias risks, bounded claims and provisional judgments in `extraction/provisional-quality-appraisal-round-40-2026-12-23.md`.
+- Legal/doctrinal papers assessed separately from empirical designs; missing full texts marked not appraisable.
+- No final standardized appraisal or gate promotion; G7 remains Partial.
