@@ -105,3 +105,14 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - MR-01 recommendation remains Scoping Review with PRISMA-ScR reporting for the literature-mapping component, with secondary-data/legal/spatial streams separately synthesized; this is not approved. MR-17 and MR-20 remain pending. No participant contact or data collection.
 - Next research action: retrieve and inspect accessible full texts among R36-001–R36-010 and R36-013; verify journal/DOAJ status and Crossref/OpenAlex metadata; then reconcile candidates against the 64+20+41 inventories before any screening totals.
 - Protocol v2.1 remains unchanged. COD-AB code/data were not changed; no redundant GIS rerun was initiated.
+
+
+## Full-text extraction checkpoint — Round 37 (2026-12-23 UTC)
+
+- Detailed extraction saved at `research/waynah/extraction/evidence-extraction-round-37-2026-12-23.md` (commit `f41b9199a0b1c6c16be4a3301de34afc61d4ac73`).
+- Seven Round 36 candidates now have full-text PDFs retrieved and inspected: R36-003, R36-005, R36-006, R36-007, R36-008, R36-009 and R36-010.
+- Three key empirical corrections: R36-003 is a balanced 28-observation panel (4 units × 7 quarters, 2018 Q2–2019 Q4); R36-005 has population 70/sample 30/42.8% response/post-hoc power 0.42 and one-ministry self-report; R36-010 has 230 distributed/185 returned/5 excluded/final n=180, with denominator ambiguity in its stated 74% response rate.
+- Four legal papers R36-006–R36-009 are doctrinal analyses, not empirical observations. The 2020 R36-009 legal status statement is historical and cannot be used as current law.
+- Remaining candidates: R36-001, R36-002, R36-004 and R36-013 abstract/metadata only; R36-011/012 institutional pages only.
+- No formal inclusion/exclusion, PRISMA counts or gate pass claimed. G6/G7 remain Partial.
+- Next: retrieve the remaining candidate full texts where open; verify Crossref/DOAJ/Semantic Scholar metadata; continue primary-law verification and corpus-wide duplicate reconciliation.
