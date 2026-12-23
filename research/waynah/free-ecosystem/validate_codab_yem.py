@@ -255,23 +255,38 @@ def line_record_parity(a,b):
    continue
   if not li: continue
   right_geometries=[right_metric[rp] for rp in ri]
-  if any(g is None or g.is_empty for g in right_geometries):
-   tree=None
-  else:
-   tree=STRtree(right_geometries)
+  valid_right_local=[j for j,g in enumerate(right_geometries) if g is not None and not g.is_empty]
+  tree=STRtree([right_geometries[j] for j in valid_right_local]) if valid_right_local else None
   left_edges=[[] for _ in li]
   edge_distances={}
-  for i,lp in enumerate(li):
-   lg=left_metric[lp]
-   if lg is None or lg.is_empty or tree is None: continue
-   # STRtree dwithin is a conservative candidate filter; the decision uses
-   # exact Hausdorff distance, not minimum distance or row order.
-   candidate_local=tree.query(lg,predicate="dwithin",distance=LINE_HAUSDORFF_TOLERANCE_M)
-   for local_j in candidate_local:
-    j=int(local_j); rg=right_geometries[j]
-    distance=float(lg.hausdorff_distance(rg))
-    if distance<=LINE_HAUSDORFF_TOLERANCE_M:
-     left_edges[i].append(j); edge_distances[(i,j)]=distance
+  full_distance_matrix=None
+  if len(li)*len(ri)<=100:
+   full_distance_matrix=[]
+   for lp in li:
+    lg=left_metric[lp]
+    row=[]
+    for rg in right_geometries:
+     if lg is None or lg.is_empty or rg is None or rg.is_empty:
+      row.append(float("inf"))
+     else:
+      row.append(float(lg.hausdorff_distance(rg)))
+    full_distance_matrix.append(row)
+   for i,row in enumerate(full_distance_matrix):
+    for j,distance in enumerate(row):
+     if distance<=LINE_HAUSDORFF_TOLERANCE_M:
+      left_edges[i].append(j); edge_distances[(i,j)]=distance
+  else:
+   for i,lp in enumerate(li):
+    lg=left_metric[lp]
+    if lg is None or lg.is_empty or tree is None: continue
+    # STRtree dwithin is a conservative candidate filter; the decision uses
+    # exact Hausdorff distance, not minimum distance or row order.
+    candidate_local=tree.query(lg,predicate="dwithin",distance=LINE_HAUSDORFF_TOLERANCE_M)
+    for local_j in candidate_local:
+     j=valid_right_local[int(local_j)]; rg=right_geometries[j]
+     distance=float(lg.hausdorff_distance(rg))
+     if distance<=LINE_HAUSDORFF_TOLERANCE_M:
+      left_edges[i].append(j); edge_distances[(i,j)]=distance
   right_edges=[[i for i,edges in enumerate(left_edges) if j in edges] for j in range(len(ri))]
   candidate_matched+=sum(1 for edges in left_edges if edges)
   if all(len(edges)==1 for edges in left_edges) and all(len(edges)==1 for edges in right_edges):
@@ -291,6 +306,18 @@ def line_record_parity(a,b):
     "candidate_degrees_right":[len(x) for x in right_edges],
     "candidate_edges":[{"left":int(li[i]),"right":int(ri[j]),"hausdorff_m":d}
                        for (i,j),d in sorted(edge_distances.items())],
+    "hausdorff_distance_matrix_m":full_distance_matrix,
+    "tolerance_sensitivity":(
+      {str(t):{
+       "candidate_edges":sum(1 for row in full_distance_matrix for d in row if d<=t),
+       "unique_one_to_one":(
+        all(sum(1 for d in row if d<=t)==1 for row in full_distance_matrix)
+        and all(sum(1 for i in range(len(full_distance_matrix)) if full_distance_matrix[i][j]<=t)==1
+                for j in range(len(ri)))
+       )
+      } for t in (0.001,0.01,0.05,0.1)}
+      if full_distance_matrix is not None else None
+    ),
     "tolerance_m":LINE_HAUSDORFF_TOLERANCE_M
    })
   else:
