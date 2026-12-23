@@ -268,6 +268,8 @@ def line_record_parity(a,b):
     unique_matches.append({"left_row_position_diagnostic":int(li[i]),"right_row_position_diagnostic":int(ri[j]),"hausdorff_m":distance})
     max_unique_distance=max(max_unique_distance,distance)
   elif any(left_edges) or any(right_edges):
+   unmatched_left.extend(li[i] for i,edges in enumerate(left_edges) if not edges)
+   unmatched_right.extend(ri[j] for j,edges in enumerate(right_edges) if not edges)
    ambiguous_groups.append({
     "attribute_signature_sha256":hashlib.sha256(signature.encode("utf-8")).hexdigest(),
     "left_count":len(li),"right_count":len(ri),
