@@ -206,3 +206,13 @@ Continue actual source retrieval: obtain and inspect accessible full texts for R
 - Verified R36-005 full citation and DOI 10.59628/jast.v4i7.2763 from the publisher PDF; authors Riam Abdulbaset Al-Hakimi and Nagi Ali Al-Shaibany.
 - Official DOAJ pages and Semantic Scholar item pages were not retrievable. DOAJ status remains unverified; no unsupported indexing claim recorded.
 - Gate states unchanged.
+
+
+## Session 2026-12-23 — Round 39 spatial accessibility and tourism evidence
+
+- Retrieved full texts for Sana'a market-distribution paper (2026), Al-Taiar et al. Taiz accessibility paper (2010), Garber et al. national health-access model (2020), and the already-catalogued Aden tourism-marketing article (2019).
+- Added R39-001–R39-004 candidate records and detailed extraction in `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`.
+- Retrieved only abstract/metadata for the related 2026 Sana'a market-site suitability paper; flagged same-author/geography potential dataset overlap and unresolved AHP consistency ratio notation.
+- Updated WYN-ADD-001 and WYN-UN-045 in place with the tourism article's full-text status; no duplicate created.
+- No COD-AB data/code rerun, no protocol change, no participant activity, no final screening or PRISMA counts.
+- Gate status unchanged; G10 coverage A/G increased but remains Partial.
