@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - feat/waynah-research-final-evidence-closure
+      - fix/codab-order-independent-line-parity
       - main
     paths:
       - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
