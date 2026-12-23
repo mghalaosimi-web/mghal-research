@@ -121,3 +121,9 @@ No original evidence was deleted. Protocol v2.1 was not edited.
 The continuity source of truth is `analysis/WAYNAH_MASTER_CONTINUITY_LOG.md`; the quick start is `analysis/WAYNAH_RESUME_HERE.md`.
 
 **Next exact action:** fetch the latest feature branch SHA and PR #1 changed files/checks after these documentation commits; then implement order-independent adminlines matching before deciding G9 or merging. No full research closure or journal readiness is claimed.
+
+## 11. Merge checkpoint update — 2026-12-23
+
+PR #1 was successfully squash-merged into `main`. Merge commit: `1c5315e3fe4d5544953419ce388f5b2633fdb626`. The main branch was verified at this commit; protocol v2.1 remained unchanged. The PR is closed/merged with 31 changed files and 62 source commits consolidated.
+
+A post-merge strict COD-AB GitHub Actions run (51204620201) was started on `main` at the merge commit. At this report update it remained in progress; post-merge test completion and artifact review are pending. The previous completed strict run 51203924224 and artifact 17608776713 were reviewed successfully. G9 remains Partial due adminlines row-order matching and two null Arabic-name fields.
