@@ -11,15 +11,15 @@
 - Base branch: `main`
 - Merged PR: https://github.com/mghalaosimi-web/mghal-research/pull/1 (closed/merged)
 - Merge commit: `1c5315e3fe4d5544953419ce388f5b2633fdb626`
-- The former feature branch `feat/waynah-research-final-evidence-closure` contains the merged work; for new work, branch from the latest `main` after checking its live SHA.
+- Previous PR #1 branch `feat/waynah-research-final-evidence-closure` is merged. Current COD-AB branch: `fix/codab-order-independent-line-parity`, PR #2. Independent legal-source branch: `research/legal-customs-source-update-2026-12-23`, PR #3.
 
 ## What has been done
 
 - Existing repository and branch state recovered from live GitHub.
 - Main tree inventory recorded: 258 files and 15 nested directories (273 paths excluding root); content review is targeted, not a full read of all file bodies.
 - Research gate and closure reports reconciled with the actual strict COD-AB run.
-- Strict COD-AB GitHub Actions run 51201521636 completed successfully and produced artifact 17607998026. Its JSON reports PASS for implemented checks, but G9 remains Partial.
-- Legal passages for Consumer Protection Law 46/2008 and Electronic Payments Law 40/2006 verified; customs-law currentness unresolved.
+- Post-merge run 51204620201 passed on PR #1 merge commit. New order-independent COD-AB run 51207006160 and repeat PR run 51207009776 passed all workflow steps and 5/5 unit tests; JSON is `PASS_WITH_WARNINGS` (0 errors, 4 warnings), with 920/920 adminlines multiset matches but two duplicate composite groups / two excess indistinguishable records. G9 remains Partial.
+- Legal passages for Consumer Protection Law 46/2008 and Electronic Payments Law 40/2006 verified. New YCA customs-law Article 53 sources and amendment-chain audit are in PR #3; G8 remains Partial.
 - Existing 64 evidence records, 20 supplemental records and 41 Aleryani leads audited; complete deduplication/screening is not finished.
 - Gender CSV reviewed; no direct Yemen sex-disaggregated digital-use result claimed from it.
 - Findex catalog identified but raw DTA not present locally; no weighted estimates calculated.
@@ -29,8 +29,8 @@
 
 ## What remains incomplete
 
-1. COD-AB adminlines identity is still matched by row order, not stable ID; add order-independent matching or an authoritative crosswalk.
-2. Explain/trace two null Arabic name fields without inventing data.
+1. COD-AB adminlines order-independent multiset matching is now implemented; adjudicate two duplicate composite groups containing two excess indistinguishable records without inventing IDs.
+2. Trace two country-level null Arabic name fields through authoritative source data or retain them as documented source omissions.
 3. Execute complete bilingual OpenAlex/Crossref searches and save raw responses.
 4. Complete duplicate reconciliation and screening for all leads.
 5. Finish legal claim mapping and customs-law currentness verification.
@@ -43,17 +43,22 @@
 
 ## Last known commit and verification
 
-- Main at recovery start: `2246c78e980066c014687f5a0c12b721d5be0876`.
+- Main base SHA for current PRs: `503f2d68e703bff4a5afe33958d06c4cee4f3b0c`; refresh live main before any further branch/merge.
 - Feature branch at recovery start: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`.
 - Recovery documentation commits followed; PR #1 was squash-merged into main. Fetch the live main SHA before starting any new branch.
-- Strict COD-AB run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636
-- Artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026
+- Post-merge strict run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51204620201
+- New order-independent run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160
+- JSON artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160/artifacts/17609498670
+- Repeat PR run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776
+- COD-AB PR #2: https://github.com/mghalaosimi-web/mghal-research/pull/2
+- Legal-source PR #3: https://github.com/mghalaosimi-web/mghal-research/pull/3
 
 ## First action when resuming
 
-1. Fetch the live main head, merged PR #1, and latest Actions runs; confirm post-merge run 51204620201 result.
-2. Read `WAYNAH_MASTER_CONTINUITY_LOG.md` and update it with the live SHA.
-3. Continue with CODAB-01 (order-independent adminlines matching) unless a newer verified checkpoint says it is already closed.
+1. Fetch latest main SHA, PR #2 status, and inspect the newest PR Actions run 51207695973 plus its JSON artifact.
+2. Confirm duplicate-signature context and the 5/5 unit-test result.
+3. Review/merge PR #2 only if the latest check and JSON support it; G9 remains Partial.
+4. Review PR #3 independently; then update continuity files on main after merges.
 
 ## Decisions that must not be made without the researcher
 
