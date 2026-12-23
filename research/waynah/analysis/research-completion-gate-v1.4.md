@@ -139,3 +139,14 @@ Latest post-merge main validation: [run 51213558188](https://github.com/mghalaos
 - Master gap register Addendum v1.2 records partial progress on MR-05/07/09/10/11/12/16/23/27; none are marked Closed.
 - Gate snapshot remains: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
 - This update adds traceability; it does not create formal screening counts, PRISMA totals or gate completion.
+
+
+## Dated gate evidence update — Round 40 provisional critical appraisal (2026-12-23 UTC)
+
+**Evidence artifact:** `extraction/provisional-quality-appraisal-round-40-2026-12-23.md`.
+
+- Design-specific preliminary appraisal recorded for seven full empirical/spatial texts plus existing WYN-ADD-001; four legal/doctrinal papers assessed separately.
+- Missing full texts remain not appraisable. Preliminary qualitative judgments are not final standardized risk-of-bias scores.
+- G7 remains **Partial**: final eligible corpus and formal design-specific appraisal remain incomplete.
+- All other gate statuses unchanged: G1 Pass; G2 Blocked; G3–G6 Partial; G8–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No gate promoted and no PRISMA counts generated.
