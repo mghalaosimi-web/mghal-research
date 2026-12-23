@@ -109,18 +109,35 @@ def _attribute_signature(row, common):
   values.append((col, value))
  return json.dumps(values, ensure_ascii=False, separators=(",",":"), default=str)
 
+def _line_coordinate_components(geom):
+ if geom is None or geom.is_empty:
+  return []
+ if geom.geom_type=="LineString":
+  parts=[geom]
+ elif geom.geom_type=="MultiLineString":
+  parts=list(geom.geoms)
+ elif geom.geom_type=="GeometryCollection":
+  parts=[]
+  for child in geom.geoms: parts.extend(_line_coordinate_components(child))
+ else:
+  raise ValueError("Unexpected adminlines geometry type: "+geom.geom_type)
+ canonical_parts=[]
+ for part in parts:
+  coords=[(int(round(float(x)/0.01)),int(round(float(y)/0.01))) for x,y,*_ in part.coords]
+  forward=tuple(coords); reverse=tuple(reversed(coords))
+  canonical_parts.append(min(forward,reverse))
+ return sorted(canonical_parts)
+
 def _metric_geometry_signatures(df):
- # Reproject the full layer once; per-feature CRS transforms are prohibitively slow.
+ # Reproject the full layer once. Coordinate-sequence canonicalization avoids
+ # false mismatches when SHP serializes a single-part line as MultiLineString.
  metric=gpd.GeoSeries(df.geometry,crs=df.crs).to_crs("EPSG:6933")
  signatures=[]
  for geom in metric:
   if geom is None or geom.is_empty:
    signatures.append(None); continue
-  # A centimetre precision grid absorbs harmless serialization noise; it is
-  # tighter than the 1 m / 100 m² polygon parity tolerance.
-  snapped=shapely.set_precision(geom,grid_size=0.01)
-  canonical=shapely.normalize(snapped)
-  signatures.append(hashlib.sha256(shapely.to_wkb(canonical,byte_order=1)).hexdigest())
+  parts=_line_coordinate_components(geom)
+  signatures.append(hashlib.sha256(json.dumps(parts,separators=(",",":")).encode("utf-8")).hexdigest())
  return signatures
 
 def _line_signatures(df, common, include_geometry):
