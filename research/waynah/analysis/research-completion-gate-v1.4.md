@@ -37,3 +37,29 @@ Latest PR-head run: [51213014358](https://github.com/mghalaosimi-web/mghal-resea
 
 
 Latest post-merge main validation: [run 51213558188](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188) · [artifact 17613445850](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188/artifacts/17613445850). G9 remains Partial because the two source-null Arabic-name fields remain unchanged and require downstream schema disposition; all implemented spatial and cross-format record checks pass.
+
+
+## Dated gate evidence update — bibliographic Round 36 (2026-12-23 UTC)
+
+**New evidence artifact:** `research/waynah/search/source-retrieval-round-36-2026-12-23.md` (13 discovery candidates; 8 known-overlap checks).
+
+| Gate | Status after this round | Evidence actually added / reason unchanged |
+|---|---|---|
+| G1 | Pass | Protocol v2.1 remained unchanged. |
+| G2 | Blocked | Direct OpenAlex/Crossref API retrieval was not available through the current retrieval interface; no formal export. MR-01 remains pending. |
+| G3 | Partial | 13 public-web discovery candidates and bilingual concept coverage; no complete source-level search exports, totals, pagination or coverage audit. |
+| G4 | Partial | Eight known overlap/duplicate checks recorded; no complete pairwise reconciliation across all existing records. |
+| G5 | Partial | Candidates staged for screening; no final title/abstract/full-text decisions or reason codes. |
+| G6 | Partial | Most new records remain metadata/abstract only; full-text status unresolved. |
+| G7 | Partial | Preliminary design-aware sorting only; no formal quality appraisal of Round 36 candidates. |
+| G8 | Partial | Legal scholarship and IMF/UN customs/trade context leads added; primary-law currentness and manuscript claim mapping remain incomplete. |
+| G9 | Partial | No spatial data/code change; prior COD-AB evidence and two source-null Arabic fields remain as recorded. |
+| G10 | Partial | New candidates affect domains C, D, E, H, I, K, L, M and N; domains A–N not closed. |
+| G11 | Partial | No final synthesis revision; new records require retrieval, screening and appraisal first. |
+| G12 | Blocked | No reproducible search/deduplication/screening totals; no PRISMA flow generated. |
+| G13 | Blocked | MR-17/institutional determination remains pending; no participant activity. |
+| G14 | Partial | Bibliographic evidence expanded, but final citation-reference audit and clean manuscript remain incomplete. |
+
+**No gate is promoted by Round 36.** Public-web discovery is not represented as an OpenAlex, Crossref, Semantic Scholar or DOAJ export. No full-text eligibility decisions or PRISMA counts are inferred from this candidate list.
+
+**Researcher decisions:** MR-01, MR-17 and MR-20 remain pending; no decision is made on the researcher's behalf.
