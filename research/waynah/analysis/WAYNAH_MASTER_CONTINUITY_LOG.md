@@ -305,3 +305,11 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - MR-17: recommend secondary-evidence-only for current manuscript; no interviews, surveys, participant contact or user testing. Institutional determination still belongs to researcher/supervisor.
 - MR-20: recommend Scope A documentary traceability; optional Scope B desk-based consistency review only. Expert/user/operational validation deferred and unclaimed.
 - No decision was checked, signed or applied. Protocol v2.1 remains unchanged.
+
+
+## A–N evidence matrix and claim verification checkpoint — 2026-12-23 UTC
+
+- Matrix `fourteen-domain-evidence-coverage-and-gap-matrix-v2.9.md` now has Addendum v2.10: A/B/C/D/G/L/M/N updated with bounded new evidence; E/F/H/I/J/K unchanged; no domain closed.
+- Source claim log `source-claim-verification-log-v1.5.md` now has Addendum v1.6 with exact units, periods, evidence classes, permitted inferences and limitations for R36/R39 claims.
+- Master gap register v1.1 now has Addendum v1.2; MR-05/07/09/10/11/12/16/23/27 remain Partial; MR-01/17/20 pending researcher decision.
+- No PRISMA counts or final inclusion/exclusion decisions.
