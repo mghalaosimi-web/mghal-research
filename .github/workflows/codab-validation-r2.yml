@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - feat/waynah-research-final-evidence-closure
+      - main
     paths:
       - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
       - "research/waynah/free-ecosystem/validate_codab_yem.py"
