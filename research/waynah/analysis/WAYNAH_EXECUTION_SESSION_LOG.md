@@ -55,3 +55,10 @@
 
 ### Stop point
 The strict COD-AB run has been reviewed and the reports corrected. Next step is to finish these continuity files, re-fetch current PR/branch/checks, review the full PR for stale/contradictory material and decide whether any safe merge is justified. Do not merge until that review is complete.
+
+
+### Additional recovery actions — workflow and PR hygiene
+- Removed the duplicate permissive COD-AB workflow `.github/workflows/codab-validation.yml`; retained the strict workflow only.
+- Added path filters to `.github/workflows/codab-validation-r2.yml` for relevant COD-AB data, validator, requirements and workflow changes, for both push and pull_request events.
+- This avoids rerunning a GIS validation workflow for unrelated documentation commits. New workflow runs triggered by the workflow cleanup were still in progress at the last check; their final status must be read before merge.
+- The strict workflow's earlier verified artifact remains run 51201521636 / artifact 17607998026. No G9 promotion.
