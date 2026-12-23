@@ -63,3 +63,27 @@ Latest post-merge main validation: [run 51213558188](https://github.com/mghalaos
 **No gate is promoted by Round 36.** Public-web discovery is not represented as an OpenAlex, Crossref, Semantic Scholar or DOAJ export. No full-text eligibility decisions or PRISMA counts are inferred from this candidate list.
 
 **Researcher decisions:** MR-01, MR-17 and MR-20 remain pending; no decision is made on the researcher's behalf.
+
+
+## Dated gate evidence update — Round 37 full-text extraction (2026-12-23 UTC)
+
+**Evidence artifact:** `research/waynah/extraction/evidence-extraction-round-37-2026-12-23.md` (seven full texts retrieved and inspected).
+
+| Gate | Status | Evidence update |
+|---|---|---|
+| G1 | Pass | No protocol change. |
+| G2 | Blocked | Formal database/API exports still incomplete; MR-01 pending. |
+| G3 | Partial | Seven full texts retrieved from the Round 36 candidates; overall search completeness not established. |
+| G4 | Partial | Candidate overlaps noted, but no corpus-wide pairwise duplicate reconciliation. |
+| G5 | Partial | Full texts support future screening; no final eligibility decisions or exclusion reasons assigned. |
+| G6 | Partial | Full texts inspected for R36-003, R36-005–R36-010 (seven records). R36-001, R36-002, R36-004 and R36-013 remain metadata/abstract only; R36-011/012 are institutional sources needing deeper verification. |
+| G7 | Partial | Preliminary design-aware appraisals added; not a standardized appraisal of the final eligible corpus. |
+| G8 | Partial | Four legal papers extracted; their conclusions still require primary-law and amendment-chain verification. The 2020 legal-status statement is treated as historical only. |
+| G9 | Partial | No COD-AB code/data change. |
+| G10 | Partial | Detailed evidence for C, D, L and N increased; A–N closure not complete. |
+| G11 | Partial | Bounded synthesis recorded; full corpus and appraisal remain open. |
+| G12 | Blocked | No reproducible identification/deduplication/screening totals. |
+| G13 | Blocked | MR-17 pending; no human-participant activity. |
+| G14 | Partial | Manuscript/reference audit not final. |
+
+**No gate is promoted.** Full-text retrieval is not equivalent to eligibility or quality approval.
