@@ -30,7 +30,7 @@
 - `free-ecosystem/aleryani-41-crosswalk-reconstruction-v1.0.csv`
 - `free-ecosystem/aleryani-41-free-access-audit-v1.0.csv`
 - `free-ecosystem/open-access-search-queries.json` (14 domains, English and Arabic queries)
-- `free-ecosystem/paywalled-and-unavailable-sources-v1.0.csv)
+- `free-ecosystem/paywalled-and-unavailable-sources-v1.0.csv`
 - `free-ecosystem/gender_yem.csv` (3,657 records parsed; 208 unique indicator labels/codes; six columns)
 
 ## 3. COD-AB source files and code read / executed
