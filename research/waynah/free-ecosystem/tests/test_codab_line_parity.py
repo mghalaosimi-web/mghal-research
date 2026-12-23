@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 import geopandas as gpd
-from shapely.geometry import LineString
+from shapely.geometry import LineString, MultiLineString
 
 SCRIPT = Path(__file__).resolve().parents[1] / "validate_codab_yem.py"
 SPEC = importlib.util.spec_from_file_location("validate_codab_yem", SCRIPT)
@@ -32,7 +32,7 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
 
     def test_shuffled_rows_and_reversed_line_direction_match(self):
         right = self.left.iloc[[2, 0, 1]].copy().reset_index(drop=True)
-        right.at[1, "geometry"] = LineString([(44.1, 15.1), (44.0, 15.0)])
+        right.at[1, "geometry"] = MultiLineString([[(44.1, 15.1), (44.0, 15.0)]])
         self.assertTrue(VALIDATOR.attrs_parity(self.left, right, "yem_adminlines")["multiset_equal"])
         self.assertTrue(VALIDATOR.geom_parity(self.left, right, "yem_adminlines")["multiset_equal"])
         composite = VALIDATOR.line_record_parity(self.left, right)
