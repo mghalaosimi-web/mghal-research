@@ -198,3 +198,26 @@ The paper reports a positive within-sample association between its TEC indicator
 - G14 Partial: manuscript/reference audit not final.
 
 **Next action:** continue full-text retrieval for the remaining candidates, then reconcile publication families and screen against the frozen protocol criteria once MR-01 is approved.
+
+
+## 7. Journal identity and indexing verification addendum
+
+### Sana'a University Journal of Human Sciences (ISSN 2958-8677)
+- ISSN Portal confirms the journal's online ISSN and title identity, and the ISSN record lists Crossref and OpenAlex among its indexing/discovery services: https://portal.issn.org/resource/ISSN/2958-8677.
+- This is **journal-level indexing metadata**. It does not prove that every article has complete Crossref/OpenAlex metadata or that a given article has citations. The publisher's article pages show DOI records, but some issue/article pages report zero Crossref/OpenAlex citations at the time of page capture.
+- An OpenJR journal profile states “Not listed in DOAJ”; this is a secondary aggregator, not DOAJ itself. Direct official DOAJ journal-record URLs for ISSN 2958-8677 were not accessible through the current retrieval interface. Therefore the DOAJ status is **unverified**, not “not indexed”.
+- The journal's publisher page describes it as refereed, monthly and Arabic/English. These are publisher statements, not independent evidence of review quality.
+
+### Sana'a University Journal of Applied Sciences and Technology (ISSN 2958-9568)
+- ISSN Portal confirms the online serial identity and Yemen publisher: https://portal.issn.org/resource/ISSN/2958-9568.
+- The publisher describes the journal as peer-reviewed and open access; its author information page states that the journal has author charges (30,000 YER local; $100 international, with a stated waiver through 31 December 2026). These are publisher claims and fee disclosures, not an independent quality rating.
+- The PDF for R36-005 confirms the DOI as **10.59628/jast.v4i7.2763**, authors **Riam Abdulbaset Al-Hakimi and Nagi Ali Al-Shaibany**, issue 4(7), pages 2306–2317, publication 28 July 2026, and CC BY 4.0 license.
+- The official ISSN record confirms journal identity, but this round did not verify its DOAJ listing. No DOAJ inclusion is claimed.
+
+### Crossref and Semantic Scholar boundary
+- Search-engine results confirm publisher DOI pages and structured citation metadata for several JHS articles, including author/title/issue/DOI records. This is useful metadata evidence but is not a complete Crossref REST export.
+- The JHS issue page exposes per-article “0 citations Crossref / 0 OpenAlex / 0 Europe PMC” counts for some articles at the capture date. These counts must not be interpreted as evidence that the articles are unregistered or invalid; they are citation counts, not DOI registration status.
+- Direct Semantic Scholar search pages and the direct Crossref/OpenAlex APIs were not accessible in this session. Their absence from results is not evidence of non-indexing. Item-level checks remain open.
+- DOAJ's own guidance says journal inclusion should be verified directly in its directory rather than inferred from publisher logos or claims: https://blog.doaj.org/2014/08/28/some-journals-say-they-are-in-doaj-when-they-are-not/.
+
+**Indexing conclusion:** serial identities and DOI metadata are now better documented, but no journal is declared DOAJ-indexed or excluded from DOAJ on the basis of secondary sources. Formal item-level OpenAlex/Crossref/Semantic Scholar/DOAJ checks remain open.
