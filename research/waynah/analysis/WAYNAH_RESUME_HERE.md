@@ -145,3 +145,11 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - MR-17 recommendation: secondary-evidence-only for current manuscript; no interviews, surveys, participant contact or user testing. Institutional determination remains for researcher/supervisor.
 - MR-20 recommendation: documentary evidence-to-requirement traceability (Scope A), optional desk-based consistency review (Scope B); no expert/user/operational validation.
 - All three decisions remain Pending. Protocol v2.1 unchanged. No gate is promoted by recommendations.
+
+
+## A–N matrix and claim verification checkpoint — 2026-12-23 UTC
+
+- Updated `analysis/fourteen-domain-evidence-coverage-and-gap-matrix-v2.9.md` with Addendum v2.10. New evidence updates A/B/C/D/G/L/M/N; E/F/H/I/J/K retain prior evidence gaps. No domain closed.
+- Updated `analysis/source-claim-verification-log-v1.5.md` with Addendum v1.6, preserving source, unit, period, permitted inference and prohibited inference for Round 36/39 claims.
+- Updated `analysis/master-research-gap-register-v1.1.md` with Addendum v1.2. MR-05/07/09/10/11/12/16/23/27 now show partial progress; none closed. MR-01/17/20 recommendations prepared, decisions pending.
+- Gate G10 remains Partial; no PRISMA counts or completion claims.
