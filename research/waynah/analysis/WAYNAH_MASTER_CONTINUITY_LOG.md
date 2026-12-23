@@ -13,7 +13,7 @@
 - Protocol: `research/waynah/protocol/comprehensive-research-plan-v2.1.md` — immutable for this work.
 - Product/research separation: research repository only; do not treat WAYNAH product implementation as research evidence.
 - Last verified main SHA at recovery: `2246c78e980066c014687f5a0c12b721d5be0876`.
-- Branch SHA at recovery start: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`. Latest feature branch SHA checked before this final log update: `6c7d53990688d4ecf77fd2f1f60e9903ead274b3`. At that snapshot PR #1 contained 55 commits and 31 changed paths; it was open/Draft/unmerged and mergeable=true. This log update creates the next branch head; fetch it live when resuming.
+- Branch SHA at recovery start: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`. Latest feature branch SHA checked before this continuity update: `490d63edc5ef705009d6feb26d054141d80e6d54`. At that snapshot PR #1 contained 60 commits and 31 changed paths; it was open, ready for review (not Draft), unmerged and mergeable=true. Main remained at `2246c78e980066c014687f5a0c12b721d5be0876`. This log update creates the next branch head; fetch it live when resuming.
 - Last updated: 2026-12-23.
 
 ## B. Last completed work and evidence
