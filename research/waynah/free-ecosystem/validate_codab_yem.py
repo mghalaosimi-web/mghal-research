@@ -20,7 +20,7 @@ EXPECTED = {
 LAYERS = ["yem_admin0","yem_admin1","yem_admin2","yem_adminlines","yem_adminpoints"]
 IGNORED = {"fid","objectid","ogc_fid","shape_length","shape_area","geometry","geom"}
 LINE_PRECISION_GRID_M = 0.01
-LINE_HAUSDORFF_TOLERANCE_M = 0.01
+LINE_HAUSDORFF_TOLERANCE_M = 0.0005
 KEYS = {
  "yem_admin0":["adm0_pcode"], "yem_admin1":["adm1_pcode"], "yem_admin2":["adm2_pcode"],
  "yem_adminpoints":["pcode"], "yem_adminlines":["a_pcode","b_pcode","line_code","level"]
@@ -315,7 +315,7 @@ def line_record_parity(a,b):
         and all(sum(1 for i in range(len(full_distance_matrix)) if full_distance_matrix[i][j]<=t)==1
                 for j in range(len(ri)))
        )
-      } for t in (0.001,0.01,0.05,0.1)}
+      } for t in (0.0001,0.0005,0.0009,0.001,0.01)}
       if full_distance_matrix is not None else None
     ),
     "tolerance_m":LINE_HAUSDORFF_TOLERANCE_M
@@ -351,7 +351,7 @@ def line_record_parity(a,b):
   "geometry_precision_grid_m":LINE_PRECISION_GRID_M,
   "hausdorff_candidate_tolerance_m":LINE_HAUSDORFF_TOLERANCE_M,
   "multiset_equal":multiset_equal,
-  "record_identity_proven":multiset_equal and not ambiguous_groups,
+  "unique_composite_correspondence_proven":multiset_equal and not ambiguous_groups,
   "duplicate_signature_details_left":_duplicate_line_context(a,common),
   "duplicate_signature_details_right":_duplicate_line_context(b,common)
  }
@@ -458,7 +458,7 @@ def main():
      errors.append("Cross-format geometry mismatch/unverifiable join: "+layer+"/"+fmt)
   for fmt, check in result["cross_format_line_record_parity"].items():
    if not check.get("multiset_equal",False): errors.append("Adminlines composite record multiset mismatch: "+fmt)
-   elif not check.get("record_identity_proven",False): warnings.append("Adminlines composite records contain indistinguishable duplicates: "+fmt)
+   elif not check.get("unique_composite_correspondence_proven",False): warnings.append("Adminlines composite records do not have a unique one-to-one correspondence: "+fmt)
   # P-code and parent-child checks use actual records, not counts alone.
   for layer,col in (("yem_admin0","adm0_pcode"),("yem_admin1","adm1_pcode"),("yem_admin2","adm2_pcode"),("yem_adminpoints","pcode")):
    if layer not in gj or col not in gj[layer]: continue
