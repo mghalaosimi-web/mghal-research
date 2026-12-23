@@ -47,3 +47,14 @@ At the initial live check PR #1 was open, Draft, unmerged and mergeable. The bas
 ## Post-merge status correction — 2026-12-23
 
 At the initial recovery snapshot PR #1 was open/Draft. It has since been squash-merged into `main` at `1c5315e3fe4d5544953419ce388f5b2633fdb626`. Post-merge strict COD-AB run 51204620201 is running on the merge commit; its artifact review remains pending. The protocol v2.1 hash is unchanged. G9 remains Partial because adminlines identity is row-order based and two Arabic-name attributes are null.
+
+
+## Continuation update — 2026-12-23
+
+Live state was refreshed after PR #1 integration. Main base for the current independent changes is 503f2d68e703bff4a5afe33958d06c4cee4f3b0c. PR #2 is the COD-AB order-independent matching fix; PR #3 is a separate customs-law source update. Neither PR is merged at this checkpoint.
+
+The post-merge run 51204620201 completed successfully on the PR #1 merge commit. The new strict validator's push run 51207006160 and repeated PR run 51207009776 both succeeded, with 5/5 unit tests and runtime JSON status PASS_WITH_WARNINGS (0 errors, 4 warnings). Adminlines now compare order-independent attribute + canonical metric-geometry multisets: 920/920 records match across GeoJSON/SHP and GeoJSON/GDB, with no unmatched records. Two composite duplicate-signature groups leave two excess indistinguishable records; unique individual identity is therefore not proven. The two country-level Arabic-name fields remain null and were not imputed. G9 remains Partial.
+
+The latest deduplicated PR workflow run 51207695973 must be reviewed, including its artifact, before PR #2 can be merged. PR #3 adds the Yemen Customs Authority's consolidated Customs Law 14/1990 Article 53 source; later amendment chain and the 2019 Law 33/2006 letter conflict remain unresolved, so G8 remains Partial.
+
+Other research status is unchanged: formal bilingual OpenAlex/Crossref raw exports, full deduplication/screening, corpus-wide appraisal, Findex microdata analysis, HOTOSM validation, complete A–N traceability and G14 manuscript/reference audit remain incomplete. MR-01, MR-17 and MR-20 remain owner decisions. Protocol v2.1 is unchanged; no fieldwork was conducted.
