@@ -64,3 +64,11 @@ Run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636
 ## 5. Remaining limitations — G9 stays Partial
 
 The strict script still compares `yem_adminlines` by row order because no stable unique source identifier was established. Equal row counts and equal row-order values do not prove independent record identity if formats reorder records. An order-independent surrogate matching method (e.g. normalized geometry fingerprint with attribute-multiset reconciliation) or authoritative crosswalk is needed. In addition, `adm0_name1` is null for the sole admin0 feature and `yem_adminpoints.name1` is null for one point. These are source-data omissions, not values to invent. G9 therefore remains Partial despite the strict workflow's successful execution. The earlier permissive run 51199080586 and its PASS remain explicitly rejected.
+
+## Order-independent adminlines rerun — 2026-12-23
+
+The validator was revised to remove row-order matching. Composite fingerprints use shared source attributes plus canonical metric line coordinates in EPSG:6933 at a 0.01 m precision grid. Line direction and multipart component order are normalized; the comparison is a multiset, not an invented source ID.
+
+Verified push run [51207006160](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160) at commit \`d1c94fc9c5b7d5ff0dcc27acd563c6ef4365b5a1\` completed successfully. Unit tests: 5/5 passed. JSON artifact [17609498670](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160/artifacts/17609498670) reports \`PASS_WITH_WARNINGS\`, 0 errors, 4 warnings. Adminlines: 920/920 multiset matches for SHP and GDB; 2 duplicate-signature groups with 2 excess indistinguishable records per comparison, so \`record_identity_proven=false\`. Null Arabic-name context: admin0 P-code YEM, level 0; adminpoints P-code YEM, source ID 282, English name Yemen, level 0. No missing values were imputed.
+
+Repeat PR run [51207009776](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776), artifact [17610815425](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776/artifacts/17610815425), produced the same result. G9 remains Partial pending adjudication of duplicate composite records and missing Arabic source attributes.
