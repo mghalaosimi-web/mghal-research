@@ -8,9 +8,10 @@
 - Research path: `research/waynah/`
 - Analysis path: `research/waynah/analysis/`
 - Governing protocol: `research/waynah/protocol/comprehensive-research-plan-v2.1.md` — do not modify.
-- Correct working branch: `feat/waynah-research-final-evidence-closure`
-- Current PR: https://github.com/mghalaosimi-web/mghal-research/pull/1
 - Base branch: `main`
+- Merged PR: https://github.com/mghalaosimi-web/mghal-research/pull/1 (closed/merged)
+- Merge commit: `1c5315e3fe4d5544953419ce388f5b2633fdb626`
+- The former feature branch `feat/waynah-research-final-evidence-closure` contains the merged work; for new work, branch from the latest `main` after checking its live SHA.
 
 ## What has been done
 
@@ -44,13 +45,13 @@
 
 - Main at recovery start: `2246c78e980066c014687f5a0c12b721d5be0876`.
 - Feature branch at recovery start: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`.
-- Recovery documentation commits followed; fetch live branch head before editing.
+- Recovery documentation commits followed; PR #1 was squash-merged into main. Fetch the live main SHA before starting any new branch.
 - Strict COD-AB run: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636
 - Artifact: https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026
 
 ## First action when resuming
 
-1. Fetch the live PR #1, feature branch head, main head, changed-file list and latest Actions runs.
+1. Fetch the live main head, merged PR #1, and latest Actions runs; confirm post-merge run 51204620201 result.
 2. Read `WAYNAH_MASTER_CONTINUITY_LOG.md` and update it with the live SHA.
 3. Continue with CODAB-01 (order-independent adminlines matching) unless a newer verified checkpoint says it is already closed.
 
