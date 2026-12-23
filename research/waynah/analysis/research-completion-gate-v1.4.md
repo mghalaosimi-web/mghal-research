@@ -33,7 +33,7 @@
 Decision record: \`research/waynah/decisions/MR-20_FRAMEWORK_VALIDATION_SCOPE_DECISION.md\`. Status: **Pending researcher approval**. Recommended staged scope: documentary requirements-to-evidence traceability first; desk-based model review only after the requirement catalogue stabilizes; expert, user and operational validation require separate approved protocols and are not authorized by this record.
 
 
-Latest PR-head run: [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616) · [Artifact 17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298). G9 remains Partial for the two source-null Arabic-name fields only; all implemented spatial checks and unique adminlines correspondence pass.
+Latest PR-head run: [51213014358](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213014358) · [Artifact 17611862941](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213014358/artifacts/17611862941). G9 remains Partial for the two source-null Arabic-name fields only; all implemented spatial checks and unique adminlines correspondence pass.
 
 
 Latest post-merge main validation: [run 51213558188](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188) · [artifact 17613445850](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188/artifacts/17613445850). G9 remains Partial because the two source-null Arabic-name fields remain unchanged and require downstream schema disposition; all implemented spatial and cross-format record checks pass.
