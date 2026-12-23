@@ -216,3 +216,10 @@ Continue actual source retrieval: obtain and inspect accessible full texts for R
 - Updated WYN-ADD-001 and WYN-UN-045 in place with the tourism article's full-text status; no duplicate created.
 - No COD-AB data/code rerun, no protocol change, no participant activity, no final screening or PRISMA counts.
 - Gate status unchanged; G10 coverage A/G increased but remains Partial.
+
+
+## Session 2026-12-23 — MR-01/MR-17/MR-20 review
+
+- Read all three underlying decision records and prepared the reasoned recommendation memo `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
+- Recommended Scoping Review/PRISMA-ScR for literature mapping; secondary-evidence-only current manuscript/no participant activity; and documentary traceability (optional desk-based conceptual consistency) for framework work.
+- No decision approved on the researcher's behalf. MR-01, MR-17 and MR-20 remain Pending; no participant activity authorized or performed.
