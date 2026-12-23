@@ -197,3 +197,12 @@ Continue actual source retrieval: obtain and inspect accessible full texts for R
 - R36-006–009 are legal doctrinal sources; no empirical sample. R36-009's 2020 legal-status assertions are not current-law evidence.
 - Remaining candidate full texts not yet retrieved: R36-001, R36-002, R36-004, R36-013. Institutional sources R36-011/012 need deeper source verification.
 - No final screening, standardized risk-of-bias score or PRISMA accounting. No gate advanced to Pass.
+
+
+## Session 2026-12-23 — Round 38 journal and metadata verification
+
+- Checked ISSN Portal records for JHS 2958-8677 and JAST 2958-9568.
+- JHS record lists Crossref and OpenAlex as journal-level indexing/discovery services. This is not an item-level API export.
+- Verified R36-005 full citation and DOI 10.59628/jast.v4i7.2763 from the publisher PDF; authors Riam Abdulbaset Al-Hakimi and Nagi Ali Al-Shaibany.
+- Official DOAJ pages and Semantic Scholar item pages were not retrievable. DOAJ status remains unverified; no unsupported indexing claim recorded.
+- Gate states unchanged.
