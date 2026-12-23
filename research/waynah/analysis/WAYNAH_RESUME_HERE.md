@@ -125,3 +125,14 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - Normalized R36-005 authors and DOI from the publisher PDF: Riam Abdulbaset Al-Hakimi and Nagi Ali Al-Shaibany; DOI 10.59628/jast.v4i7.2763; JAST 4(7), pp.2306–2317; 2026-07-28; CC BY 4.0.
 - DOAJ status for both journals remains unverified: direct official DOAJ records were not accessible; third-party OpenJR data was not treated as authoritative. Semantic Scholar and item-level Crossref/OpenAlex exports remain open.
 - Detailed metadata provenance is appended to `extraction/evidence-extraction-round-37-2026-12-23.md` and `search/source-retrieval-round-36-2026-12-23.md`.
+
+
+## Spatial accessibility and tourism checkpoint — Round 39 (2026-12-23 UTC)
+
+- New extraction artifact: `research/waynah/extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md` (commit `d30bc5e310aa11f7079f13966e9bda316169d70b`).
+- Added four new candidate records: R39-001 Sana'a market distribution (2026; full text); R39-002 Sana'a market-site suitability (2026; abstract only); R39-003 Al-Taiar et al. (2010) physical health-service accessibility in Taiz (full text); R39-004 Garber et al. (2020) national geospatial healthcare accessibility (full text; OpenAlex W3092671884).
+- Updated existing tourism record WYN-ADD-001 / WYN-UN-045 in place after retrieving the full 2019 Aden agency study PDF. Frame 47, 47 distributed, 42 returned, 3 excluded, n=39, 33 items/seven dimensions; online payment mean 2.59, virtual-service components weak. No duplicate row created.
+- Spatial interpretation guardrail: 2026 Sana'a market inventory (209 mapped markets/10 districts) measures market distribution, not route-time accessibility or platform transactions. 2010/2020 studies are healthcare-access methodological analogues, not commercial market evidence.
+- R39-001 and R39-002 share authors and geography; possible data overlap requires adjudication. Garber 2020 is distinct from already catalogued Garber 2025 and Erokhin 2026; compare data lineage.
+- Gate snapshot unchanged: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial. No PRISMA counts or final eligibility decisions.
+- Next: retrieve R39-002 PDF if accessible, compare the two 2026 Sana'a market papers, and map market point evidence against existing COD-AB/claims without rerunning COD-AB.
