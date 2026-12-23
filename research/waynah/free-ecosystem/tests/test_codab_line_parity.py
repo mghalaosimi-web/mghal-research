@@ -47,6 +47,13 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         self.assertGreater(result["left_only_record_count"], 0)
         self.assertGreater(result["right_only_record_count"], 0)
 
+    def test_subcentimeter_geometry_change_is_not_collapsed(self):
+        right = self.left.copy()
+        right.at[0, "geometry"] = LineString([(44.0, 15.0), (44.10000005, 15.1)])
+        result = VALIDATOR.line_record_parity(self.left, right)
+        self.assertFalse(result["multiset_equal"])
+        self.assertEqual(result["geometry_precision_grid_m"], 0.000001)
+
     def test_geometry_mutation_is_detected(self):
         right = self.left.iloc[[2, 0, 1]].copy().reset_index(drop=True)
         right.at[0, "geometry"] = LineString([(44.2, 15.2), (44.31, 15.3)])
