@@ -313,3 +313,11 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - Source claim log `source-claim-verification-log-v1.5.md` now has Addendum v1.6 with exact units, periods, evidence classes, permitted inferences and limitations for R36/R39 claims.
 - Master gap register v1.1 now has Addendum v1.2; MR-05/07/09/10/11/12/16/23/27 remain Partial; MR-01/17/20 pending researcher decision.
 - No PRISMA counts or final inclusion/exclusion decisions.
+
+
+## Provisional quality appraisal checkpoint — Round 40 (2026-12-23 UTC)
+
+- Added `extraction/provisional-quality-appraisal-round-40-2026-12-23.md` with design-specific appraisal for seven empirical/spatial full texts, four legal/doctrinal papers and existing Aden tourism record WYN-ADD-001.
+- R39-004 judged moderate–high for its bounded 2018 healthcare network model; R39-003 moderate for distance-measure relationships in Taiz; R39-001 moderate for market-point distribution in Sana'a; small institutional surveys/panel receive cautious low to low–moderate judgments.
+- These are preliminary qualitative appraisals, not standardized final risk-of-bias scores. Missing full texts remain not appraisable.
+- G7 remains Partial; no gate promoted.
