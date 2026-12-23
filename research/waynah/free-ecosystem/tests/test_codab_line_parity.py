@@ -37,7 +37,7 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         self.assertTrue(VALIDATOR.geom_parity(self.left, right, "yem_adminlines")["multiset_equal"])
         composite = VALIDATOR.line_record_parity(self.left, right)
         self.assertTrue(composite["multiset_equal"])
-        self.assertTrue(composite["record_identity_proven"])
+        self.assertTrue(composite["unique_composite_correspondence_proven"])
 
     def test_attribute_mutation_is_detected(self):
         right = self.left.iloc[[2, 0, 1]].copy().reset_index(drop=True)
@@ -52,7 +52,7 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         right.at[0, "geometry"] = LineString([(44.0, 15.0), (44.1000005, 15.1)])
         result = VALIDATOR.line_record_parity(self.left, right)
         self.assertFalse(result["multiset_equal"])
-        self.assertEqual(result["hausdorff_candidate_tolerance_m"], 0.01)
+        self.assertEqual(result["hausdorff_candidate_tolerance_m"], 0.0005)
 
     def test_geometry_mutation_is_detected(self):
         right = self.left.iloc[[2, 0, 1]].copy().reset_index(drop=True)
@@ -64,11 +64,11 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         duplicate = self.left.iloc[[0, 0]].copy().reset_index(drop=True)
         result = VALIDATOR.line_record_parity(duplicate, duplicate.iloc[::-1].reset_index(drop=True))
         self.assertTrue(result["multiset_equal"])
-        self.assertFalse(result["record_identity_proven"])
+        self.assertFalse(result["unique_composite_correspondence_proven"])
         self.assertEqual(result["ambiguous_attribute_group_count"], 1)
         self.assertEqual(result["ambiguous_record_count"], 4)
         self.assertTrue(result["multiset_equal"])
-        self.assertFalse(result["record_identity_proven"])
+        self.assertFalse(result["unique_composite_correspondence_proven"])
 
     def test_row_order_is_not_reported_as_matching_basis(self):
         result = VALIDATOR.line_record_parity(self.left, self.left.iloc[::-1].reset_index(drop=True))
@@ -80,7 +80,7 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
                         "a_name": None, "geometry": None}]).iloc[0:0].copy()
         result = VALIDATOR.line_record_parity(empty, empty.copy())
         self.assertTrue(result["multiset_equal"])
-        self.assertTrue(result["record_identity_proven"])
+        self.assertTrue(result["unique_composite_correspondence_proven"])
         mismatch = VALIDATOR.line_record_parity(self.left, empty)
         self.assertFalse(mismatch["multiset_equal"])
         self.assertEqual(mismatch["unmatched_left_record_count"], 3)
