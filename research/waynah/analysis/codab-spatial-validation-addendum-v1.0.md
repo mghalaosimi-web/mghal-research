@@ -63,3 +63,9 @@ The first JSON shows one missing Arabic name in `yem_admin0.adm0_name1` and one 
 G9 remains **Partial**. The following are supported by the first actual run: raw-file integrity, ZIP CRC, layer counts, vector CRS, polygon validity, known line exceptions, P-code uniqueness, parent-child integrity and polygon coverage/overlap checks. G9 cannot pass until the corrected script is actually rerun, its JSON is reviewed, geometry parity is adjudicated, and the adminlines row-order limitation and missing Arabic names are documented.
 
 **First-run artifact:** https://github.com/mghalaosimi-web/mghal-research/actions/runs/51199080586/artifacts/17606708355
+
+## Post-execution correction — 2026-12-23
+
+This section supersedes the pre-run statements above that the strict rerun had not yet been verified. Strict GitHub Actions run [51201521636](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636) completed successfully and produced artifact [17607998026](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51201521636/artifacts/17607998026). The artifact JSON reports `overall_status=PASS`, zero errors and warnings, all five layers across GeoJSON/SHP/GDB/XLSX, matching counts, EPSG:4326, no attribute mismatches and no metric geometry mismatches within the implemented tolerances.
+
+G9 nevertheless remains **Partial**, not Pass: `yem_adminlines` is compared by row order rather than an order-independent feature identity, and `yem_admin0.adm0_name1` plus one `yem_adminpoints.name1` value are null. The strict run is a successful execution of implemented checks, not proof beyond those limitations. The old permissive run's PASS remains rejected.
