@@ -26,7 +26,7 @@ No request is made to re-upload COD-AB archives, Manifest, requirements, validat
 
 ## C. Analytical work still to execute
 
-A full recursive inventory is complete: 258 files and 15 nested directories (273 paths excluding the root); see `analysis/REPOSITORY_FILE_INVENTORY_MAIN_2026-12-23.csv`. Content review remains targeted and is recorded separately. internally
+A full recursive inventory is complete: 258 files and 15 nested directories (273 paths excluding the root); see `analysis/REPOSITORY_FILE_INVENTORY_MAIN_2026-12-23.csv`. Content review remains targeted and is recorded separately.
 
 | ID | Priority | Work | Existing evidence | Acceptance criterion |
 |---|---|---|---|---|
