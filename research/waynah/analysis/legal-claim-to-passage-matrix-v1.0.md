@@ -43,3 +43,32 @@ The manuscript's customs-law discussion refers to Law 14/1990 and 2010 amendment
 4. Do not cite Customs Law 14/1990 Art. 53 as unquestionably current until the repeal/amendment conflict is resolved.
 5. Treat the executive regulation as provisionally identified; visually verify the scan's first-page number/date and match it to the Ministry's metadata.
 6. Avoid asserting the existence or absence of a comprehensive data-protection statute until a full current legal inventory is completed.
+
+
+## 4. Customs-law source update — 2026-12-23
+
+### 4.1 Official Customs Authority text located
+
+A previously unrecorded Arabic consolidated text is published on the Yemen Customs Authority website. Its cover/title identifies it as **Customs Law No. 14 of 1990 and its amendments by Law No. 12 of 2010**. The document contains Chapter Six, Section Three, Article 53 at PDF text lines 286–289 (page 12 in the extracted text). The same passage is present in the Authority's English consolidated publication dated/indexed 2025. The Authority's current customs-law page also labels the governing text as Law 14/1990 amended by Law 12/2010.
+
+### 4.2 Later amendments found; full consolidated chain still incomplete
+
+- Law No. 5 of 2020 is reported as amending Law 14/1990. Search results and an article hosted by a Yemeni Ministry of Justice journal refer to the law; a 2025 Ministry of Economy/Investment statute also refers to customs provisions amended by Laws 12/2010 and 5/2020.
+- The same 2025 Ministry text refers to Article 168(4) as amended by Law No. 1 of 1445 AH. The primary text of that amendment was not retrieved in this pass.
+- No retrieved source demonstrates that Article 53 itself was amended by these later instruments. Absence of such a result is not proof that it was not amended.
+
+### 4.3 Reassessment of the 2019 Law 33/2006 letter
+
+The 2019 legal-affairs letter hosted on a university domain remains an authentic-looking reproduced official correspondence, but it is not itself a promulgated statute. Public catalogues of Yemen's 2006 legislation identify Law 33/2006 as the law linking the state budget for fiscal year 2007, not a customs code. The letter's citation to a customs Law 33/2006 therefore conflicts with the accessible legislative catalogue and the Yemen Customs Authority's later official presentation of Law 14/1990. The conflict is narrowed but not legally adjudicated: the original Law 33/2006 text cited in the letter and the corresponding Gazette issue were not obtained.
+
+### 4.4 Claim wording allowed at this stage
+
+The manuscript may state that **the Yemen Customs Authority's published consolidated text of Law 14/1990 (as amended by Law 12/2010) contains Article 53, which subjects postal correspondence/parcels to Arab and international postal agreements and domestic legal provisions in force**. It must identify the source/version and avoid asserting that the retrieved 2010 consolidation is a fully up-to-date consolidated text after all subsequent amendments. Do not infer actual customs practice, postal enforcement, fees, clearance times, or service availability from this provision.
+
+### 4.5 Source references
+
+- Yemen Customs Authority, Arabic consolidated law: https://www.yemen-customs.net/wp-content/uploads/2023/07/Ar-YE-Customs-Law_2010-Amendments.doc.pdf
+- Yemen Customs Authority, current customs-law page: https://www.yemen-customs.net/ar/regulations-2/customs-law/
+- Yemen Customs Authority, English consolidated law (2025 publication): https://www.yemen-customs.net/wp-content/uploads/2025/10/Customs-Law-No.-14-of-1990-and-its-amendments-by-Law-No.-12-of-2010.pdf
+- Ministry of Economy/Industry/Investment, 2025 Investment Law text referencing customs amendments: https://moit.gov.ye/sites/default/files/2025-01/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%20%D8%B1%D9%82%D9%85%20%283%29%20%D9%84%D8%B3%D9%86%D8%A9%201446%20-2025%202.pdf
+- 2019 legal-affairs letter reproduced in university-hosted PDF: https://www.gju.edu.jo/sites/default/files/tenders/stenders-co20101309200.pdf
