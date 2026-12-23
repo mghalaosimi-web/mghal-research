@@ -92,3 +92,16 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact.
 - Protocol v2.1 unchanged. Main code/test/workflow blob SHAs match the code that passed the post-merge run.
 - First action: continue the independent research backlog, beginning with the MR-01 decision and then bilingual raw bibliographic exports; do not repeat COD-AB unless its code/data changes.
+
+
+## Research continuation checkpoint — bibliographic Round 36 (2026-12-23 UTC)
+
+- Current research work is in branch `research/bibliographic-evidence-round-36-2026-12-23`, based on main `d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3`.
+- New discovery artifact: `research/waynah/search/source-retrieval-round-36-2026-12-23.md`, commit `55e33f7604c2b5951c000fa62c8b0e810ad1d6c5`.
+- Round 36 records 13 new candidate sources across payments, e-wallet readiness, cybersecurity, privacy, electronic evidence, customs, trade facilitation and gender/digital inclusion; it also records 8 known overlaps against existing records to prevent duplicate counting.
+- Direct OpenAlex and Crossref REST requests were attempted but not retrievable through the current retrieval interface. No API export/count is claimed; Semantic Scholar and DOAJ exports remain outstanding. Public-web discovery is not equivalent to formal database searching.
+- No final inclusion/exclusion decisions or PRISMA counts were created. Candidate-level full-text retrieval, canonical metadata verification, duplicate-family adjudication and design-appropriate appraisal remain pending.
+- Gate snapshot remains: G1 Pass; G2 Blocked; G3 Partial; G4–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial. See latest dated addendum in `analysis/research-completion-gate-v1.4.md`.
+- MR-01 recommendation remains Scoping Review with PRISMA-ScR reporting for the literature-mapping component, with secondary-data/legal/spatial streams separately synthesized; this is not approved. MR-17 and MR-20 remain pending. No participant contact or data collection.
+- Next research action: retrieve and inspect accessible full texts among R36-001–R36-010 and R36-013; verify journal/DOAJ status and Crossref/OpenAlex metadata; then reconcile candidates against the 64+20+41 inventories before any screening totals.
+- Protocol v2.1 remains unchanged. COD-AB code/data were not changed; no redundant GIS rerun was initiated.
