@@ -296,3 +296,12 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - Existing tourism WYN-ADD-001/WYN-UN-045 full-text status updated in place: 47 frame, 42 returned, 3 excluded, n=39, seven dimensions/33 items; online payment mean 2.59 and virtual-service elements weak. No duplicate record.
 - Detailed evidence: `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`.
 - G10 now has stronger A/G evidence but remains Partial; no other gate promoted. No formal screening/PRISMA totals.
+
+
+## MR decision recommendation checkpoint — 2026-12-23 UTC
+
+- Reviewed the actual MR-01, MR-17 and MR-20 decision records and prepared reasoned recommendations in `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
+- MR-01: recommend Scoping Review with PRISMA-ScR for literature mapping and distinct synthesis streams for legal, statistical, spatial and operational sources. Pending researcher approval.
+- MR-17: recommend secondary-evidence-only for current manuscript; no interviews, surveys, participant contact or user testing. Institutional determination still belongs to researcher/supervisor.
+- MR-20: recommend Scope A documentary traceability; optional Scope B desk-based consistency review only. Expert/user/operational validation deferred and unclaimed.
+- No decision was checked, signed or applied. Protocol v2.1 remains unchanged.
