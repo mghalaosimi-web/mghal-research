@@ -188,3 +188,52 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - Workflow success; 9 tests passed; JSON PASS_WITH_WARNINGS, 0 errors/2 warnings. Both adminlines comparisons are 920/920 unique one-to-one; 0 unmatched/ambiguous.
 - G9 remains Partial for the two source-null Arabic-name fields; derived official short/formal crosswalk exists and raw source remains unchanged.
 - Main SHA is still \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`; PR #2 has not been merged. Next: final PR diff review and squash merge if safe, then post-merge run on main.
+
+
+## Post-merge continuity checkpoint — 2026-12-23 UTC
+
+### Verified GitHub state
+- Final main SHA: \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`.
+- PR #1 merged earlier at \`1c5315e3fe4d5544953419ce388f5b2633fdb626\`.
+- PR #2 (COD-AB validator, tests, crosswalk and continuity corrections) squash-merged at \`b56901224c19bc7bdc81ba45eeddc82fcf63579e\`.
+- PR #4 (re-based customs-law source update) squash-merged at \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`.
+- PR #3 was closed as superseded by PR #4; it was not merged.
+- No active PR remains from this execution before the current continuity-only PR.
+- Protocol v2.1 blob SHA remains \`6055ba1a7100125c8aea3fa7d9eb8cb177a09a4e\`; unchanged.
+
+### Post-merge COD-AB proof
+- Main push run [51213558188](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188), artifact [17613445850](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188/artifacts/17613445850), ran on main merge commit \`b56901224c19bc7bdc81ba45eeddc82fcf63579e\`.
+- Workflow: Success. Unit tests: **9 passed**. Actual JSON: \`PASS_WITH_WARNINGS\`, 0 errors, 2 source-null warnings.
+- Both adminlines comparisons: 920/920 unique composite one-to-one correspondences; 0 unmatched, 0 ambiguous; 0.5 mm data-derived Hausdorff threshold.
+- All four source-file size/SHA checks, ZIP CRC, feature counts, CRS, P-code uniqueness, parent-child and polygon topology checks passed.
+- Two invalid source line geometries remain documented at rows 168 and 171 across GeoJSON/SHP/GDB. Two raw Arabic-name values remain null; the derived sidecar carries formal and short official Yemen names without changing originals.
+- PR #4 changed only legal matrix/gate documentation after the COD-AB run. Final main d39 therefore retains the exact same tested validator/test/requirements/workflow blobs as the post-merge run; their blob SHAs were compared and matched. No COD-AB code or data asset changed in PR #4.
+
+### Gate status
+- G1 Pass.
+- G2 Blocked pending MR-01.
+- G3 Partial; bilingual raw API exports and complete search execution remain.
+- G4 Partial; full deduplication reconciliation remains.
+- G5 Partial; full screening and reasons remain.
+- G6 Partial; full-text retrieval status remains.
+- G7 Partial; final-corpus quality appraisal remains.
+- G8 Partial; official Customs Authority text found, but later amendment/Gazette chain and full manuscript claim mapping remain.
+- G9 Partial; spatial validation and record correspondence pass, but two raw source Arabic-name fields require downstream schema disposition. Do not mark Pass until this is resolved.
+- G10 Partial; full A–N closure remains.
+- G11 Partial; final synthesis depends on evidence closure.
+- G12 Blocked pending MR-01 and valid screening counts.
+- G13 Blocked pending MR-17/institutional ethics decision.
+- G14 Partial; final manuscript/reference/reproduction audit remains.
+
+### Researcher decisions
+- MR-01: Pending.
+- MR-17: Pending.
+- MR-20: Pending. Documentary traceability is recommended first; expert/user/operational validation is not authorized by the decision record.
+- No fieldwork, participant contact, survey, interview, or pilot was conducted.
+
+### Next exact work
+1. Continue G3–G7 with actual bilingual raw search exports, deduplication and screening after MR-01 approval.
+2. Resolve official customs amendment texts and complete legal claim mapping for G8.
+3. Decide short/formal Arabic name mapping for the two country-level COD-AB nulls; preserve raw data.
+4. Complete A–N and requirement-to-evidence traceability.
+5. Finish manuscript/reference 1:1 audit and reproduction package.

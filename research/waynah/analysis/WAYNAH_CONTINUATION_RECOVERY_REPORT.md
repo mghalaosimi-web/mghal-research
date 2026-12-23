@@ -74,3 +74,10 @@ G9 remains Partial pending the downstream short/formal name schema decision and 
 ## Latest PR-head check — 2026-12-23 UTC
 
 The current PR #2 head \`98ee927f79fbf626c85f47418f3dff7bae330467\` was tested by run [51212457616](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616), artifact [17612802298](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51212457616/artifacts/17612802298). Workflow succeeded; 9 tests passed; JSON PASS_WITH_WARNINGS, 0 errors, 2 warnings. Adminlines is 920/920 uniquely matched in both format comparisons at 0.5 mm; no row-order matching, unmatched or ambiguous groups. G9 remains Partial only for the two null Arabic source fields and their downstream schema representation. Raw assets and protocol are unchanged. PR #2 is still open; main SHA remains \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`.
+
+
+## Final recovery verification — 2026-12-23 UTC
+
+Current main SHA: \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`. PR #2 merged at b56901224c19bc7bdc81ba45eeddc82fcf63579e; PR #4 merged at d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3; PR #3 closed as superseded. Latest post-merge COD-AB run 51213558188 and artifact 17613445850 were inspected: workflow success, 9 tests, JSON PASS_WITH_WARNINGS, 0 errors, 2 source-null warnings; 920/920 unique adminlines correspondences in both cross-format comparisons. Main code/test/workflow blobs match the tested commit; PR #4 was documentation-only.
+
+G9 remains Partial for the two raw-null Arabic names and their downstream schema disposition. G8 remains Partial for the incomplete later amendment chain. MR-01/MR-17/MR-20 remain Pending. No participant contact or fieldwork occurred. Next work is the independent research backlog, not repeating COD-AB.

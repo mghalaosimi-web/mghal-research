@@ -139,3 +139,15 @@ The strict COD-AB run has been reviewed and the reports corrected. Next step is 
 - G9 remains Partial pending downstream label-schema disposition. MR-01/MR-17/MR-20 remain Pending. No participant activity.
 - Files updated: validator, adminlines tests, crosswalk, COD-AB addendum/status, gate matrix, recovery/continuity/resume/session/handover reports. See this branch's Git history for the documentation commit SHA.
 - Next: final PR #2 review, merge if safe, then rerun on main. PR #3 customs-law source update remains separate.
+
+
+## Post-merge execution session — 2026-12-23 UTC
+
+- Reviewed PR #2 (13 changed files, 44 commits); protocol v2.1 unchanged; no original source assets modified; 9 tests passed; latest PR-head JSON PASS_WITH_WARNINGS with 0 errors/2 source-null warnings.
+- Added a COMMENT review and squash-merged PR #2 at \`b56901224c19bc7bdc81ba45eeddc82fcf63579e\`.
+- Verified main push workflow 51213558188 on the PR #2 merge commit; all workflow steps succeeded, 9 tests passed, artifact 17613445850 downloaded and inspected. Both adminlines comparisons are 920/920 unique, no unmatched/ambiguous records.
+- Reviewed PR #3 customs update, detected its gate row was stale relative to PR #2. Rebased its two documentation changes onto main as PR #4, preserving current G9. Closed PR #3 as superseded. Reviewed and squash-merged PR #4 at \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`.
+- Verified final main code/test/requirements/workflow blob SHAs equal those tested by run 51213558188; PR #4 changed only legal matrix and gate documentation.
+- Main now has PR #1, #2 and #4 merged; PR #3 closed unmerged. No fieldwork occurred. MR-01/MR-17/MR-20 remain Pending.
+- G9 remains Partial for two raw-null Arabic source fields despite complete spatial/record parity; G8 remains Partial due incomplete amendment texts. Research is not complete or publication-ready.
+- Next: continue G3–G7 and legal/fieldwork decisions; do not rerun COD-AB absent code/data changes.

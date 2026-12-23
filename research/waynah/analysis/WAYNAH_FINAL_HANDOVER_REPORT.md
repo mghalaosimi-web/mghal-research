@@ -157,3 +157,12 @@ PR #2 remains open pending final review and merge. PR #3 remains open for custom
 - Two invalid line records (168,171) remain documented source exceptions. Two Arabic source fields remain null; official formal/short variants are preserved in a derived sidecar. Raw files are unchanged.
 - G9 remains Partial pending downstream schema disposition of the two raw-null fields. MR-01, MR-17 and MR-20 remain Pending.
 - PR #2 is ready for final content review and possible squash merge; after merge, rerun COD-AB on main. No PR #2 merge has yet occurred at this checkpoint.
+
+
+## Final main handover — 2026-12-23 UTC
+
+Main is now \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`. PR #2 was squash-merged at \`b56901224c19bc7bdc81ba45eeddc82fcf63579e\`; PR #4 customs-law documentation was squash-merged at \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`. PR #3 was closed as superseded. Protocol v2.1 is unchanged.
+
+Post-merge main COD-AB run [51213558188](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188), artifact [17613445850](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188/artifacts/17613445850), succeeded on merge commit b56901224c19bc7bdc81ba45eeddc82fcf63579e. Nine tests passed. JSON is PASS_WITH_WARNINGS, 0 errors, 2 source-null warnings. Adminlines is 920/920 uniquely matched in both format comparisons at a 0.5 mm threshold; all integrity, CRC, counts, CRS, P-code, parent-child and polygon topology checks passed. The final main d39 has identical validator/test/requirements/workflow blobs; PR #4 changed only legal documentation.
+
+G9 remains Partial because two raw Arabic source fields are null and their downstream schema representation is not yet selected. Two invalid line geometries at rows 168/171 remain documented source exceptions. G8 remains Partial because later customs-law amendment texts and complete manuscript claim mapping remain outstanding. G1 Pass; G2 Blocked; G3–G8 partial/blocked as recorded in the gate; G10–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial. MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact occurred. The research is not complete or publication-ready.
