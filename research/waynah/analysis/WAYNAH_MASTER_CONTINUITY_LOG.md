@@ -267,3 +267,12 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 2. Verify DOI, journal identity and DOAJ status; retrieve Crossref/OpenAlex/Semantic Scholar metadata when endpoints permit, preserving raw responses and run metadata.
 3. Compare candidates against existing registers, assess publication families/sample overlap, and only then create canonical records.
 4. Complete bilingual search coverage, deduplication, staged screening and design-specific quality appraisal; do not calculate PRISMA totals before counts are reproducible.
+
+
+## Full-text extraction checkpoint — Round 37 (2026-12-23 UTC)
+
+- Retrieved and inspected seven full-text PDFs from publisher/official pages: Al-Maleh 2026 (45 pp.; 28-observation balanced panel, 4 units × 7 quarters, 2018 Q2–2019 Q4); Al-Hakimi & Al-Shaibany 2026 (12 pp.; MCIT population 70, n=30, response 42.8%, post-hoc power .42, single-ministry self-report); Al-Amdi 2026 (41 pp., doctrinal legal analysis); Al-Walidi 2026 (21 pp., doctrinal legal analysis); Al-Mhbashi 2025 (26 pp., descriptive/comparative legal analysis); Al-Ghushami 2020 (13 pp., historical legal analysis); Alammar 2026 (28 pp.; 230 distributed, 185 returned, 5 excluded, n=180, stated response 74% uses the final analytic denominator).
+- Detailed source-by-source extraction, limits and preliminary appraisal are in `extraction/evidence-extraction-round-37-2026-12-23.md`.
+- Important interpretation controls: Al-Maleh's positive panel coefficient is an association, not causality/current adoption; MCIT results are exploratory and underpowered; Alammar measures employee survey constructs rather than actual customs clearance times/transactions; legal authors' conclusions are not primary law. The 2020 article's bill-status statement is historical only.
+- G6 remains Partial (six candidates unresolved/metadata only); G7 remains Partial (preliminary notes, not full standardized appraisal). All other gate states remain as previously recorded.
+- No final eligibility decisions or PRISMA counts. No interviews, surveys, participant contact or human-data collection performed by this research task.
