@@ -19,6 +19,7 @@ EXPECTED = {
 }
 LAYERS = ["yem_admin0","yem_admin1","yem_admin2","yem_adminlines","yem_adminpoints"]
 IGNORED = {"fid","objectid","ogc_fid","shape_length","shape_area","geometry","geom"}
+LINE_PRECISION_GRID_M = 0.000001
 KEYS = {
  "yem_admin0":["adm0_pcode"], "yem_admin1":["adm1_pcode"], "yem_admin2":["adm2_pcode"],
  "yem_adminpoints":["pcode"], "yem_adminlines":["a_pcode","b_pcode","line_code","level"]
@@ -123,7 +124,7 @@ def _line_coordinate_components(geom):
   raise ValueError("Unexpected adminlines geometry type: "+geom.geom_type)
  canonical_parts=[]
  for part in parts:
-  coords=[(int(round(float(x)/0.01)),int(round(float(y)/0.01))) for x,y,*_ in part.coords]
+  coords=[(int(round(float(x)/LINE_PRECISION_GRID_M)),int(round(float(y)/LINE_PRECISION_GRID_M))) for x,y,*_ in part.coords]
   forward=tuple(coords); reverse=tuple(reversed(coords))
   canonical_parts.append(min(forward,reverse))
  return sorted(canonical_parts)
@@ -183,7 +184,7 @@ def geom_parity(a,b,layer):
   right=_metric_geometry_signatures(b)
   report=_multiset_report(left,right,"order_independent_metric_geometry_multiset_1cm")
   report.update({"geometry_mismatch_count":report["left_only_record_count"]+report["right_only_record_count"],
-                 "precision_grid_m":0.01})
+                 "precision_grid_m":LINE_PRECISION_GRID_M})
   return report
  mismatches=[]; max_hd=0.0; max_area=0.0
  ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
@@ -217,9 +218,16 @@ def _duplicate_line_context(df, common):
   for pos,value in enumerate(signatures):
    if value==signature:
     row=df.iloc[pos]
+    metric_geom=gpd.GeoSeries([row.geometry],crs=df.crs).to_crs("EPSG:6933").iloc[0]
+    canonical_geom=shapely.normalize(metric_geom)
     rows.append({"source_row_position_for_diagnostics_only":int(pos),
                  "attributes":{c:norm(row[c]) for c in common},
-                 "geometry_type":row.geometry.geom_type if row.geometry is not None else None})
+                 "geometry_type":row.geometry.geom_type if row.geometry is not None else None,
+                 "source_wkb_sha256":hashlib.sha256(row.geometry.wkb).hexdigest() if row.geometry is not None else None,
+                 "canonical_metric_wkb_sha256":hashlib.sha256(shapely.to_wkb(canonical_geom,byte_order=1)).hexdigest() if metric_geom is not None else None,
+                 "geometry_length_m":float(metric_geom.length) if metric_geom is not None else None,
+                 "geometry_is_valid":bool(metric_geom.is_valid) if metric_geom is not None else None,
+                 "geometry_validity_reason":shapely.is_valid_reason(metric_geom) if metric_geom is not None else None})
   details.append({"signature":signature,"count":count,"rows":rows})
  return details
 
@@ -227,7 +235,7 @@ def line_record_parity(a,b):
  common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
  left=_line_signatures(a,common,True); right=_line_signatures(b,common,True)
  report=_multiset_report(left,right,"order_independent_composite_attributes_plus_metric_geometry")
- report.update({"common_fields":common,"geometry_precision_grid_m":0.01,
+ report.update({"common_fields":common,"geometry_precision_grid_m":LINE_PRECISION_GRID_M,
                 "duplicate_signature_details_left":_duplicate_line_context(a,common),
                 "duplicate_signature_details_right":_duplicate_line_context(b,common)})
  return report
