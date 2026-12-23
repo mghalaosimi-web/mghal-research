@@ -240,7 +240,7 @@ def line_record_parity(a,b):
  for pos,(_,row) in enumerate(b.iterrows()): right_groups[_attribute_signature(row,common)].append(pos)
  left_metric=list(gpd.GeoSeries(a.geometry,crs=a.crs).to_crs("EPSG:6933"))
  right_metric=list(gpd.GeoSeries(b.geometry,crs=b.crs).to_crs("EPSG:6933"))
- unique_matches=[]; ambiguous_groups=[]; unmatched_left=[]; unmatched_right=[]
+ unique_matches=[]; ambiguous_groups=[]; unmatched_groups=[]; unmatched_left=[]; unmatched_right=[]
  candidate_matched=0; max_unique_distance=0.0
  for signature in sorted(set(left_groups)|set(right_groups)):
   li=left_groups.get(signature,[]); ri=right_groups.get(signature,[])
@@ -282,6 +282,13 @@ def line_record_parity(a,b):
    })
   else:
    unmatched_left.extend(li); unmatched_right.extend(ri)
+   unmatched_groups.append({
+    "attribute_signature_sha256":hashlib.sha256(signature.encode("utf-8")).hexdigest(),
+    "left_row_positions_diagnostic":[int(x) for x in li],
+    "right_row_positions_diagnostic":[int(x) for x in ri],
+    "hausdorff_distance_matrix_m":distances,
+    "nearest_candidate_distance_m":min((d for row in distances for d in row),default=None)
+   })
  unmatched_count=len(unmatched_left)+len(unmatched_right)
  multiset_equal=unmatched_count==0 and len(a)==len(b)
  return {
@@ -297,6 +304,7 @@ def line_record_parity(a,b):
   "ambiguous_attribute_group_count":len(ambiguous_groups),
   "ambiguous_record_count":sum(g["left_count"]+g["right_count"] for g in ambiguous_groups),
   "ambiguous_attribute_groups":ambiguous_groups[:50],
+  "unmatched_attribute_groups":unmatched_groups[:50],
   "unique_matches_diagnostic":unique_matches[:100],
   "max_unique_match_hausdorff_m":max_unique_distance,
   "geometry_precision_grid_m":LINE_PRECISION_GRID_M,
