@@ -3,8 +3,18 @@ on:
   push:
     branches:
       - feat/waynah-research-final-evidence-closure
+    paths:
+      - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
+      - "research/waynah/free-ecosystem/validate_codab_yem.py"
+      - "research/waynah/free-ecosystem/requirements-codab.txt"
+      - ".github/workflows/codab-validation-r2.yml"
   pull_request:
     branches: [main]
+    paths:
+      - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
+      - "research/waynah/free-ecosystem/validate_codab_yem.py"
+      - "research/waynah/free-ecosystem/requirements-codab.txt"
+      - ".github/workflows/codab-validation-r2.yml"
   workflow_dispatch:
 permissions:
   contents: read
