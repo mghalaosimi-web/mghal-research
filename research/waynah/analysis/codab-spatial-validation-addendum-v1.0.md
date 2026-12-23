@@ -120,3 +120,13 @@ These paired records share the same non-geometry attributes and their geometries
 The validator precision grid has been tightened to 0.000001 m (1 micrometre), which is substantially larger than the near-numerical metric discrepancies measured in the earlier row-wise parity checks, but much finer than 1 cm. The duplicate diagnostic now additionally records source WKB SHA-256, canonical metric WKB SHA-256, metric length, geometry validity and validity reason. A new unit test verifies that a 5 mm geometry change is not collapsed by the new grid.
 
 Latest strict PR validation run [51207982717](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207982717) is pending at this addendum revision. Its JSON must be inspected before deciding whether composite duplicate ambiguity remains. G9 stays **Partial** until that result is reviewed and the two null Arabic source fields are adjudicated or formally retained as documented source omissions.
+
+
+## Official Arabic country-name crosswalk — 2026-12-23
+
+The null-name context identifies both affected features as country-level Yemen records. An official Yemen Parliament page identifies the country as «الجمهورية اليمنية» and describes «اليمن» as the short name: https://yemenparliament.gov.ye/Yemen.
+
+A derived, provenance-tracked sidecar was added at:
+\`research/waynah/free-ecosystem/codab_yem_derived_name_crosswalk.csv\`
+
+It maps the two null records (admin0 P-code YEM; adminpoints P-code YEM / source ID 282) to the formal Arabic country name. The original COD-AB files and original null values remain unchanged. This is an explicit derived crosswalk, not a claim that the source attribute was populated. The short-vs-formal label choice remains a schema decision; the crosswalk records that limitation. G9 remains Partial until the 1 micrometre adminlines rerun is reviewed and the derived-name convention is accepted for the analysis output.
