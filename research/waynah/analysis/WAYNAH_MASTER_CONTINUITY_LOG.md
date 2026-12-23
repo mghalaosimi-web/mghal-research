@@ -237,3 +237,33 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 3. Decide short/formal Arabic name mapping for the two country-level COD-AB nulls; preserve raw data.
 4. Complete A–N and requirement-to-evidence traceability.
 5. Finish manuscript/reference 1:1 audit and reproduction package.
+
+
+## Bibliographic evidence checkpoint — Round 36 (2026-12-23 UTC)
+
+### Work completed
+- Executed a focused bilingual public-web discovery pass using the existing A–N query asset; did not modify the search strategy or protocol.
+- Saved `search/source-retrieval-round-36-2026-12-23.md` (13 new candidates; 8 known overlaps; DOI/title checks against repository index).
+- New candidate clusters: e-wallet readiness; financial-service awareness; electronic payment panel data; government cybersecurity; cybersecurity governance; cybercrime law; privacy of communications; electronic evidence; e-commerce data protection; customs valuation; trade-facilitation indicators; IMF customs diagnostic; displaced women's digital inclusion.
+- Explicitly excluded from the new batch as duplicates/known records: Erokhin 2026, Al-Azazi & Al-Rafeeq 2024, Qatran & Al-Omari 2026 (WYN-FT-011), Alhariry 2025, Al-Azam et al. 2023, Alrajawy 2017/Aleryani-33 title variant, Isaac et al. 2019, and Al-Kumaim 2025.
+
+### Search-method boundary
+- Direct OpenAlex Works and Crossref REST endpoints were attempted but were not retrievable through the available retrieval interface. No API execution, total-results count, pagination, or raw JSON export is claimed.
+- Semantic Scholar and DOAJ exports remain outstanding. Public-web discovery is not substituted for formal database searching.
+- No code or independent software pipeline was developed. Existing script audit remains the source for OpenAlex/Crossref script limitations.
+
+### Gate state after Round 36
+- G1 Pass; G2 Blocked; G3 Partial; G4 Partial; G5 Partial; G6 Partial; G7 Partial; G8 Partial; G9 Partial; G10 Partial; G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No gate advanced: this round is discovery, not full-text screening, appraisal, legal primary-source verification, or synthesis.
+
+### Decisions and safeguards
+- MR-01: pending. Existing recommendation favors a scoping review with PRISMA-ScR reporting for literature mapping, while treating legal, spatial and secondary-statistical evidence as distinct streams. No approval recorded.
+- MR-17: pending; no interviews, surveys, participant contact or human-data collection.
+- MR-20: pending; documentary requirement-to-evidence traceability is recommended as first stage only; no empirical validation authorized.
+- Protocol v2.1 unchanged. No COD-AB rerun or product-repository work performed.
+
+### Exact next research work
+1. Retrieve accessible full texts for R36-001–R36-010 and R36-013 and record per-record access status.
+2. Verify DOI, journal identity and DOAJ status; retrieve Crossref/OpenAlex/Semantic Scholar metadata when endpoints permit, preserving raw responses and run metadata.
+3. Compare candidates against existing registers, assess publication families/sample overlap, and only then create canonical records.
+4. Complete bilingual search coverage, deduplication, staged screening and design-specific quality appraisal; do not calculate PRISMA totals before counts are reproducible.
