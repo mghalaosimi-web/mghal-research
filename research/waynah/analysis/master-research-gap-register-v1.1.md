@@ -159,3 +159,33 @@ P0: strict COD-AB rerun; MR-01 decision; formal database search/exports and comp
 P1: Findex weighted analysis; HOTOSM download/validation if used; final-corpus appraisal; MR-17 decision.  
 P2: full A-N synthesis and framework traceability.  
 P3: final manuscript, citation-reference reconciliation, journal fit and reproduction package.
+
+
+## Addendum v1.2 — Research progress reconciliation (2026-12-23)
+
+This update records actual research work after the initial 2026-12-21 register. It does not mark any P0/P1 task Closed.
+
+| ID | Updated status | Evidence / remaining acceptance criteria |
+|---|---|---|
+| MR-01 | Recommendation prepared; Pending researcher | Recommendation memo supports Scoping Review/PRISMA-ScR for literature mapping with separate evidence streams. Researcher decision/signature still required. |
+| MR-02 | Partial | Existing bilingual A–N query asset used for targeted discovery rounds 36/39; source-specific reproducible formal queries and execution logs remain incomplete. |
+| MR-03 | Blocked/partial alternatives | 13 new candidates plus four spatial candidates identified; direct OpenAlex/Crossref API exports not retrieved; one OpenAlex record (W3092671884) found via public index; Semantic Scholar/DOAJ exports outstanding. |
+| MR-05 | Partial | Eight DOI/title overlaps recorded in Round 36; R39-001/R39-002 and Garber research lineage flagged for publication-family review; full-corpus pairwise deduplication not complete. |
+| MR-06 | Partial | Candidate sets staged with no final Include/Exclude decisions; no screening totals. |
+| MR-07 | Partial | Seven Round 36 full texts and three Round 39 full texts retrieved; remaining candidate full texts unresolved. Existing WYN-ADD-001 tourism full text updated in place. |
+| MR-08 | Partial | Known duplicate/companion relations identified; R39-001/R39-002 same authors/geography and Garber 2020/2025/2026 lineage need data-overlap comparison. |
+| MR-09 | Partial | Full-text extractions saved in Round 37 and Round 39; source retrieval still incomplete across the corpus. |
+| MR-10 | Partial | Preliminary design-aware appraisal notes recorded; no standardized risk-of-bias/quality appraisal of the final eligible corpus. |
+| MR-11 | Partial | Claim verification addendum v1.6 records bounded claims for new spatial, payment, customs, cybersecurity, legal and tourism sources; complete manuscript claim ledger still incomplete. |
+| MR-12 | Partial | New doctrinal papers added, but primary-law currentness/amendment verification remains open; no current legal status inferred from secondary articles. |
+| MR-16 | Partial | Matrix addendum v2.10 updates A/B/C/D/G/L/M/N; E/F/H/I/J/K remain with prior gaps. No A–N closure. |
+| MR-17 | Recommendation prepared; Pending researcher/institution | Secondary-only current manuscript recommended; no participants contacted and no fieldwork performed. Formal institutional determination remains. |
+| MR-20 | Recommendation prepared; Pending researcher | Scope A documentary traceability recommended; optional Scope B desk-based conceptual review. No empirical validation authorized or claimed. |
+| MR-23 | Partial | WYN-ADD-001/WYN-UN-045 citation and full-text metadata updated; R36-005 DOI/authors normalized; final 1:1 citation/reference audit remains incomplete. |
+| MR-27 | Partial | New extraction, continuity, gate and matrix files saved; complete reproducibility package remains incomplete. |
+
+### Research-stage boundary
+- Protocol v2.1 unchanged.
+- No participant activity, interviews, surveys or contact.
+- No COD-AB rerun; no product implementation or software engineering work.
+- No final PRISMA counts, final eligibility decisions or gate completion claims.
