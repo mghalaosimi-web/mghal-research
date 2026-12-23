@@ -63,3 +63,8 @@ A full recursive inventory is complete: 258 files and 15 nested directories (273
 ## F. Current decision
 
 The research is **not ready for journal submission**. Main blockers are MR-01/G2/G12, incomplete screening and full-text decisions, G9 strict rerun and geometry parity, Findex weighted analysis, legal currentness reconciliation, G7 final corpus appraisal, G10/G11 synthesis and G14 reference/manuscript audit.
+
+
+## Repository integration update — 2026-12-23
+
+PR #1 has been squash-merged into `main` at `1c5315e3fe4d5544953419ce388f5b2633fdb626`. The 31 reviewed change paths are integrated. This does not close the research tasks listed above. Post-merge strict COD-AB run 51204620201 is executing on the merge commit; review its artifact before marking post-merge validation complete. G9 remains Partial until order-independent adminlines record matching and the two null source-name fields are adjudicated.
