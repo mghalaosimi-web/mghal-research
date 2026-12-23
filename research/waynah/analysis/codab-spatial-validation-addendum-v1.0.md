@@ -130,3 +130,20 @@ A derived, provenance-tracked sidecar was added at:
 \`research/waynah/free-ecosystem/codab_yem_derived_name_crosswalk.csv\`
 
 It maps the two null records (admin0 P-code YEM; adminpoints P-code YEM / source ID 282) to the formal Arabic country name. The original COD-AB files and original null values remain unchanged. This is an explicit derived crosswalk, not a claim that the source attribute was populated. The short-vs-formal label choice remains a schema decision; the crosswalk records that limitation. G9 remains Partial until the 1 micrometre adminlines rerun is reviewed and the derived-name convention is accepted for the analysis output.
+
+
+## 1 micrometre run rejected; candidate-graph method adopted — 2026-12-23
+
+The 1 micrometre run [51208156938](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51208156938), artifact [17611285312](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51208156938/artifacts/17611285312), failed cross-format adminlines parity: 830/920 candidate signature matches and 90 unmatched records per side for both SHP and GDB. The JSON had zero warnings for geometry identity but four failures, so this run is explicitly rejected as a valid parity result. It demonstrated that a 1 micrometre coordinate grid is too strict for the observed cross-format serialization differences.
+
+The validator now uses an order-independent, attribute-grouped bipartite candidate comparison:
+- Group records by all shared non-ignored source attributes.
+- Reproject line geometries to EPSG:6933.
+- Build candidate edges where Hausdorff distance is at most 0.01 m.
+- Accept a record match only where the candidate graph is one-to-one (degree 1 on both sides).
+- Report groups with multiple candidates as ambiguous, groups with no candidate as unmatched, and retain the full distance matrix for diagnostics.
+- Do not use row order or fabricate IDs.
+
+The geometry-only multiset remains a separate 1 cm canonical diagnostic; the composite candidate graph is the decision-bearing comparison. The test suite now includes a 5 cm mutation test and duplicate ambiguity checks. Six unit tests are expected in the next run.
+
+Latest candidate-graph code and tests are on PR #2. The next Actions artifact must be reviewed before any claim of adminlines parity. G9 remains **Partial**.
