@@ -44,8 +44,8 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         right.at[0, "a_name"] = "Changed"
         result = VALIDATOR.line_record_parity(self.left, right)
         self.assertFalse(result["multiset_equal"])
-        self.assertGreater(result["left_only_record_count"], 0)
-        self.assertGreater(result["right_only_record_count"], 0)
+        self.assertGreater(result["unmatched_left_record_count"], 0)
+        self.assertGreater(result["unmatched_right_record_count"], 0)
 
     def test_five_centimeter_geometry_change_is_not_matched(self):
         right = self.left.copy()
@@ -65,15 +65,15 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         result = VALIDATOR.line_record_parity(duplicate, duplicate.iloc[::-1].reset_index(drop=True))
         self.assertTrue(result["multiset_equal"])
         self.assertFalse(result["record_identity_proven"])
-        self.assertEqual(result["duplicate_signature_groups_left"], 1)
-        self.assertEqual(result["duplicate_records_left"], 1)
-        self.assertEqual(len(result["duplicate_signature_details_left"]), 1)
-        self.assertEqual(len(result["duplicate_signature_details_left"][0]["rows"]), 2)
+        self.assertEqual(result["ambiguous_attribute_group_count"], 1)
+        self.assertEqual(result["ambiguous_record_count"], 4)
+        self.assertTrue(result["multiset_equal"])
+        self.assertFalse(result["record_identity_proven"])
 
     def test_row_order_is_not_reported_as_matching_basis(self):
         result = VALIDATOR.line_record_parity(self.left, self.left.iloc[::-1].reset_index(drop=True))
         self.assertNotIn("row_order", result["match_basis"])
-        self.assertIn("metric_geometry", result["match_basis"])
+        self.assertIn("hausdorff", result["match_basis"])
 
 
 if __name__ == "__main__":
