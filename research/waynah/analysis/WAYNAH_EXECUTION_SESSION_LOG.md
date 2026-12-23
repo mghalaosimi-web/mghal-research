@@ -185,3 +185,15 @@ G1 Pass; G2 Blocked; G3 Partial; G4–G11 Partial; G12 Blocked; G13 Blocked; G14
 
 ### Stop point / next action
 Continue actual source retrieval: obtain and inspect accessible full texts for R36-001–R36-010 and R36-013, verify journal/DOAJ and DOI metadata, check publication/sample overlap against the existing 64+20+41 inventories, then perform screening and appraisal. Keep G2/G3 and all other gates at their evidenced states.
+
+
+## Session 2026-12-23 — Round 37 full-text retrieval and preliminary extraction
+
+- Retrieved seven open full-text PDFs from publisher/official pages: R36-003, R36-005, R36-006, R36-007, R36-008, R36-009 and R36-010.
+- Read/inspected methods, samples, key findings, legal method and limitations; saved `extraction/evidence-extraction-round-37-2026-12-23.md`.
+- R36-003: balanced panel, 28 observations, four cross-sectional units × seven quarters; positive coefficient association only.
+- R36-005: 30/70 MCIT decision-makers, 42.8% response, post-hoc power 0.42; exploratory single-ministry self-report.
+- R36-010: 230 distributed, 185 returned, 5 outliers excluded, final n=180; denominator ambiguity on response rate; sample bounded to Sana'a Customs Authority staff.
+- R36-006–009 are legal doctrinal sources; no empirical sample. R36-009's 2020 legal-status assertions are not current-law evidence.
+- Remaining candidate full texts not yet retrieved: R36-001, R36-002, R36-004, R36-013. Institutional sources R36-011/012 need deeper source verification.
+- No final screening, standardized risk-of-bias score or PRISMA accounting. No gate advanced to Pass.
