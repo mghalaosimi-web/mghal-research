@@ -223,3 +223,11 @@ Continue actual source retrieval: obtain and inspect accessible full texts for R
 - Read all three underlying decision records and prepared the reasoned recommendation memo `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
 - Recommended Scoping Review/PRISMA-ScR for literature mapping; secondary-evidence-only current manuscript/no participant activity; and documentary traceability (optional desk-based conceptual consistency) for framework work.
 - No decision approved on the researcher's behalf. MR-01, MR-17 and MR-20 remain Pending; no participant activity authorized or performed.
+
+
+## Session 2026-12-23 — A–N matrix, claim log and gap register reconciliation
+
+- Added matrix Addendum v2.10 to `fourteen-domain-evidence-coverage-and-gap-matrix-v2.9.md` for new A/B/C/D/G/L/M/N evidence; no domain closed.
+- Added claim-verification Addendum v1.6 with bounded claims and inference restrictions for the new studies.
+- Added progress reconciliation Addendum v1.2 to master research gap register; updated task progress without marking items closed.
+- G10 remains Partial; no PRISMA accounting.
