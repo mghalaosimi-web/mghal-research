@@ -80,3 +80,15 @@ Do not edit protocol v2.1; do not delete raw evidence; do not fabricate values o
 - PR #2: \`fix/codab-order-independent-line-parity\`; PR #3: customs-law source update. Fetch live heads before action.
 - MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact.
 - First action: inspect latest PR #2 head/checks and final diff; if safe, squash-merge PR #2, then run strict COD-AB on main and update the main SHA.
+
+
+## Current main resume state — 2026-12-23 UTC
+
+- Repository main: \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`.
+- PR #2 merged: \`b56901224c19bc7bdc81ba45eeddc82fcf63579e\`; PR #4 merged: \`d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3\`; PR #3 closed as superseded.
+- Post-merge main COD-AB run [51213558188](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188), artifact [17613445850](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188/artifacts/17613445850): success, 9 tests, JSON PASS_WITH_WARNINGS (0 errors/2 source-null warnings).
+- Adminlines: 920/920 unique composite matches in GeoJSON↔SHP and GeoJSON↔GDB; 0 unmatched/ambiguous; 0.5 mm threshold. Two invalid line exceptions at rows 168/171 remain documented. Two Arabic source fields remain null; official short/formal crosswalk is preserved separately.
+- G9 remains Partial pending downstream schema disposition. G8 remains Partial due incomplete later customs-law amendment chain.
+- MR-01, MR-17 and MR-20 remain Pending. No fieldwork or participant contact.
+- Protocol v2.1 unchanged. Main code/test/workflow blob SHAs match the code that passed the post-merge run.
+- First action: continue the independent research backlog, beginning with the MR-01 decision and then bilingual raw bibliographic exports; do not repeat COD-AB unless its code/data changes.
