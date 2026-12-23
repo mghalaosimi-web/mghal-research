@@ -82,3 +82,16 @@ This round adds **13 candidate records** and explicitly records **8 known overla
 6. Continue Arabic institutional repository searches across Yemeni universities and journals, recording exact queries and results.
 
 **Round 36 conclusion:** concrete new evidence candidates and duplicate controls have been saved. No gate is declared complete, and the research remains open and not ready for submission.
+
+
+## 7. Full-text retrieval update — Round 37 (2026-12-23)
+
+The following Round 36 candidates have since had publisher/official full-text PDFs retrieved and inspected: R36-003 (45 pp.), R36-005 (12 pp.), R36-006 (41 pp.), R36-007 (21 pp.), R36-008 (26 pp.), R36-009 (13 pp.) and R36-010 (28 pp.). The detailed extraction, design, sample, limits and preliminary appraisal are preserved in `research/waynah/extraction/evidence-extraction-round-37-2026-12-23.md`.
+
+Key extraction corrections:
+- R36-003 has 28 valid observations in a balanced panel (4 cross-sectional units × 7 quarters, 2018 Q2–2019 Q4), not an unspecified "group" of institutions. TEC is positively associated with INC in pooled/fixed/random models, but the small two-variable panel does not establish causality or current national adoption.
+- R36-005 population is 70 MCIT cybersecurity decision-makers; n=30, response rate 42.8%, post-hoc power 0.42, self-report and one ministry only. Interpret as exploratory case evidence.
+- R36-010 population is 320; 230 distributed, 185 returned, five excluded, final n=180. The reported 74% response rate uses 180/230; returned-questionnaire rate is 185/230 = 80.4%. The paper's sample is Sana'a-centred and self-reported.
+- R36-006 to R36-009 are doctrinal legal analyses, not empirical evidence. R36-009's statement that a cybercrime bill was still under consideration is a 2020 historical snapshot, not a verified 2026 legal status.
+
+Remaining candidates R36-001, R36-002, R36-004 and R36-013 remain abstract/metadata only; R36-011 and R36-012 remain institutional profile/landing-page sources. No final inclusion decisions or PRISMA counts were assigned.
