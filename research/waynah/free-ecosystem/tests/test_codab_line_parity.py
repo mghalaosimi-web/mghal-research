@@ -60,6 +60,8 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         self.assertFalse(result["record_identity_proven"])
         self.assertEqual(result["duplicate_signature_groups_left"], 1)
         self.assertEqual(result["duplicate_records_left"], 1)
+        self.assertEqual(len(result["duplicate_signature_details_left"]), 1)
+        self.assertEqual(len(result["duplicate_signature_details_left"][0]["rows"]), 2)
 
     def test_row_order_is_not_reported_as_matching_basis(self):
         result = VALIDATOR.line_record_parity(self.left, self.left.iloc[::-1].reset_index(drop=True))
