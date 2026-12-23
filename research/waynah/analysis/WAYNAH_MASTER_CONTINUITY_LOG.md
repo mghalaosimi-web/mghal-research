@@ -126,3 +126,44 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 - The latest completed strict artifact before merge is run 51203924224 / artifact 17608776713; it reported PASS for implemented checks, but G9 remains Partial for the same line-record identity and missing-name limitations.
 - Post-merge documentation corrections were committed to main: execution report `150ffc9720d50acfb6a724661291d6735ca5b9e1`; recovery report `b96ab4a89153e7aed20f537702de440ff4fc0649`; handover `83c31dc749d0453619ab024018c09b6f65a5d6e5`; resume file `e31dbfc0e9304190a5b7bac5b2ee368f90c8184f`; remaining tasks `87aaf8781f32c93d2367aa6fd3282752f2e26194`.
 - Latest main SHA checked before this continuity update: `87aaf8781f32c93d2367aa6fd3282752f2e26194`. The main-branch test run 51204620201 is still in progress. Next: inspect its JSON artifact when available and record final result. Keep G9 Partial unless an order-independent line-record comparison and source-name adjudication are completed.
+
+
+## Continuation checkpoint — COD-AB order-independent validation (2026-12-23 UTC)
+
+### Live repository state at checkpoint
+- Repository: \`mghalaosimi-web/mghal-research\`.
+- Base/main SHA for current continuation PRs: \`503f2d68e703bff4a5afe33958d06c4cee4f3b0c\`.
+- PR #1 is merged; merge commit \`1c5315e3fe4d5544953419ce388f5b2633fdb626\`.
+- COD-AB fix branch: \`fix/codab-order-independent-line-parity\`; PR #2: https://github.com/mghalaosimi-web/mghal-research/pull/2.
+- Independent legal evidence branch: \`research/legal-customs-source-update-2026-12-23\`; PR #3: https://github.com/mghalaosimi-web/mghal-research/pull/3.
+- The governing protocol v2.1 blob was verified identical across main and the legal update branch; it has not been edited.
+
+### COD-AB execution verified
+- Run [51204620201](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51204620201) passed on the PR #1 merge commit using the previous strict validator.
+- The new order-independent validator was tested on push run [51207006160](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160), branch commit \`d1c94fc9c5b7d5ff0dcc27acd563c6ef4365b5a1\`; artifact [17609498670](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207006160/artifacts/17609498670).
+- The repeated PR run [51207009776](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776), artifact [17610815425](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207009776/artifacts/17610815425), produced the same result.
+- Both verified JSON files report \`overall_status=PASS_WITH_WARNINGS\`, zero errors and four warnings. Five unit tests passed.
+- Adminlines now compare order-independent attribute + canonical EPSG:6933 line-geometry multisets at 0.01 m coordinate precision. All 920/920 records match across GeoJSON/SHP and GeoJSON/GDB; there are no unmatched records. Two duplicate-signature groups leave two excess indistinguishable records, so individual record identity is not fully proven.
+- Two null Arabic name fields remain: \`yem_admin0.adm0_name1\` for \`adm0_pcode=YEM\`, and \`yem_adminpoints.name1\` for \`pcode=YEM, srcid=282\` (English name Yemen, level 0). No values were imputed.
+- Therefore G9 remains **Partial**.
+
+### Changes saved in PR #2
+- Validator: \`52e00dfb349a4bdec28ddd1cd0c09a2dfd114d21\`.
+- Unit tests: \`a8ee6db9e816a2aeff07a2858d2cf1cd2546c379\`.
+- Workflow deduplication/concurrency: \`57b6abcbb9b5a814c0903759f5d5d7d352046f33\`.
+- Addendum: \`a2fa72664540ce35844c3c8bc1c5f8f2b809cec0\`.
+- COD-AB execution status: \`3b452280c74c48fb7fd37e8f3efe794f37eff82f\`.
+- G9 gate update: \`da74d8a8725db61181da3d7a46ddc69b1782770f\`.
+- Additional duplicate-context diagnostics are now included in the validator output. The latest workflow run [51207695973](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51207695973) is the deduplicated PR check and must be reviewed before merge.
+
+### Other work and remaining tasks
+- Legal update PR #3 adds official Yemen Customs Authority Arabic/English consolidated texts and the Article 53 passage. Law 5/2020 and Law 1/1445 amendment references were identified; full primary amendment texts remain unavailable. The 2019 Law 33/2006 letter conflict is narrowed but not legally adjudicated. G8 remains Partial.
+- Existing Findex, gender and HOTOSM findings remain as previously documented: no local \`micro_yem.dta\`, no direct Yemen sex-disaggregated digital-use series in \`gender_yem.csv\`, and no locally validated HOTOSM raw assets.
+- OpenAlex/Crossref raw bilingual exports, complete deduplication/screening, corpus-wide appraisal, A–N/framework traceability and manuscript/reference 1:1 audit remain incomplete.
+- MR-01, MR-17 and MR-20 remain researcher decisions. No fieldwork or participant contact occurred.
+
+### Exact next action
+1. Inspect the latest PR #2 run 51207695973 and download/review its generated JSON artifact, including duplicate-signature context.
+2. Review PR #2 diff and merge only if the latest checks pass and the resulting JSON matches the reviewed evidence; keep G9 Partial.
+3. Review PR #3 separately and merge only after checking its documentation diff and unchanged protocol.
+4. Refresh main SHA, then update the continuity files on main after merge.
