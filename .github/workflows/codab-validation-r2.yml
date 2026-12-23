@@ -2,12 +2,12 @@ name: COD-AB Yemen reproducible validation (strict parity)
 on:
   push:
     branches:
-      - feat/waynah-research-final-evidence-closure
       - main
     paths:
       - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
       - "research/waynah/free-ecosystem/validate_codab_yem.py"
       - "research/waynah/free-ecosystem/requirements-codab.txt"
+      - "research/waynah/free-ecosystem/tests/**"
       - ".github/workflows/codab-validation-r2.yml"
   pull_request:
     branches: [main]
@@ -15,8 +15,12 @@ on:
       - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
       - "research/waynah/free-ecosystem/validate_codab_yem.py"
       - "research/waynah/free-ecosystem/requirements-codab.txt"
+      - "research/waynah/free-ecosystem/tests/**"
       - ".github/workflows/codab-validation-r2.yml"
   workflow_dispatch:
+concurrency:
+  group: codab-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -32,6 +36,8 @@ jobs:
           cache-dependency-path: research/waynah/free-ecosystem/requirements-codab.txt
       - name: Install pinned dependencies
         run: python -m pip install -r research/waynah/free-ecosystem/requirements-codab.txt
+      - name: Run COD-AB validator unit tests
+        run: python -m unittest discover -s research/waynah/free-ecosystem/tests -v
       - name: Validate original COD-AB files
         run: |
           python research/waynah/free-ecosystem/validate_codab_yem.py \

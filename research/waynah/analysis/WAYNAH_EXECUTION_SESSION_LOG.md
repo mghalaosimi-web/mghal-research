@@ -72,3 +72,70 @@ The strict COD-AB run has been reviewed and the reports corrected. Next step is 
 - Post-merge GitHub Actions run 51204620201 started on `main` at the merge SHA. At this log update it was still in progress; its artifact and JSON verdict are not yet reviewed.
 - Previous strict run 51203924224 passed and its artifact 17608776713 was inspected. The validator code/data did not change after that run; post-merge run remains required.
 - G9 remains Partial. No G9 Pass claim is made.
+
+
+## Session 2026-12-23 — COD-AB order-independent matching and legal-source extension
+
+### Scope
+- Reconcile post-merge run 51204620201.
+- Remove row-order dependency in adminlines parity.
+- Add synthetic unit tests for row shuffling, reversed direction, LineString/MultiLineString equivalence, attribute/geometry mutations and duplicate records.
+- Re-run full COD-AB validation and inspect JSON artifacts.
+- Identify authoritative customs-law sources and update G8 evidence.
+- Save continuity checkpoint and create separate reviewable PRs.
+
+### Actions and verified results
+1. Confirmed PR #1 is merged; main base SHA for the current PRs is 503f2d68e703bff4a5afe33958d06c4cee4f3b0c; post-merge run 51204620201 succeeded on merge commit 1c5315e3fe4d5544953419ce388f5b2633fdb626.
+2. Created PR #2 for COD-AB line matching. The validator now compares order-independent attribute and canonical metric-geometry multisets in EPSG:6933, with a 0.01 m grid. No source identifiers are fabricated.
+3. Five unit tests passed on run 51207006160. Full validator succeeded; artifact 17609498670 JSON reports PASS_WITH_WARNINGS, 0 errors, 4 warnings.
+4. Adminlines comparisons report 920/920 multiset matches for GeoJSON/SHP and GeoJSON/GDB. Two composite duplicate-signature groups contain two excess indistinguishable records; record_identity_proven=false. This ambiguity is retained and G9 remains Partial.
+5. JSON identifies two country-level null Arabic fields: admin0 adm0_pcode=YEM; adminpoints pcode=YEM, srcid=282, English name Yemen. No values were imputed.
+6. Repeat PR run 51207009776 and artifact 17610815425 produced the same result.
+7. Added duplicate-record context output to the validator, added assertions to tests, and added workflow concurrency to avoid duplicate runs. Latest PR check 51207695973 is pending review at this session checkpoint.
+8. Found the Yemen Customs Authority's Arabic consolidated Law 14/1990 text and Article 53 passage, plus the Authority's current customs-law page and English consolidated publication. Identified later amendment references (5/2020 and 1/1445) and narrowed, but did not adjudicate, the 2019 Law 33/2006 letter conflict. Created PR #3; G8 remains Partial.
+
+### Files changed/created in PR #2
+- free-ecosystem/validate_codab_yem.py
+- free-ecosystem/tests/test_codab_line_parity.py
+- .github/workflows/codab-validation-r2.yml
+- analysis/codab-spatial-validation-addendum-v1.0.md
+- free-ecosystem/CODAB_VALIDATION_EXECUTION_STATUS.md
+- analysis/research-completion-gate-v1.4.md
+- analysis/WAYNAH_MASTER_CONTINUITY_LOG.md
+- analysis/WAYNAH_RESUME_HERE.md
+- This session log
+
+### Files changed in PR #3
+- analysis/legal-claim-to-passage-matrix-v1.0.md
+- analysis/research-completion-gate-v1.4.md
+
+### Commits
+- Validator: 52e00dfb349a4bdec28ddd1cd0c09a2dfd114d21
+- Unit tests: a8ee6db9e816a2aeff07a2858d2cf1cd2546c379
+- Workflow concurrency: 57b6abcbb9b5a814c0903759f5d5d7d352046f33
+- COD-AB addendum: a2fa72664540ce35844c3c8bc1c5f8f2b809cec0
+- COD-AB status: 3b452280c74c48fb7fd37e8f3efe794f37eff82f
+- G9 gate: da74d8a8725db61181da3d7a46ddc69b1782770f
+- Continuity log: ab6dfd2da542fa414fd23c305c8feeba11e3fb43
+- Resume file: 964224c461598528ee7160391c38096b36a3895a
+- Legal matrix: 2adfc9798f4e05dbd9217c851cec25b0842f8f45
+- G8 gate update on legal branch: 9ac2ea98a4613258899053fe1ed301c4587b1e13
+
+### Current status and stop point
+- PR #2 remains open pending latest deduplicated Actions run 51207695973 and review of its artifact.
+- PR #3 remains open and independent.
+- G9 Partial; G8 Partial; MR-01/MR-17/MR-20 Pending.
+- No changes to protocol v2.1, no original evidence deletion, no fieldwork, no paid services.
+- Next exact action: inspect run 51207695973 and artifact; then review PR #2 and merge only if safe. Review PR #3 separately. Refresh main SHA and update continuity after integration.
+
+
+## Execution session — 2026-12-23 UTC: unique adminlines correspondence and regression coverage
+
+- Reviewed the rejected 1 µm run and the 1 cm candidate run. The 1 cm run exposed two 3×3 near-coincident attribute groups; nearest competing cross-pair distances were 0.994649 mm and 1.153626 mm. A 1 mm threshold still introduced a competing edge in one group.
+- Set a data-derived 0.5 mm threshold: observed same-record discrepancies were at most 7.8059056e-9 m, while the nearest competing edge was 0.994649 mm. Both groups became unique one-to-one matches.
+- Added spatial-index candidate filtering, full distance diagnostics for small ambiguous groups, threshold sensitivity output, and tests for shuffled rows, reversed direction, attribute/geometry mutation, duplicates, empty layers, null geometry and invalid geometry detection.
+- Latest verified run 51211626924: 9 tests passed; validator executed successfully; artifact 17612263092 JSON PASS_WITH_WARNINGS, 0 errors/2 source-null warnings. Both adminlines comparisons 920/920 unique, zero unmatched/ambiguous.
+- Raw files unchanged. The two invalid line geometries at rows 168/171 remain known source exceptions. Official formal and short Arabic country names are documented in the derived crosswalk; raw nulls are not filled.
+- G9 remains Partial pending downstream label-schema disposition. MR-01/MR-17/MR-20 remain Pending. No participant activity.
+- Files updated: validator, adminlines tests, crosswalk, COD-AB addendum/status, gate matrix, recovery/continuity/resume/session/handover reports. See this branch's Git history for the documentation commit SHA.
+- Next: final PR #2 review, merge if safe, then rerun on main. PR #3 customs-law source update remains separate.
