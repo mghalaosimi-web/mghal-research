@@ -240,3 +240,8 @@ No original evidence, protocol or manuscript file was overwritten. No main-branc
 **Not ready for journal submission.** This is not because the entire evidence base is absent. A meaningful amount of evidence is already present, and COD-AB integrity plus several legal and digital-inclusion findings have been verified. Submission remains blocked by the unapproved review design, incomplete formal search/deduplication/screening/full-text appraisal, unverified strict G9 parity result, Findex weighted analysis, unresolved customs-law status, incomplete domain/framework synthesis and final manuscript/reference audit.
 
 The next executable order is: obtain researcher MR-01 decision; complete strict COD-AB rerun; complete formal open search exports and screening; finish legal reconciliation; retrieve/compute Findex and HOTOSM if retained in scope; finalize quality appraisal and A-N synthesis; then perform G14 and submission checks.
+
+
+## Post-merge correction — 2026-12-23
+
+The PR and merge state in earlier sections was a pre-merge snapshot. PR #1 has since been squash-merged into `main` at `1c5315e3fe4d5544953419ce388f5b2633fdb626`. The protocol v2.1 blob remains unchanged. Post-merge strict COD-AB run 51204620201 was started on that merge commit and is still being checked; do not claim post-merge validation complete until its generated JSON artifact is reviewed. The latest pre-merge strict run 51203924224 passed implemented checks and its JSON was reviewed. G9 remains Partial due row-order-only adminlines matching and two null Arabic-name fields.
