@@ -109,22 +109,27 @@ def _attribute_signature(row, common):
   values.append((col, value))
  return json.dumps(values, ensure_ascii=False, separators=(",",":"), default=str)
 
-def _metric_geometry_signature(geom, crs):
- if geom is None or geom.is_empty:
-  return None
- metric=gpd.GeoSeries([geom],crs=crs).to_crs("EPSG:6933").iloc[0]
- # A centimetre precision grid absorbs harmless format serialization noise;
- # it is substantially tighter than the 1 m / 100 m² polygon parity threshold.
- snapped=shapely.set_precision(metric, grid_size=0.01)
- canonical=shapely.normalize(snapped)
- return hashlib.sha256(shapely.to_wkb(canonical, byte_order=1)).hexdigest()
+def _metric_geometry_signatures(df):
+ # Reproject the full layer once; per-feature CRS transforms are prohibitively slow.
+ metric=gpd.GeoSeries(df.geometry,crs=df.crs).to_crs("EPSG:6933")
+ signatures=[]
+ for geom in metric:
+  if geom is None or geom.is_empty:
+   signatures.append(None); continue
+  # A centimetre precision grid absorbs harmless serialization noise; it is
+  # tighter than the 1 m / 100 m² polygon parity tolerance.
+  snapped=shapely.set_precision(geom,grid_size=0.01)
+  canonical=shapely.normalize(snapped)
+  signatures.append(hashlib.sha256(shapely.to_wkb(canonical,byte_order=1)).hexdigest())
+ return signatures
 
 def _line_signatures(df, common, include_geometry):
  signatures=[]
- for _, row in df.iterrows():
+ geometry_signatures=_metric_geometry_signatures(df) if include_geometry else None
+ for pos, (_, row) in enumerate(df.iterrows()):
   attrs=_attribute_signature(row, common)
   if include_geometry:
-   geom_sig=_metric_geometry_signature(row.geometry, df.crs)
+   geom_sig=geometry_signatures[pos]
    if geom_sig is None:
     signatures.append(None)
    else:
@@ -157,8 +162,8 @@ def geom_parity(a,b,layer):
  # Compare polygon/point geometries by stable P-code. Lines have no reliable unique
  # source ID, so compare order-independent geometry multisets with canonical metric WKB.
  if layer=="yem_adminlines":
-  left=[_metric_geometry_signature(g,a.crs) for g in a.geometry]
-  right=[_metric_geometry_signature(g,b.crs) for g in b.geometry]
+  left=_metric_geometry_signatures(a)
+  right=_metric_geometry_signatures(b)
   report=_multiset_report(left,right,"order_independent_metric_geometry_multiset_1cm")
   report.update({"geometry_mismatch_count":report["left_only_record_count"]+report["right_only_record_count"],
                  "precision_grid_m":0.01})
@@ -348,10 +353,15 @@ def main():
  # Attribute completeness for Arabic/English names.
  for layer,fields in {"yem_admin0":["adm0_name","adm0_name1"],"yem_admin1":["adm1_name","adm1_name1"],"yem_admin2":["adm2_name","adm2_name1"],"yem_adminpoints":["name","name1"]}.items():
   if layer in gj:
-   result["attribute_completeness"][layer]={f:{"nulls":int(gj[layer][f].isna().sum()),"rows":len(gj[layer])} for f in fields if f in gj[layer]}
-   for field,stats in result["attribute_completeness"][layer].items():
-    if stats["nulls"]:
-     warnings.append(f"Missing source attributes: {layer}.{field} has {stats['nulls']} null value(s); no values were imputed.")
+   result["attribute_completeness"][layer]={}
+   for field in fields:
+    if field not in gj[layer]: continue
+    null_mask=gj[layer][field].isna()
+    identifier_fields=[c for c in ("adm0_pcode","adm1_pcode","adm2_pcode","pcode","srcid","name","name2","name3","type","level") if c in gj[layer].columns and c!=field]
+    null_records=gj[layer].loc[null_mask,identifier_fields].to_dict(orient="records")
+    result["attribute_completeness"][layer][field]={"nulls":int(null_mask.sum()),"rows":len(gj[layer]),"null_record_context":null_records[:20]}
+    if null_mask.any():
+     warnings.append(f"Missing source attributes: {layer}.{field} has {int(null_mask.sum())} null value(s); no values were imputed.")
  # Summarize test verdicts.
  result["execution_metadata"]["finished_utc"]=datetime.now(timezone.utc).isoformat()
  result["overall_status"]="FAIL" if errors else ("PASS_WITH_WARNINGS" if warnings else "PASS")
