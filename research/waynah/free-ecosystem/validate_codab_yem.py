@@ -78,17 +78,69 @@ def keyed_rows(df, layer):
   if k is not None: out[k]=df.iloc[i]
  return out, {"missing_key_columns":[],"duplicate_keys":dup[:100],"duplicate_key_count":len(dup),"null_keys":len(keys)-len(valid)}
 
+def _multiset_report(left, right, basis):
+ from collections import Counter
+ lc, rc = Counter(left), Counter(right)
+ left_only = list((lc-rc).items())
+ right_only = list((rc-lc).items())
+ duplicates_left = [(k,v) for k,v in lc.items() if v > 1]
+ duplicates_right = [(k,v) for k,v in rc.items() if v > 1]
+ return {
+  "match_basis": basis,
+  "left_records": sum(lc.values()),
+  "right_records": sum(rc.values()),
+  "matched_records": sum((lc & rc).values()),
+  "left_only_record_count": sum(v for _,v in left_only),
+  "right_only_record_count": sum(v for _,v in right_only),
+  "left_only_signatures": [{"signature":k,"count":v} for k,v in left_only[:50]],
+  "right_only_signatures": [{"signature":k,"count":v} for k,v in right_only[:50]],
+  "duplicate_signature_groups_left": len(duplicates_left),
+  "duplicate_signature_groups_right": len(duplicates_right),
+  "duplicate_records_left": sum(v-1 for _,v in duplicates_left),
+  "duplicate_records_right": sum(v-1 for _,v in duplicates_right),
+  "multiset_equal": not left_only and not right_only,
+  "record_identity_proven": not left_only and not right_only and not duplicates_left and not duplicates_right,
+ }
+
+def _attribute_signature(row, common):
+ values=[]
+ for col in common:
+  value=norm(row[col])
+  values.append((col, value))
+ return json.dumps(values, ensure_ascii=False, separators=(",",":"), default=str)
+
+def _metric_geometry_signature(geom, crs):
+ if geom is None or geom.is_empty:
+  return None
+ metric=gpd.GeoSeries([geom],crs=crs).to_crs("EPSG:6933").iloc[0]
+ # A centimetre precision grid absorbs harmless format serialization noise;
+ # it is substantially tighter than the 1 m / 100 m² polygon parity threshold.
+ snapped=shapely.set_precision(metric, grid_size=0.01)
+ canonical=shapely.normalize(snapped)
+ return hashlib.sha256(shapely.to_wkb(canonical, byte_order=1)).hexdigest()
+
+def _line_signatures(df, common, include_geometry):
+ signatures=[]
+ for _, row in df.iterrows():
+  attrs=_attribute_signature(row, common)
+  if include_geometry:
+   geom_sig=_metric_geometry_signature(row.geometry, df.crs)
+   if geom_sig is None:
+    signatures.append(None)
+   else:
+    signatures.append(hashlib.sha256((attrs+"|"+geom_sig).encode("utf-8")).hexdigest())
+  else:
+   signatures.append(hashlib.sha256(attrs.encode("utf-8")).hexdigest())
+ return signatures
+
 def attrs_parity(a,b,layer):
  common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
- mismatches=[]
  if layer=="yem_adminlines":
-  if len(a)!=len(b):
-   return {"match_basis":"row_order_no_stable_unique_key","left_records":len(a),"right_records":len(b),"row_counts_equal":False,"mismatch_count":1,"mismatches":[{"reason":"row_count_mismatch"}]}
-  for i in range(len(a)):
-   diff=[col for col in common if norm(a.iloc[i][col])!=norm(b.iloc[i][col])]
-   if diff: mismatches.append({"row_index":i,"fields":diff[:30]})
-  return {"match_basis":"row_order_no_stable_unique_key","left_records":len(a),"right_records":len(b),"row_counts_equal":True,
-          "common_fields":common,"mismatch_count":len(mismatches),"mismatches":mismatches[:100]}
+  left=_line_signatures(a,common,False); right=_line_signatures(b,common,False)
+  report=_multiset_report(left,right,"order_independent_attribute_multiset")
+  report.update({"common_fields":common,"mismatch_count":report["left_only_record_count"]+report["right_only_record_count"]})
+  return report
+ mismatches=[]
  ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
  if qa.get("duplicate_key_count",0) or qb.get("duplicate_key_count",0) or qa.get("null_keys",0) or qb.get("null_keys",0):
   return {"match_basis":"stable_pcode","left_records":len(ka),"right_records":len(kb),"key_sets_equal":False,
@@ -102,25 +154,25 @@ def attrs_parity(a,b,layer):
          "left_key_quality":qa,"right_key_quality":qb}
 
 def geom_parity(a,b,layer):
- # Compare geometry in a metric equal-area CRS. The 1 m / 100 m² tolerance avoids
- # treating ordinary SHP coordinate precision as a substantive boundary change.
- mismatches=[]; max_hd=0.0; max_area=0.0
+ # Compare polygon/point geometries by stable P-code. Lines have no reliable unique
+ # source ID, so compare order-independent geometry multisets with canonical metric WKB.
  if layer=="yem_adminlines":
-  if len(a)!=len(b):
-   return {"match_basis":"row_order_no_stable_unique_key","row_counts_equal":False,"geometry_mismatch_count":1,"mismatch_keys":[]}
-  pairs=[(str(i),a.geometry.iloc[i],b.geometry.iloc[i]) for i in range(len(a))]
-  basis="row_order_no_stable_unique_key"
- else:
-  ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
-  if qa.get("duplicate_key_count",0) or qb.get("duplicate_key_count",0) or qa.get("null_keys",0) or qb.get("null_keys",0):
-   return {"match_basis":"stable_pcode","key_sets_equal":False,"geometry_mismatch_count":1,"mismatch_keys":[],
-           "left_key_quality":qa,"right_key_quality":qb}
-  if set(ka)!=set(kb):
-   return {"match_basis":"stable_pcode","key_sets_equal":False,"geometry_mismatch_count":1,
-           "missing_right_keys":sorted(set(ka)-set(kb))[:100],"missing_left_keys":sorted(set(kb)-set(ka))[:100]}
-  pairs=[(k,ka[k].geometry,kb[k].geometry) for k in sorted(ka)]
-  basis="stable_pcode"
- for k,ga,gb in pairs:
+  left=[_metric_geometry_signature(g,a.crs) for g in a.geometry]
+  right=[_metric_geometry_signature(g,b.crs) for g in b.geometry]
+  report=_multiset_report(left,right,"order_independent_metric_geometry_multiset_1cm")
+  report.update({"geometry_mismatch_count":report["left_only_record_count"]+report["right_only_record_count"],
+                 "precision_grid_m":0.01})
+  return report
+ mismatches=[]; max_hd=0.0; max_area=0.0
+ ka,qa=keyed_rows(a,layer); kb,qb=keyed_rows(b,layer)
+ if qa.get("duplicate_key_count",0) or qb.get("duplicate_key_count",0) or qa.get("null_keys",0) or qb.get("null_keys",0):
+  return {"match_basis":"stable_pcode","key_sets_equal":False,"geometry_mismatch_count":1,"mismatch_keys":[],
+          "left_key_quality":qa,"right_key_quality":qb}
+ if set(ka)!=set(kb):
+  return {"match_basis":"stable_pcode","key_sets_equal":False,"geometry_mismatch_count":1,
+          "missing_right_keys":sorted(set(ka)-set(kb))[:100],"missing_left_keys":sorted(set(kb)-set(ka))[:100]}
+ for k in sorted(ka):
+  ga,gb=ka[k].geometry,kb[k].geometry
   if ga is None or gb is None or ga.is_empty or gb.is_empty:
    mismatches.append(k); continue
   ga_m=gpd.GeoSeries([ga],crs=a.crs).to_crs("EPSG:6933").iloc[0]
@@ -128,9 +180,16 @@ def geom_parity(a,b,layer):
   hd=float(ga_m.hausdorff_distance(gb_m)); area=float(ga_m.symmetric_difference(gb_m).area)
   max_hd=max(max_hd,hd); max_area=max(max_area,area)
   if hd>1.0 or area>100.0: mismatches.append({"key":k,"hausdorff_m":hd,"symmetric_difference_m2":area})
- return {"match_basis":basis,"geometry_mismatch_count":len(mismatches),"mismatch_keys":mismatches[:100],
+ return {"match_basis":"stable_pcode","geometry_mismatch_count":len(mismatches),"mismatch_keys":mismatches[:100],
          "max_hausdorff_m":max_hd,"max_symmetric_difference_m2":max_area,
          "tolerance":{"hausdorff_m":1.0,"symmetric_difference_m2":100.0}}
+
+def line_record_parity(a,b):
+ common=[c for c in a.columns if c in b.columns and c.lower() not in IGNORED]
+ left=_line_signatures(a,common,True); right=_line_signatures(b,common,True)
+ report=_multiset_report(left,right,"order_independent_composite_attributes_plus_metric_geometry")
+ report.update({"common_fields":common,"geometry_precision_grid_m":0.01})
+ return report
 
 def main():
  p=argparse.ArgumentParser()
@@ -139,7 +198,7 @@ def main():
  result={"file_integrity":{},"sha256_verification":{},"archive_integrity":{},"layer_inventory":{},
  "feature_counts":{},"crs_validation":{},"geometry_validity":{},"topology_checks":{},
  "pcode_uniqueness":{},"parent_child_integrity":{},"attribute_completeness":{},
- "cross_format_attribute_parity":{},"cross_format_geometry_parity":{},"known_exceptions":[],
+ "cross_format_attribute_parity":{},"cross_format_geometry_parity":{},"cross_format_line_record_parity":{},"known_exceptions":[],
  "warnings":warnings,"errors":errors,"execution_metadata":{"started_utc":datetime.now(timezone.utc).isoformat(),
  "python":platform.python_version(),"platform":platform.platform(),"geopandas":gpd.__version__,
  "shapely":shapely.__version__,"pyogrio":pyogrio.__version__,"pyproj":pyproj.__version__,"pandas":pd.__version__},
@@ -222,6 +281,8 @@ def main():
     if layer in d:
      result["cross_format_attribute_parity"].setdefault(layer,{})["geojson_vs_"+fmt]=attrs_parity(gj[layer].drop(columns="geometry"),d[layer].drop(columns="geometry"),layer)
      result["cross_format_geometry_parity"].setdefault(layer,{})["geojson_vs_"+fmt]=geom_parity(gj[layer],d[layer],layer)
+     if layer=="yem_adminlines":
+      result["cross_format_line_record_parity"]["geojson_vs_"+fmt]=line_record_parity(gj[layer],d[layer])
   # Reject parity mismatches and unusable join keys rather than returning a false PASS.
   for layer, comparisons in result["cross_format_attribute_parity"].items():
    for fmt, check in comparisons.items():
@@ -229,8 +290,11 @@ def main():
      errors.append("Cross-format attribute mismatch/unverifiable join: "+layer+"/"+fmt)
   for layer, comparisons in result["cross_format_geometry_parity"].items():
    for fmt, check in comparisons.items():
-    if check.get("geometry_mismatch_count",0)>0 or check.get("key_sets_equal") is False or check.get("row_counts_equal") is False:
+    if check.get("geometry_mismatch_count",0)>0 or check.get("key_sets_equal") is False or check.get("row_counts_equal") is False or check.get("multiset_equal") is False:
      errors.append("Cross-format geometry mismatch/unverifiable join: "+layer+"/"+fmt)
+  for fmt, check in result["cross_format_line_record_parity"].items():
+   if not check.get("multiset_equal",False): errors.append("Adminlines composite record multiset mismatch: "+fmt)
+   elif not check.get("record_identity_proven",False): warnings.append("Adminlines composite records contain indistinguishable duplicates: "+fmt)
   # P-code and parent-child checks use actual records, not counts alone.
   for layer,col in (("yem_admin0","adm0_pcode"),("yem_admin1","adm1_pcode"),("yem_admin2","adm2_pcode"),("yem_adminpoints","pcode")):
    if layer not in gj or col not in gj[layer]: continue
