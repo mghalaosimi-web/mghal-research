@@ -2,8 +2,6 @@ name: COD-AB Yemen reproducible validation (strict parity)
 on:
   push:
     branches:
-      - feat/waynah-research-final-evidence-closure
-      - fix/codab-order-independent-line-parity
       - main
     paths:
       - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
@@ -17,8 +15,12 @@ on:
       - "research/waynah/free-ecosystem/yem_admin_boundaries.*"
       - "research/waynah/free-ecosystem/validate_codab_yem.py"
       - "research/waynah/free-ecosystem/requirements-codab.txt"
+      - "research/waynah/free-ecosystem/tests/**"
       - ".github/workflows/codab-validation-r2.yml"
   workflow_dispatch:
+concurrency:
+  group: codab-validation-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
