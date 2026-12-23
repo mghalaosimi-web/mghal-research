@@ -75,6 +75,24 @@ class AdminlinesOrderIndependentParityTests(unittest.TestCase):
         self.assertNotIn("row_order", result["match_basis"])
         self.assertIn("hausdorff", result["match_basis"])
 
+    def test_empty_layers_are_handled_without_false_matches(self):
+        empty = frame([{"a_pcode": None, "b_pcode": None, "line_code": None, "level": None,
+                        "a_name": None, "geometry": None}]).iloc[0:0].copy()
+        result = VALIDATOR.line_record_parity(empty, empty.copy())
+        self.assertTrue(result["multiset_equal"])
+        self.assertTrue(result["record_identity_proven"])
+        mismatch = VALIDATOR.line_record_parity(self.left, empty)
+        self.assertFalse(mismatch["multiset_equal"])
+        self.assertEqual(mismatch["unmatched_left_record_count"], 3)
+
+    def test_null_geometry_is_unmatched_and_does_not_crash_other_records(self):
+        right = self.left.iloc[[2, 0, 1]].copy().reset_index(drop=True)
+        right.at[1, "geometry"] = None
+        result = VALIDATOR.line_record_parity(self.left, right)
+        self.assertFalse(result["multiset_equal"])
+        self.assertEqual(result["unique_matched_records"], 2)
+        self.assertEqual(result["unmatched_right_record_count"], 1)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
