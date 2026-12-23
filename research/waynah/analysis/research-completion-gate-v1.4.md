@@ -130,3 +130,12 @@ Latest post-merge main validation: [run 51213558188](https://github.com/mghalaos
 - MR-20 recommendation: Scope A documentary traceability, optional Scope B desk-based consistency only; empirical validation remains unmeasured; remains Pending researcher approval.
 - Gate status unchanged: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
 - No decision was approved or signed; protocol v2.1 remains unchanged.
+
+
+## Dated gate evidence update — A–N matrix and claim/gap reconciliation (2026-12-23 UTC)
+
+- Matrix Addendum v2.10 now records new bounded evidence for A/B/C/D/G/L/M/N; E/F/H/I/J/K retain prior evidence and unresolved gaps. No domain is closed.
+- Claim-verification Addendum v1.6 records units, periods, evidence classes and inference limits for R36/R39 claims.
+- Master gap register Addendum v1.2 records partial progress on MR-05/07/09/10/11/12/16/23/27; none are marked Closed.
+- Gate snapshot remains: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- This update adds traceability; it does not create formal screening counts, PRISMA totals or gate completion.
