@@ -18,7 +18,7 @@ At recovery start:
 - Main SHA: `2246c78e980066c014687f5a0c12b721d5be0876`.
 - Feature branch SHA: `69594b02ec38b5b63e612d4a4ecd0b7ddd2d4fa7`.
 - PR #1: open, Draft, unmerged, mergeable=true.
-- PR snapshot: 41 commits, 27 changed files.
+- PR snapshot at recovery start: 41 commits, 27 changed files. After recovery documentation, it showed 50 commits and 32 changed paths before the final workflow cleanup.
 - Main tree inventory: 258 files and 15 nested directories (273 paths excluding root); 49 priority paths/items content-reviewed, not all file contents.
 
 Re-fetch all refs and PR metadata before merge; subsequent recovery commits have changed the feature branch head.
@@ -99,6 +99,7 @@ No original evidence was deleted. Protocol v2.1 was not edited.
 - Strict COD-AB run 51201521636: successful.
 - Strict artifact 17607998026: inspected.
 - PR #1 was open/Draft/unmerged at recovery start; subsequent commits must be rechecked.
+- Duplicate workflow removed and strict workflow scoped to relevant COD-AB paths; post-cleanup Actions runs must complete successfully.
 - No merge is claimed in this report. If PR review identifies any misleading claims or incomplete test requirements, repair or split the change set before merging.
 - Post-merge tests have not been run because merge has not occurred.
 
