@@ -44,6 +44,7 @@ A preliminary evidence map of image manipulation, Arabic text recognition, docum
 |---:|---|---|---|
 | 01 | Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots | CybIN Submission #59 submitted 2026-12-24; preliminary evidence map / scoping-review protocol, not a completed review | [arabic-mobile-wallet-receipt-forensics](research/arabic-mobile-wallet-receipt-forensics/README.md) |
 | 02 | WAYNAH (وَيْنَه؟) — Research Project | Protocol v1.0 drafted; preliminary literature discovery logged; formal searches and artifact evaluation pending | [waynah](research/waynah/README.md) |
+| 03 | The Future of Artificial Intelligence: Technological Evolution, Emerging Capabilities, and Long-Term Trajectories Toward 2037 | Pre-submission / Scope Inquiry Pending | [03-ai-futures-2037](research/03-ai-futures-2037/README.md) |
 
 ## Standard project structure
 
