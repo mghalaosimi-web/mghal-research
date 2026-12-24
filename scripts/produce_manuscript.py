@@ -12,7 +12,7 @@ from pypdf import PdfReader
 ROOT=Path(".")
 SRC=ROOT/"research/arabic-mobile-wallet-receipt-forensics/manuscript/main.md"
 OUT=ROOT/"production"
-BRANDING=ROOT/"research/arabic-mobile-wallet-receipts/assets/branding"
+BRANDING=ROOT/"research/arabic-mobile-wallet-receipt-forensics/assets/branding"
 LOGO=BRANDING/"Screenshot_٢٠٢٦١٢١٨_٠٢١٣٢٠_Google.jpg"
 for p in (SRC, LOGO):
     if not p.is_file(): raise RuntimeError(f"Missing required source asset: {p}")
