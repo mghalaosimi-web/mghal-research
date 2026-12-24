@@ -97,6 +97,11 @@ The framework uses four exploratory scenarios rather than assigning unsupported 
 
 The scenarios are alternatives for structured foresight, not predictions or probability-ranked outcomes.
 
+## Reproducibility and Manual Upload
+
+- [Reproducibility record](REPRODUCIBILITY.md) — adapted PRISMA-ScR protocol, evidence-tier distribution, discrepancy reconciliation, bibliographic corrections, methodological limitations, and build sequence.
+- [Manual upload instructions](manuscript/UPLOAD_INSTRUCTIONS.md) — destination map and safeguards for uploading the genuine manuscript, bibliography, and figure files after the TMLR scope response.
+
 ## Repository Structure & Artifact Status
 
 The paths below describe the planned manuscript and supporting artifacts. Items marked pending have **not** been uploaded to this repository; their filenames and stated specifications are metadata, not evidence of file presence.
