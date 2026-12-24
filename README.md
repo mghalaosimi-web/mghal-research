@@ -4,15 +4,6 @@ A central, versioned repository for independent academic research projects. Each
 
 **Maintainer:** Mohammed Ghaleb Alaosimi
 
-## Research integrity
-- Never fabricate sources, DOIs, screening counts, datasets, experiments, approvals, or findings.
-- Distinguish planned methods from methods actually executed.
-- Preserve search strategies, dates, screening decisions, extraction records, and protocol changes.
-- Verify bibliographic metadata against authoritative records before submission.
-- Follow each target journal's current author, ethics, disclosure, formatting, and data policies.
-- A successful document build is not evidence of scientific validity or submission readiness.
-- Keep credentials, confidential correspondence, identifiable participant data, and private financial records out of Git.
-
 ## Featured research | CybIN Submission #59
 
 [![Journal: CybIN](https://img.shields.io/badge/Journal-CybIN-17365D?style=flat-square)](https://cecyf.eu/)
@@ -37,6 +28,15 @@ A preliminary evidence map of image manipulation, Arabic text recognition, docum
 **[Explore the research repository →](research/arabic-mobile-wallet-receipt-forensics/README.md)** · [Submission timeline](research/arabic-mobile-wallet-receipt-forensics/SUBMISSION_STATUS_CYBIN_59.md) · [Citation metadata](research/arabic-mobile-wallet-receipt-forensics/CITATION.cff)
 
 ---
+
+## Research integrity
+- Never fabricate sources, DOIs, screening counts, datasets, experiments, approvals, or findings.
+- Distinguish planned methods from methods actually executed.
+- Preserve search strategies, dates, screening decisions, extraction records, and protocol changes.
+- Verify bibliographic metadata against authoritative records before submission.
+- Follow each target journal's current author, ethics, disclosure, formatting, and data policies.
+- A successful document build is not evidence of scientific validity or submission readiness.
+- Keep credentials, confidential correspondence, identifiable participant data, and private financial records out of Git.
 
 ## Research projects
 
