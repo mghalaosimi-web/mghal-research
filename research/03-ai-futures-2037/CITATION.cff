@@ -1,11 +1,20 @@
 cff-version: 1.2.0
-message: "If you use this research project, please cite it using the metadata below."
 title: "The Future of Artificial Intelligence: Technological Evolution, Emerging Capabilities, and Long-Term Trajectories Toward 2037"
-type: article
+message: "If you reference this pre-submission research manuscript, please cite it using the metadata below."
+type: software
 authors:
   - family-names: Alaosimi
     given-names: Mohammed Ghaleb
-    email: m.gh.alaosimi@gmail.com
-    affiliation: "Department of Information Technology, Al-Manar University College, Yemen"
     orcid: "https://orcid.org/0009-0000-6007-3170"
+    email: "m.gh.alaosimi@gmail.com"
+    affiliation: "Department of Information Technology, Al-Manar University College, Yemen (ROR: 00fnphk74)"
 version: "3.1"
+date-released: "2026-12-24"
+keywords:
+  - artificial-intelligence
+  - AI-foresight
+  - AITEF-2037
+  - foundation-models
+  - world-models
+  - vision-language-action
+  - benchmark-saturation
