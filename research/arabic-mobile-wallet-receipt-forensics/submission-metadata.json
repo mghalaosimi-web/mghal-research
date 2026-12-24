@@ -1,0 +1,73 @@
+{
+  "journal": "The Journal on Cybercrime and Digital Investigations (CybIN), CECyF",
+  "submission_id": 59,
+  "status": "Submitted — awaiting editorial update of Contributors metadata and replacement of file #158 with anonymised file #171",
+  "submitted_date": "2026-12-24",
+  "titles": {
+    "en": "Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression",
+    "ar": "كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: خريطة أدلة أولية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل"
+  },
+  "classification": "Preliminary Evidence Map / Scoping Review Protocol (PRISMA-ScR); not a completed scoping review",
+  "authors": [
+    {
+      "name": "Mohammed Ghaleb Alaosimi",
+      "email": "m.gh.alaosimi@gmail.com",
+      "affiliation": "Department of Information Technology, Al-Manar University College, Yemen",
+      "ror": "https://ror.org/00fnphk74",
+      "orcid": "https://orcid.org/0009-0000-6007-3170",
+      "corresponding_author": true
+    }
+  ],
+  "acknowledgements": [
+    {
+      "name": "Prof. Dr. Abdul Razzaq Al Ahdal",
+      "role": "Academic supervisor; acknowledgement only, not an author"
+    }
+  ],
+  "funding": {
+    "statement": "No external funding; self-funded academic effort at Department of Information Technology, Al-Manar University College, Yemen.",
+    "blind_review": "Redacted"
+  },
+  "conflict_of_interest": "The author declares no competing financial interests or personal relationships with any mobile-wallet provider or commercial entity.",
+  "ai_assisted_tools": "AI-assisted tools were used for organization, language editing, formatting, and preliminary consistency checks. The author reviewed and takes full responsibility for all content.",
+  "template": {
+    "name": "Official CybIN standard two-column journal LaTeX template",
+    "archive": "cybin_latex-OTH.zip",
+    "not_used": "Botconf2023"
+  },
+  "final_anonymised_file": {
+    "filename": "Manuscript_CybIN_Official_Anonymised.pdf",
+    "ojs_file_number": 171,
+    "replacement_requested_for": {
+      "file_number": 158,
+      "filename": "Arabic_Mobile_Wallet_Receipt_Forensics_AlManar_Clean.docx"
+    },
+    "email_sent_date": "2026-12-24",
+    "email_recipient": "ojs@cecyf.eu"
+  },
+  "verified_specs": {
+    "pages": 26,
+    "abstract_words": 188,
+    "references": "47 sequential IEEE references [1]–[47]",
+    "table": "Table 1 — cross-domain evidence summary",
+    "figures": [
+      "Fig. 1 — Threat and transformation lifecycle",
+      "Fig. 2 — PRISMA-ScR honest status diagram",
+      "Fig. 3 — Qualitative cross-domain evidence-gap matrix with updated IEEE [1]–[47] citation IDs",
+      "Fig. 4 — Four-layer assessment framework"
+    ],
+    "anonymisation": "0 identity leaks reported across body text, LaTeX source, filenames, and PDF metadata",
+    "pdf_metadata_scrubbed": [
+      "Author",
+      "Title",
+      "Subject",
+      "Keywords",
+      "Creator",
+      "Producer"
+    ]
+  },
+  "pending_research": [
+    "Exhaustive subscription-database exports",
+    "Dual independent human screening"
+  ]
+}

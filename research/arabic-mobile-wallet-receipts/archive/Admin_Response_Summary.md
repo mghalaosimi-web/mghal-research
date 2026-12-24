@@ -2,7 +2,7 @@
 
 **Manuscript:** *Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression*  
 **Arabic Title:** كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: خريطة أدلة أولية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل  
-**Authors:** Mohammed Ghaleb Alaosimi*, Arfat Abdullah Alkamly, Omar Adel Al Hosn  
+**Sole author:** Mohammed Ghaleb Alaosimi  
 **Affiliation:** Department of Information Technology, Al-Manar University College, Yemen (ROR: https://ror.org/00fnphk74)  
 **Date:** December 19, 2026
 

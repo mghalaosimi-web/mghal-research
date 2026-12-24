@@ -10,7 +10,7 @@ from docx.oxml.ns import qn
 from pypdf import PdfReader
 
 ROOT=Path(".")
-SRC=ROOT/"research/arabic-mobile-wallet-receipts/manuscript/main.md"
+SRC=ROOT/"research/arabic-mobile-wallet-receipt-forensics/manuscript/main.md"
 OUT=ROOT/"production"
 BRANDING=ROOT/"research/arabic-mobile-wallet-receipts/assets/branding"
 LOGO=BRANDING/"Screenshot_٢٠٢٦١٢١٨_٠٢١٣٢٠_Google.jpg"
@@ -21,19 +21,15 @@ OUT.mkdir(exist_ok=True)
 raw=SRC.read_text(encoding="utf-8")
 title=next((line[2:].strip() for line in raw.splitlines() if line.startswith("# ")), "Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map")
 authors=[
-("Mohammed Ghaleb Alaosimi*¹","m.gh.alaosimi@gmail.com","https://orcid.org/0009-0000-6007-3170"),
-("Arfat Abdullah Alkamly¹","alkamlyrfat@gmail.com","https://orcid.org/0009-0008-1348-5146"),
-("Omar Adel Al Hosn¹","oameradla@gmail.com","https://orcid.org/0009-0009-4641-0455")]
-aff="¹Department of Information Technology, Al-Manar University College, Yemen (ROR: https://ror.org/00fnphk74)"
-ack="The authors sincerely thank Prof. Dr. Abdul Razzaq Al Ahdal for his academic supervision and guidance throughout this research project."
-contrib=("Mohammed Ghaleb Alaosimi: Conceptualization, Methodology, Project administration, Software, Formal analysis, Data curation, Writing – original draft, Writing – review & editing. "
-"Arfat Abdullah Alkamly: Investigation, Data curation, Validation, Resources, Writing – review & editing. "
-"Omar Adel Al Hosn: Investigation, Validation, Visualization, Formal analysis, Writing – review & editing.")
+("Mohammed Ghaleb Alaosimi","m.gh.alaosimi@gmail.com","https://orcid.org/0009-0000-6007-3170")]
+aff="Department of Information Technology, Al-Manar University College, Yemen (ROR: https://ror.org/00fnphk74)"
+ack="The author gratefully acknowledges Prof. Dr. Abdul Razzaq Al Ahdal for academic supervision and guidance. The supervisor is acknowledged only and is not an author."
+contrib=("Mohammed Ghaleb Alaosimi: Conceptualization, Methodology, Investigation, Project administration, Software, Formal analysis, Data curation, Visualization, Writing – original draft, Writing – review & editing.")
 # Remove Arabic-only material and author-supplied draft placeholders from the English manuscript.
 raw=re.sub(r"(?m)^\*\*Arabic title:\*\*.*\n?","",raw)
 raw=re.sub(r"(?ms)^## الملخص العربي\s.*?(?=^## 1\. Introduction\s*)","",raw)
-raw=re.sub(r"(?m)^### Funding\s*\n.*?(?=^### Conflicts of interest)", "### Funding\nAuthor confirmation required before submission; no funding statement is asserted in this internal draft.\n\n", raw, count=1, flags=re.S)
-raw=re.sub(r"(?m)^### Conflicts of interest\s*\n.*?(?=^### Author contributions)", "### Conflicts of interest\nAuthor confirmation required before submission; no conflict-of-interest declaration is asserted in this internal draft.\n\n", raw, count=1, flags=re.S)
+raw=re.sub(r"(?m)^### Funding\s*\n.*?(?=^### Conflicts of interest)", "### Funding\nNo external funding was received. This work was a self-funded academic effort at the Department of Information Technology, Al-Manar University College, Yemen. This statement is redacted in the anonymised blind-review version.\n\n", raw, count=1, flags=re.S)
+raw=re.sub(r"(?m)^### Conflicts of interest\s*\n.*?(?=^### Author contributions)", "### Conflicts of interest\nThe author declares no competing financial interests or personal relationships with any mobile-wallet provider or commercial entity.\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Author contributions\s*\n.*?(?=^### Acknowledgements)", "### Author contributions\n"+contrib+"\n\n", raw, count=1, flags=re.S)
 raw=re.sub(r"(?m)^### Acknowledgements\s*\n.*?(?=^### Use of AI-assisted tools)", "### Acknowledgements\n"+ack+"\n\n", raw, count=1, flags=re.S)
 # Preserve the manuscript's explicit ethics statement; do not silently rewrite declarations in production.
@@ -82,7 +78,7 @@ run(p,"DEPARTMENT OF INFORMATION TECHNOLOGY",True,False,9,DARK,"Arial")
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_before=Pt(10); p.paragraph_format.space_after=Pt(20)
 run(p,title,True,False,21,BLUE,"Arial")
 p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after=Pt(5)
-run(p,"PRELIMINARY SCOPING EVIDENCE MAP — REVIEW IN PROGRESS",True,False,9,DARK,"Arial")
+run(p,"PRELIMINARY EVIDENCE MAP / SCOPING REVIEW PROTOCOL — NOT A COMPLETED REVIEW",True,False,9,DARK,"Arial")
 for idx,(name,email,orcid) in enumerate(authors):
     p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after=Pt(2)
     run(p,name,True,False,10)
@@ -202,8 +198,8 @@ while i<len(lines):
 settings=doc.settings.element
 upd=OxmlElement("w:updateFields"); upd.set(qn("w:val"),"true"); settings.append(upd)
 doc.core_properties.title=title
-doc.core_properties.author="Mohammed Ghaleb Alaosimi; Arfat Abdullah Alkamly; Omar Adel Al Hosn"
-doc.core_properties.subject="English-only preliminary scoping evidence map; review in progress"
+doc.core_properties.author="Mohammed Ghaleb Alaosimi"
+doc.core_properties.subject="Preliminary evidence map / scoping review protocol; not a completed scoping review"
 doc.save(OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.docx")
 pdf_output=OUT/"Arabic_Mobile_Wallet_Receipt_Scoping_Review_Internal.pdf"
 pdf_output.unlink(missing_ok=True)
