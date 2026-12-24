@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite the submitted preliminary evidence map."
+title: "Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression"
+type: article
+authors:
+  - family-names: Alaosimi
+    given-names: Mohammed Ghaleb
+    email: m.gh.alaosimi@gmail.com
+    affiliation: "Department of Information Technology, Al-Manar University College, Yemen"
+    orcid: "https://orcid.org/0009-0000-6007-3170"
+abstract: "A preliminary evidence map of image forensics, Arabic OCR, messaging-app transformations, and related validation methods for Arabic mobile-wallet receipt screenshots. This is not a completed scoping review."

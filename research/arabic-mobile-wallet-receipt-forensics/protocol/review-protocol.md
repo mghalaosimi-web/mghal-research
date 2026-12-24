@@ -1,7 +1,10 @@
 # Review Protocol
 
+**Current classification:** Preliminary Evidence Map / Scoping Review Protocol (PRISMA-ScR), submitted to CybIN as Submission #59. This is not a completed scoping review. Exhaustive subscription-database exports and dual independent human screening remain pending; no final PRISMA counts are asserted.
+
+
 ## 1. Working title
-Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Scoping Review of Image Forensics, Arabic OCR, and Messaging-App Recompression.
+Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression.
 
 ## 2. Background and rationale
 Screenshots of digital payment receipts can be circulated as evidence that a transaction occurred. A screenshot, however, is an image representation of a user interface rather than an authoritative transaction record. It may be altered before capture, edited after capture, recompressed, resized, cropped, or forwarded through messaging platforms. Arabic-language receipts introduce additional challenges for text extraction and interpretation, including connected letterforms, shaping, right-to-left layout, mixed Arabic and Latin strings, numerals, currency notation, and interface-specific terminology.

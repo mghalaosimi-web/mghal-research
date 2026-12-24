@@ -1,8 +1,16 @@
 # Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression
 
-**Article type:** Preliminary scoping evidence map (scoping review in progress)  
-**Reporting framework:** PRISMA-ScR-informed; full reporting pending completion of searching, screening, and charting  
-**Citation style:** IEEE (provisional; confirm target journal requirements)
+**Author:** Mohammed Ghaleb Alaosimi  
+**Affiliation:** Department of Information Technology, Al-Manar University College, Yemen  
+**Email:** m.gh.alaosimi@gmail.com  
+**ORCID:** https://orcid.org/0009-0000-6007-3170  
+**ROR:** https://ror.org/00fnphk74
+
+**Article classification:** Preliminary Evidence Map / Scoping Review Protocol (PRISMA-ScR); not a completed scoping review.  
+**Journal:** The Journal on Cybercrime and Digital Investigations (CybIN), CECyF  
+**Submission:** #59 — submitted 2026-12-24; awaiting editorial update of Contributors metadata and replacement of file #158 with anonymised file #171.  
+**Reporting framework:** PRISMA-ScR  
+**Citation style:** IEEE
 
 ## Abstract
 
@@ -596,32 +604,31 @@ This conclusion is limited to the evidence mapped and verified in the current re
 ## Declarations
 
 ### Ethics approval
-Not applicable to the review of published literature unless required by the institution or target journal. Confirm the applicable institutional and journal requirements before submission.
+Not applicable to this evidence map of published literature. No human-participant data were collected for this manuscript.
 
 ### Consent to participate
-Not applicable to a review of published literature. Reassess if primary human-participant data are introduced.
+Not applicable.
 
 ### Consent for publication
-Not applicable at protocol-drafting stage. Confirm permissions for any third-party figures or materials.
+Not applicable.
 
 ### Data availability
-The repository currently provides the supplementary discovery log, preliminary title-and-abstract screening record, PRISMA-ScR readiness matrix, manuscript source, and production files. Complete exports from the planned bibliographic databases, final independent screening decisions, and a closed study-level charting dataset are not yet available because the systematic search and selection process remains in progress. These records will be deposited or described when generated, subject to database licensing, participant privacy, and applicable institutional restrictions.
+This manuscript is a preliminary evidence map based on targeted discovery and source-level verification. Exhaustive subscription-database exports, complete deduplication, dual independent human screening, full-text eligibility assessment, and final study-level charting remain pending. No numerical PRISMA-ScR flow counts or completed-review totals are claimed.
 
 ### Funding
-Author confirmation required before submission; no funding statement is asserted in this internal draft.
+No external funding was received. This work was a self-funded academic effort at the Department of Information Technology, Al-Manar University College, Yemen. This statement is redacted in the anonymised blind-review version.
 
 ### Conflicts of interest
-Author confirmation required before submission; no conflict-of-interest declaration is asserted in this internal draft.
+The author declares no competing financial interests or personal relationships with any mobile-wallet provider or commercial entity.
 
 ### Author contributions
-Using the CRediT taxonomy, the contributions are stated as follows: Mohammed Ghaleb Alaosimi: Conceptualization, Methodology, Project administration, Software, Formal analysis, Data curation, Writing – original draft, Writing – review & editing. Arfat Abdullah Alkamly: Investigation, Data curation, Validation, Resources, Writing – review & editing. Omar Adel Al Hosn: Investigation, Validation, Visualization, Formal analysis, Writing – review & editing. The authors should confirm this statement before submission.
+Mohammed Ghaleb Alaosimi is the sole author and is responsible for the conceptualization, methodology, investigation, source verification, data curation, analysis, visualization, and writing of this manuscript.
 
 ### Acknowledgements
-The authors sincerely thank Prof. Dr. Abdul Razzaq Al Ahdal for his academic supervision and guidance throughout this research project.
+The author gratefully acknowledges Prof. Dr. Abdul Razzaq Al Ahdal for academic supervision and guidance. The supervisor is acknowledged here only and is not an author.
 
 ### Use of AI-assisted tools
-The authors will disclose any AI-assisted tools used in preparing this manuscript, including their purpose and scope, in accordance with the target journal's current policy. The final disclosure must be completed and approved by all authors before submission. The authors remain responsible for verifying all sources, interpretations, analyses, and final content.
-
+AI-assisted tools were used transparently for research organization, language editing, formatting, and preliminary consistency checks. The author reviewed the resulting material, verified the manuscript, and takes full responsibility for all content, interpretations, and claims, including the accuracy and integrity of the final submission.
 
 ## References
 

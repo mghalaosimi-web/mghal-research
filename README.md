@@ -1,8 +1,8 @@
-# M.GH.AL Academic Research Repository
+# Academic Research Repository
 
 A central, versioned repository for independent academic research projects. Each study has its own directory, documentation, protocol, source records, manuscript, supplementary materials, and outputs.
 
-**Maintainer:** M.GH.AL — Mohammed Ghaleb Alaosimi
+**Maintainer:** Mohammed Ghaleb Alaosimi
 
 ## Research integrity
 - Never fabricate sources, DOIs, screening counts, datasets, experiments, approvals, or findings.
@@ -17,7 +17,7 @@ A central, versioned repository for independent academic research projects. Each
 
 | No. | Project | Status | Workspace |
 |---:|---|---|---|
-| 01 | Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots | Author-confirmed completed package; uploaded and submitted to the college; frozen archive | [arabic-mobile-wallet-receipts](research/arabic-mobile-wallet-receipts/README.md) |
+| 01 | Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots | CybIN Submission #59 submitted 2026-12-24; preliminary evidence map / scoping-review protocol, not a completed review | [arabic-mobile-wallet-receipt-forensics](research/arabic-mobile-wallet-receipt-forensics/README.md) |
 | 02 | WAYNAH (وَيْنَه؟) — Research Project | Protocol v1.0 drafted; preliminary literature discovery logged; formal searches and artifact evaluation pending | [waynah](research/waynah/README.md) |
 
 ## Standard project structure
