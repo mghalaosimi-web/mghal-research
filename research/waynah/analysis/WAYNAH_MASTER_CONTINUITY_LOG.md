@@ -237,3 +237,87 @@ No original data asset was deleted or overwritten. Protocol v2.1 remains unchang
 3. Decide short/formal Arabic name mapping for the two country-level COD-AB nulls; preserve raw data.
 4. Complete A–N and requirement-to-evidence traceability.
 5. Finish manuscript/reference 1:1 audit and reproduction package.
+
+
+## Bibliographic evidence checkpoint — Round 36 (2026-12-23 UTC)
+
+### Work completed
+- Executed a focused bilingual public-web discovery pass using the existing A–N query asset; did not modify the search strategy or protocol.
+- Saved `search/source-retrieval-round-36-2026-12-23.md` (13 new candidates; 8 known overlaps; DOI/title checks against repository index).
+- New candidate clusters: e-wallet readiness; financial-service awareness; electronic payment panel data; government cybersecurity; cybersecurity governance; cybercrime law; privacy of communications; electronic evidence; e-commerce data protection; customs valuation; trade-facilitation indicators; IMF customs diagnostic; displaced women's digital inclusion.
+- Explicitly excluded from the new batch as duplicates/known records: Erokhin 2026, Al-Azazi & Al-Rafeeq 2024, Qatran & Al-Omari 2026 (WYN-FT-011), Alhariry 2025, Al-Azam et al. 2023, Alrajawy 2017/Aleryani-33 title variant, Isaac et al. 2019, and Al-Kumaim 2025.
+
+### Search-method boundary
+- Direct OpenAlex Works and Crossref REST endpoints were attempted but were not retrievable through the available retrieval interface. No API execution, total-results count, pagination, or raw JSON export is claimed.
+- Semantic Scholar and DOAJ exports remain outstanding. Public-web discovery is not substituted for formal database searching.
+- No code or independent software pipeline was developed. Existing script audit remains the source for OpenAlex/Crossref script limitations.
+
+### Gate state after Round 36
+- G1 Pass; G2 Blocked; G3 Partial; G4 Partial; G5 Partial; G6 Partial; G7 Partial; G8 Partial; G9 Partial; G10 Partial; G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No gate advanced: this round is discovery, not full-text screening, appraisal, legal primary-source verification, or synthesis.
+
+### Decisions and safeguards
+- MR-01: pending. Existing recommendation favors a scoping review with PRISMA-ScR reporting for literature mapping, while treating legal, spatial and secondary-statistical evidence as distinct streams. No approval recorded.
+- MR-17: pending; no interviews, surveys, participant contact or human-data collection.
+- MR-20: pending; documentary requirement-to-evidence traceability is recommended as first stage only; no empirical validation authorized.
+- Protocol v2.1 unchanged. No COD-AB rerun or product-repository work performed.
+
+### Exact next research work
+1. Retrieve accessible full texts for R36-001–R36-010 and R36-013 and record per-record access status.
+2. Verify DOI, journal identity and DOAJ status; retrieve Crossref/OpenAlex/Semantic Scholar metadata when endpoints permit, preserving raw responses and run metadata.
+3. Compare candidates against existing registers, assess publication families/sample overlap, and only then create canonical records.
+4. Complete bilingual search coverage, deduplication, staged screening and design-specific quality appraisal; do not calculate PRISMA totals before counts are reproducible.
+
+
+## Full-text extraction checkpoint — Round 37 (2026-12-23 UTC)
+
+- Retrieved and inspected seven full-text PDFs from publisher/official pages: Al-Maleh 2026 (45 pp.; 28-observation balanced panel, 4 units × 7 quarters, 2018 Q2–2019 Q4); Al-Hakimi & Al-Shaibany 2026 (12 pp.; MCIT population 70, n=30, response 42.8%, post-hoc power .42, single-ministry self-report); Al-Amdi 2026 (41 pp., doctrinal legal analysis); Al-Walidi 2026 (21 pp., doctrinal legal analysis); Al-Mhbashi 2025 (26 pp., descriptive/comparative legal analysis); Al-Ghushami 2020 (13 pp., historical legal analysis); Alammar 2026 (28 pp.; 230 distributed, 185 returned, 5 excluded, n=180, stated response 74% uses the final analytic denominator).
+- Detailed source-by-source extraction, limits and preliminary appraisal are in `extraction/evidence-extraction-round-37-2026-12-23.md`.
+- Important interpretation controls: Al-Maleh's positive panel coefficient is an association, not causality/current adoption; MCIT results are exploratory and underpowered; Alammar measures employee survey constructs rather than actual customs clearance times/transactions; legal authors' conclusions are not primary law. The 2020 article's bill-status statement is historical only.
+- G6 remains Partial (six candidates unresolved/metadata only); G7 remains Partial (preliminary notes, not full standardized appraisal). All other gate states remain as previously recorded.
+- No final eligibility decisions or PRISMA counts. No interviews, surveys, participant contact or human-data collection performed by this research task.
+
+
+## Journal identity/indexing checkpoint — Round 38 (2026-12-23 UTC)
+
+- Confirmed JHS ISSN 2958-8677 and JAST ISSN 2958-9568 via ISSN Portal.
+- JHS ISSN record lists Crossref/OpenAlex at journal level; do not represent this as complete item-level API retrieval.
+- Normalized R36-005 author names, DOI 10.59628/jast.v4i7.2763, issue/pages/date and CC BY 4.0 from its PDF.
+- DOAJ status remains unverified for both journals. Direct DOAJ pages were inaccessible; third-party claims were not promoted to authoritative evidence. Semantic Scholar and article-level Crossref/OpenAlex checks remain open.
+- No gate advanced; G2 remains Blocked and G3/G6/G7 remain Partial.
+
+
+## Spatial accessibility and tourism evidence checkpoint — Round 39 (2026-12-23 UTC)
+
+- Added R39-001 Al-Nowaira & Ghazwan (2026) market distribution in Sana'a, full text: 209 markets across 10 districts, fieldwork 2024, ArcGIS 10.4/SPSS 22, nearest-neighbour ratio 0.552341, z=12.469427, p<0.001. It measures point distribution, not travel-time access, open/stocked status or digital transactions.
+- Added R39-002 companion market-site suitability article by the same authors, DOI 10.66026/e4zbxy38; abstract only. Its AHP/weighted-overlay report states CR=4.8; confirm whether percentage/ratio before accepting as a valid consistency ratio. Potential overlap with R39-001 must be checked.
+- Added R39-003 Al-Taiar et al. (2010) Taiz health-service accessibility study, full text: n=1,044 from case-control groups; GPS, odometer road distances and stopwatch travel times; 209/1,044 vaccination cards located. It is a methodological/health-service analogue, not national commercial access.
+- Added R39-004 Garber et al. (2020) Lancet Global Health national geospatial health-access model (OpenAlex W3092671884), full text. Uses 2018 HeRAMS, OSM/satellite/Logistics Cluster roads, population surface and conflict adjustments; modelled 30.6% >30 min from primary care and 42.4% >1 h from hospital. Keep year, sector and model assumptions explicit; not commercial access.
+- Existing tourism WYN-ADD-001/WYN-UN-045 full-text status updated in place: 47 frame, 42 returned, 3 excluded, n=39, seven dimensions/33 items; online payment mean 2.59 and virtual-service elements weak. No duplicate record.
+- Detailed evidence: `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`.
+- G10 now has stronger A/G evidence but remains Partial; no other gate promoted. No formal screening/PRISMA totals.
+
+
+## MR decision recommendation checkpoint — 2026-12-23 UTC
+
+- Reviewed the actual MR-01, MR-17 and MR-20 decision records and prepared reasoned recommendations in `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
+- MR-01: recommend Scoping Review with PRISMA-ScR for literature mapping and distinct synthesis streams for legal, statistical, spatial and operational sources. Pending researcher approval.
+- MR-17: recommend secondary-evidence-only for current manuscript; no interviews, surveys, participant contact or user testing. Institutional determination still belongs to researcher/supervisor.
+- MR-20: recommend Scope A documentary traceability; optional Scope B desk-based consistency review only. Expert/user/operational validation deferred and unclaimed.
+- No decision was checked, signed or applied. Protocol v2.1 remains unchanged.
+
+
+## A–N evidence matrix and claim verification checkpoint — 2026-12-23 UTC
+
+- Matrix `fourteen-domain-evidence-coverage-and-gap-matrix-v2.9.md` now has Addendum v2.10: A/B/C/D/G/L/M/N updated with bounded new evidence; E/F/H/I/J/K unchanged; no domain closed.
+- Source claim log `source-claim-verification-log-v1.5.md` now has Addendum v1.6 with exact units, periods, evidence classes, permitted inferences and limitations for R36/R39 claims.
+- Master gap register v1.1 now has Addendum v1.2; MR-05/07/09/10/11/12/16/23/27 remain Partial; MR-01/17/20 pending researcher decision.
+- No PRISMA counts or final inclusion/exclusion decisions.
+
+
+## Provisional quality appraisal checkpoint — Round 40 (2026-12-23 UTC)
+
+- Added `extraction/provisional-quality-appraisal-round-40-2026-12-23.md` with design-specific appraisal for seven empirical/spatial full texts, four legal/doctrinal papers and existing Aden tourism record WYN-ADD-001.
+- R39-004 judged moderate–high for its bounded 2018 healthcare network model; R39-003 moderate for distance-measure relationships in Taiz; R39-001 moderate for market-point distribution in Sana'a; small institutional surveys/panel receive cautious low to low–moderate judgments.
+- These are preliminary qualitative appraisals, not standardized final risk-of-bias scores. Missing full texts remain not appraisable.
+- G7 remains Partial; no gate promoted.

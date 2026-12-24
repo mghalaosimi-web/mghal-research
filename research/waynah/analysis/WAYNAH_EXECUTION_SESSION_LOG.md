@@ -151,3 +151,91 @@ The strict COD-AB run has been reviewed and the reports corrected. Next step is 
 - Main now has PR #1, #2 and #4 merged; PR #3 closed unmerged. No fieldwork occurred. MR-01/MR-17/MR-20 remain Pending.
 - G9 remains Partial for two raw-null Arabic source fields despite complete spatial/record parity; G8 remains Partial due incomplete amendment texts. Research is not complete or publication-ready.
 - Next: continue G3–G7 and legal/fieldwork decisions; do not rerun COD-AB absent code/data changes.
+
+
+## Session 2026-12-23 — Bibliographic discovery and evidence retrieval Round 36
+
+### Scope
+- Continue the academic research backlog after the verified COD-AB and legal-source merge state.
+- Prioritize new Arabic/English Yemen-specific bibliographic evidence and avoid duplicates.
+- Keep product development, participant activity and protocol changes out of scope.
+
+### Actions and outputs
+1. Read `analysis/WAYNAH_RESUME_HERE.md`, master continuity log, search execution status, A–N query JSON, MR-01/MR-17/MR-20 decision records and current gate v1.4.
+2. Confirmed main at `d39d2aa64db741bb3d8fc2d4d3c92bd8f7828db3`; no new COD-AB code/data changes were necessary.
+3. Performed targeted bilingual public-web discovery and repository DOI/title searches.
+4. Recorded 13 new candidate records and 8 known overlaps in `search/source-retrieval-round-36-2026-12-23.md`.
+5. Direct OpenAlex and Crossref API endpoints could not be retrieved through the current retrieval interface; no API result counts or raw exports were fabricated. Semantic Scholar and DOAJ exports remain outstanding.
+6. No formal screening decisions, final inclusion status, quality scores or PRISMA counts were assigned.
+
+### Research result
+- New candidate coverage spans D, C, E, H, I, K, L, M and N.
+- Records are classified as metadata/abstract candidates or contextual institutional sources; full-text retrieval and design-appropriate appraisal remain required.
+- Known duplicate/overlap hits are explicitly documented to avoid inflating the corpus.
+
+### Gate result
+G1 Pass; G2 Blocked; G3 Partial; G4–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial. No gate promoted.
+
+### Safeguards
+- Protocol v2.1 unchanged.
+- No interviews, surveys, participant contact or human data collection.
+- No paid sources/services.
+- No product repository or product implementation treated as evidence.
+- No COD-AB re-run because its data/code did not change.
+
+### Stop point / next action
+Continue actual source retrieval: obtain and inspect accessible full texts for R36-001–R36-010 and R36-013, verify journal/DOAJ and DOI metadata, check publication/sample overlap against the existing 64+20+41 inventories, then perform screening and appraisal. Keep G2/G3 and all other gates at their evidenced states.
+
+
+## Session 2026-12-23 — Round 37 full-text retrieval and preliminary extraction
+
+- Retrieved seven open full-text PDFs from publisher/official pages: R36-003, R36-005, R36-006, R36-007, R36-008, R36-009 and R36-010.
+- Read/inspected methods, samples, key findings, legal method and limitations; saved `extraction/evidence-extraction-round-37-2026-12-23.md`.
+- R36-003: balanced panel, 28 observations, four cross-sectional units × seven quarters; positive coefficient association only.
+- R36-005: 30/70 MCIT decision-makers, 42.8% response, post-hoc power 0.42; exploratory single-ministry self-report.
+- R36-010: 230 distributed, 185 returned, 5 outliers excluded, final n=180; denominator ambiguity on response rate; sample bounded to Sana'a Customs Authority staff.
+- R36-006–009 are legal doctrinal sources; no empirical sample. R36-009's 2020 legal-status assertions are not current-law evidence.
+- Remaining candidate full texts not yet retrieved: R36-001, R36-002, R36-004, R36-013. Institutional sources R36-011/012 need deeper source verification.
+- No final screening, standardized risk-of-bias score or PRISMA accounting. No gate advanced to Pass.
+
+
+## Session 2026-12-23 — Round 38 journal and metadata verification
+
+- Checked ISSN Portal records for JHS 2958-8677 and JAST 2958-9568.
+- JHS record lists Crossref and OpenAlex as journal-level indexing/discovery services. This is not an item-level API export.
+- Verified R36-005 full citation and DOI 10.59628/jast.v4i7.2763 from the publisher PDF; authors Riam Abdulbaset Al-Hakimi and Nagi Ali Al-Shaibany.
+- Official DOAJ pages and Semantic Scholar item pages were not retrievable. DOAJ status remains unverified; no unsupported indexing claim recorded.
+- Gate states unchanged.
+
+
+## Session 2026-12-23 — Round 39 spatial accessibility and tourism evidence
+
+- Retrieved full texts for Sana'a market-distribution paper (2026), Al-Taiar et al. Taiz accessibility paper (2010), Garber et al. national health-access model (2020), and the already-catalogued Aden tourism-marketing article (2019).
+- Added R39-001–R39-004 candidate records and detailed extraction in `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`.
+- Retrieved only abstract/metadata for the related 2026 Sana'a market-site suitability paper; flagged same-author/geography potential dataset overlap and unresolved AHP consistency ratio notation.
+- Updated WYN-ADD-001 and WYN-UN-045 in place with the tourism article's full-text status; no duplicate created.
+- No COD-AB data/code rerun, no protocol change, no participant activity, no final screening or PRISMA counts.
+- Gate status unchanged; G10 coverage A/G increased but remains Partial.
+
+
+## Session 2026-12-23 — MR-01/MR-17/MR-20 review
+
+- Read all three underlying decision records and prepared the reasoned recommendation memo `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
+- Recommended Scoping Review/PRISMA-ScR for literature mapping; secondary-evidence-only current manuscript/no participant activity; and documentary traceability (optional desk-based conceptual consistency) for framework work.
+- No decision approved on the researcher's behalf. MR-01, MR-17 and MR-20 remain Pending; no participant activity authorized or performed.
+
+
+## Session 2026-12-23 — A–N matrix, claim log and gap register reconciliation
+
+- Added matrix Addendum v2.10 to `fourteen-domain-evidence-coverage-and-gap-matrix-v2.9.md` for new A/B/C/D/G/L/M/N evidence; no domain closed.
+- Added claim-verification Addendum v1.6 with bounded claims and inference restrictions for the new studies.
+- Added progress reconciliation Addendum v1.2 to master research gap register; updated task progress without marking items closed.
+- G10 remains Partial; no PRISMA accounting.
+
+
+## Session 2026-12-23 — Round 40 preliminary critical appraisal
+
+- Applied design-specific appraisal criteria to full texts retrieved in Rounds 37/39 and the existing WYN-ADD-001 tourism study.
+- Saved item-level strengths, bias risks, bounded claims and provisional judgments in `extraction/provisional-quality-appraisal-round-40-2026-12-23.md`.
+- Legal/doctrinal papers assessed separately from empirical designs; missing full texts marked not appraisable.
+- No final standardized appraisal or gate promotion; G7 remains Partial.

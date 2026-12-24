@@ -37,3 +37,116 @@ Latest PR-head run: [51213014358](https://github.com/mghalaosimi-web/mghal-resea
 
 
 Latest post-merge main validation: [run 51213558188](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188) · [artifact 17613445850](https://github.com/mghalaosimi-web/mghal-research/actions/runs/51213558188/artifacts/17613445850). G9 remains Partial because the two source-null Arabic-name fields remain unchanged and require downstream schema disposition; all implemented spatial and cross-format record checks pass.
+
+
+## Dated gate evidence update — bibliographic Round 36 (2026-12-23 UTC)
+
+**New evidence artifact:** `research/waynah/search/source-retrieval-round-36-2026-12-23.md` (13 discovery candidates; 8 known-overlap checks).
+
+| Gate | Status after this round | Evidence actually added / reason unchanged |
+|---|---|---|
+| G1 | Pass | Protocol v2.1 remained unchanged. |
+| G2 | Blocked | Direct OpenAlex/Crossref API retrieval was not available through the current retrieval interface; no formal export. MR-01 remains pending. |
+| G3 | Partial | 13 public-web discovery candidates and bilingual concept coverage; no complete source-level search exports, totals, pagination or coverage audit. |
+| G4 | Partial | Eight known overlap/duplicate checks recorded; no complete pairwise reconciliation across all existing records. |
+| G5 | Partial | Candidates staged for screening; no final title/abstract/full-text decisions or reason codes. |
+| G6 | Partial | Most new records remain metadata/abstract only; full-text status unresolved. |
+| G7 | Partial | Preliminary design-aware sorting only; no formal quality appraisal of Round 36 candidates. |
+| G8 | Partial | Legal scholarship and IMF/UN customs/trade context leads added; primary-law currentness and manuscript claim mapping remain incomplete. |
+| G9 | Partial | No spatial data/code change; prior COD-AB evidence and two source-null Arabic fields remain as recorded. |
+| G10 | Partial | New candidates affect domains C, D, E, H, I, K, L, M and N; domains A–N not closed. |
+| G11 | Partial | No final synthesis revision; new records require retrieval, screening and appraisal first. |
+| G12 | Blocked | No reproducible search/deduplication/screening totals; no PRISMA flow generated. |
+| G13 | Blocked | MR-17/institutional determination remains pending; no participant activity. |
+| G14 | Partial | Bibliographic evidence expanded, but final citation-reference audit and clean manuscript remain incomplete. |
+
+**No gate is promoted by Round 36.** Public-web discovery is not represented as an OpenAlex, Crossref, Semantic Scholar or DOAJ export. No full-text eligibility decisions or PRISMA counts are inferred from this candidate list.
+
+**Researcher decisions:** MR-01, MR-17 and MR-20 remain pending; no decision is made on the researcher's behalf.
+
+
+## Dated gate evidence update — Round 37 full-text extraction (2026-12-23 UTC)
+
+**Evidence artifact:** `research/waynah/extraction/evidence-extraction-round-37-2026-12-23.md` (seven full texts retrieved and inspected).
+
+| Gate | Status | Evidence update |
+|---|---|---|
+| G1 | Pass | No protocol change. |
+| G2 | Blocked | Formal database/API exports still incomplete; MR-01 pending. |
+| G3 | Partial | Seven full texts retrieved from the Round 36 candidates; overall search completeness not established. |
+| G4 | Partial | Candidate overlaps noted, but no corpus-wide pairwise duplicate reconciliation. |
+| G5 | Partial | Full texts support future screening; no final eligibility decisions or exclusion reasons assigned. |
+| G6 | Partial | Full texts inspected for R36-003, R36-005–R36-010 (seven records). R36-001, R36-002, R36-004 and R36-013 remain metadata/abstract only; R36-011/012 are institutional sources needing deeper verification. |
+| G7 | Partial | Preliminary design-aware appraisals added; not a standardized appraisal of the final eligible corpus. |
+| G8 | Partial | Four legal papers extracted; their conclusions still require primary-law and amendment-chain verification. The 2020 legal-status statement is treated as historical only. |
+| G9 | Partial | No COD-AB code/data change. |
+| G10 | Partial | Detailed evidence for C, D, L and N increased; A–N closure not complete. |
+| G11 | Partial | Bounded synthesis recorded; full corpus and appraisal remain open. |
+| G12 | Blocked | No reproducible identification/deduplication/screening totals. |
+| G13 | Blocked | MR-17 pending; no human-participant activity. |
+| G14 | Partial | Manuscript/reference audit not final. |
+
+**No gate is promoted.** Full-text retrieval is not equivalent to eligibility or quality approval.
+
+
+## Dated gate evidence update — Round 38 journal identity/indexing checks (2026-12-23 UTC)
+
+- Added ISSN Portal provenance for JHS (2958-8677) and JAST (2958-9568); JHS's ISSN record lists Crossref/OpenAlex at journal level. This does not satisfy item-level database export requirements.
+- Corrected R36-005 full bibliographic metadata and DOI 10.59628/jast.v4i7.2763.
+- DOAJ status for both journals remains unverified because official journal-record pages were inaccessible; third-party OpenJR assertions are not used as final indexing determinations. Semantic Scholar and article-level Crossref/OpenAlex checks remain outstanding.
+- Gate status unchanged: G1 Pass; G2 Blocked; G3 Partial; G4–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No inclusion decisions, quality approvals or PRISMA totals are inferred from indexing metadata.
+
+
+## Dated gate evidence update — Round 39 spatial accessibility and tourism (2026-12-23 UTC)
+
+**Evidence:** `extraction/spatial-accessibility-and-tourism-extraction-round-39-2026-12-23.md`; four new candidates, three full texts retrieved; existing WYN-ADD-001 tourism record updated in place.
+
+| Gate | Status | Round 39 evidence / limitation |
+|---|---|---|
+| G1 | Pass | Protocol v2.1 unchanged. |
+| G2 | Blocked | Formal approved database exports still incomplete; MR-01 pending. |
+| G3 | Partial | Four new records, with three full texts; no exhaustive source-level search coverage. |
+| G4 | Partial | R39-001/R39-002 possible same-author/data family flagged; full corpus duplicate adjudication incomplete. |
+| G5 | Partial | No final eligibility decisions. |
+| G6 | Partial | Full texts for R39-001, R39-003, R39-004; R39-002 remains abstract only. Existing Aden tourism PDF retrieved and catalogued in place. |
+| G7 | Partial | Preliminary design-aware appraisals only; no standardized corpus-wide assessment. |
+| G8 | Partial | No new legal source in this round. |
+| G9 | Partial | No COD-AB changes or reruns. |
+| G10 | Partial | A and G coverage strengthened; healthcare analogues are not counted as commercial market outcomes; all A–N remain open. |
+| G11 | Partial | Bounded cross-source synthesis recorded, not final synthesis. |
+| G12 | Blocked | No reproducible PRISMA counts. |
+| G13 | Blocked | MR-17 pending; no participant activity. |
+| G14 | Partial | Manuscript/reference audit not final. |
+
+**No gate is promoted.** The 2026 market study measures point distribution, the 2010/2020 studies measure healthcare access, and the 2019 tourism study measures agency-worker perceptions. They are not interchangeable evidence constructs.
+
+
+## Dated gate evidence update — MR-01/MR-17/MR-20 recommendations (2026-12-23 UTC)
+
+- Reviewed all three pending decision records and saved reasoned recommendations in `analysis/MR-01-MR-17-MR-20_RECOMMENDATIONS_2026-12-23.md`.
+- MR-01 recommendation: Scoping Review with PRISMA-ScR for literature mapping, distinct evidence streams; remains Pending researcher approval.
+- MR-17 recommendation: secondary-only current manuscript; no participant activity; remains Pending researcher/institution record.
+- MR-20 recommendation: Scope A documentary traceability, optional Scope B desk-based consistency only; empirical validation remains unmeasured; remains Pending researcher approval.
+- Gate status unchanged: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No decision was approved or signed; protocol v2.1 remains unchanged.
+
+
+## Dated gate evidence update — A–N matrix and claim/gap reconciliation (2026-12-23 UTC)
+
+- Matrix Addendum v2.10 now records new bounded evidence for A/B/C/D/G/L/M/N; E/F/H/I/J/K retain prior evidence and unresolved gaps. No domain is closed.
+- Claim-verification Addendum v1.6 records units, periods, evidence classes and inference limits for R36/R39 claims.
+- Master gap register Addendum v1.2 records partial progress on MR-05/07/09/10/11/12/16/23/27; none are marked Closed.
+- Gate snapshot remains: G1 Pass; G2 Blocked; G3–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- This update adds traceability; it does not create formal screening counts, PRISMA totals or gate completion.
+
+
+## Dated gate evidence update — Round 40 provisional critical appraisal (2026-12-23 UTC)
+
+**Evidence artifact:** `extraction/provisional-quality-appraisal-round-40-2026-12-23.md`.
+
+- Design-specific preliminary appraisal recorded for seven full empirical/spatial texts plus existing WYN-ADD-001; four legal/doctrinal papers assessed separately.
+- Missing full texts remain not appraisable. Preliminary qualitative judgments are not final standardized risk-of-bias scores.
+- G7 remains **Partial**: final eligible corpus and formal design-specific appraisal remain incomplete.
+- All other gate statuses unchanged: G1 Pass; G2 Blocked; G3–G6 Partial; G8–G11 Partial; G12 Blocked; G13 Blocked; G14 Partial.
+- No gate promoted and no PRISMA counts generated.

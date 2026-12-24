@@ -60,3 +60,27 @@ Unresolved:
 - No comprehensive current personal-data protection statute conclusion is made.
 
 G8 remains Partial; statutory text does not establish enforcement or provider compliance.
+
+
+## Addendum v1.6 — Claim verification for bibliographic and spatial rounds 36–39 (2026-12-23)
+
+The following claims were checked against publisher-hosted full text or official institutional pages. They are bounded to the stated year, geography, unit and method. These entries do not constitute final screening decisions.
+
+| Claim ID | Source | Verified claim | Permitted inference | Prohibited inference / caveat |
+|---|---|---|---|---|
+| C-R39-001 | Al-Nowaira & Ghazwan (2026), Sana'a University Journal of Human Sciences 5(4), DOI 10.59628/jhs.v5i4.2465; publisher PDF pp.259–285 | Study reports 209 commercial markets in Sana'a's ten districts in 2024; Al-Sabeen has 68 (32.5%). | Mapped market-point distribution in Sana'a for the study's 2024 inventory. | Not national market coverage, travel-time accessibility, opening/stock status, prices, consumer use or digital transactions. |
+| C-R39-002 | Same study, publisher PDF pp.274–275 | Nearest-neighbour ratio 0.552341; z=12.469427; displayed p=0.000000. | Evidence of clustered point pattern under the study's GIS analysis; express p as p<0.001. | Never report p=0; no claim that clustering itself proves equitable/inequitable access. |
+| C-R39-003 | Al-Taiar et al. (2010), Int J Health Geogr 9:38, DOI 10.1186/1476-072X-9-38 | Taiz study included 1,044 children from case-control groups; straight-line/road distance r=0.92, straight-line/time r=0.75, road/time r=0.83; only 209/1,044 vaccination cards found. | Methodological evidence that straight-line distance correlated with measured road distance/time in this historical Taiz sample. | Not a nationally representative sample, current access estimate or commercial-market access result. |
+| C-R39-004 | Garber et al. (2020), Lancet Glob Health 8(11), DOI 10.1016/S2214-109X(20)30359-4; full text pp.e1435–e1439 | Model used 2018 HeRAMS facility data, OSM/satellite/Logistics Cluster road inputs, conflict restrictions and population grids; 5,042 facilities identified; coordinates verified for 3,806/4,314 functional/partially functional facilities; estimates 30.6% >30 min from primary care and 42.4% >1 h from a hospital (motorised transport). | National 2018 modelled healthcare-access estimates and methodological precedent for conflict-aware network modelling. | Not current 2026 access, not market/logistics access, and not observed individual travel for all residents. Preserve model assumptions. |
+| C-R36-003 | Al-Maleh (2026), Administrative and Economic Sciences Journal, publisher full text | Balanced panel reports 28 observations (4 cross-sectional units × 7 quarters, 2018 Q2–2019 Q4); TEC coefficient positive in pooled/fixed/random models. | Historical association within the paper's 28-observation panel. | Not causality, current adoption or national household financial inclusion; model/data transparency limitations apply. |
+| C-R36-005 | Al-Hakimi & Al-Shaibany (2026), JAST 4(7), DOI 10.59628/jast.v4i7.2763 | MCIT case: population 70, n=30, response 42.8%, reported post-hoc power 0.42; self-report, single ministry. | Exploratory institutional perception/governance case. | Not an independent technical security audit or national maturity estimate. |
+| C-R36-010 | Alammar (2026), JHS 5(7), DOI 10.59628/jhs.v5i7.2348 | 230 questionnaires distributed, 185 returned, five excluded, final n=180; paper labels response 74%. | Employee-perception survey of a bounded customs authority population. | 74% uses 180/230; returned rate is 185/230=80.4%. Not shipment/clearance transaction data. |
+| C-WYN-ADD-001 | Mahfouz (2019), JFBE 3(3), ASJP full PDF pp.55–67 | Population 47, 47 questionnaires distributed, 42 returned, three excluded, n=39; 33 items/seven dimensions; online-payment item mean 2.59, virtual-service elements weak. | Historical Aden agency-worker perceptions of online tourism marketing and workflow. | Not customer task completion, actual payment records, national platform adoption or current service quality. |
+| C-R36-006–009 | Al-Amdi 2026; Al-Walidi 2026; Al-Mhbashi 2025; Al-Ghushami 2020 | Four full-text legal/doctrinal papers retrieved; methods are legal analysis/comparative/documentary, with no empirical participant sample reported in inspected sections. | Evidence of legal scholarship and interpretations to be traced to primary sources. | Do not state author conclusions as current enacted law; R36-009's draft-law status is a 2020 historical statement only. |
+
+### Source-class controls
+- OpenAlex result W3092671884 for Garber et al. (2020) confirms item-level OpenAlex metadata; this is a single-record lookup, not a complete database export.
+- ISSN Portal record for JHS 2958-8677 lists Crossref/OpenAlex at journal level; this does not prove complete item-level metadata or DOAJ inclusion.
+- DOAJ status for JHS and JAST remains unverified; no official DOAJ record was retrieved.
+- Semantic Scholar and complete Crossref/OpenAlex exports remain outstanding.
+- No claim in this addendum closes a domain or determines final eligibility.
