@@ -77,17 +77,37 @@ flowchart LR
 | Eval Noise | Invalid item rates & saturation | 2% (MMLU Math)–42% (GSM8K); 60 saturated | S12 & S22 (arXiv:2602.16763v1) |
 | Robotics | Real-time latency mismatch | <100 ms control vs. >500 ms cloud (>5×) | S20, S51 (RSS 2024), S52, S53 |
 
+## Four Coupled Constraint Loops
+
+1. **Reasoning–infrastructure (C ↔ G):** test-time compute demand is considered alongside data-centre electricity and grid capacity.
+2. **Architecture–agent memory (A ↔ D):** state compression and retention limits are considered alongside the persistent memory requirements of autonomous agents.
+3. **Multimodality–embodied control (B ↔ E):** cloud-mediated perception and planning latency is contrasted with the sub-100 ms control envelope identified in the evidence map.
+4. **Scientific discovery–evaluation (F ↔ H):** potential data-wall and model-collapse effects are assessed alongside the reliability and validity of scientific and benchmark evaluation.
+
+These are analytical coupling hypotheses in the framework, not claims that the constraints have already been resolved.
+
+## Non-Probabilistic 2037 Scenarios
+
+The framework uses four exploratory scenarios rather than assigning unsupported probabilities:
+
+1. **Continued Incremental Progress** — capability gains continue through iterative improvements within broadly familiar architectures.
+2. **Advanced Autonomous AI** — increasingly capable agent systems become a major mode of AI deployment.
+3. **Embodied AI Expansion** — multimodal systems extend further into robotics and physical environments.
+4. **Major Architectural Transformation** — substantial changes in model architectures or learning paradigms reshape the trajectory.
+
+The scenarios are alternatives for structured foresight, not predictions or probability-ranked outcomes.
+
 ## Repository Structure & Artifact Status
 
 The paths below describe the planned manuscript and supporting artifacts. Items marked pending have **not** been uploaded to this repository; their filenames and stated specifications are metadata, not evidence of file presence.
 
 | Folder / File | Purpose | Upload Status |
 |---|---|---|
-| `manuscript/AIF_2037_TMLR.pdf` | Compiled TMLR-format manuscript (54 pages, 2.9 MB) | Pending manual upload via GitHub UI |
-| `manuscript/AIF_2037_TMLR.tex` | Full LaTeX source (pdflatex + bibtex) | Pending manual upload via GitHub UI |
-| `manuscript/MANUSCRIPT_FINAL_COMPLETE.md` | Unified source manuscript (16,640 words, v3.1) | Pending manual upload via GitHub UI |
-| `references/AIF_2037_REFERENCES.bib` | 68 unique BibTeX entries (S01–S68) | Pending manual upload via GitHub UI |
-| `figures/F1–F6` (.png & .svg) | 6 publication-grade figures (300 DPI PNG + vector SVG) | Pending manual upload via GitHub UI |
+| `manuscript/AIF_2037_TMLR.pdf` | Compiled TMLR-format manuscript (54 pages, 2.9 MB) | Ready locally / Pending direct upload |
+| `manuscript/AIF_2037_TMLR.tex` | Full LaTeX source (pdflatex + bibtex) | Ready locally / Pending direct upload |
+| `manuscript/MANUSCRIPT_FINAL_COMPLETE.md` | Unified source manuscript (16,640 words, v3.1) | Ready locally / Pending direct upload |
+| `references/AIF_2037_REFERENCES.bib` | 68 unique BibTeX entries (S01–S68) | Ready locally / Pending direct upload |
+| `figures/F1–F6` (.png & .svg) | 6 publication-grade figures (300 DPI PNG + vector SVG) | Ready locally / Pending direct upload |
 | `CITATION.cff` | Machine-readable citation metadata | Included in this branch |
 
 ## Current Submission Status & Declarations
