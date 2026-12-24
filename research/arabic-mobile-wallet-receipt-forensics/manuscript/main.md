@@ -1,5 +1,7 @@
 # Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression
 
+**العنوان العربي:** كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: خريطة أدلة أولية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل
+
 **Author:** Mohammed Ghaleb Alaosimi  
 **Affiliation:** Department of Information Technology, Al-Manar University College, Yemen  
 **Email:** m.gh.alaosimi@gmail.com  
@@ -247,16 +249,16 @@ The workflow should allow an “inconclusive” outcome. A robust evidence syste
 
 ## 3. Review objectives and questions
 
-The primary objective is to map and characterize research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots.
+The primary objective is to map and characterize research relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots. The review is organized around three consolidated questions. Together, they retain the scope of the original question set while making the relationship between image integrity, Arabic document interpretation, and transformation-aware validation explicit.
 
-The review questions are:
-1. Which image-forensic techniques have been studied for screenshots or document-like images?
-2. Which methods and datasets support Arabic OCR in document, financial, or mobile-interface contexts?
-3. How do recompression, resizing, cropping, screenshot capture, and messaging-app forwarding affect forensic traces and OCR?
-4. Which semantic, layout, and cross-field consistency checks have been proposed for receipt-like documents?
-5. What evidence exists for combining image forensics, OCR, and semantic validation?
-6. Which datasets, ground-truth methods, and evaluation metrics are used?
-7. What gaps limit reliable application to Arabic mobile-wallet receipts?
+### RQ1 — Image-forensic evidence
+Which image-forensic techniques, manipulation traces, datasets, ground-truth practices, and evaluation designs have been studied for screenshots and document-like or receipt images, and how transferable are they to Arabic mobile-wallet receipts?
+
+### RQ2 — Arabic text and document structure
+Which Arabic OCR and document-understanding methods support extraction and interpretation of mixed-script financial or receipt content, and what semantic, layout, and cross-field consistency checks have been proposed for assessing receipt-like documents?
+
+### RQ3 — Transformation and end-to-end validity
+How do screenshot capture, cropping, resizing, recompression, and messaging-app forwarding affect forensic traces and OCR performance, and what evidence gaps prevent reliable end-to-end assessment against authoritative provider-side settlement records?
 
 ## 4. Methods
 

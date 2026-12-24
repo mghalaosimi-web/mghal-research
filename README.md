@@ -13,6 +13,31 @@ A central, versioned repository for independent academic research projects. Each
 - A successful document build is not evidence of scientific validity or submission readiness.
 - Keep credentials, confidential correspondence, identifiable participant data, and private financial records out of Git.
 
+## Featured research | CybIN Submission #59
+
+[![Journal: CybIN](https://img.shields.io/badge/Journal-CybIN-17365D?style=flat-square)](https://cecyf.eu/)
+[![Submission: #59](https://img.shields.io/badge/Submission-%2359-17365D?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/SUBMISSION_STATUS_CYBIN_59.md)
+[![Stage: Initial editorial check](https://img.shields.io/badge/Stage-Initial%20Editorial%20Check-9A6B20?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/SUBMISSION_STATUS_CYBIN_59.md)
+[![Type: Preliminary evidence map](https://img.shields.io/badge/Type-Preliminary%20Evidence%20Map-526579?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/README.md)
+[![Template: Official CybIN](https://img.shields.io/badge/Template-Official%20CybIN%20Two--Column-526579?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/SUBMISSION_LOG.md)
+[![References: 47 IEEE](https://img.shields.io/badge/References-47%20IEEE-526579?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/README.md)
+[![Abstract: 188 words](https://img.shields.io/badge/Abstract-188%20words-526579?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/README.md)
+[![Length: 26 pages](https://img.shields.io/badge/Manuscript-26%20pages-526579?style=flat-square)](research/arabic-mobile-wallet-receipt-forensics/README.md)
+
+**Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression**
+
+*كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: خريطة أدلة أولية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل*
+
+A preliminary evidence map of image manipulation, Arabic text recognition, document structure, and messaging-app transformations in mobile-wallet receipt screenshots. A screenshot captures rendered pixels, not an authoritative settlement record. The mapped literature offers components across screenshot forensics, receipt/document tampering, Arabic OCR, and image-forensics robustness, but the current evidence map does not establish an end-to-end system validated on manipulated Arabic wallet screenshots after messaging transfer and against provider-side settlement records.
+
+**Submission state:** CybIN #59 was initially submitted on 2026-12-21. Corrected sole-author metadata and the anonymised official-template PDF (OJS file #171) were sent through the OJS Pre-Review Discussion and by email on 2026-12-24. The editorial update of Contributors metadata and replacement of legacy file #158 remain pending. This is an initial editorial-check status; it does not confirm that external peer review has begun or concluded.
+
+**Research classification:** Preliminary Evidence Map / Scoping Review Protocol (PRISMA-ScR). Exhaustive subscription-database exports and dual independent human screening remain pending; no completed-review counts or experimental results are claimed.
+
+**[Explore the research repository →](research/arabic-mobile-wallet-receipt-forensics/README.md)** · [Submission timeline](research/arabic-mobile-wallet-receipt-forensics/SUBMISSION_STATUS_CYBIN_59.md) · [Citation metadata](research/arabic-mobile-wallet-receipt-forensics/CITATION.cff)
+
+---
+
 ## Research projects
 
 | No. | Project | Status | Workspace |

@@ -1,5 +1,11 @@
 # Review Protocol
 
+**العنوان العربي:** كشف التلاعب في لقطات شاشة إيصالات المحافظ الإلكترونية العربية: خريطة أدلة أولية لتقنيات الأدلة الجنائية الرقمية والتعرف الضوئي على الحروف وضغط الصور عبر تطبيقات التراسل
+
+**Official English title:** *Detecting Manipulated Arabic Mobile-Wallet Receipt Screenshots: A Preliminary Evidence Map of Image Forensics, Arabic OCR, and Messaging-App Recompression.*
+
+**Study classification:** Preliminary Evidence Map / Scoping Review Protocol (PRISMA-ScR); not a completed scoping review. **CybIN Submission:** #59.
+
 **Current classification:** Preliminary Evidence Map / Scoping Review Protocol (PRISMA-ScR), submitted to CybIN as Submission #59. This is not a completed scoping review. Exhaustive subscription-database exports and dual independent human screening remain pending; no final PRISMA counts are asserted.
 
 
@@ -15,13 +21,12 @@ Research relevant to this problem is likely distributed across digital image for
 To map the extent, range, and nature of research on techniques relevant to detecting manipulation in Arabic mobile-wallet receipt screenshots, and to identify evidence gaps and methodological limitations.
 
 ## 4. Review questions
-1. What image-forensic techniques have been studied for detecting manipulation in screenshots or document-like images?
-2. What methods and datasets support Arabic OCR in financial, document, or mobile-interface contexts?
-3. How do recompression, resizing, cropping, screenshot capture, and messaging-app forwarding affect forensic traces and OCR performance?
-4. Which semantic, layout, and cross-field consistency checks have been proposed for receipt-like documents?
-5. What evidence exists for combining image forensics, OCR, and semantic validation?
-6. What datasets, evaluation metrics, and ground-truth practices are used?
-7. What gaps prevent reliable application to Arabic mobile-wallet receipts?
+
+The review is structured around three consolidated research questions. These combine the original seven topical questions without removing their substantive coverage.
+
+1. **RQ1 — Image-forensic evidence:** Which image-forensic techniques, manipulation traces, datasets, ground-truth practices, and evaluation designs have been studied for screenshots and document-like or receipt images, and how transferable are they to Arabic mobile-wallet receipts?
+2. **RQ2 — Arabic text and document structure:** Which Arabic OCR and document-understanding methods support extraction and interpretation of mixed-script financial or receipt content, and what semantic, layout, and cross-field consistency checks have been proposed for assessing receipt-like documents?
+3. **RQ3 — Transformation and end-to-end validity:** How do screenshot capture, cropping, resizing, recompression, and messaging-app forwarding affect forensic traces and OCR performance, and what evidence gaps prevent reliable end-to-end assessment against authoritative provider-side settlement records?
 
 ## 5. Conceptual scope
 The review treats the task as a layered evidence problem:
@@ -105,7 +110,7 @@ Use public research materials and properly licensed datasets. Do not collect or 
 ## 14. Reporting
 Use PRISMA-ScR as the reporting framework. Complete the checklist and flow diagram from the actual review records. Any protocol amendments, deviations, search updates, and limitations must be reported.
 
-## 15.1 Continuation and stopping-point record
+## 15. Continuation and stopping-point record
 
 The current manuscript is an evidence-map draft based on targeted discovery and verified source-level retrieval. It is not a completed execution of the protocol. The next team must preserve the protocol's eligibility criteria unless a reasoned amendment is recorded before applying the changed criteria.
 
@@ -113,5 +118,5 @@ The next execution stage is: (a) run and archive database searches, including Sc
 
 After this review is closed, a separate empirical protocol may be developed for a privacy-preserving Arabic mobile-wallet screenshot benchmark. That empirical study would require its own research questions, ethics/privacy assessment, data provenance, consent/licensing, ground-truth procedure, manipulation taxonomy, messaging-transfer protocol, leakage-resistant split, and evaluation plan. It must not be represented as part of this scoping review unless the review protocol is formally amended and the scope remains appropriate.
 
-## 15. Protocol status
+## 16. Protocol status
 This is a working protocol. It describes planned methods; it is not evidence that searches, screening, or synthesis have been completed. Record the date and rationale for each substantive amendment in the project change log.
